@@ -2,7 +2,7 @@
 
 ## Anmeldung (SSO via Keycloak)
 
-Die App hat kein eigenes Passwort-Login. Klick in der Sidebar auf **Login** — du landest auf der Keycloak-Anmeldeseite im IRIDIUM-Look und meldest dich dort mit deinem Staffel-Account an. Danach wirst du zurück auf die App geleitet.
+Die App hat kein eigenes Passwort-Login. Klick in der Sidebar auf **Login** — du landest auf der Keycloak-Anmeldeseite im KRT Look und meldest dich dort mit deinem Staffel-Account an. Danach wirst du zurück auf die App geleitet.
 
 - **Erste Anmeldung?** Falls dein Account noch nicht in Keycloak liegt, wende dich an einen Admin.
 - **Session abgelaufen?** Die App versucht einen stillen Re-Login (`prompt=none`). Wenn das fehlschlägt, siehst du wieder den Login-Screen — einfach erneut anmelden.
