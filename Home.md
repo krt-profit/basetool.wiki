@@ -1,16 +1,16 @@
 # Profit Basetool — Handbuch
 
-Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App des Profit Bereichs von DAS KARTELL für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als Mitglied, Offizier oder Admin benutzt.
+Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App des Profit Bereichs von DAS KARTELL für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als Staffel-Mitglied, Logistiker, Einsatz-Manager, Offizier oder Admin benutzt.
 
 ---
 
 ## Schnelleinstieg nach Rolle
 
 - **Du bist neu hier?** Lies zuerst [Erste Schritte](Erste-Schritte) und [Rollen & Berechtigungen](Rollen-und-Berechtigungen).
-- **Squadron Member** — täglicher Ablauf: [Missionen](Missionen) ansehen, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar), eigene [Bewertungen](Befoerderungssystem) prüfen.
-- **Mission Manager** — [Missionen](Missionen) planen, durchführen, abrechnen.
-- **Logistician** — [Warenaufträge](Warenauftraege), [Raffinerie](Raffinerie), [Lager](Lager).
-- **Officer** — alles oben plus Missions-Verwaltung, Hangar-Schreibrechte. Admin-Stammdaten sind seit dem Phase-4-Lockdown nur für Admins zugänglich.
+- **Staffel-Mitglied** — täglicher Ablauf: [Einsätze](Einsaetze) ansehen, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar), eigene [Bewertungen](Befoerderungssystem) prüfen.
+- **Einsatz-Manager** — [Einsätze](Einsaetze) planen, durchführen, abrechnen.
+- **Logistiker** — [Warenaufträge](Warenauftraege), [Raffinerie](Raffinerie), [Lager](Lager).
+- **Offizier** — alles oben plus Missions-Verwaltung, Hangar-Schreibrechte. Admin-Stammdaten sind seit dem Phase-4-Lockdown nur für Admins zugänglich.
 - **Admin** — voller Zugriff plus [Administration](Administration), Staffel-Kontext-Switcher (siehe [Erste Schritte](Erste-Schritte#staffel-kontext)).
 
 ---
