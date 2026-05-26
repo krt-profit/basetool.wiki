@@ -1,6 +1,6 @@
 # Administration
 
-Die Administration (`/admin/*`) ist **Admin-only** — Officer haben hier seit dem Multi-Squadron-Phase-4-Lockdown keinen Zugriff mehr. Eine Ausnahme ist das squadron-scoped [Promotion-System](Befoerderungssystem), wo Officer die eigene Staffel pflegen können.
+Die Administration (`/admin/*`) ist **nur für Admins** — Offiziere haben hier seit dem Multi-Squadron-Phase-4-Lockdown keinen Zugriff mehr. Eine Ausnahme ist das squadron-scoped [Beförderungssystem](Befoerderungssystem), wo Offiziere die eigene Staffel pflegen können.
 
 Visueller Hinweis: Sobald du eine `/admin/*`-Seite betrittst, bekommt der Header ein **ADMIN-Chip** und der Body die CSS-Klasse `.admin-mode`.
 
@@ -15,17 +15,17 @@ Visueller Hinweis: Sobald du eine `/admin/*`-Seite betrittst, bekommt der Header
 `/members` (Liste) bzw. `/members/{id}/edit` (Edit-Form) — pflegt:
 
 - **Roll-Flags** (`is_logistician`, `is_mission_manager`)
-- **Rang** (1–12 für Officer, 13–20 für Member)
+- **Rang** (1–12 für Offiziere, 13–20 für Staffel-Mitglieder)
 - **Attribute** (Handle, Discord-ID, etc.)
 - **Aktiv/Inaktiv-Status**
 
-### Missionsdaten
+### Einsatzdaten
 
-`/admin/mission-data` — Stammdaten für Missionen: Mission-Typen, Mission-Status-Liste, sonstige Auswahlfelder. Pflege hier wirkt sich direkt auf die Dropdowns in der [Missions-Erstellung](Missionen#mission-anlegen) aus.
+`/admin/mission-data` — Stammdaten für Einsätze: Einsatz-Typen, Einsatz-Status-Liste, sonstige Auswahlfelder. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze#einsatz-anlegen) aus.
 
 ### Spezialkommandos
 
-`/admin/special-commands` — Cross-Staffel-Arbeitsgruppen (Spezialkommandos / SKs). Members können Mitglied in mehreren SKs sein und im [Sidebar-Switcher](Erste-Schritte#staffel-kontext) zwischen Staffel und SK wechseln.
+`/admin/special-commands` — Cross-Staffel-Arbeitsgruppen (Spezialkommandos / SKs). Mitglieder können in mehreren SKs sein und im [Sidebar-Switcher](Erste-Schritte#staffel-kontext) zwischen Staffel und SK wechseln.
 
 ### Orte (Locations)
 
@@ -50,11 +50,11 @@ Visueller Hinweis: Sobald du eine `/admin/*`-Seite betrittst, bekommt der Header
 - **Auftrags-Alter-Markierung** — ab wann ein Warenauftrag gelb/rot gefärbt wird (Tage).
 - **Raffinerie-Rundung** — wie Units → SCU gerundet werden (Auf/Ab).
 - **Transfer-Fee** — für die Profitberechnung.
-- **Promotion-Feature** — pro Staffel an/aus (siehe [Beförderungssystem](Befoerderungssystem)).
+- **Beförderungssystem** — pro Staffel an/aus (siehe [Beförderungssystem](Befoerderungssystem)).
 
 ### Persönliches Inventar (Admin)
 
-`/admin/personal-inventory` — Verwaltung **fremder** Inventare. Sucht/filtert Member, öffnet deren Einträge, kann sie editieren — z.B. wenn ein Member offline ist und Items umgebucht werden müssen.
+`/admin/personal-inventory` — Verwaltung **fremder** Inventare. Sucht/filtert Mitglieder, öffnet deren Einträge, kann sie editieren — z.B. wenn ein Mitglied offline ist und Items umgebucht werden müssen.
 
 ---
 

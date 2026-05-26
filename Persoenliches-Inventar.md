@@ -19,7 +19,7 @@ Volltext-Suche oben rechts — sucht über Name und Notiz.
 
 ## Wer hat Zugriff auf meine Items?
 
-Niemand außer dir — und Admins. Admins können unter [Admin → Persönliches Inventar](Administration#persönliches-inventar-admin) das Inventar jedes Members ansehen/pflegen (z.B. um Items zu verwalten, wenn ein Member offline ist).
+Niemand außer dir — und Admins. Admins können unter [Admin → Persönliches Inventar](Administration#persönliches-inventar-admin) das Inventar jedes Mitglieds ansehen/pflegen (z.B. um Items zu verwalten, wenn ein Mitglied offline ist).
 
 ## Stammdaten
 

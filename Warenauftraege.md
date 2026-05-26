@@ -1,6 +1,6 @@
 # Warenaufträge (Job Orders)
 
-`/orders` — Warenaufträge sind der **staffelübergreifende Workspace** für Material-Beschaffung und -Auslieferung. Anders als z.B. Hangar oder Lager sind Job Orders **nicht** staffel-gefiltert: jeder mit der entsprechenden Rolle kann jeden Auftrag sehen — egal welche Staffel ihn angelegt hat.
+`/orders` — Warenaufträge sind der **staffelübergreifende Workspace** für Material-Beschaffung und -Auslieferung. Anders als z.B. Hangar oder Lager sind Warenaufträge **nicht** staffel-gefiltert: jeder mit der entsprechenden Rolle kann jeden Auftrag sehen — egal welche Staffel ihn angelegt hat.
 
 ## Lifecycle
 
@@ -18,11 +18,11 @@
 ### Filter
 
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen).
-- **Staffel-Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. **Wichtig:** das ist ein Anzeige-Filter, kein Berechtigungs-Filter — Job Orders sind per Design cross-staffel sichtbar.
+- **Staffel-Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. **Wichtig:** das ist ein Anzeige-Filter, kein Berechtigungs-Filter — Warenaufträge sind per Design cross-staffel sichtbar.
 
 ### Drag-Reorder für Logistiker
 
-Wenn du Logistician (oder höher) bist, kannst du Zeilen per Drag & Drop neu sortieren — das schreibt die `priority`-Spalte. Die App nutzt Pessimistic Locking für den Bulk-Update, damit gleichzeitige Reorder-Aktionen sich nicht ins Gehege kommen.
+Wenn du Logistiker (oder höher) bist, kannst du Zeilen per Drag & Drop neu sortieren — das schreibt die `priority`-Spalte. Die App nutzt Pessimistic Locking für den Bulk-Update, damit gleichzeitige Reorder-Aktionen sich nicht ins Gehege kommen.
 
 ## Auftrag anlegen
 
@@ -35,13 +35,13 @@ Wenn du Logistician (oder höher) bist, kannst du Zeilen per Drag & Drop neu sor
 
 Auf der Detailseite (`/orders/{id}`):
 
-- **Bearbeiten** — Logistician+: ändert Materialien, Mengen, Prio, Status.
-- **Löschen** — Admin-only.
-- **Material-Übergabe** — Logistician dokumentiert die Übergabe an den Auftraggeber. Mehrere Übergaben sind möglich (Teil-Lieferungen). Beim Abschluss aller Materialien wird der Auftrag automatisch auf **COMPLETED** gesetzt.
+- **Bearbeiten** — Logistiker+: ändert Materialien, Mengen, Prio, Status.
+- **Löschen** — nur Admin.
+- **Material-Übergabe** — Logistiker dokumentiert die Übergabe an den Auftraggeber. Mehrere Übergaben sind möglich (Teil-Lieferungen). Beim Abschluss aller Materialien wird der Auftrag automatisch auf **COMPLETED** gesetzt.
 
 ## Auftraggeber-Staffel vs. erstellende Staffel
 
-Job Orders tragen zwei Staffel-Referenzen:
+Warenaufträge tragen zwei Staffel-Referenzen:
 
 - **`creating_squadron_id`** — wer den Auftrag angelegt hat (unveränderlich).
 - **`requesting_squadron_id`** — für wen er ausgeführt wird (im Detail editierbar).
@@ -50,11 +50,11 @@ So bleibt nachvollziehbar, ob z.B. Staffel A einen Auftrag für Staffel B angele
 
 ## Material-Lager-Verschmelzung
 
-Materialien, die einem Job Order zugeordnet sind, tauchen in der **Lager-Sicht des Auftrags** auf, auch wenn sie eigentlich zum Bestand einer anderen Staffel gehören — aber sie **leaken nicht** in die reguläre Lager-View einer fremden Staffel. Das ist der bewusste Cross-Staffel-Workspace-Charakter von Job Orders.
+Materialien, die einem Warenauftrag zugeordnet sind, tauchen in der **Lager-Sicht des Auftrags** auf, auch wenn sie eigentlich zum Bestand einer anderen Staffel gehören — aber sie **leaken nicht** in die reguläre Lager-View einer fremden Staffel. Das ist der bewusste Cross-Staffel-Workspace-Charakter von Warenaufträgen.
 
 ## Wer darf was?
 
-| Aktion | Guest | Member | Logistician | Officer | Admin |
+| Aktion | Gast | Staffel-Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Auftrag anlegen | x | x | x | x | x |
 | Lesen | x | x | x | x | x |

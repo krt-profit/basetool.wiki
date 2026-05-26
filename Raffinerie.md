@@ -13,7 +13,7 @@
 
 ## Liste
 
-`/refinery-orders` zeigt: `ID`, `Besitzer`, `Status`, `Gestartet`, `Ende`, `Ort`, `Einsatz` (Mission), `Materialien`, `Aktionen`. Im Admin-Modus „Alle Staffeln" gibt es zusätzlich die Spalte **Staffel**.
+`/refinery-orders` zeigt: `ID`, `Besitzer`, `Status`, `Gestartet`, `Ende`, `Ort`, `Einsatz`, `Materialien`, `Aktionen`. Im Admin-Modus „Alle Staffeln" gibt es zusätzlich die Spalte **Staffel**.
 
 ### Filter
 
@@ -28,7 +28,7 @@
 - Eingabe-Material(ien) mit Menge
 - Erwartete Ausgabe-Material(ien) mit Menge
 - Laufzeit (`Gestartet` / `Ende`)
-- Verknüpfte Mission (optional)
+- Verknüpfter Einsatz (optional)
 
 ## Abschluss
 
@@ -45,7 +45,7 @@ Konfiguration durch Admins unter [Administration → Systemeinstellungen](Admini
 
 ## Wer darf was?
 
-| Aktion | Member | Logistician | Officer | Admin |
+| Aktion | Staffel-Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
 | Auftrag ansehen | x | x | x | x |
 | Eigene Aufträge anlegen/bearbeiten/abschließen | x | x | x | x |

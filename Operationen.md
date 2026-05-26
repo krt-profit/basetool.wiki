@@ -1,6 +1,6 @@
 # Operationen
 
-`/operations` — Operationen sind größere Vorhaben, die mehrere Missionen klammern (z.B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative). Sie sind **staffel-scoped**: nur deine eigene Staffel sieht die Operationen deiner Staffel; Admins können über den Switcher umschalten.
+`/operations` — Operationen sind größere Vorhaben, die mehrere Einsätze klammern (z.B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative). Sie sind **staffel-scoped**: nur deine eigene Staffel sieht die Operationen deiner Staffel; Admins können über den Switcher umschalten.
 
 ## Liste
 
@@ -13,13 +13,13 @@ Auf `/operations` siehst du eine Tabelle mit:
 
 ## Operation anlegen / bearbeiten
 
-Wer das darf, hängt am Mission-Management-Recht — also Mission Manager, Officer, Admin. Members können Operationen ansehen, aber nicht selbst anlegen.
+Wer das darf, hängt am Einsatz-Manager-Recht — also Einsatz-Manager, Offizier, Admin. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen.
 
-## Operation vs. Mission
+## Operation vs. Einsatz
 
-- **Operation** = strategische Klammer über mehrere Missionen.
-- **Mission** = ein konkreter, planbarer Einsatz mit Teilnehmern, Schiffen, Zeitfenster.
+- **Operation** = strategische Klammer über mehrere Einsätze.
+- **Einsatz** = ein konkreter, planbarer Einsatz mit Teilnehmern, Schiffen, Zeitfenster.
 
-Eine Operation kann mehrere Missionen referenzieren; eine Mission gehört höchstens zu einer Operation.
+Eine Operation kann mehrere Einsätze referenzieren; ein Einsatz gehört höchstens zu einer Operation.
 
-Mehr Details zur Mission-Seite: siehe [Missionen](Missionen).
+Mehr Details zur Einsatz-Seite: siehe [Einsätze](Einsätze).

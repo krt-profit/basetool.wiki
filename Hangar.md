@@ -11,7 +11,7 @@
 
 Modal-Dialog mit Feldern: Schiffsname, Schiffs-Typ (aus den Stammdaten in [Admin → Schiffsdaten](Administration#schiffsdaten)), Standort, Fitted-Status, ggf. Notizen.
 
-- **Fitted-Status** — Marker „kampfbereit / nicht kampfbereit". Officer/Admin können über „Alle Fitted-Status zurücksetzen" alle Schiffe der Staffel auf „nicht kampfbereit" zurücksetzen (z.B. nach einem Patch).
+- **Fitted-Status** — Marker „kampfbereit / nicht kampfbereit". Offiziere und Admin können über „Alle Fitted-Status zurücksetzen" alle Schiffe der Staffel auf „nicht kampfbereit" zurücksetzen (z.B. nach einem Patch).
 
 ## FleetView-Import
 
@@ -23,7 +23,7 @@ Klappsektion **„Alle löschen"** — Bulk-Löschung deiner eigenen Schiffe (ni
 
 ## Wer darf was?
 
-| Aktion | Member | Officer | Admin |
+| Aktion | Staffel-Mitglied | Offizier | Admin |
 |---|:-:|:-:|:-:|
 | Eigenen Hangar ansehen | x | x | x |
 | Staffel-Hangar ansehen | x | x | x |
@@ -32,7 +32,7 @@ Klappsektion **„Alle löschen"** — Bulk-Löschung deiner eigenen Schiffe (ni
 | `resetAllFittedStatus` | | x | x |
 | FleetView-Import | x | x | x |
 
-(Hangar-Schreiben wurde mit dem Multi-Squadron-Phase-4-Lockdown auf Admin verengt — Officer behalten nur die Bulk-Reset-Aktion.)
+(Hangar-Schreiben wurde mit dem Multi-Squadron-Phase-4-Lockdown auf Admin verengt — Offiziere behalten nur die Bulk-Reset-Aktion.)
 
 ## Cross-Staffel
 

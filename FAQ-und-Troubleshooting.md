@@ -8,7 +8,7 @@ Du siehst per Default nur Daten deiner eigenen Staffel — siehe [Staffel-Kontex
 
 Ausnahmen:
 
-- **Öffentliche Missionen** sind staffelübergreifend sichtbar.
+- **Öffentliche Einsätze** sind staffelübergreifend sichtbar.
 - **Warenaufträge** sind per Design cross-staffel.
 - **Persönliches Inventar** ist nur für dich (und Admins) sichtbar.
 
@@ -47,15 +47,15 @@ Auftrags-Alter-Markierung. Konfiguriert in den [Systemeinstellungen](Administrat
 
 Du bist Admin und im Cross-Staffel-Modus. Wenn du nur eine Staffel sehen willst, wähle sie im Sidebar-Switcher.
 
-## Promotion
+## Beförderung
 
 ### Warum sehe ich das Menü „Beförderung" nicht?
 
-Das Promotion-System ist pro Staffel ein/aus-schaltbar. Dein Admin hat es für deine Staffel deaktiviert. Frag bei Bedarf nach.
+Das Beförderungssystem ist pro Staffel ein/aus-schaltbar. Dein Admin hat es für deine Staffel deaktiviert. Frag bei Bedarf nach.
 
 ### Was bedeutet das orange „weak"-Badge auf meiner Bewertung?
 
-Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuellen Rangs. Sieh dir das [Beförderungssystem](Befoerderungssystem) an, um zu sehen, welche Stufe gefordert ist, und sprich mit deinem Officer.
+Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuellen Rangs. Sieh dir das [Beförderungssystem](Befoerderungssystem) an, um zu sehen, welche Stufe gefordert ist, und sprich mit deinem Offizier.
 
 ## Technisch
 

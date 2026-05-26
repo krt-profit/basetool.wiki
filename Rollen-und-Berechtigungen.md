@@ -4,14 +4,14 @@ Das Basetool kennt **sechs Rollen** plus zwei manuell vergebbare Flags.
 
 ## Die Rollen
 
-| Rolle | Wer | Typische Aufgaben |
-|---|---|---|
-| **Admin** | Squadron-Lead, IT | Alles. Pflegt Stammdaten, Mitglieder, Systemeinstellungen. |
-| **Officer** | Führungsebene | Staffel-interne Verwaltung: Missionen leiten, Hangar/Lager schreiben. **Kein** Zugriff mehr auf Stammdaten/Admin-Bereich seit Phase-4-Lockdown. |
-| **Logistician** | Logistik-Crew | Lager, Raffinerie, Warenaufträge. Per Hierarchie automatisch für Admin/Officer. |
-| **Mission Manager** | Mission-Plan-Crew | Globale Missionsverwaltung. Per Hierarchie automatisch für Admin/Officer. |
-| **Squadron Member** | Aktives Staffelmitglied | Eigene Missionen anlegen, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
-| **Guest** | Default | Sehr wenige Lese-Endpunkte (z.B. öffentliche Missionen). |
+| Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
+|---|---|---|---|
+| **Admin** | `ADMIN` | Staffel-Lead, IT | Alles. Pflegt Stammdaten, Mitglieder, Systemeinstellungen. |
+| **Offizier** | `OFFICER` | Führungsebene | Staffel-interne Verwaltung: Einsätze leiten, Hangar/Lager schreiben. **Kein** Zugriff mehr auf Stammdaten/Admin-Bereich seit Phase-4-Lockdown. |
+| **Logistiker** | `LOGISTICIAN` | Logistik-Crew | Lager, Raffinerie, Warenaufträge. Per Hierarchie automatisch für Admin/Offizier. |
+| **Einsatz-Manager** | `MISSION_MANAGER` | Einsatz-Planung | Globale Einsatz-Verwaltung. Per Hierarchie automatisch für Admin/Offizier. |
+| **Staffel-Mitglied** | `SQUADRON_MEMBER` | Aktives Staffelmitglied | Eigene Einsätze anlegen, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
+| **Gast** | `GUEST` | Default | Sehr wenige Lese-Endpunkte (z.B. öffentliche Einsätze). |
 
 ## Rollenhierarchie
 
@@ -22,19 +22,19 @@ ADMIN > MISSION_MANAGER
 OFFICER > MISSION_MANAGER
 ```
 
-Heißt: Admins/Officer **erben** alle Logistician- und Mission-Manager-Rechte automatisch. Du musst diese Rollen nicht explizit zuweisen.
+Heißt: Admins/Offiziere **erben** alle Logistiker- und Einsatz-Manager-Rechte automatisch. Du musst diese Rollen nicht explizit zuweisen.
 
 ## Zwei zusätzliche Flags (`is_logistician`, `is_mission_manager`)
 
-Admins können einem Member über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) die Rolle Logistician oder Mission Manager auch **unabhängig** von Keycloak vergeben — das ist nützlich für Crew-Mitglieder, die keinen Keycloak-Rollensatz brauchen.
+Admins können einem Mitglied über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) die Rolle Logistiker oder Einsatz-Manager auch **unabhängig** von Keycloak vergeben — das ist nützlich für Crew-Mitglieder, die keinen Keycloak-Rollensatz brauchen.
 
 ## Matrix: Wer sieht/macht was?
 
-| Funktion | Guest | Member | Logistician | Officer | Admin |
+| Funktion | Gast | Staffel-Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Öffentliche Missionen ansehen | x | x | x | x | x |
-| Mission anlegen (eigene) | | x | x | x | x |
-| Alle Missionen verwalten | | | | x | x |
+| Öffentliche Einsätze ansehen | x | x | x | x | x |
+| Einsatz anlegen (eigener) | | x | x | x | x |
+| Alle Einsätze verwalten | | | | x | x |
 | Warenauftrag anlegen | x | x | x | x | x |
 | Warenauftrag bearbeiten | | | x | x | x |
 | Warenauftrag löschen | | | | | x |
@@ -46,20 +46,20 @@ Admins können einem Member über die [Mitgliederverwaltung](Administration#mitg
 | Persönl. Inventar (eigenes) | | x | x | x | x |
 | Mitglieder pflegen | | | | | x |
 | Stammdaten (Materialien, Orte, UEX, Schiffe) | | | | | x |
-| Promotion-System pflegen | | | | x** | x |
+| Beförderungssystem pflegen | | | | x** | x |
 | Aktive Staffel umschalten | | | | | x |
 
-\* Hangar-Schreiben ist seit dem Multi-Squadron-Umbau auf **Admin** verengt. Officer behalten nur die Aktion **„Alle Fitted-Status zurücksetzen"** (`resetAllFittedStatus`).
+\* Hangar-Schreiben ist seit dem Multi-Squadron-Umbau auf **Admin** verengt. Offiziere behalten nur die Aktion **„Alle Fitted-Status zurücksetzen"** (`resetAllFittedStatus`).
 
-\** Officer können das Promotion-System ihrer eigenen Staffel pflegen (Themenbereiche / Bewertungen / Rangvoraussetzungen). System-weite Promotion-Settings (z.B. Feature pro Staffel an/aus) bleiben Admin.
+\** Offiziere können das Beförderungssystem ihrer eigenen Staffel pflegen (Themenbereiche / Bewertungen / Rangvoraussetzungen). System-weite Beförderungssystem-Settings (z.B. Feature pro Staffel an/aus) bleiben Admin.
 
 ## Default-Rolle
 
-Wer sich neu via Keycloak anmeldet und noch keine Rolle hat, bekommt automatisch **Guest**. Ein Admin muss die richtige Rolle vergeben, damit du loslegen kannst.
+Wer sich neu via Keycloak anmeldet und noch keine Rolle hat, bekommt automatisch **Gast**. Ein Admin muss die richtige Rolle vergeben, damit du loslegen kannst.
 
 ## Ränge (Ranks)
 
-Officer haben Ränge **1–12**, Squadron Member haben Ränge **13–20**. Der Rang ist eine Anzeige-Ordnung und beeinflusst die Sortierung in Listen.
+Offiziere haben Ränge **1–12**, Staffel-Mitglieder haben Ränge **13–20**. Der Rang ist eine Anzeige-Ordnung und beeinflusst die Sortierung in Listen.
 
 ---
 

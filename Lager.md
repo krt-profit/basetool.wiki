@@ -18,7 +18,7 @@ Klicke eine Material-Zeile → du landest auf `/inventory/all` mit gesetztem Mat
 
 ## Eintrag anlegen / bearbeiten
 
-Logistician+ können über die Aktionen-Spalte Einträge bearbeiten oder löschen. Neue Einträge entstehen typischerweise:
+Logistiker+ können über die Aktionen-Spalte Einträge bearbeiten oder löschen. Neue Einträge entstehen typischerweise:
 
 - automatisch durch [Raffinerie-Aufträge](Raffinerie) bei Abschluss,
 - manuell über „Lager-Eingabe" (`/inventory/input`),
@@ -30,11 +30,11 @@ Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Be
 
 ## Cross-Staffel-Schutz
 
-Mitglieder sehen **nie** Bestände fremder Staffeln. Einzige Ausnahme: Materialien, die explizit einem [Job Order](Warenauftraege) zugeordnet sind, tauchen im Job-Order-Workspace cross-staffel auf — aber nicht in der regulären Lager-View einer fremden Staffel.
+Staffel-Mitglieder sehen **nie** Bestände fremder Staffeln. Einzige Ausnahme: Materialien, die explizit einem [Warenauftrag](Warenauftraege) zugeordnet sind, tauchen im Warenauftrags-Workspace cross-staffel auf — aber nicht in der regulären Lager-View einer fremden Staffel.
 
 ## Wer darf was?
 
-| Aktion | Member | Logistician | Officer | Admin |
+| Aktion | Staffel-Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
 | Lager ansehen | x | x | x | x |
 | Lager bearbeiten | | x | x | x |
