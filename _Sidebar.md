@@ -5,7 +5,7 @@
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
 
 **Operatives**
-- [Missionen](Missionen)
+- [Einsätze](Einsaetze)
 - [Operationen](Operationen)
 - [Warenaufträge](Warenauftraege)
 - [Raffinerie](Raffinerie)
