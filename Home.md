@@ -1,6 +1,6 @@
 # Profit Basetool — Handbuch
 
-Willkommen im Handbuch für das **Profit Basetool**, die Squadron-Management-App von „DAS KARTELL" / IRIDIUM für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als Mitglied, Mission Manager, Logistician, Officer oder Admin benutzt.
+Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App des Profit Bereichs von DAS KARTELL für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als Mitglied, Offizier oder Admin benutzt.
 
 ---
 
