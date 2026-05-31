@@ -36,7 +36,6 @@ Unten in der Sidebar findest du den **DE/EN-Switcher**. Die App ist komplett zwe
 ## Hilfe & Mitarbeit
 
 - **Bug oder Wunsch?** [Issues im GitHub-Repo](https://github.com/krt-iri/basetool/issues)
-- **Letzte Änderungen** — siehe [CHANGELOG](https://github.com/krt-iri/basetool/blob/main/CHANGELOG.md)
 - **Sicherheitsmeldung?** Bitte vertraulich via [Private Vulnerability Reporting](https://github.com/krt-iri/basetool/security)
 
 ---
