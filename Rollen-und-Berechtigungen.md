@@ -6,7 +6,7 @@ Das Basetool kennt **sechs Rollen** plus zwei manuell vergebbare Flags.
 
 | Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
 |---|---|---|---|
-| **Admin** | `ADMIN` | Staffel-Lead, IT | Alles. Pflegt Stammdaten, Mitglieder, Systemeinstellungen. |
+| **Admin** | `ADMIN` | IT | Alles. Pflegt Stammdaten, Mitglieder, Systemeinstellungen. |
 | **Offizier** | `OFFICER` | Führungsebene | Staffel-interne Verwaltung: Einsätze leiten, Hangar/Lager schreiben. **Kein** Zugriff mehr auf Stammdaten/Admin-Bereich seit Phase-4-Lockdown. |
 | **Logistiker** | `LOGISTICIAN` | Logistik-Crew | Lager, Raffinerie, Warenaufträge. Per Hierarchie automatisch für Admin/Offizier. |
 | **Einsatz-Manager** | `MISSION_MANAGER` | Einsatz-Planung | Globale Einsatz-Verwaltung. Per Hierarchie automatisch für Admin/Offizier. |
