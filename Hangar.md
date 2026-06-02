@@ -5,35 +5,49 @@
 ## Sichten
 
 - **Mein Hangar** (`/hangar`) — deine eigenen Schiffe.
-- **Staffel-Hangar** (`/hangar-squadron`) — alle Schiffe der Staffel (sichtbar für alle Mitglieder, schreiben nur Admin).
+- **Staffelübersicht** (`/hangar/squadron`) — die Schiffe der ganzen Org-Einheit, nach Schiffstyp aggregiert.
+
+Beide Seiten haben oben ein **Suchfeld für den Schiffstyp**: Es filtert die Tabelle sofort beim Tippen (rein clientseitig, kein Reload); passt nichts, erscheint ein Hinweis statt einer leeren Tabelle.
 
 ## Schiff anlegen / bearbeiten
 
-Modal-Dialog mit Feldern: Schiffsname, Schiffs-Typ (aus den Stammdaten in [Admin → Schiffsdaten](Administration#schiffsdaten)), Standort, Fitted-Status, ggf. Notizen.
+Modal-Dialog mit Feldern: **Hersteller**, **Schiffstyp** (aus den Stammdaten in [Admin → Schiffsdaten](Administration#schiffsdaten)), **Name** (optional), **Versicherung** (LTI / Monate / keine), **Ort**, **Fitted**-Status und — falls du in mehreren Org-Einheiten bist — die besitzende Org-Einheit.
 
-- **Fitted-Status** — Marker „kampfbereit / nicht kampfbereit". Offiziere und Admin können über „Alle Fitted-Status zurücksetzen" alle Schiffe der Staffel auf „nicht kampfbereit" zurücksetzen (z.B. nach einem Patch).
+- **Fitted-Status** — Marker „einsatzbereit / nicht einsatzbereit".
 
-## FleetView-Import
+## Schiffs-Import
 
-Klappsektion **„Fleet Import"** auf der Hangar-Seite: Schiffe aus einem externen FleetView-Export als Datei importieren. Nach dem Import siehst du ein Statistik-Modal (importiert / übersprungen / Fehler).
+Klappsektion **„Schiffs-Import"** auf der Hangar-Seite: Importiere deine Schiffe aus einem externen Export. Erkannt werden automatisch (keine Auswahl nötig):
+
+- **CCU Game Fleetview** (JSON)
+- **HangarXPLOR** (Shiplist-JSON)
+- **StarJump FleetViewer** („Hangar Link"-JSON)
+
+Schiffe werden primär über ihren Anzeigenamen zugeordnet; greift das nicht, dient ein Slug als Fallback. Nach dem Import zeigt ein Ergebnis-Modal die Zahlen **Importiert**, **Nicht erkannt** und **Übersprungene Duplikate** mit aufklappbaren Listen.
 
 ## Alle eigenen Schiffe löschen
 
-Klappsektion **„Alle löschen"** — Bulk-Löschung deiner eigenen Schiffe (nicht der Staffel-Schiffe). Bestätigung erforderlich.
+Klappsektion **„Hangar leeren"** — Bulk-Löschung deiner eigenen Schiffe (nicht der fremden). Erfordert eine Bestätigung im KRT-Modal.
+
+## Staffelübersicht (`/hangar/squadron`)
+
+Aggregiert die Schiffe der Org-Einheit nach **Schiffstyp** (Stückzahl, davon einsatzbereit). **Offiziere und Admins** können je Schiffstyp die **Eigentümer-Detailliste** aufklappen (wer hat welches Schiff, wo, fitted?). Die Aufschlüsselung ist auf die aktive Org-Einheit gescopt — ein auf eine Staffel gepinnter Admin sieht keine Schiffe fremder Org-Einheiten. Admins ohne aktive Bereichsauswahl sehen alle (Hinweis im Seitenkopf).
+
+## Alle Fitted-Status zurücksetzen
+
+Diese Aktion liegt im Admin-Bereich auf der Seite **[Schiffsdaten](Administration#schiffsdaten)** (`/ship-data`): „Alle unfitted" setzt mit Bestätigung **alle** Schiffe auf „nicht einsatzbereit" (z. B. nach einem Patch). Sie ist **Admins** vorbehalten.
+
+## Cross-Org-Einheit
+
+Du siehst **nie** den Hangar einer fremden Org-Einheit. Admins können über den [Switcher](Spezialkommandos#mitgliedschaften--switcher) in den Kontext einer anderen Org-Einheit wechseln.
 
 ## Wer darf was?
 
-| Aktion | Staffel-Mitglied | Offizier | Admin |
+| Aktion | Mitglied | Offizier | Admin |
 |---|:-:|:-:|:-:|
-| Eigenen Hangar ansehen | x | x | x |
-| Staffel-Hangar ansehen | x | x | x |
-| Eigene Schiffe pflegen | x | x | x |
-| Staffel-Hangar pflegen | | | x |
-| `resetAllFittedStatus` | | x | x |
-| FleetView-Import | x | x | x |
-
-(Hangar-Schreiben wurde mit dem Multi-Squadron-Phase-4-Lockdown auf Admin verengt — Offiziere behalten nur die Bulk-Reset-Aktion.)
-
-## Cross-Staffel
-
-Du siehst **nie** Hangars fremder Staffeln (auch nicht im Staffel-Hangar). Admins können über den Switcher in den Kontext einer anderen Staffel wechseln.
+| Eigenen Hangar ansehen & pflegen | x | x | x |
+| Staffelübersicht (Stückzahlen) ansehen | x | x | x |
+| Eigentümer-Detail je Schiffstyp aufklappen | | x | x |
+| Schiffs-Import / eigene Schiffe löschen | x | x | x |
+| Schiffe anderer Mitglieder verwalten | | | x |
+| Alle Fitted-Status zurücksetzen (Schiffsdaten) | | | x |

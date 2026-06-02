@@ -1,40 +1,37 @@
 # Lager
 
-`/inventory` — die Lagerverwaltung deiner Staffel.
+`/inventory` — die Lagerverwaltung deiner Org-Einheit. **Org-scoped**: du siehst die Bestände deiner Staffel / deines SK. Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
 
 ## Drei Sichten
 
 | Sicht | URL | Was sie zeigt |
 |---|---|---|
-| **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit Gesamtmenge und durchschnittlicher Qualität, gebündelt über alle Lager-Standorte deiner Staffel. |
-| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt. |
+| **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit Gesamtmenge und Qualität, gebündelt über alle Lager-Standorte der Org-Einheit. |
+| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Qualität, verknüpftem Auftrag/Einsatz. |
 | **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände — wer hat was, an welchem Ort, in welcher Menge/Qualität. |
 
-Im Admin-Modus „Alle Staffeln" wird die Aggregation über **alle Staffeln** gerechnet — die App weist im Kopf der Seite explizit darauf hin.
+Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
 
-## Material-Detail
+## Material-Detail (`/inventory/material/{id}`)
 
-Klicke eine Material-Zeile → du landest auf `/inventory/all` mit gesetztem Material-Filter und siehst alle Einträge für dieses Material.
+Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Besitzer. Praktisch für „wer hat 200 SCU Quantum?". Hier lassen sich Einträge auch einem [Warenauftrag](Warenauftraege) zuordnen.
 
-## Eintrag anlegen / bearbeiten
+## Einträge anlegen / ein- & ausbuchen
 
-Logistiker+ können über die Aktionen-Spalte Einträge bearbeiten oder löschen. Neue Einträge entstehen typischerweise:
+- **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, optionale Verknüpfung zu Auftrag/Einsatz und Notiz. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag-Übergaben](Warenauftraege).
+- **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Transfer / Verkauf).
+- **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen.
 
-- automatisch durch [Raffinerie-Aufträge](Raffinerie) bei Abschluss,
-- manuell über „Lager-Eingabe" (`/inventory/input`),
-- per [Warenauftrag-Übergabe](Warenauftraege).
+Schreibende Aktionen sind für **Logistiker+** bzw. den Besitzer im Owner-Scope freigegeben; reine Ansicht steht allen Mitgliedern offen.
 
-## Material-Lager (`/inventory/material/{id}`)
+## Cross-Org-Einheit-Schutz
 
-Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Besitzer. Praktisch für „wer hat 200 SCU Quantum?".
-
-## Cross-Staffel-Schutz
-
-Staffel-Mitglieder sehen **nie** Bestände fremder Staffeln. Einzige Ausnahme: Materialien, die explizit einem [Warenauftrag](Warenauftraege) zugeordnet sind, tauchen im Warenauftrags-Workspace cross-staffel auf — aber nicht in der regulären Lager-View einer fremden Staffel.
+Mitglieder sehen **nie** Bestände fremder Org-Einheiten. Einzige Ausnahme: Materialien, die explizit einem [Warenauftrag](Warenauftraege) zugeordnet sind, tauchen im Auftrags-Workspace org-übergreifend auf — aber **nicht** in der regulären Lager-View einer fremden Org-Einheit.
 
 ## Wer darf was?
 
-| Aktion | Staffel-Mitglied | Logistiker | Offizier | Admin |
+| Aktion | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
 | Lager ansehen | x | x | x | x |
-| Lager bearbeiten | | x | x | x |
+| Eigene / persönliche Einträge ein- & ausbuchen | x | x | x | x |
+| Bestände der Org-Einheit verwalten | | x | x | x |

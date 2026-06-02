@@ -4,64 +4,87 @@
 
 ### Warum sehe ich Daten X nicht?
 
-Du siehst per Default nur Daten deiner eigenen Staffel — siehe [Staffel-Kontext](Erste-Schritte#staffel-kontext). Prüfe das Chip oben rechts: steht da das richtige Staffel-Kürzel? Admins können über den [Switcher](Administration#aktive-staffel-umschalten) gezielt umschalten.
+Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Prüfe das Chip oben rechts: steht da die richtige Org-Einheit (Staffel/SK)? Bist du in mehreren, schalte im Sidebar-Switcher um. Admins können gezielt eine Org-Einheit pinnen.
 
-Ausnahmen:
+Ausnahmen von der Org-Trennung:
 
-- **Öffentliche Einsätze** sind staffelübergreifend sichtbar.
-- **Warenaufträge** sind per Design cross-staffel.
-- **Persönliches Inventar** ist nur für dich (und Admins) sichtbar.
+- **Öffentliche Einsätze** (`is_internal = false`) sind staffelübergreifend sichtbar.
+- **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
+- **Persönliches Inventar / Baupläne** sind nur für dich (und Admins) sichtbar.
+
+### Ich gehöre (noch) keiner Staffel an — warum sehe ich fast nichts?
+
+Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn dich ein Admin einer Org-Einheit zuordnet.
 
 ### Warum bin ich plötzlich ausgeloggt?
 
-Spring Session hat für Browser-Sessions ein Timeout. Wenn deine Session abgelaufen ist, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z.B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
+Deine Browser-Session hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
 
 ### Warum bekomme ich einen 409-Konflikt-Fehler?
 
-Optimistic Locking: jemand anders hat das gleiche Objekt parallel geändert. Die App zeigt einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade die Seite neu und versuche es erneut. Dein eigener Stand ist nicht verloren — nur die Version im Backend war neuer.
-
-### Warum werde ich zum Neuladen aufgefordert?
-
-Früher hat die App bei jedem DOM-Mismatch ein „Daten veraltet"-Modal geworfen. Seit dem Fix in PR #247 unterscheidet sie:
-
-- echter Stale-Conflict → Reload-Modal
-- bereits angemeldet / duplicate-signup → klare Fehlermeldung
-
-Falls du das Modal **trotzdem** siehst, ist meistens eine andere Person im selben Datensatz parallel aktiv. Reload und retry.
+Optimistic Locking: jemand hat dasselbe Objekt parallel geändert. Die App zeigt einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade neu und versuche es erneut. Dein eigener Stand ist nicht verloren — nur die Version im Backend war neuer.
 
 ### Wie wechsle ich die Sprache?
 
-Sidebar → Flagge unten — DE oder EN. Die Auswahl überlebt die Session.
+Sidebar → Flagge unten — DE oder EN. Die Auswahl überlebt die Session (Cookie).
+
+## Einsätze, Operationen & Aufträge
+
+### Was ist der Unterschied zwischen Material- und Item-Auftrag?
+
+Ein **Material-Auftrag** bestellt konkrete Materialien mit Menge und Mindestqualität. Ein **Item-Auftrag** bestellt fertige Items (Waffen, Fahrzeug-Items, Rüstung …); das System leitet die benötigten Materialien automatisch aus den Bauplänen ab. Siehe [Warenaufträge](Warenauftraege).
+
+### Ich habe als Gast einen Auftrag angelegt — warum finde ich ihn nicht?
+
+Auftrags-Liste und -Detail erfordern eine Anmeldung. Anonym erstellte Aufträge laufen automatisch in das **Eingangs-Spezialkommando**; ein eingeloggtes Mitglied dort kümmert sich darum. Absenden ohne Login geht, Weiterverfolgen nicht.
+
+### Was bedeuten die Spalten „Eingetragen" und „Offen" bei einem Auftrag?
+
+Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird: Staffeln tragen sich per **Material-Eintragung** für Teilmengen ein. „Eingetragen" = wer welche Teilmenge übernommen hat, „Offen" = benötigt minus Eintragungen. Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).
+
+### Wer bekommt bei einer Operation wie viel ausgezahlt?
+
+Die Auszahlung läuft auf [Operations](Operationen#auszahlung)-Ebene: Anteil aus der Teilnahmezeit, Auszahlungsart (Auszahlen/Spenden), abzüglich Überweisungsgebühr. Solange nicht alle Einsätze tatsächliche Zeiten haben, sind die Werte vorläufig. Ein „bezahlt" darf jeder Einsatz-Manager setzen, aber nur Offiziere/Admins wieder zurücknehmen.
 
 ## Daten / Anzeige
 
 ### Warum sind alle Zeiten in UTC?
 
-Server-seitig speichert die App alles in UTC. Im Browser werden die Werte per JavaScript in deine Lokalzeit umgerechnet (Default `Europe/Berlin`, DST-korrekt). Wenn dir UTC-Werte angezeigt werden, ist die JS-Umrechnung fehlgeschlagen — Hard-Refresh (`Ctrl+Shift+R`) hilft meist.
+Server-seitig speichert die App alles in UTC. Im Browser werden die Werte per JavaScript in deine Lokalzeit umgerechnet (Default `Europe/Berlin`, DST-korrekt). Wenn dir UTC-Werte angezeigt werden, ist die JS-Umrechnung fehlgeschlagen — Hard-Refresh (`Strg+Umschalt+R`) hilft meist.
 
 ### Warum ist mein Auftrag/Schiff/Item plötzlich rot oder gelb?
 
 Auftrags-Alter-Markierung. Konfiguriert in den [Systemeinstellungen](Administration#systemeinstellungen) — gelb ab X Tagen, rot ab Y Tagen.
 
-### Warum sehe ich „ALL" im Staffel-Chip?
+### Warum sehe ich „Alle Staffeln" / einen All-Modus im Bereichs-Chip?
 
-Du bist Admin und im Cross-Staffel-Modus. Wenn du nur eine Staffel sehen willst, wähle sie im Sidebar-Switcher.
+Du bist Admin und ohne Pin im übergreifenden Modus. Willst du nur eine Org-Einheit sehen, wähle sie im Sidebar-Switcher.
+
+### Die Preis-Übersicht zeigt leicht veraltete Preise?
+
+Die große Matrix wird im Browser ~10 Minuten gecacht und kann einem UEX-Sync um bis zu 10 Minuten nacheilen. Die [Material-Detailseite](Materialien#material-übersicht) ist tagesaktuell.
+
+## Hangar & Baupläne
+
+### Welche Flotten-Exporte kann ich importieren?
+
+CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+
+### Mein SCMDB-Bauplan-Import ordnet einen Namen nicht zu — was tun?
+
+Die Import-Vorschau zeigt nicht zugeordnete Zeilen separat; ordne sie manuell zu. Die Zuordnung wird als Alias gelernt und beim nächsten Import automatisch getroffen. Siehe [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints).
 
 ## Beförderung
 
 ### Warum sehe ich das Menü „Beförderung" nicht?
 
-Das Beförderungssystem ist pro Staffel ein/aus-schaltbar. Dein Admin hat es für deine Staffel deaktiviert. Frag bei Bedarf nach.
+Entweder ist das Beförderungssystem für deine Staffel deaktiviert (Admin-Einstellung), oder du bist in einem **Spezialkommando** unterwegs — SKs haben kein Beförderungssystem. Siehe [Beförderungssystem](Befoerderungssystem).
 
 ### Was bedeutet das orange „weak"-Badge auf meiner Bewertung?
 
-Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuellen Rangs. Sieh dir das [Beförderungssystem](Befoerderungssystem) an, um zu sehen, welche Stufe gefordert ist, und sprich mit deinem Offizier.
+Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuellen Rangs. Sieh dir das [Beförderungssystem](Befoerderungssystem) an und sprich mit deinem Offizier.
 
 ## Technisch
-
-### Warum lädt die Hangar/Inventory-Seite lange?
-
-Beim ersten Zugriff werden ggf. UEX-Daten frisch geholt. Folge-Aufrufe nutzen den Backend-Cache.
 
 ### Wo melde ich einen Bug?
 

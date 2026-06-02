@@ -1,26 +1,36 @@
 # Persönliches Inventar
 
-`/personal-inventory` — deine private Item-Liste. Anders als das [Lager](Lager) (das Staffel-Bestand verwaltet) ist das persönliche Inventar nur für dich sichtbar.
+`/personal-inventory` — deine **private** Ablage. Anders als das [Lager](Lager) (das den Org-Einheit-Bestand verwaltet) ist das persönliche Inventar nur für dich sichtbar. Es hat zwei Tabs: **Items** und **Blueprints**.
 
-## Typische Einträge
+## Items
 
-- Komponenten, Waffen, Rüstungen
-- Items in einer Stadt (CITY-Marker, gelb) oder auf einer Station (STATION-Marker, blau)
-- Mengen + freie Notiz
+`/personal-inventory` — deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
-## Anlegen / Bearbeiten
+- **Spalten:** Bezeichnung, Standort (mit Stadt-/Stations-Marker), Menge, Notiz, Aktionen.
+- **Anlegen / Bearbeiten** — Modal mit Name (Pflicht), **Ort** (Tippsuche über die UEX-Orte, Stadt oder Station), Menge und optionaler Notiz.
+- **Löschen** — pro Zeile in der Aktionen-Spalte.
+- **Suchen** — Freitext-Filter oben (über Name und Notiz).
 
-- **Eintrag anlegen** — oben links. Modal mit Name, Ort (Stadt oder Station aus den Stammdaten), Menge, Notiz.
-- **Bearbeiten / Löschen** — pro Zeile in der Aktionen-Spalte.
+## Blueprints
 
-## Filtern
+`/personal-inventory/blueprints` — hier führst du deine **ingame freigeschalteten Crafting-Baupläne**. Tab **Blueprints** bzw. Sidebar → Persönliches Inventar → Blueprints.
 
-Volltext-Suche oben rechts — sucht über Name und Notiz.
+- **Hinzufügen** — über eine **Tippsuche mit Mehrfachauswahl** (rund 1600 Produkte, daher kein einfaches Dropdown): gefundene Baupläne sammelst du als Chips und fügst die Auswahl gebündelt hinzu.
+- **SCMDB-Import** — du kannst einen JSON-Export des SCMDB-Log-Watchers importieren. Eine **Vorschau** ordnet jeden Namen automatisch zu:
+  - *Automatisch zugeordnet* (exakter Treffer),
+  - *über Alias zugeordnet* (gelernte Zuordnung),
+  - *Vorschläge* (Fuzzy-Treffer zum Bestätigen),
+  - *nicht zugeordnet* (manuell auflösen),
+  - *bereits vorhanden*.
+  Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe besser treffen.
+- **Notiz / Entfernen** — je Bauplan eine Notiz bearbeiten oder den Eintrag entfernen.
 
-## Wer hat Zugriff auf meine Items?
+> Die zentrale, gesyncte Bauplan-Datenbank (welche Zutat welchen Stat liefert) pflegt der Admin unter [Admin → Blueprints](Administration#blueprints) — das ist getrennt von deiner persönlichen Liste „freigeschalteter" Baupläne hier.
 
-Niemand außer dir — und Admins. Admins können unter [Admin → Persönliches Inventar](Administration#persönliches-inventar-admin) das Inventar jedes Mitglieds ansehen/pflegen (z.B. um Items zu verwalten, wenn ein Mitglied offline ist).
+## Wer hat Zugriff auf meine Einträge?
+
+Niemand außer dir — und Admins. Admins können unter [Admin → Pers. Inventar](Administration#persönliches-inventar-admin) bzw. [Admin → Pers. Blueprints](Administration#persönliche-blueprints-admin) das Inventar und die Baupläne jedes Mitglieds ansehen/pflegen (z. B. wenn ein Mitglied offline ist).
 
 ## Stammdaten
 
-Die verfügbaren Orte (Städte / Stationen) kommen aus den Stammdaten — siehe [Admin → Orte](Administration#orte-locations).
+Die verfügbaren Orte (Städte / Stationen) für Items kommen aus den UEX-Stammdaten — siehe [Admin → Orte](Administration#orte-locations) und [Admin → UEX-Daten](Administration#uex-daten).

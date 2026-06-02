@@ -3,6 +3,7 @@
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
+- [Spezialkommandos & Bereiche](Spezialkommandos)
 
 **Operatives**
 - [Einsätze](Einsätze)
@@ -12,7 +13,7 @@
 
 **Material & Bestand**
 - [Lager](Lager)
-- [Materialien](Materialien)
+- [Handel](Materialien)
 - [Hangar](Hangar)
 - [Persönliches Inventar](Persoenliches-Inventar)
 

@@ -1,25 +1,61 @@
 # Operationen
 
-`/operations` — Operationen sind größere Vorhaben, die mehrere Einsätze klammern (z.B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative). Sie sind **staffel-scoped**: nur deine eigene Staffel sieht die Operationen deiner Staffel; Admins können über den Switcher umschalten.
+`/operations` — Operationen sind die **Klammer über mehrere [Einsätze](Einsätze)** (z. B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative) **und der Ort für die gemeinsame Abrechnung**: Profit-Verteilung und Auszahlungen laufen auf Operations-Ebene.
+
+Operationen sind **angemeldet-only** (keine anonyme Sicht) und **org-scoped**: du siehst nur die Operationen deiner eigenen Org-Einheit(en); Admins können über den [Switcher](Spezialkommandos#mitgliedschaften--switcher) umschalten.
 
 ## Liste
 
-Auf `/operations` siehst du eine Tabelle mit:
+`/operations` zeigt eine Tabelle mit **Name**, **Status**, **Beschreibung** (auf Smartphones ausgeblendet) und **Aktionen**.
 
-- **ID** / Name
-- **Beschreibung** (auf Smartphone-Viewports ausgeblendet, damit die Tabelle horizontal nicht überläuft)
-- **Status**
-- **Aktionen** — Bearbeiten, Detail öffnen.
+### Filtern
+
+- **Suche** — Freitext über den Operationsnamen.
+- **Von / Bis** — Datumsbereich; gerechnet wird über die **verknüpften Einsätze** (Operationen selbst haben keine eigene Startzeit): „Von" begrenzt den geplanten Start des frühesten, „Bis" das geplante Ende des spätesten verknüpften Einsatzes.
+- **Vergangene Operationen anzeigen** — Umschalter für abgeschlossene/abgebrochene.
+
+Die Liste aktualisiert sich per AJAX ohne Seiten-Reload.
 
 ## Operation anlegen / bearbeiten
 
-Wer das darf, hängt am Einsatz-Manager-Recht — also Einsatz-Manager, Offizier, Admin. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen.
+**Operation anlegen** dürfen Einsatz-Manager, Offiziere und Admins. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
+
+## Operation-Detail
+
+Die Detailseite (`/operations/{id}`) ist wie die Einsatz-Seite als Panel-HUD aufgebaut:
+
+### Details
+Name, Status (`Geplant` / `Aktiv` / `Abgeschlossen` / `Abgebrochen`), Beschreibung — editierbar für Einsatz-Manager+, löschbar nur durch Admin.
+
+### Einsätze
+Paginierte Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Direktlink in die jeweilige Einsatz-Detailseite. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern.
+
+### Finanzen
+Das **Gesamtergebnis** der Operation, aggregiert über die Finanz-Einträge **aller** verknüpften Einsätze. Je Einsatz gibt es eine aufklappbare Karte mit dessen Einnahmen/Ausgaben; auch verknüpfte [Raffinerieaufträge](Raffinerie) zählen als Ausgabe hinein.
+
+### Auszahlung
+Die zentrale Abrechnungstabelle. Pro Teilnehmer:
+
+- **Anteil (%)** — aus der (tatsächlichen) Teilnahmezeit über alle Einsätze der Operation.
+- **Auszahlungsart** — `Auszahlen` oder `Spenden` (vom Teilnehmer gewählt).
+- **Auszahlungsbetrag** — errechnet aus Anteil × Operations-Profit; mit Unterzeilen für **Auslagen** (erstattete persönliche Ausgaben) und die bereits abgezogene **Überweisungsgebühr** (konfigurierbar, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
+- **Bezahlt** — Häkchen, das die erfolgte Auszahlung protokolliert (mit „bezahlt von" und Zeitstempel).
+
+> **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — die Seite weist oben darauf hin.
+
+> **Asymmetrie beim „Bezahlt"-Status:** Jeder **Einsatz-Manager** darf eine Auszahlung als **bezahlt markieren** — aber ein bestätigtes „bezahlt" wieder **zurückzunehmen** dürfen nur **Offiziere/Admins**. Das verhindert versehentliches Zurücksetzen.
 
 ## Operation vs. Einsatz
 
-- **Operation** = strategische Klammer über mehrere Einsätze.
-- **Einsatz** = ein konkreter, planbarer Einsatz mit Teilnehmern, Schiffen, Zeitfenster.
+- **Operation** = strategische Klammer **plus** gemeinsame Finanzen/Auszahlung über mehrere Einsätze.
+- **Einsatz** = ein konkreter, planbarer Einsatz mit Teilnehmern, Schiffen und Zeitfenster (eigene Finanz-Einträge, die in die Operation einfließen).
 
-Eine Operation kann mehrere Einsätze referenzieren; ein Einsatz gehört höchstens zu einer Operation.
+## Wer darf was?
 
-Mehr Details zur Einsatz-Seite: siehe [Einsätze](Einsätze).
+| Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |
+|---|:-:|:-:|:-:|:-:|
+| Operationen ansehen (Liste/Detail/Finanzen) | x | x | x | x |
+| Operation anlegen / bearbeiten | | x | x | x |
+| Auszahlung als „bezahlt" markieren | | x | x | x |
+| „bezahlt" zurücknehmen | | | x | x |
+| Operation löschen | | | | x |
