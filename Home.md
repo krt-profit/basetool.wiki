@@ -37,6 +37,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Lager](Lager)** & **[Handel](Materialien)** — Bestände führen; Preis-Übersicht und Profitberechnung über UEX-Daten.
 - **[Hangar](Hangar)** — eigene Flotte + Staffelübersicht; Import aus CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit SCMDB-Import).
+- **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** — Führungs-Übersicht, welche Baupläne in der eigenen Org-Einheit verfügbar sind (Offiziere/Admins/SK-Leads).
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
 
 ---

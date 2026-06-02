@@ -27,6 +27,8 @@
 
 > Die zentrale, gesyncte Bauplan-Datenbank (welche Zutat welchen Stat liefert) pflegt der Admin unter [Admin → Blueprints](Administration#blueprints) — das ist getrennt von deiner persönlichen Liste „freigeschalteter" Baupläne hier.
 
+> **Für Führung:** Offiziere, Admins und SK-Leads sehen unter [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit), welche Baupläne in ihrer Org-Einheit insgesamt verfügbar sind und wer sie hat.
+
 ## Wer hat Zugriff auf meine Einträge?
 
 Niemand außer dir — und Admins. Admins können unter [Admin → Pers. Inventar](Administration#persönliches-inventar-admin) bzw. [Admin → Pers. Blueprints](Administration#persönliche-blueprints-admin) das Inventar und die Baupläne jedes Mitglieds ansehen/pflegen (z. B. wenn ein Mitglied offline ist).

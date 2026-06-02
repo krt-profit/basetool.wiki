@@ -16,6 +16,7 @@
 - [Handel](Materialien)
 - [Hangar](Hangar)
 - [Persönliches Inventar](Persoenliches-Inventar)
+- [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
 
 **Mehr**
 - [Beförderungssystem](Befoerderungssystem)

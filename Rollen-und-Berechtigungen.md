@@ -61,6 +61,7 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 | Lager bearbeiten / ein- & ausbuchen | | x* | x | x* | x | x |
 | Schiffe anderer Mitglieder verwalten | | | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | | x | x | x | x | x |
+| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | | | x | x |
 | Mitglieder pflegen | | | | | | x |
 | Stammdaten (Materialien, Orte, UEX, Schiffe, Baupläne) | | | | | | x |
 | Beförderungssystem pflegen (eigene Staffel) | | | | | x** | x |
@@ -73,6 +74,8 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 \** Offiziere pflegen das Beförderungssystem **ihrer eigenen Staffel** (Themenbereiche / Bewertungen / Rangvoraussetzungen). Das Feature pro Staffel an-/abzuschalten bleibt Admin.
 
 \*** **SK-Mitgliederverwaltung** ist Admin **oder** der **Lead dieses SK** — nicht an die globale Offiziers-Rolle gebunden.
+
+Die **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** (`/blueprint-overview`) sehen Offiziere (eigene Staffel), Admins (alle bzw. angepinnt) und **SK-Leads** (ihr SK) — der Menüpunkt ist für alle anderen ausgeblendet.
 
 ## Default-Rolle
 
