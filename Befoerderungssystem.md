@@ -1,10 +1,12 @@
 # Beförderungssystem
 
-`/promotion/overview` — das Bewertungs- und Beförderungssystem der **Staffel**. Es zeigt, welche Fähigkeiten/Bereiche („Themenbereiche") welche Stufen-Anforderungen pro Rang haben — und wie weit du selbst auf jeder Skala bist.
+`/promotion/overview` — das Bewertungs- und Beförderungssystem der **Staffel**. Es zeigt, welche Fähigkeiten/Bereiche („Themenbereiche") welche Stufen-Anforderungen pro Rang haben — und wie weit du selbst auf jeder Skala bist. **Jede Staffel hat ihr eigenes System — du siehst ausschließlich das deiner Staffel.**
 
 > **Nur Staffeln:** Das Beförderungssystem gibt es ausschließlich für Staffeln. **Spezialkommandos sind dauerhaft ausgeschlossen.**
 
-> **Pro Staffel ab-/zuschaltbar:** Ein Admin kann das Feature je Staffel deaktivieren ([Admin → Systemeinstellungen](Administration#systemeinstellungen)). Ist es für deine Staffel aus, fehlt der Menüpunkt **Beförderung** in der Sidebar. Ein Admin ohne aktiven Pin sieht das Menü weiterhin (um eine gesperrte Staffel wieder freizuschalten); ein Admin, der sich in eine deaktivierte Staffel pinnt, sieht dieselbe Sicht wie deren Mitglieder.
+> **Pro Staffel getrennt:** Jede Staffel führt ihr eigenes Beförderungssystem; sämtliche Lese- und Bearbeitungsrechte sind auf die jeweilige Staffel begrenzt. Wer **keiner Staffel angehört und kein Admin ist**, hat kein eigenes Beförderungssystem — der Menüpunkt fehlt und ein direkter Seitenaufruf wird blockiert.
+
+> **Pro Staffel ab-/zuschaltbar:** Ein Admin kann das Feature je Staffel deaktivieren ([Admin → Systemeinstellungen](Administration#systemeinstellungen)). Ist es für deine Staffel aus, fehlt der Menüpunkt **Beförderung** in der Sidebar. Ein Admin ohne aktiven Pin (Alle-Staffeln-Modus) sieht das Menü weiterhin, die Seiten zeigen dann aber einen **„Staffel wählen"-Hinweis** statt einer Vermischung aller Staffeln — erst nach Anpinnen einer Staffel erscheint deren System (so lässt sich auch eine gesperrte Staffel wieder freischalten). Ein Admin, der sich in eine deaktivierte Staffel pinnt, sieht dieselbe Sicht wie deren Mitglieder.
 
 ## Konzept
 
@@ -38,3 +40,5 @@ Offiziere pflegen die Einträge **ihrer eigenen Staffel** (squadron-scoped). Das
 | Mitglieder bewerten (eigene Staffel) | | x | x |
 | Themenbereiche / Rangvoraussetzungen pflegen (eigene Staffel) | | x | x |
 | Beförderungssystem pro Staffel an/aus | | | x |
+
+Alle Lese-Aktionen sind **staffel-gescopt**: Mitglieder und Offiziere sehen nur die Daten ihrer eigenen Staffel, Admins die der aktiv angepinnten Staffel (ohne Pin: „Staffel wählen"-Hinweis). Wer keiner Staffel angehört und kein Admin ist, sieht gar kein Beförderungssystem.

@@ -64,6 +64,7 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 | Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | | | x | x |
 | Mitglieder pflegen | | | | | | x |
 | Stammdaten (Materialien, Orte, UEX, Schiffe, Baupläne) | | | | | | x |
+| Beförderungssystem ansehen (eigene Staffel) | | x | x | x | x | x |
 | Beförderungssystem pflegen (eigene Staffel) | | | | | x** | x |
 | Spezialkommandos anlegen/löschen | | | | | | x |
 | SK-Mitglieder verwalten | | | | | | x*** |
@@ -74,6 +75,8 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 \** Offiziere pflegen das Beförderungssystem **ihrer eigenen Staffel** (Themenbereiche / Bewertungen / Rangvoraussetzungen). Das Feature pro Staffel an-/abzuschalten bleibt Admin.
 
 \*** **SK-Mitgliederverwaltung** ist Admin **oder** der **Lead dieses SK** — nicht an die globale Offiziers-Rolle gebunden.
+
+Alle **Lese-Aktionen** im Beförderungssystem sind staffel-gescopt: Mitglieder und Offiziere sehen nur die Daten ihrer **eigenen Staffel**, Admins die der aktiv angepinnten Staffel (ohne Pin erscheint ein „Staffel wählen"-Hinweis statt einer Vermischung aller Staffeln). Wer **keiner Staffel angehört und kein Admin ist**, sieht **gar kein** Beförderungssystem — der Menüpunkt fehlt und ein direkter Aufruf wird blockiert.
 
 Die **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** (`/blueprint-overview`) sehen Offiziere (eigene Staffel), Admins (alle bzw. angepinnt) und **SK-Leads** (ihr SK) — der Menüpunkt ist für alle anderen ausgeblendet.
 
