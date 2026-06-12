@@ -10,6 +10,8 @@ Ausnahmen von der Org-Trennung:
 
 - **Öffentliche Einsätze** (`is_internal = false`) sind staffelübergreifend sichtbar.
 - **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
+- **Bereichsleitungs-Einsätze und -Operationen** (ohne Org-Einheit) sind für alle Mitglieder sichtbar.
+- **Operationen**, an deren Einsätzen du teilgenommen hast, siehst du auch staffelfremd (inkl. deiner Auszahlung).
 - **Persönliches Inventar / Baupläne** sind nur für dich (und Admins) sichtbar.
 
 ### Ich gehöre (noch) keiner Staffel an — warum sehe ich fast nichts?
@@ -18,7 +20,7 @@ Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieau
 
 ### Warum bin ich plötzlich ausgeloggt?
 
-Deine Browser-Session hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
+Das sollte selten passieren: Eine Anmeldung bleibt bei regelmäßiger Nutzung gleitend bis zu **30 Tage** bestehen („Angemeldet bleiben" ist standardmäßig aktiv) und übersteht das Schließen des Browsers. Läuft die Session dennoch ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
 
 ### Warum bekomme ich einen 409-Konflikt-Fehler?
 
@@ -41,6 +43,14 @@ Auftrags-Liste und -Detail erfordern eine Anmeldung. Anonym erstellte Aufträge 
 ### Was bedeuten die Spalten „Eingetragen" und „Offen" bei einem Auftrag?
 
 Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird: Staffeln tragen sich per **Material-Eintragung** für Teilmengen ein. „Eingetragen" = wer welche Teilmenge übernommen hat, „Offen" = benötigt minus Eintragungen. Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).
+
+### Wie gebe ich SCU-Bruchteile ein?
+
+Mengenfelder für SCU-Materialien akzeptieren bis zu drei Nachkommastellen, mit Punkt **oder** Komma (`0.01` oder `0,01`). Das „?"-Symbol am Feld erklärt die Einheiten: cSCU = 0,01 SCU, µSCU = 0,001 SCU. Stück-Materialien akzeptieren nur ganze Zahlen.
+
+### Der Raffinerie-Screenshot-Import meldet `SUM_MISMATCH` — was nun?
+
+Die Summe der gelesenen Materialzeilen passt nicht zur TO-REFINE-Kopfzeile. Entweder wurde eine Menge / ein Toggle falsch gelesen — oder der Auftrag wurde nach GET QUOTE noch geändert (das Spiel friert die Kopfzeilen beim Quote ein). Prüfe die markierten Zeilen im vorbefüllten Formular, korrigiere sie bei Bedarf und speichere erst dann. Siehe [Raffinerie → Screenshot-Import](Raffinerie#screenshot-import).
 
 ### Wer bekommt bei einer Operation wie viel ausgezahlt?
 
@@ -68,7 +78,7 @@ Die große Matrix wird im Browser ~10 Minuten gecacht und kann einem UEX-Sync um
 
 ### Welche Flotten-Exporte kann ich importieren?
 
-CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+CCU Game Fleetview, HangarXPLOR, StarJump FleetViewer („Hangar Link") und Fleetyards. Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
 
 ### Mein SCMDB-Bauplan-Import ordnet einen Namen nicht zu — was tun?
 

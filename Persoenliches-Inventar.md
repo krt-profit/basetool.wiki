@@ -4,7 +4,7 @@
 
 ## Items
 
-`/personal-inventory` — deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
+`/personal-inventory` — deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen. Die Tab-Leiste oben (mit Anzahl-Badge) wechselt zwischen Items und Blueprints.
 
 - **Spalten:** Bezeichnung, Standort (mit Stadt-/Stations-Marker), Menge, Notiz, Aktionen.
 - **Anlegen / Bearbeiten** — Modal mit Name (Pflicht), **Ort** (Tippsuche über die UEX-Orte, Stadt oder Station), Menge und optionaler Notiz.
@@ -15,7 +15,9 @@
 
 `/personal-inventory/blueprints` — hier führst du deine **ingame freigeschalteten Crafting-Baupläne**. Tab **Blueprints** bzw. Sidebar → Persönliches Inventar → Blueprints.
 
-- **Hinzufügen** — über eine **Tippsuche mit Mehrfachauswahl** (rund 1600 Produkte, daher kein einfaches Dropdown): gefundene Baupläne sammelst du als Chips und fügst die Auswahl gebündelt hinzu.
+Die Seite ist eine **Master-Detail-Ansicht**: links deine Sammlung (mit Sofort-Filter und Pfeiltasten-Navigation, jeder Bauplan per `?bp=`-Parameter direkt verlinkbar), rechts permanent die **Zutaten und Stat-Beiträge** des gewählten Bauplans — mit Qualitäts-Slidern je Zutat, die den finalen Stat-Wert live berechnen.
+
+- **Hinzufügen** — über die kompakte Leiste im Kopf: eine **Tippsuche mit Mehrfachauswahl** (rund 1600 Produkte, daher kein einfaches Dropdown): gefundene Baupläne sammelst du als Chips und fügst die Auswahl gebündelt hinzu.
 - **SCMDB-Import** — du kannst einen JSON-Export des SCMDB-Log-Watchers importieren. Eine **Vorschau** ordnet jeden Namen automatisch zu:
   - *Automatisch zugeordnet* (exakter Treffer),
   - *über Alias zugeordnet* (gelernte Zuordnung),

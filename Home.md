@@ -33,12 +33,13 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Einsätze](Einsätze)** — Operationen planen, Teilnehmer (auch Gäste ohne Login) verwalten, Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
 - **[Operationen](Operationen)** — mehrere Einsätze zu einer Kampagne bündeln und zentral abrechnen: Profit-Verteilung, Auszahlungen, Überweisungsgebühr.
 - **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen.
-- **[Raffinerie](Raffinerie)** — Refining-Jobs planen und das Ergebnis ins Lager buchen.
+- **[Raffinerie](Raffinerie)** — Refining-Jobs planen, per [Screenshot-Import](Raffinerie#screenshot-import) vorbefüllen und das Ergebnis ins Lager buchen.
 - **[Lager](Lager)** & **[Handel](Materialien)** — Bestände führen; Preis-Übersicht und Profitberechnung über UEX-Daten.
-- **[Hangar](Hangar)** — eigene Flotte + Staffelübersicht; Import aus CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer.
+- **[Hangar](Hangar)** — eigene Flotte + Staffelübersicht; Import aus CCU Game Fleetview, HangarXPLOR, StarJump FleetViewer und Fleetyards.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit SCMDB-Import).
 - **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** — Führungs-Übersicht, welche Baupläne in der eigenen Org-Einheit verfügbar sind (Offiziere/Admins/SK-Leads).
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
+- **[Organigramm](Organigramm)** — die Funktionsränge des Profit-Bereichs als Diagramm (rein informativ).
 
 ---
 

@@ -13,7 +13,7 @@ Das Basetool kennt **sechs Rollen** plus zwei kontextuelle Zusatz-Flags. Jeder Z
 | **Staffel-Mitglied** | `SQUADRON_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
 | **Gast** | `GUEST` | Default-Rolle | Angemeldet, aber ohne Rechte — sieht z. B. das eigene (leere) Inventar und die Auftrags-Liste, scheitert aber an jedem Rollen-Check. |
 
-> **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-User ganz ohne zugewiesene Rolle.
+> **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-User ganz ohne zugewiesene Rolle — bei Einsätzen wird er wie ein anonymer Besucher behandelt (redigierte öffentliche Sicht, kein Zugriff auf das Finanz-Ledger).
 
 ## Rollenhierarchie
 
@@ -42,20 +42,23 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 
 | Funktion | Anonym | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Öffentliche Einsätze ansehen / als Gast beitreten | x | x | x | x | x | x |
+| Öffentliche Einsätze ansehen (redigiert) / als Gast beitreten | x | x | x | x | x | x |
+| Einsatz-Finanzen (Ledger) lesen & Einträge anlegen | | x | x | x | x | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x | x |
 | Fremde Einsätze verwalten (eigene Org-Einheit) | | | | x | x | x |
 | Einsatz löschen | | | | | | x |
-| Operationen ansehen | | x | x | x | x | x |
+| Operationen ansehen | | x⁴ | x⁴ | x⁴ | x⁴ | x |
 | Operation anlegen/bearbeiten, Auszahlung als bezahlt markieren | | | | x | x | x |
 | Auszahlung „bezahlt" wieder zurücknehmen | | | | | x | x |
 | Warenauftrag anlegen | x | x | x | x | x | x |
 | Auftrags-Liste/-Detail ansehen | | x | x | x | x | x |
-| Warenauftrag bearbeiten (Status, Material, Übergabe) | | | x | | x | x |
+| Sich selbst als Bearbeiter eintragen / eigene Notiz pflegen | | x | x | x | x | x |
+| Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x⁵ | x⁵ | x⁵ | x⁵ | x |
+| Warenauftrag bearbeiten (Status, Material, Übergabe, fremde Bearbeiter) | | | x | | x | x |
 | Material-Eintragung auf SK-Auftrag | | | x | | x | x |
 | Warenauftrag löschen | | | | | | x |
 | Raffinerieauftrag ansehen | | x | x | x | x | x |
-| Eigene Raffinerieaufträge anlegen/abschließen | | x | x | x | x | x |
+| Eigene Raffinerieaufträge anlegen (inkl. Screenshot-Import)/abschließen | | x | x | x | x | x |
 | Raffinerieaufträge der Org-Einheit verwalten | | | x | | x | x |
 | Hangar / Lager ansehen | | x | x | x | x | x |
 | Lager bearbeiten / ein- & ausbuchen | | x* | x | x* | x | x |
@@ -67,14 +70,20 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 | Beförderungssystem ansehen (eigene Staffel) | | x | x | x | x | x |
 | Beförderungssystem pflegen (eigene Staffel) | | | | | x** | x |
 | Spezialkommandos anlegen/löschen | | | | | | x |
-| SK-Mitglieder verwalten | | | | | | x*** |
+| SK-Mitglieder verwalten (inkl. Mitgliederliste ansehen) | | | | | | x*** |
+| [Organigramm](Organigramm) ansehen | | x | x | x | x | x |
+| Organigramm bearbeiten | | | | | | x |
 | Aktiven Bereich umschalten | | x | x | x | x | x |
 
-\* Nur die eigenen bzw. die der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Wer keiner Org-Einheit angehört, legt rein **persönliche** Einträge an, die nur er selbst sieht.
+\* Nur die eigenen bzw. die der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Wer keiner Org-Einheit angehört, legt rein **persönliche** Einträge an, die nur er selbst sieht (und Admins).
 
 \** Offiziere pflegen das Beförderungssystem **ihrer eigenen Staffel** (Themenbereiche / Bewertungen / Rangvoraussetzungen). Das Feature pro Staffel an-/abzuschalten bleibt Admin.
 
-\*** **SK-Mitgliederverwaltung** ist Admin **oder** der **Lead dieses SK** — nicht an die globale Offiziers-Rolle gebunden.
+\*** **SK-Mitgliederverwaltung** (auch das reine Ansehen der Mitgliederliste) ist Admin **oder** der **Lead dieses SK** — nicht an die globale Offiziers-Rolle gebunden.
+
+⁴ Operationen sind staffel-gescopt mit zwei Erweiterungen: **Bereichsleitungs-Operationen** (ohne Org-Einheit) sehen alle Mitglieder (und höher), und **Teilnehmer** der verknüpften Einsätze sehen die Operation samt eigener Auszahlung auch staffelfremd. Gäste/Anonyme sehen Operationen nie.
+
+⁵ Strenger als die normale Auftrags-Sichtbarkeit: Die Abdeckungssicht nennt Mitglieder namentlich samt ihrer Blaupausen und ist deshalb auf **Mitglieder der bearbeitenden Org-Einheit** beschränkt — wer einen SK-Auftrag nur über die öffentliche Warteschlange sieht, sieht sie nicht.
 
 Alle **Lese-Aktionen** im Beförderungssystem sind staffel-gescopt: Mitglieder und Offiziere sehen nur die Daten ihrer **eigenen Staffel**, Admins die der aktiv angepinnten Staffel (ohne Pin erscheint ein „Staffel wählen"-Hinweis statt einer Vermischung aller Staffeln). Wer **keiner Staffel angehört und kein Admin ist**, sieht **gar kein** Beförderungssystem — der Menüpunkt fehlt und ein direkter Aufruf wird blockiert.
 

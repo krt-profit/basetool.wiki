@@ -12,6 +12,10 @@
 
 Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
 
+### Stapel & Einzeleinträge
+
+Das Lager fasst gleiche Materialeinträge **nicht** automatisch zu einem Eintrag zusammen — jede Einbuchung, Umlagerung und Raffinerie-Einlagerung bleibt ein eigener Eintrag. „Mein Lager" und „Globales Lager" zeigen Einträge mit gleichem Material, Ort, Qualität, Auftrags-/Einsatzbezug und Besitzer als **eine aufklappbare Zeile** (Stapel) in einer zusammenhängenden Baum-Tabelle: Material → Nutzer/Stack → Eintrag, mit einem mitlaufenden Spaltenkopf, Qualitäts-Balken (0–1000) und Auftrag/Einsatz als beschrifteten Feldern. Die Einzeleinträge eines Stapels werden erst beim Aufklappen nachgeladen (bei vielen Einträgen seitenweise) und lassen sich einzeln bearbeiten oder ausbuchen.
+
 ## Material-Detail (`/inventory/material/{id}`)
 
 Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Besitzer. Praktisch für „wer hat 200 SCU Quantum?". Hier lassen sich Einträge auch einem [Warenauftrag](Warenauftraege) zuordnen.
@@ -19,6 +23,7 @@ Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Be
 ## Einträge anlegen / ein- & ausbuchen
 
 - **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, optionale Verknüpfung zu Auftrag/Einsatz und Notiz. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag-Übergaben](Warenauftraege).
+- **Mengen**: SCU-Materialien akzeptieren bis zu drei Nachkommastellen (Punkt oder Komma); das „?"-Symbol am Feld erklärt cSCU/µSCU. Stück-Materialien akzeptieren nur Ganzzahlen.
 - **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Transfer / Verkauf).
 - **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen.
 

@@ -6,6 +6,8 @@ Die Sidebar-Gruppe **Handel** bündelt die Material- und Preis-Werkzeuge. Das ei
 
 `/materials` — Katalogliste aller bekannten Materialien (Erze, Komponenten, Trade Goods, …), nach Kategorie gruppiert. Je Material: Name und die Eckpreise (niedrigster Kauf / höchster Verkauf). Klick auf ein Material öffnet die **Material-Detailseite** (`/materials/{id}`) mit allen Preisen je Terminal.
 
+Über den Schalter **„Nach Kategorie gruppieren"** (auf „Materialien" und der Material-Übersicht) lässt sich die Kategorie-Gruppierung abschalten — dann erscheinen alle Materialien alphabetisch sortiert. Die Auswahl wird pro Browser gespeichert.
+
 Die Pflege der Stammdaten erfolgt im [Admin-Bereich](Administration#materialien).
 
 ## Preis-Übersicht

@@ -33,7 +33,8 @@ Der wichtigste sichtbare Effekt von SKs zeigt sich bei den [Warenaufträgen](War
 
 - Ist ein **SK** die **bearbeitende Einheit** eines Auftrags, ist der Auftrag für **alle Staffeln sichtbar** und bildet eine gemeinsame Warteschlange. Jede Profit-Staffel kann sich per **Eintragung (Material-Claim)** für Teilmengen melden.
 - Ist eine **Staffel** die bearbeitende Einheit, bleibt der Auftrag **privat** (nur diese Staffel + Admins).
-- **Anonym (ohne Login) erstellte Aufträge** werden automatisch dem konfigurierten **Eingangs-Spezialkommando** zugewiesen, damit sie in einer definierten Warteschlange landen.
+- **Anonym (ohne Login) erstellte Aufträge** landen standardmäßig beim konfigurierten **Eingangs-Spezialkommando** — es ist im öffentlichen Formular vorbelegt, der Gast kann aber eine andere profit-fähige Einheit wählen.
+- Für **Material-Eintragungen** kommen nur **profit-fähige Staffeln** infrage.
 
 ## Verwaltung (Admin & SK-Lead)
 

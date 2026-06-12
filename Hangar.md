@@ -22,8 +22,13 @@ Klappsektion **„Schiffs-Import"** auf der Hangar-Seite: Importiere deine Schif
 - **CCU Game Fleetview** (JSON)
 - **HangarXPLOR** (Shiplist-JSON)
 - **StarJump FleetViewer** („Hangar Link"-JSON)
+- **Fleetyards** (Hangar-Export-JSON; ein dort vergebener Schiffsname wird übernommen)
 
 Schiffe werden primär über ihren Anzeigenamen zugeordnet; greift das nicht, dient ein Slug als Fallback. Nach dem Import zeigt ein Ergebnis-Modal die Zahlen **Importiert**, **Nicht erkannt** und **Übersprungene Duplikate** mit aufklappbaren Listen.
+
+## Home-Location setzen
+
+Der Button **„Home-Location setzen"** setzt alle deine eigenen Schiffe in einem Schritt auf einen gewählten Ort. Die Auswahl kommt aus einer kuratierten Liste der Spiel-Home-Locations (pflegen Admins unter [Orte verwalten](Administration#orte-locations) über den Schalter „Als Home-Location markieren"); ein Bestätigungsdialog zeigt vorab die Anzahl betroffener Schiffe.
 
 ## Alle eigenen Schiffe löschen
 

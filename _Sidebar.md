@@ -20,6 +20,7 @@
 
 **Mehr**
 - [Beförderungssystem](Befoerderungssystem)
+- [Organigramm](Organigramm)
 - [Administration](Administration)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)
 
