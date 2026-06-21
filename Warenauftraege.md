@@ -5,6 +5,18 @@
 - **Material-Auftrag** — konkrete Materialien mit Menge und Mindestqualität.
 - **Item-Auftrag** — fertige Items (Waffen, Fahrzeug-Items, Rüstung u. a.); das System leitet aus deren Bauplänen automatisch die benötigten Materialien ab.
 
+## Wer am Auftrags-Workflow teilnimmt (Profit-Berechtigung)
+
+Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. Nur wer Mitglied einer profit-berechtigten Staffel oder eines profit-berechtigten SK ist (`is_profit_eligible`), darf Aufträge **sehen**, **bearbeiten** und sich für Material-Teilmengen **eintragen**.
+
+Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge **nur anlegen** — sonst nichts (wie ein anonymer Gast):
+
+- In der Sidebar steht statt „Aufträge" der Punkt **„Auftrag anlegen"**.
+- Ein direkter Aufruf von `/orders` bzw. `/orders/{id}` wird auf das Anlege-Formular umgeleitet.
+- Das Backend liefert für solche Nutzer eine **leere Liste** bzw. `403` (auch auf Schreib- und Eintragungs-Endpunkten).
+
+Admins haben immer Zugriff.
+
 ## Sichtbarkeit: bearbeitende Einheit vs. Auftraggeber
 
 Jeder Auftrag trägt **zwei** Org-Einheiten — und nur die erste steuert die Sichtbarkeit:
@@ -17,11 +29,11 @@ Jeder Auftrag trägt **zwei** Org-Einheiten — und nur die erste steuert die Si
 Daraus folgt die Sichtbarkeitsregel:
 
 - **Bearbeitende Einheit = Staffel** → Auftrag ist **privat** (nur diese Staffel + Admins).
-- **Bearbeitende Einheit = Spezialkommando** → Auftrag ist für **alle Staffeln sichtbar** und bildet eine gemeinsame Warteschlange (siehe [Material-Eintragungen](#material-eintragungen-material-claims)).
+- **Bearbeitende Einheit = Spezialkommando** → Auftrag ist für **alle profit-berechtigten Mitglieder sichtbar** und bildet eine gemeinsame Warteschlange (siehe [Material-Eintragungen](#material-eintragungen-material-claims)).
 
 > Die bearbeitende Einheit wird beim Anlegen gewählt und ist danach **nicht** über das normale Bearbeiten-Formular änderbar, sondern nur über das gezielte **Umschreiben**: Admins frei, ein Staffel-Logistiker nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK (Staffel → SK).
 
-> **Anonym erstellte Aufträge** (ohne Login): Im öffentlichen Anlegen-Formular ist die bearbeitende Einheit mit dem konfigurierten **Eingangs-Spezialkommando** vorbelegt; der Gast kann stattdessen eine andere profit-fähige Einheit wählen. Ein Gast kann einen Auftrag also *absenden*, ihn danach aber **nicht** in der Liste weiterverfolgen (Liste/Detail erfordern eine Anmeldung).
+> **Anonym erstellte Aufträge** (ohne Login) werden automatisch dem konfigurierten **Eingangs-Spezialkommando** zugewiesen. Ein Gast kann einen Auftrag also *absenden*, ihn danach aber **nicht** in der Liste weiterverfolgen (Liste/Detail erfordern eine Anmeldung).
 
 ## Lifecycle
 
@@ -43,15 +55,17 @@ Ein Statuswechsel auf *Abgeschlossen* oder *Abgelehnt* trennt alle verknüpften 
 | **ID** | Anzeige-ID + Art-Badge (Material / Item) |
 | **Prio / Status** | Priorität und Status untereinander |
 | **Auftraggeber** | Org-Einheit-Kürzel über dem Handle |
-| **Materialien / Items** | je Position Name, Menge und Fortschritt (Lagerbestand bzw. gelieferte Stück) |
+| **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei **beiden** Auftragsarten. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler). |
 | **Aktionen** | Detail öffnen |
 
 Alte Aufträge werden nach Alter eingefärbt (gelb/rot ab konfigurierbaren Schwellen, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
 
+Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benötigte Menge` (auf 100 % begrenzt); gezählt wird der dem Auftrag **zugeordnete** Lagerbestand des Materials ab der Qualitäts-Schwelle des jeweiligen Eimers (**Gut** → ab Qualität 650, **Keine** → ohne Schwelle).
+
 ### Filter
 
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Wird im Cookie gemerkt.
-- **Bereichs-Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. Das ist ein **Anzeige-Filter** — die echte Sichtbarkeit regelt die bearbeitende Einheit (s. o.).
+- **Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. Das ist ein **Anzeige-Filter** — die echte Sichtbarkeit regelt die bearbeitende Einheit (s. o.).
 
 ### Drag-Reorder für Logistiker
 
@@ -59,14 +73,15 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 
 ## Auftrag anlegen
 
-`/orders/create` — auch für **Gäste ohne Login** zugänglich (Sidebar → „Neuen Auftrag anlegen"). Oben wählst du die **Auftragsart**.
+`/orders/create` — auch für **Gäste ohne Login** zugänglich (Sidebar → „Auftrag anlegen"). Oben wählst du die **Auftragsart**.
 
 **Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
-- **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** (`700` oder `Keine`, wenn keine bestimmte Qualität gefordert ist). Über die Klappspalte **scmdb.net-Import** lassen sich Materialien aus einem externen Export einlesen.
-- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das Item-Feld ist ein durchsuchbares Dropdown, das live den gesamten Katalog im Backend durchsucht. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualität (*Gut 700+* / *Keine*) und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
+- **Auftraggeber:** Für **angemeldete** Nutzer kann der Auftraggeber eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein. Das **anonyme** Formular bietet als Auftraggeber weiterhin nur Staffeln/SKs an.
+- **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** (`650` oder `Keine`, wenn keine bestimmte Qualität gefordert ist — Voreinstellung `650`). Über die Klappspalte **scmdb.net-Import** lassen sich Materialien aus einem externen Export einlesen.
+- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualität (*Gut* / *Keine*) und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
 
-**Mengenfelder:** SCU-Materialien akzeptieren positive Werte mit bis zu drei Nachkommastellen (Punkt oder Komma als Dezimaltrennzeichen); ein „?"-Symbol am Feld erklärt die Einheiten (cSCU = 0,01 SCU, µSCU = 0,001 SCU). Stück-Materialien akzeptieren nur positive Ganzzahlen.
+> Bestand ab Qualität **650** zählt als **„Gut"** für Deckung und Sammelfortschritt.
 
 ## Auftrag bearbeiten / Detail
 
@@ -75,14 +90,33 @@ Auf der Detailseite (`/orders/{id}`):
 - **Info-Grid** — ID, Erstellt am, vergangene Tage, Priorität, **bearbeitende Einheit** (nur via Umschreiben änderbar), **Auftraggeber**, Handle, Auftragsart.
 - **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
 - **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet sich ein Modal (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
-- **Bearbeiter** — Nutzer, die den Auftrag bearbeiten. „Mich eintragen" für jeden, der den Auftrag sieht; Logistiker können beliebige Nutzer zuweisen. Jeder Bearbeiter kann zu seinem Eintrag eine **Notiz** hinterlegen (max. 500 Zeichen, Stift-Symbol neben dem Namen) — z. B. wann er daran arbeitet oder welchen Teil er übernimmt. Notizen sind für alle sichtbar, die den Auftrag sehen; bearbeiten darf sie nur der Bearbeiter selbst oder ein Logistiker+. Ein-/Austragen und Notizen laufen ohne Seiten-Reload.
 - **Löschen** — nur Admin.
 
-### Blaupausen-Verfügbarkeit (nur Item-Aufträge)
+### Bearbeiter (mit Notiz)
 
-Direkt nach den Bearbeitern zeigt die Detailansicht eines Item-Auftrags unter **„Blaupausen-Verfügbarkeit"**, welche Mitglieder der bearbeitenden Staffel/SK die Blaupausen für die geforderten Items besitzen — je Person mit der Liste der vorhandenen Blaupausen und einer Abdeckungsübersicht je Item (Items, die niemand bauen kann, werden markiert). Datenquelle sind die [persönlichen Blueprints](Persoenliches-Inventar#blueprints) der Mitglieder.
+Der Abschnitt **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Jeder, der den Auftrag sieht, kann sich über **„Mich eintragen"** selbst ein- und wieder austragen; ein Logistiker+ kann beliebige Nutzer zuweisen und entfernen.
 
-> **Eingeschränkte Sichtbarkeit:** Dieser Abschnitt nennt Mitglieder namentlich und ist deshalb **nur für Mitglieder der bearbeitenden Org-Einheit** (und Admins) sichtbar — wer einen SK-Auftrag nur über die öffentliche Warteschlange sieht, sieht den Abschnitt nicht.
+Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **500 Zeichen**) — z. B. „mache ich am Wochenende" oder welchen Teil jemand übernimmt. Die Notiz ist für **alle sichtbar, die den Auftrag sehen**.
+
+- Die **eigene** Notiz darf jeder pflegen, der sich selbst einträgt — auch ohne Logistiker-Flag.
+- **Fremde** Bearbeiter-Einträge und Notizen darf nur ein **Logistiker+** ändern (gleiche Selbst-oder-Logistiker-Regel wie beim Ein-/Austragen).
+- Ein leerer Text löscht die Notiz. Das Bearbeiten einer Notiz kollidiert nie mit einer Auftrags-Änderung (eigene Version) — eine veraltete Notiz-Änderung wird als Konflikt abgewiesen.
+
+Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Ändern **ohne Seiten-Reload**.
+
+### Blaupausen-Abdeckung (nur Item-Auftrag)
+
+Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern eine **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils.
+
+- Die Ansicht ist **personenzentriert** (eine Zeile je besitzendem Mitglied mit den tatsächlich gehaltenen Bauplänen) und ergänzt eine **Pro-Item-Übersicht** (je bestelltem Item die Anzahl der Mitglieder mit passendem Bauplan; Items, die **niemand** besitzt, sind als Lücke markiert).
+- Gezählt wird über die **Varianten-Familie**: Ein Basis-Item und seine kosmetischen Varianten zählen in **beide** Richtungen (z. B. `Fresnel Energy LMG` ↔ `Fresnel "Molten" Energy LMG`). **Magazine** zählen nie zur Waffe.
+- Zusätzlich erscheinen Nutzer, die ihre Baupläne organisationsweit **freigegeben** haben, auch dann als Besitzer, wenn sie **nicht** Mitglied der bearbeitenden Einheit sind — mit einem dezenten „kein Einheits-Mitglied"-Hinweis.
+- Besitzer werden nur über ihren **Anzeigenamen** genannt.
+- Das Panel ist einklappbar (Überschrift = Umschalter, startet aufgeklappt).
+
+> **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Die namentliche Abdeckung sehen **nur Mitglieder der bearbeitenden Einheit** (und Admins). Ein SK-Auftrag ist zwar für alle profit-berechtigten Mitglieder lesbar — wer ihn aber nur über die öffentliche SK-Warteschlange sieht, bekommt für die Abdeckung `403`, und das Frontend blendet den Abschnitt einfach aus. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
+
+Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inventar) gepflegt; diese Ansicht ist nur lesend.
 
 ### Material-Übergabe (mit PDF-Protokoll)
 
@@ -90,7 +124,7 @@ Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe
 
 ### Materialsammelübersicht
 
-Über die Übergaben bzw. den Button **„Materialsammelübersicht"** verlinkt: `/orders/{id}/material-collection`. Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Das funktioniert für Material- **und** Item-Aufträge; in beiden klappt ein Klick auf eine Materialzeile die verknüpften Lagereinträge auf.
+Über die Übergaben verlinkt: `/orders/{id}/material-collection`. Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
 
 ## Material-Eintragungen (Material-Claims)
 
@@ -103,7 +137,6 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 
 - Pro Material-/Qualitäts-Eimer hat eine Staffel **genau eine** Eintragung (erneutes Eintragen aktualisiert sie); die Summe darf die benötigte Menge **nicht** überschreiten (kein Overclaim — schon im Browser geprüft).
 - Eintragungen sind reine **Signale** — sie verschieben kein Lager und sind für alle sichtbar.
-- Eintragen lassen sich nur **profit-fähige Staffeln** — die Staffelauswahl im Dialog listet nur diese, und das Backend weist andere ab.
 - Über **„Eintragen"** (je Materialzeile) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
 - **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel, der Logistiker bzw. Lead/Offizier des bearbeitenden SK sowie ein Admin.
 
@@ -112,12 +145,29 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 | Aktion | Anonym/Gast | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Auftrag anlegen (Material & Item) | x | x | x | x | x |
-| Liste / Detail ansehen | | x | x | x | x |
-| Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | | x | x | x | x |
-| Blaupausen-Verfügbarkeit ansehen (Mitglieder der bearbeitenden Einheit) | | x | x | x | x |
-| Bearbeiten (Status, Material/Items, Priorität, Übergabe, fremde Bearbeiter/Notizen) | | | x | x | x |
-| Material-Eintragung (SK-Auftrag) | | | x | x | x |
-| Bearbeitende Einheit umschreiben | | | x* | x* | x |
+| Liste / Detail ansehen | | x¹ | x¹ | x¹ | x |
+| Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | | x¹ | x¹ | x¹ | x |
+| Fremde Bearbeiter/Notizen ändern | | | x¹ | x¹ | x |
+| Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x² | x² | x² | x |
+| Bearbeiten (Status, Material/Items, Priorität, Übergabe) | | | x¹ | x¹ | x |
+| Material-Eintragung (SK-Auftrag) | | | x¹ | x¹ | x |
+| Bearbeitende Einheit umschreiben | | | x³ | x³ | x |
 | Auftrag löschen | | | | | x |
 
-\* Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
+¹ Nur für Mitglieder einer **profit-berechtigten** Org-Einheit (s. o.); wer nur in nicht-profit-berechtigten Einheiten ist, kann ausschließlich anlegen.
+² Nur für Mitglieder der **bearbeitenden** Einheit (strenger als die normale Auftrags-Sichtbarkeit) — plus Admins.
+³ Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
+
+Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+
+## Optimistic Locking
+
+Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag parallel, scheitert das Speichern mit einem Konflikt-Hinweis (409) — dann bitte neu laden und erneut versuchen. Notiz-Änderungen am Bearbeiter haben ihre eigene Version und kollidieren nicht mit Auftrags-Änderungen.
+
+## Verwandte Seiten
+
+- [Organisation](Organisation) — Staffeln, Spezialkommandos und Profit-Berechtigung.
+- [Lager](Lager) — die Lagereinträge, die einem Auftrag zugeordnet und übergeben werden.
+- [Materialien](Materialien) — der Material-Katalog hinter den Auftragszeilen.
+- [Persönliches Inventar](Persoenliches-Inventar) — Bauplan-Besitzstände hinter der Blaupausen-Abdeckung.
+- [Administration](Administration) — Systemeinstellungen (Eingangs-SK, Alters-Schwellen, Profit-Berechtigung).

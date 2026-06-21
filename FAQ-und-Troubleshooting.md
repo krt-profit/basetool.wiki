@@ -1,30 +1,38 @@
 # FAQ & Troubleshooting
 
+## Anmeldung & Zugang
+
+### Wie melde ich mich mit Discord an — und warum brauche ich eine Freigabe?
+
+In der Sidebar gibt es einen Discord-Login (auch direkt auf der Keycloak-Login-Seite als Social-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung landet zunächst im Status **PENDING**: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis ein Admin dich freigibt. Erst danach werden Rollen und Org-Einheiten (manuell) vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+
+### Wie verbinde ich meinen bestehenden Account mit Discord?
+
+Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Daten in Keycloak bearbeiten"** und verbinde Discord dort unter **Kontosicherheit → Verknüpfte Konten**. Dabei greift dieselbe Mitgliedschafts-Prüfung (das-kartell + KRT-Mitglied), deine Rechte ändern sich aber nicht. Klicke **nicht** einfach „Mit Discord anmelden", ohne vorher zu verknüpfen — eine Discord-Anmeldung wird nur über die Discord-Identität erkannt und kann sonst als neue, freigabepflichtige Registrierung landen statt auf deinem Konto. Schritt für Schritt: [Discord-Anmeldung](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen).
+
+### Warum bin ich plötzlich ausgeloggt?
+
+Deine Browser-Session hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
+
 ## Allgemein
 
 ### Warum sehe ich Daten X nicht?
 
-Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Prüfe das Chip oben rechts: steht da die richtige Org-Einheit (Staffel/SK)? Bist du in mehreren, schalte im Sidebar-Switcher um. Admins können gezielt eine Org-Einheit pinnen.
+Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte im Sidebar-Switcher **„Aktiver Bereich"** um. Admins können gezielt eine Org-Einheit pinnen.
 
 Ausnahmen von der Org-Trennung:
 
-- **Öffentliche Einsätze** (`is_internal = false`) sind staffelübergreifend sichtbar.
+- **Öffentliche Einsätze** (nicht-intern) sind staffelübergreifend sichtbar.
 - **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
-- **Bereichsleitungs-Einsätze und -Operationen** (ohne Org-Einheit) sind für alle Mitglieder sichtbar.
-- **Operationen**, an deren Einsätzen du teilgenommen hast, siehst du auch staffelfremd (inkl. deiner Auszahlung).
 - **Persönliches Inventar / Baupläne** sind nur für dich (und Admins) sichtbar.
 
 ### Ich gehöre (noch) keiner Staffel an — warum sehe ich fast nichts?
 
-Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn dich ein Admin einer Org-Einheit zuordnet.
-
-### Warum bin ich plötzlich ausgeloggt?
-
-Das sollte selten passieren: Eine Anmeldung bleibt bei regelmäßiger Nutzung gleitend bis zu **30 Tage** bestehen („Angemeldet bleiben" ist standardmäßig aktiv) und übersteht das Schließen des Browsers. Läuft die Session dennoch ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
+Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn dich ein Admin einer Org-Einheit zuordnet. Deine eigenen persönlichen Einträge bleiben dir immer sichtbar und bearbeitbar — auch nach einem Org-Einheit-Wechsel.
 
 ### Warum bekomme ich einen 409-Konflikt-Fehler?
 
-Optimistic Locking: jemand hat dasselbe Objekt parallel geändert. Die App zeigt einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade neu und versuche es erneut. Dein eigener Stand ist nicht verloren — nur die Version im Backend war neuer.
+Optimistic Locking: jemand hat dasselbe Objekt parallel geändert. Jeder Schreibvorgang trägt eine Version mit; war die Version im Backend schon neuer, zeigt die App einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade neu und versuche es erneut. Dein eigener Stand ist nicht verloren.
 
 ### Wie wechsle ich die Sprache?
 
@@ -36,21 +44,17 @@ Sidebar → Flagge unten — DE oder EN. Die Auswahl überlebt die Session (Cook
 
 Ein **Material-Auftrag** bestellt konkrete Materialien mit Menge und Mindestqualität. Ein **Item-Auftrag** bestellt fertige Items (Waffen, Fahrzeug-Items, Rüstung …); das System leitet die benötigten Materialien automatisch aus den Bauplänen ab. Siehe [Warenaufträge](Warenauftraege).
 
+### Was bedeutet die Mindestqualität (z. B. 650) bei einem Material-Auftrag?
+
+Die Mindestqualität gibt an, mit welchem Reinheits-/Qualitätswert das bestellte Material mindestens geliefert werden soll. Sie ist Teil der Material-Position eines Auftrags. Mehr dazu unter [Warenaufträge](Warenauftraege).
+
 ### Ich habe als Gast einen Auftrag angelegt — warum finde ich ihn nicht?
 
-Auftrags-Liste und -Detail erfordern eine Anmeldung. Anonym erstellte Aufträge laufen automatisch in das **Eingangs-Spezialkommando**; ein eingeloggtes Mitglied dort kümmert sich darum. Absenden ohne Login geht, Weiterverfolgen nicht.
+Auftrags-Liste und -Detail erfordern eine Anmeldung. Anonym erstellte Aufträge laufen automatisch in das konfigurierte **Eingangs-Spezialkommando**; ein eingeloggtes Mitglied dort kümmert sich darum. Absenden ohne Login geht, Weiterverfolgen nicht.
 
 ### Was bedeuten die Spalten „Eingetragen" und „Offen" bei einem Auftrag?
 
 Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird: Staffeln tragen sich per **Material-Eintragung** für Teilmengen ein. „Eingetragen" = wer welche Teilmenge übernommen hat, „Offen" = benötigt minus Eintragungen. Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).
-
-### Wie gebe ich SCU-Bruchteile ein?
-
-Mengenfelder für SCU-Materialien akzeptieren bis zu drei Nachkommastellen, mit Punkt **oder** Komma (`0.01` oder `0,01`). Das „?"-Symbol am Feld erklärt die Einheiten: cSCU = 0,01 SCU, µSCU = 0,001 SCU. Stück-Materialien akzeptieren nur ganze Zahlen.
-
-### Der Raffinerie-Screenshot-Import meldet `SUM_MISMATCH` — was nun?
-
-Die Summe der gelesenen Materialzeilen passt nicht zur TO-REFINE-Kopfzeile. Entweder wurde eine Menge / ein Toggle falsch gelesen — oder der Auftrag wurde nach GET QUOTE noch geändert (das Spiel friert die Kopfzeilen beim Quote ein). Prüfe die markierten Zeilen im vorbefüllten Formular, korrigiere sie bei Bedarf und speichere erst dann. Siehe [Raffinerie → Screenshot-Import](Raffinerie#screenshot-import).
 
 ### Wer bekommt bei einer Operation wie viel ausgezahlt?
 
@@ -66,19 +70,29 @@ Server-seitig speichert die App alles in UTC. Im Browser werden die Werte per Ja
 
 Auftrags-Alter-Markierung. Konfiguriert in den [Systemeinstellungen](Administration#systemeinstellungen) — gelb ab X Tagen, rot ab Y Tagen.
 
-### Warum sehe ich „Alle Staffeln" / einen All-Modus im Bereichs-Chip?
+### Warum sehe ich „Alle Staffeln" / einen All-Modus?
 
-Du bist Admin und ohne Pin im übergreifenden Modus. Willst du nur eine Org-Einheit sehen, wähle sie im Sidebar-Switcher.
+Du bist Admin und ohne Pin im übergreifenden Modus — der App-Titel (Kopfzeile + Browser-Tab) zeigt dann den All-Modus statt einer einzelnen Org-Einheit. Willst du nur eine Org-Einheit sehen, wähle sie im Sidebar-Switcher **„Aktiver Bereich"**.
 
 ### Die Preis-Übersicht zeigt leicht veraltete Preise?
 
 Die große Matrix wird im Browser ~10 Minuten gecacht und kann einem UEX-Sync um bis zu 10 Minuten nacheilen. Die [Material-Detailseite](Materialien#material-übersicht) ist tagesaktuell.
 
+## Benachrichtigungen & Bank
+
+### Was ist die Glocke oben rechts?
+
+Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder angemeldeten Seite sitzt oben rechts eine **Glocke**; ungelesene Benachrichtigungen zeigen ein Abzeichen. Der Posteingang ist pro Nutzer isoliert (du siehst nur deine eigenen) und aktualisiert sich per Polling und Echtzeit-Push. Du kannst einzelne als gelesen markieren, alle lesen, löschen und gelesene aufräumen. Details: [Benachrichtigungen](Benachrichtigungen).
+
+### Was ist die Kartellbank / Org-Einheits-Bank?
+
+Die [Kartellbank](Kartellbank) ist ein eigenständiges Ledger für die Konten der Organisation (Staffeln, Spezialkommandos, Bereiche, Kartell). Bedient wird sie von eigenem Bankpersonal — Rolle **Bankmitarbeiter** (mit Konto-Grants) bzw. **Bankleitung** —, völlig unabhängig von Org-Einheit-Mitgliedschaften. Konten für einzelne Spieler gibt es nicht; jedes Konto wird stattdessen auf seine **Halter** (welcher Spieler welchen Teil physisch hält) aufgeteilt. **Offiziere/Leads** (sowie Bereichsleitung/OL) sehen zusätzlich nur den **Kontostand** ihrer eigenen Org-Einheit und können **Buchungsanträge** stellen, die ein Bankmitarbeiter bestätigt — ein einfaches Mitglied sieht von der Bank nichts.
+
 ## Hangar & Baupläne
 
 ### Welche Flotten-Exporte kann ich importieren?
 
-CCU Game Fleetview, HangarXPLOR, StarJump FleetViewer („Hangar Link") und Fleetyards. Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
 
 ### Mein SCMDB-Bauplan-Import ordnet einen Namen nicht zu — was tun?
 
@@ -98,8 +112,12 @@ Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuel
 
 ### Wo melde ich einen Bug?
 
-[GitHub Issues](https://github.com/krt-iri/basetool/issues) im Hauptrepo. Bei Sicherheitsproblemen bitte über [Private Vulnerability Reporting](https://github.com/krt-iri/basetool/security).
+[GitHub Issues](https://github.com/krt-profit/basetool/issues) im Hauptrepo. Bei Sicherheitsproblemen bitte über [Private Vulnerability Reporting](https://github.com/krt-profit/basetool/security).
 
 ### Wo finde ich aktuelle Änderungen?
 
-[CHANGELOG.md](https://github.com/krt-iri/basetool/blob/main/CHANGELOG.md) im Hauptrepo. Jede user-sichtbare Änderung steht dort.
+[CHANGELOG.md](https://github.com/krt-profit/basetool/blob/main/CHANGELOG.md) im Hauptrepo. Jede user-sichtbare Änderung steht dort.
+
+## Wer darf was?
+
+Die ausführliche, verbindliche Rollen-/Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

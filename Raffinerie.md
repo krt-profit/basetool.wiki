@@ -2,6 +2,8 @@
 
 `/refinery-orders` — Raffinerie-Aufträge bilden Refining-Jobs (Erz → SCU) inkl. Stammdaten, Laufzeit und Material-Ergebnissen ab. Im UI heißt der Bereich **Raffinerieverwaltung**. Sie sind **org-scoped**: jede Org-Einheit sieht nur ihre eigenen Aufträge. Wer keiner Org-Einheit angehört, legt rein **persönliche** Aufträge an, die nur er selbst sieht.
 
+> Die aktive Org-Einheit (Staffel oder SK) steht im Anwendungstitel (Kopfzeile + Browser-Tab) und wird über den Sidebar-Umschalter **„Aktiver Bereich"** gewechselt. Sie bestimmt, in welche Org-Einheit ein neuer Auftrag gestempelt wird und welche Aufträge du in der Liste siehst.
+
 ## Lifecycle
 
 | Status | Bedeutung |
@@ -13,7 +15,7 @@
 
 ## Liste
 
-`/refinery-orders` zeigt `ID`, `Besitzer`, `Ende`, `Ort`, `Einsatz`, `Materialien` und `Aktionen`. Die Status-Spalte ist zugunsten von mehr Platz ausgeblendet — nach Status filtern geht weiterhin über die Filterleiste; das Startdatum steht in den Auftragsdetails. Im Admin-Modus „Alle Bereiche" gibt es zusätzlich die Spalte **Staffel**.
+`/refinery-orders` zeigt `ID`, `Besitzer`, `Status`, `Ende`, `Ort`, `Einsatz`, `Materialien` und `Aktionen`. Das Startdatum steht (zur Platzersparnis) nur noch in den Auftragsdetails. Im Admin-Modus „Alle Bereiche" gibt es zusätzlich die Spalte **Staffel**.
 
 ### Filter
 
@@ -28,24 +30,40 @@
 - Eingabe-Material(ien) mit Menge
 - Erwartete Ausgabe-Material(ien) mit Menge
 - Laufzeit (`Gestartet` / `Ende`)
-- Verknüpfter Einsatz (optional)
+- Verknüpfter [Einsatz](Einsätze) (optional)
 
 Logistiker können Aufträge auch **für andere Nutzer** anlegen.
 
-## Screenshot-Import
+Zeiten werden in UTC gespeichert und in deiner lokalen Zeit (Europe/Berlin) angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du einen 409-Konflikt-Hinweis („bitte neu laden").
 
-Statt alle Materialzeilen abzutippen, kannst du einen Raffinerieauftrag direkt aus **Screenshots des Spiels** vorbefüllen lassen:
+## Auftrag aus Screenshot vorausfüllen (Extractor-Import)
 
-1. Mache im Spiel Screenshots des Raffinerie-Arbeitsauftrags (Work-Order-Bildschirm) und lasse den Desktop-**Basetool SC Extractor** daraus eine Extract-JSON-Datei erzeugen.
-2. Lade die JSON-Datei auf der Seite **„Neuer Raffinerieauftrag"** über die Import-Sektion hoch.
-3. Das Formular wird serverseitig vorbefüllt: Materialien, Mengen, Standort, Methode — und die **Startzeit** aus der Aufnahmezeit des letzten Screenshots (bei älteren Extractor-Versionen ohne Zeitangabe bleibt das Feld leer und wird beim Speichern auf „jetzt" gesetzt).
-4. Ein **Banner** fasst die Zuordnung zusammen; markierte Zeilen zeigen **Konfidenz und Prüfhinweise**. Nicht zugeordnete Materialien weist du per **Vorschlags-Chip** mit einem Klick zu.
-5. Gespeichert wird wie immer erst über das geprüfte Formular — der Import selbst legt nichts an. Vor dem Import eingegebene Formularwerte werden beim Import verworfen und vollständig durch die Daten aus der JSON ersetzt.
+Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus einem **Screenshot des In-Game-Raffinerie-Bildschirms** vorausfüllen lassen. Den Screenshot liest der **[Desktop-Extractor](Desktop-Extractor)** lokal auf deinem Rechner aus und erzeugt daraus eine JSON-Datei. Bilder verlassen deinen Rechner nie — nur das ausgelesene JSON geht an das Basetool.
 
-**Hinweise zur Zuordnung und zu Warnungen:**
+So läuft es ab:
 
-- Vom Spiel **abgeschnittene Materialnamen** (z. B. „UCTION SALVAGE") werden auch über die unter [Admin → Material-Aliase](Administration#material-aliase) gepflegten `REFINERY_SCREEN`-Aliase erkannt.
-- Die Warnung **`SUM_MISMATCH`** bedeutet: Die Summe der gelesenen Zeilen passt nicht zur TO-REFINE-Kopfzeile. Ursache kann eine falsch gelesene Menge / ein falsch gelesener Toggle sein — **oder** ein nach GET QUOTE geänderter Auftrag, denn das Spiel friert die Kopfzeilen beim Quote ein. Prüfe die markierten Zeilen, bevor du speicherst.
+1. Du erstellst mit dem [Desktop-Extractor](Desktop-Extractor) die JSON-Datei (Setup-Panel des Raffinerie-Bildschirms, nach „GET QUOTE").
+2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf `/refinery-orders/create` (Button zum Hochladen der JSON-Datei) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)).
+3. Das Basetool gleicht **Materialien, Ort und Methode** gegen die Stammdaten ab und füllt das Formular vor. Du bekommst einen **ungespeicherten Entwurf** zur Kontrolle — nichts wird automatisch gespeichert.
+4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **Speichern**.
+
+Das Speichern läuft danach über denselben normalen Anlege-Weg wie ein von Hand erfasster Auftrag — mit voller Prüfung und Org-Einheits-Zuordnung. Der Import legt also nie selbst einen Auftrag an.
+
+### Was der Entwurf dir zeigt
+
+Über dem Formular fasst ein Banner zusammen, wie viele Zeilen erkannt und wie viele übersprungen wurden. Zusätzlich markiert das Basetool einzelne Felder mit Hinweisen, z. B.:
+
+- **Nicht erkanntes Material** — der Name ließ sich nicht eindeutig zuordnen. Wenn es nahe Treffer gibt, kannst du sie per Klick-Chip ins Auswahlfeld übernehmen; sonst wählst du das Material selbst.
+- **Unsicherer Treffer** — ein Material wurde übernommen, aber mit niedriger Trefferwahrscheinlichkeit (als Prozentwert angezeigt). Bitte kurz gegenprüfen.
+- **Ort / Methode nicht erkannt** — bleibt leer und muss von dir gesetzt werden (normal, wenn der Screenshot die Kopfzeile nicht enthält).
+- **Zeile übersprungen** — z. B. weil der REFINE-Schalter aus war, die Zeile nicht „gequotet" wurde oder die Menge 0 war.
+- **Ungültige Qualität** — ein Qualitätswert außerhalb des erlaubten Bereichs; im Formular korrigierbar, aber nicht speicherbar, bis er stimmt.
+
+Solche Hinweise blockieren das Speichern nicht pauschal — leere Pflichtfelder (z. B. ein nicht erkanntes Material) musst du aber vor dem Speichern ausfüllen. Die Startzeit übernimmt das Basetool, wenn möglich, aus dem Aufnahmezeitpunkt der Screenshots.
+
+> **Große Aufträge:** Lange Materiallisten, die über mehrere Screenshots aufgenommen wurden, werden unterstützt — der Extractor fügt die Bilder zu einer zusammenhängenden Auftragsliste zusammen.
+
+Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt die Seite **[Desktop-Extractor](Desktop-Extractor)**.
 
 ## Abschluss
 
@@ -60,5 +78,8 @@ Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Konvertierung rundet 
 | Aktion | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
 | Auftrag ansehen | x | x | x | x |
-| Eigene Aufträge anlegen (inkl. Screenshot-Import) / bearbeiten / abschließen | x | x | x | x |
+| Eigene Aufträge anlegen / bearbeiten / abschließen | x | x | x | x |
+| Auftrag aus Screenshot vorausfüllen (Import-Entwurf) | x | x | x | x |
 | Aufträge der Org-Einheit verwalten / für andere anlegen | | x | x | x |
+
+Den Screenshot-Import darf jedes angemeldete Mitglied nutzen — er erzeugt nur einen Entwurf, keine gespeicherten Daten. Bearbeiten, löschen und ins Lager buchen darf neben dem Besitzer der Auftrags-Zeile auch ein Logistiker. Die maßgebliche Rollen-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

@@ -2,11 +2,7 @@
 
 `/operations` — Operationen sind die **Klammer über mehrere [Einsätze](Einsätze)** (z. B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative) **und der Ort für die gemeinsame Abrechnung**: Profit-Verteilung und Auszahlungen laufen auf Operations-Ebene.
 
-Operationen sind **angemeldet-only** (keine anonyme Sicht) und **org-scoped** — mit zwei Erweiterungen:
-
-- Du siehst die Operationen deiner eigenen Org-Einheit(en); Admins können über den [Switcher](Spezialkommandos#mitgliedschaften--switcher) umschalten.
-- **Bereichsleitungs-Operationen** (ohne Org-Einheit, angelegt von Einsatz-Managern ohne Staffel/SK) sind für **alle Mitglieder** (und höher) sichtbar — nicht aber für Gäste oder anonyme Besucher.
-- **Teilnehmer-Sichtbarkeit:** Wer an einem der verknüpften Einsätze teilgenommen hat, sieht die Operation und seine Auszahlung auch dann, wenn sie einer anderen Staffel gehört oder staffellos ist.
+Operationen sind **angemeldet-only** (keine anonyme Sicht). Eine Operation gehört einer Org-Einheit (Staffel oder Spezialkommando) und wird über deren Stempel (`owning_org_unit_id`) sichtbar — wer welche Operation sieht, klärt der Abschnitt [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation). Admins können den aktiven Kontext über den Switcher „Aktiver Bereich" in der Seitenleiste umschalten; der aktive Kontext steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
 ## Liste
 
@@ -22,7 +18,9 @@ Die Liste aktualisiert sich per AJAX ohne Seiten-Reload.
 
 ## Operation anlegen / bearbeiten
 
-**Operation anlegen** dürfen Einsatz-Manager, Offiziere und Admins. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung. Auch ein Einsatz-Manager **ohne** Org-Einheit (Bereichsleitung) kann Operationen anlegen — sie werden staffellos gespeichert (siehe oben).
+**Operation anlegen / bearbeiten** dürfen Einsatz-Manager, Offiziere und Admins. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
+
+> **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine **ownerless** Operation anlegen (`owning_org_unit_id = NULL`). Sie ist die organisationsweite Entsprechung einer internen Operation: sichtbar für alle Mitglieder-oder-höher, unsichtbar für Gäste/Anonyme (es gibt keinen öffentlichen Escape). Bearbeiten darf eine ownerless Operation jeder Einsatz-Manager, löschen jeder Admin.
 
 ## Operation-Detail
 
@@ -45,11 +43,17 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 - **Auszahlungsbetrag** — errechnet aus Anteil × Operations-Profit; mit Unterzeilen für **Auslagen** (erstattete persönliche Ausgaben) und die bereits abgezogene **Überweisungsgebühr** (konfigurierbar, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
 - **Bezahlt** — Häkchen, das die erfolgte Auszahlung protokolliert (mit „bezahlt von" und Zeitstempel).
 
-**Spenden** werden zentral ausgewiesen: pro Spender der gespendete Betrag und eine operationsweite Summe **„Spenden gesamt"** (im Auszahlungs- und im Finanz-Panel). Spenden bleiben bei der Organisation und werden nicht auf Mitglieder mit Auszahlungsart „Auszahlen" verteilt.
-
 > **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — die Seite weist oben darauf hin.
 
 > **Asymmetrie beim „Bezahlt"-Status:** Jeder **Einsatz-Manager** darf eine Auszahlung als **bezahlt markieren** — aber ein bestätigtes „bezahlt" wieder **zurückzunehmen** dürfen nur **Offiziere/Admins**. Das verhindert versehentliches Zurücksetzen.
+
+## Sichtbarkeit (wer sieht eine Operation?)
+
+Operationen sind nie anonym sichtbar. Für angemeldete Nutzer gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
+
+1. **Eigene Org-Einheit** — die normale Sicht: du siehst die Operationen deiner eigenen Org-Einheit(en). Admins ohne Pin sehen alles, mit Pin nur die angepinnte Einheit.
+2. **Ownerless Leitungs-Operation** — eine Operation ohne Org-Einheit (`owning_org_unit_id = NULL`, von der Bereichsleitung angelegt) ist für **alle Mitglieder-oder-höher** sichtbar. **Keinen öffentlichen Escape:** für Gäste und anonyme Besucher bleibt sie unsichtbar.
+3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und seine **eigene Auszahlung** — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht (kein Bearbeiten); anonyme Aufrufer haben sie nie (es gibt keinen angemeldeten Nutzer).
 
 ## Operation vs. Einsatz
 
@@ -60,8 +64,21 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 
 | Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
-| Operationen ansehen (Liste/Detail/Finanzen) | x | x | x | x |
+| Operationen ansehen (Liste/Detail/Finanzen/Auszahlung) | x | x | x | x |
 | Operation anlegen / bearbeiten | | x | x | x |
 | Auszahlung als „bezahlt" markieren | | x | x | x |
 | „bezahlt" zurücknehmen | | | x | x |
 | Operation löschen | | | | x |
+
+Ansehen setzt zusätzlich einen der drei [Sichtbarkeitspfade](#sichtbarkeit-wer-sieht-eine-operation) voraus. Den vollständigen, verbindlichen Stand findest du in der [Rollen- und Rechte-Matrix](Rollen-und-Berechtigungen) bzw. in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+
+## Hinweise
+
+- **Parallele Bearbeitung:** Jede Schreiboperation trägt eine Version mit. Hat jemand zwischenzeitlich dieselbe Operation geändert, erhältst du einen 409-Konflikt-Hinweis („bitte neu laden") — lade die Seite neu und wiederhole deine Änderung.
+- **Zeiten** werden in UTC gespeichert und in deiner lokalen Zeit (Europe/Berlin) angezeigt.
+
+## Verwandte Seiten
+
+- [Einsätze](Einsätze) — die einzelnen Einsätze, die eine Operation klammert.
+- [Administration](Administration#systemeinstellungen) — die konfigurierbare Überweisungsgebühr.
+- [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen) — wer was darf.

@@ -1,102 +1,143 @@
 # Rollen & Berechtigungen
 
-Das Basetool kennt **sechs Rollen** plus zwei kontextuelle Zusatz-Flags. Jeder Zugriff wird auf zwei Ebenen geprüft: erst die URL-Ebene (anonym / angemeldet / Rolle), dann die Methoden-Ebene (`@PreAuthorize`, oft zusätzlich gescopt auf deine Org-Einheit). Beide können nur **verschärfen**, nie aufweichen.
+Das Basetool trennt Zugriffe sehr genau. Dieses Dokument erklärt das **Rollen- und Rechtekonzept** vollständig: die globalen Rollen, die kontextuellen Zusatz-Flags, die Bank-Rollen, die kaskadierende Bereichs-/Organisationsleitung und die Sonderfälle (SK-Lead, Discord-Wartezustand). Die in der Codebase verifizierte Vollmatrix mit allen Endpunkten liegt im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). **Bei Abweichungen zählt immer der Code.**
+
+## Zwei Durchsetzungsebenen
+
+Jeder Zugriff wird auf **zwei** unabhängigen Ebenen geprüft und ist nur erlaubt, wenn er **beide** passiert:
+
+1. **URL-Ebene** — legt pro Pfad fest, ob er anonym, angemeldet oder nur mit einer Rolle erreichbar ist.
+2. **Methoden-Ebene** (`@PreAuthorize`) — verfeinert pro Aktion, oft zusätzlich **gescopt auf deine Org-Einheit** (du darfst z. B. nur Daten *deiner* Staffel bearbeiten).
+
+Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Schaltfläche, die du nicht sehen darfst, ist nur die halbe Miete — das Backend erzwingt die Berechtigung in jedem Fall.
 
 ## Die Rollen
 
 | Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
 |---|---|---|---|
-| **Admin** | `ADMIN` | IT | Alles. Pflegt Stammdaten, Mitglieder, Systemeinstellungen, Spezialkommandos. |
-| **Offizier** | `OFFICER` | Führungsebene | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen, Hangar-Reset; Beförderungssystem der eigenen Staffel. |
-| **Logistiker** | `LOGISTICIAN` | Logistik-Crew | Lager, Raffinerie, Warenaufträge. Per Hierarchie automatisch für Admin/Offizier. |
-| **Einsatz-Manager** | `MISSION_MANAGER` | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. Per Hierarchie automatisch für Admin/Offizier. |
+| **Admin** | `ADMIN` | IT / Leitung | Alles. Stammdaten, Mitglieder, Systemeinstellungen, Spezialkommandos, Organisationsstruktur, Bank-Administration. |
+| **Offizier** | `OFFICER` | Führungsebene der Staffel | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen, Hangar-Reset; Beförderungssystem der eigenen Staffel. Erbt Logistiker + Einsatz-Manager. |
+| **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Flag pro Mitgliedschaft**, nicht global. |
+| **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Flag pro Mitgliedschaft**. |
 | **Staffel-Mitglied** | `SQUADRON_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
-| **Gast** | `GUEST` | Default-Rolle | Angemeldet, aber ohne Rechte — sieht z. B. das eigene (leere) Inventar und die Auftrags-Liste, scheitert aber an jedem Rollen-Check. |
+| **Gast** | `GUEST` | Default ohne Rechte | Angemeldet, aber ohne jede Rolle — sieht z. B. das eigene (leere) Inventar, scheitert aber an jedem Rollen-Check. |
+| **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
+| **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
 
-> **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-User ganz ohne zugewiesene Rolle — bei Einsätzen wird er wie ein anonymer Besucher behandelt (redigierte öffentliche Sicht, kein Zugriff auf das Finanz-Ledger).
+Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
+
+> **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-Account **ganz ohne** zugewiesene Rolle. Auf der **Einsatz-Fläche** werden beide gleich („Outsider") behandelt; außerhalb der Einsätze passiert ein Gast immerhin die „angemeldet"-Tore (sieht sein leeres Inventar), scheitert aber an jedem Rollen-Check.
 
 ## Rollenhierarchie
 
 ```
-ADMIN   > LOGISTICIAN
-OFFICER > LOGISTICIAN
-ADMIN   > MISSION_MANAGER
-OFFICER > MISSION_MANAGER
+ADMIN            > LOGISTICIAN
+OFFICER          > LOGISTICIAN
+ADMIN            > MISSION_MANAGER
+OFFICER          > MISSION_MANAGER
+ADMIN            > BANK_MANAGEMENT
+BANK_MANAGEMENT  > BANK_EMPLOYEE
 ```
 
-Heißt: Admins/Offiziere **erben** alle Logistiker- und Einsatz-Manager-Rechte automatisch. Du musst diese Rollen nicht explizit zuweisen.
+Heißt: Admins/Offiziere **erben** automatisch alle Logistiker- und Einsatz-Manager-Rechte. Admins erfüllen zusätzlich jeden Bank-Check; die Bankleitung erfüllt jeden Bankmitarbeiter-Check. Diese Rollen musst du nicht doppelt zuweisen.
 
-## Zwei kontextuelle Flags (`Logistiker`, `Einsatz-Manager`)
+## Zwei kontextuelle Flags: Logistiker & Einsatz-Manager
 
 Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags pro Mitgliedschaft** (auf der Zeile, die dich mit einer Staffel oder einem SK verknüpft). Daraus folgt:
 
-- Trägt **irgendeine** deiner Mitgliedschaften ein Flag, gelten die zugehörigen Rechte grundsätzlich (du passierst alle `Logistiker`-Gates).
+- Trägt **irgendeine** deiner Mitgliedschaften ein Flag, passierst du grundsätzlich alle zugehörigen Gates.
 - Bei **schreibenden** Aktionen wird zusätzlich geprüft, ob das Flag für **genau die Org-Einheit** gilt, deren Daten du änderst. So bleibt ein Logistiker auf seine Org-Einheit(en) beschränkt.
-- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) bzw. die [SK-Mitgliederverwaltung](Spezialkommandos#mitglieder-verwalten); für ein SK kann das auch der **SK-Lead**.
+- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung); für ein SK kann das auch der **SK-Lead** auf der [SK-Detailseite](Organisation).
 
-### SK-Lead (Sonderfall)
+## SK-Lead (Sonderfall)
 
-Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner eigenen Staffel innehat. Der Lead darf außerdem die **Mitglieder seines SK verwalten**. Das Lead-Flag selbst kann nur ein **Admin** setzen (kein Selbst-Eskalieren). Details: [Spezialkommandos](Spezialkommandos).
+Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead darf außerdem die **Mitglieder seines SK verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen). Das **Lead-Flag selbst** kann nur ein **Admin** setzen (kein Selbst-Eskalieren), und es wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
+
+## Bereichsleitung & Organisationsleitung (kaskadierend)
+
+Über Staffeln und SKs liegen zwei weitere Ebenen: der **Bereich** (z. B. Profit, Sub-Radar) und die **Organisationsleitung (OL)** ganz oben. Ihre Zuständigkeit **kaskadiert** wie `ADMIN > OFFICER > Logistiker/Einsatz-Manager` — aber **ohne Admin-Rechte**:
+
+- **Bereichsleitung** (Bereichsleiter / -koordinator / -operator) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln + SKs ihres Bereichs** und über die eigenen Bereichsdaten.
+- **Organisationsleitung (OL)** hat dieselbe Zuständigkeit über **alles**.
+- **Keine Adminrechte:** Beide erfüllen **niemals** einen `ADMIN`-Check — der Admin-Bereich, Stammdaten, System-Einstellungen, SK-Lifecycle und das Bank-Audit bleiben ihnen verschlossen.
+- **Strikte Trennung:** Eine Bereichsleitung sieht/bearbeitet **nur** den eigenen Bereich; **nur** die OL übergreift Bereiche.
+- **Eigene Daten + im Auftrag anlegen:** Bereich/OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können stellvertretend für eine untergeordnete Einheit anlegen.
+- Ein **SK-Leiter** sitzt zwar organisatorisch in der Bereichsleitung seines Bereichs, das erweitert seine Rechte aber **nicht** auf den Bereich (er bleibt SK-only).
+
+Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter, Bereichsleitung und OL gehören **keiner** Staffel an. Mehr: [Organisation](Organisation).
+
+## Profit-Fähigkeit steuert den Auftrags-Workflow
+
+Am [Warenauftrags](Warenauftraege)-Workflow nehmen **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen Aufträge **sehen, bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge **nur anlegen** — wie ein anonymer Gast. Im Frontend wird der Menüpunkt „Aufträge" dann durch „Auftrag anlegen" ersetzt.
+
+## Discord-Wartezustand (noch weniger als Gast)
+
+Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Account) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen, ohne Org-Einheit, **nicht einmal** mit `GUEST`. Erst die Freigabe durch einen Admin macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
 ## Matrix: Wer sieht/macht was?
 
 | Funktion | Anonym | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Öffentliche Einsätze ansehen (redigiert) / als Gast beitreten | x | x | x | x | x | x |
-| Einsatz-Finanzen (Ledger) lesen & Einträge anlegen | | x | x | x | x | x |
+| Öffentliche (nicht-interne) Einsätze ansehen / als Gast beitreten | x | x | x | x | x | x |
+| Finanz-Eintrag eines Einsatzes anlegen | | x | x | x | x | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x | x |
-| Fremde Einsätze verwalten (eigene Org-Einheit) | | | | x | x | x |
+| Fremde Einsätze der eigenen Org-Einheit verwalten | | | | x | x | x |
 | Einsatz löschen | | | | | | x |
-| Operationen ansehen | | x⁴ | x⁴ | x⁴ | x⁴ | x |
-| Operation anlegen/bearbeiten, Auszahlung als bezahlt markieren | | | | x | x | x |
+| Operationen ansehen | | x | x | x | x | x |
+| Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | | x | x | x |
 | Auszahlung „bezahlt" wieder zurücknehmen | | | | | x | x |
 | Warenauftrag anlegen | x | x | x | x | x | x |
-| Auftrags-Liste/-Detail ansehen | | x | x | x | x | x |
-| Sich selbst als Bearbeiter eintragen / eigene Notiz pflegen | | x | x | x | x | x |
-| Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x⁵ | x⁵ | x⁵ | x⁵ | x |
-| Warenauftrag bearbeiten (Status, Material, Übergabe, fremde Bearbeiter) | | | x | | x | x |
-| Material-Eintragung auf SK-Auftrag | | | x | | x | x |
+| Auftrags-Liste/-Detail ansehen¹ | | x | x | x | x | x |
+| Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | | x | | x | x |
+| Material-Eintragung auf SK-Auftrag¹ | | | x | | x | x |
+| Bearbeitende Einheit umschreiben | | | x² | | x² | x |
 | Warenauftrag löschen | | | | | | x |
 | Raffinerieauftrag ansehen | | x | x | x | x | x |
-| Eigene Raffinerieaufträge anlegen (inkl. Screenshot-Import)/abschließen | | x | x | x | x | x |
-| Raffinerieaufträge der Org-Einheit verwalten | | | x | | x | x |
+| Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | | x | x | x | x | x |
+| Raffinerieaufträge der Org-Einheit / für andere verwalten | | | x | | x | x |
 | Hangar / Lager ansehen | | x | x | x | x | x |
-| Lager bearbeiten / ein- & ausbuchen | | x* | x | x* | x | x |
+| Lager bearbeiten / ein- & ausbuchen | | x³ | x | x³ | x | x |
+| Eigentümer-Detail im Staffel-Hangar aufklappen | | | | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | | x | x | x | x | x |
-| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | | | x | x |
-| Mitglieder pflegen | | | | | | x |
-| Stammdaten (Materialien, Orte, UEX, Schiffe, Baupläne) | | | | | | x |
-| Beförderungssystem ansehen (eigene Staffel) | | x | x | x | x | x |
-| Beförderungssystem pflegen (eigene Staffel) | | | | | x** | x |
+| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | x⁴ | | x | x |
+| Mitglieder pflegen / Stammdaten / Systemeinstellungen | | | | | | x |
+| Beförderungssystem pflegen (eigene Staffel) | | | | | x | x |
 | Spezialkommandos anlegen/löschen | | | | | | x |
-| SK-Mitglieder verwalten (inkl. Mitgliederliste ansehen) | | | | | | x*** |
-| [Organigramm](Organigramm) ansehen | | x | x | x | x | x |
-| Organigramm bearbeiten | | | | | | x |
+| SK-Mitglieder verwalten | | | | | x⁵ | x |
+| Organisationsstruktur pflegen (Bereiche/OL) | | | | | | x |
 | Aktiven Bereich umschalten | | x | x | x | x | x |
 
-\* Nur die eigenen bzw. die der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Wer keiner Org-Einheit angehört, legt rein **persönliche** Einträge an, die nur er selbst sieht (und Admins).
+¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen*). Admins immer.
+² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
+³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
+⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
+⁵ **SK-Mitgliederverwaltung** ist **Admin oder der Lead dieses SK** — *nicht* an die globale Offiziers-Rolle gebunden. (Offiziere stehen hier nur stellvertretend für „Lead".)
 
-\** Offiziere pflegen das Beförderungssystem **ihrer eigenen Staffel** (Themenbereiche / Bewertungen / Rangvoraussetzungen). Das Feature pro Staffel an-/abzuschalten bleibt Admin.
+> **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles), ohne Admin-Rechte. Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs, kann aber keinen Admin-Bereich öffnen.
 
-\*** **SK-Mitgliederverwaltung** (auch das reine Ansehen der Mitgliederliste) ist Admin **oder** der **Lead dieses SK** — nicht an die globale Offiziers-Rolle gebunden.
+### Bank-Berechtigungen (eigene Logik)
 
-⁴ Operationen sind staffel-gescopt mit zwei Erweiterungen: **Bereichsleitungs-Operationen** (ohne Org-Einheit) sehen alle Mitglieder (und höher), und **Teilnehmer** der verknüpften Einsätze sehen die Operation samt eigener Auszahlung auch staffelfremd. Gäste/Anonyme sehen Operationen nie.
+Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den Bank-Rollen plus **Berechtigungs-Zeilen pro (Mitarbeiter, Konto)**:
 
-⁵ Strenger als die normale Auftrags-Sichtbarkeit: Die Abdeckungssicht nennt Mitglieder namentlich samt ihrer Blaupausen und ist deshalb auf **Mitglieder der bearbeitenden Org-Einheit** beschränkt — wer einen SK-Auftrag nur über die öffentliche Warteschlange sieht, sieht sie nicht.
+| Funktion | Mitglied | Bankmitarbeiter | Bankleitung | Admin |
+|---|:-:|:-:|:-:|:-:|
+| Bankbereich + Konten **mit Berechtigung** sehen | | x | x | x |
+| **Alle** Konten / Halter / Berechtigungen sehen | | | x | x |
+| Einzahlen / Auszahlen / Überweisen | | x (je Konto-Flag) | x | x |
+| Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x | x |
+| Bank-**Audit-Log** lesen, Wipe-Reset | | | | x |
 
-Alle **Lese-Aktionen** im Beförderungssystem sind staffel-gescopt: Mitglieder und Offiziere sehen nur die Daten ihrer **eigenen Staffel**, Admins die der aktiv angepinnten Staffel (ohne Pin erscheint ein „Staffel wählen"-Hinweis statt einer Vermischung aller Staffeln). Wer **keiner Staffel angehört und kein Admin ist**, sieht **gar kein** Beförderungssystem — der Menüpunkt fehlt und ein direkter Aufruf wird blockiert.
-
-Die **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** (`/blueprint-overview`) sehen Offiziere (eigene Staffel), Admins (alle bzw. angepinnt) und **SK-Leads** (ihr SK) — der Menüpunkt ist für alle anderen ausgeblendet.
+Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Offiziere/Leads sehen über **Org-Einheits-Bank** nur den **Kontostand** ihrer Ebene und können **Anträge** stellen (siehe [Kartellbank](Kartellbank)).
 
 ## Default-Rolle
 
-Wer sich neu via Keycloak anmeldet und noch keine Rolle hat, bekommt automatisch **Gast** (keine Rechte). Ein Admin vergibt die richtige Rolle, damit du loslegen kannst.
+Wer sich neu anmeldet und noch keine Rolle hat, bekommt **Gast** (keine Rechte) — bzw. landet nach einer Discord-/Neu-Registrierung im Wartezustand (siehe oben). Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst.
 
 ## Ränge (Ranks)
 
-Offiziere haben Ränge **1–12**, Staffel-Mitglieder haben Ränge **13–20**. Der Rang ist eine Anzeige-Ordnung und beeinflusst die Sortierung in Listen sowie die Anforderungen im [Beförderungssystem](Befoerderungssystem).
+Offiziere haben Ränge **1–12**, Staffel-Mitglieder **13–20**. Der Rang ist eine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem).
 
 ---
 
-Die ausführliche, in der Codebase verifizierte Matrix mit allen Endpunkten liegt im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-iri/basetool/blob/main/ROLES_AND_PERMISSIONS.md). **Bei Abweichungen zählt immer der Code.**
+Verwandt: [Organisation](Organisation) · [Administration](Administration) · [Kartellbank](Kartellbank) · [Discord-Anmeldung](Discord-Anmeldung)

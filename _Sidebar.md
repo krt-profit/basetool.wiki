@@ -3,7 +3,9 @@
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
-- [Spezialkommandos & Bereiche](Spezialkommandos)
+- [Organisation](Organisation)
+- [Organigramm](Organigramm)
+- [Discord-Anmeldung](Discord-Anmeldung)
 
 **Operatives**
 - [Einsätze](Einsätze)
@@ -18,11 +20,15 @@
 - [Persönliches Inventar](Persoenliches-Inventar)
 - [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
 
+**Bank & Benachrichtigungen**
+- [Kartellbank](Kartellbank)
+- [Benachrichtigungen](Benachrichtigungen)
+
 **Mehr**
 - [Beförderungssystem](Befoerderungssystem)
-- [Organigramm](Organigramm)
+- [Desktop-Extractor](Desktop-Extractor)
 - [Administration](Administration)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)
 
 ---
-[GitHub-Repo](https://github.com/krt-iri/basetool) · [Changelog](https://github.com/krt-iri/basetool/blob/main/CHANGELOG.md)
+[GitHub-Repo](https://github.com/krt-profit/basetool) · [Changelog](https://github.com/krt-profit/basetool/blob/main/CHANGELOG.md)
