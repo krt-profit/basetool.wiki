@@ -41,8 +41,8 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | Auslöser | Wer wird benachrichtigt? |
 |:--|:--|
 | **Neuer Warenauftrag** angelegt | Offiziere der zuständigen Staffel bzw. Leads des zuständigen Spezialkommandos, die Logistiker dieser Einheit **und** die Admins — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenauftraege](Warenauftraege). |
-| **Bank-Ein-/Auszahlungsantrag** angelegt | Die Bankleitung und die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit). Siehe [Kartellbank](Kartellbank). |
-| **Bankantrag bestätigt oder abgelehnt** | Der antragstellende Offizier/Lead, der den Antrag gestellt hat. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. |
+| **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
+| **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
 
 Außerdem informiert das System über kontorelevante Vorgänge (z. B. Kontofreigaben), für die ebenfalls die Bank-Selektoren greifen. Welche Auslöser konkret aktiv sind, hängt von den geseedeten und admin-gepflegten Regeln ab — bei Abweichungen zählt immer der Code.
 
@@ -89,6 +89,7 @@ Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen
 | **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (z. B. Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung, Gast). |
 | **Bestimmter Nutzer** | Genau eine Person, angegeben über ihre Benutzer-ID. |
 | **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. Welches Konto gemeint ist, ergibt sich aus dem Ereignis — du musst hier nichts weiter angeben. |
+| **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter, OL-Mitglieder bzw. Profit-Bereichsleiter — je nach Kontoart). Auch das Konto kommt aus dem Ereignis. |
 | **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde). Auch das kommt aus dem Ereignis selbst. |
 
 Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.

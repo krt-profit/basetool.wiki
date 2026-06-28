@@ -170,7 +170,7 @@ Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den
 
 Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Offiziere/Leads sehen über **Org-Einheits-Bank** nur den **Kontostand** ihrer Ebene und können **Anträge** stellen.
 
-**Antragsberechtigung = Sichtberechtigung:** In der Org-Einheits-Bank darf jeder, der ein Konto **sehen** darf, darauf auch einen **Antrag** (Ein-/Auszahlung) stellen — das ist also nicht mehr nur den Führungsrängen vorbehalten, sondern erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde. Sonderkonten und das Kartellbank-Konto nehmen grundsätzlich keine Anträge entgegen. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
+**Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Org-Einheits-Bank kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 
 ## Default-Rolle
 
