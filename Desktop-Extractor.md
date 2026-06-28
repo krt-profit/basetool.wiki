@@ -49,6 +49,8 @@ Mehr zu Raffinerie-Aufträgen selbst: [Raffinerie](Raffinerie).
 
 Der Extractor kann auch deine im Spiel freigeschalteten **Baupläne** erfassen und als Blueprints-JSON exportieren. Diese Datei importierst du im [Persönlichen Inventar](Persoenliches-Inventar) unter **Meine Blueprints**.
 
+Der Blueprint-Import erkennt mehrere Quellen: neben dem Basetool Blueprint Extractor auch den **SCMDB-Log-Watcher** und den **Profil-/Tracking-Export von scmdb.net**. Der scmdb.net-Export ist eine gepflegte Checkliste statt einer Spiel-Log-Aufnahme — er übernimmt nur die **freigeschalteten** Baupläne (noch nicht freigeschaltete Einträge werden übersprungen). Zusätzlich trägt jeder scmdb.net-Eintrag einen strukturellen Bauplan-Schlüssel (Tag) mit sich, über den ein Produkt zuverlässig erkannt wird — auch dann, wenn der angezeigte Name vom Stammdaten-Namen abweicht.
+
 So läuft der Import dort:
 
 1. Auf der Blueprints-Seite den **JSON-Import** über die Add-Leiste starten und die Datei auswählen.

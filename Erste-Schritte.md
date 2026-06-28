@@ -7,11 +7,23 @@ Die App hat kein eigenes Passwort-Login. Klick in der Sidebar auf **Login** — 
 - **Erste Anmeldung?** Falls dein Account noch nicht in Keycloak liegt, wende dich an einen Admin.
 - **Freigabe nötig:** Neu angelegte Accounts ohne Admin-Rechte durchlaufen eine einmalige **Admin-Freigabe** und sehen bis dahin die Seite „Freigabe ausstehend". Das betrifft auch [Discord-Anmeldungen](Discord-Anmeldung); bestehende Accounts bleiben aktiv.
 - **Session abgelaufen?** Die App versucht einen stillen Re-Login (`prompt=none`). Wenn das fehlschlägt, siehst du wieder den Login-Screen — einfach erneut anmelden.
+- **Höchstens zwei Sitzungen gleichzeitig:** Pro Account darfst du an zwei Geräten parallel angemeldet sein (z. B. Desktop und Handy). Meldest du dich an einem dritten Gerät an, wird deine **älteste** Sitzung verdrängt — die neue Anmeldung wird also nie abgewiesen, sondern verdrängt einfach die am längsten zurückliegende.
 - **Verdächtige URLs (z. B. `/wp-admin/`)** beantwortet die App direkt mit 404 — das ist Bot-Schutz und kein Defekt.
 
 ### Anmeldung mit Discord
 
 Zusätzlich zum Passwort-Login kannst du dich **mit Discord** anmelden — aber nur, wer im **das-kartell**-Discord ist und dort die Rolle **„KRT-Mitglied"** trägt. In der Sidebar findest du dafür **„Mit Discord anmelden"** (auch auf der Keycloak-Anmeldeseite selbst gibt es einen Discord-Button). Hast du bereits einen Account und möchtest Discord nachträglich damit verbinden, läuft das über die Kontoverwaltung — alle Details stehen auf [Discord-Anmeldung](Discord-Anmeldung).
+
+## Seite „Freigabe ausstehend"
+
+Wurde dein Account neu angelegt und ist noch nicht von einem Admin freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. Sobald ein Admin dich freigeschaltet hat, melde dich einfach **erneut an** — dann steht dir die App offen.
+
+## Die Startseite nach dem Login
+
+Bist du angemeldet, landest du auf der **Startseite** (`/`). Sie begrüßt dich oben namentlich mit deinem Anzeigenamen. Darunter findest du:
+
+- **„Nächster Einsatz"** — eine Kachel mit dem nächsten anstehenden [Einsatz](Einsätze): Name, Beschreibung, Status, Treffen im Teamspeak und Serverjoin-Zeit. Über den Knopf **„Einsatz öffnen"** springst du direkt in die Einsatz-Details. Steht nichts an, zeigt die Kachel einen entsprechenden Hinweis.
+- **„Information"** — eine Ankündigungskarte, sobald die Organisationsleitung eine Mitteilung hinterlegt hat. Eine ungelesene Ankündigung ist aufgeklappt und trägt den Knopf **„Als gelesen markieren"**; danach klappt sie zu und die Karte zeigt fortan nur noch den Titel, den du bei Bedarf wieder aufklappen kannst.
 
 ## Auch ohne Login nutzbar
 
@@ -27,6 +39,12 @@ Alles andere (Lager, Hangar, Raffinerie, persönliches Inventar, Operationen-Det
 
 Unten in der Sidebar siehst du einen **DE/EN-Umschalter**. Klicke die gewünschte Flagge — die aktuelle Seite lädt mit dem neuen `?lang=` neu. Die Auswahl bleibt über ein Cookie bestehen.
 
+## Orientierung im Fenster
+
+- **Benachrichtigungs-Glocke** — oben rechts im Header (auf jeder Seite, sobald du angemeldet bist) sitzt ein **Glocken-Symbol**. Ein kleines Zähl-Abzeichen zeigt deine ungelesenen Benachrichtigungen an; ein Klick öffnet eine Liste mit „Alle als gelesen markieren" und einem Link zur vollständigen Übersicht. Mehr dazu: [Benachrichtigungen](Benachrichtigungen).
+- **Abmelden** — ganz unten in der Sidebar findest du den **„Abmelden"**-Knopf, der deine Sitzung beendet.
+- **Rechtsseiten** — der untere Bereich der Sidebar verlinkt **Impressum**, **Datenschutz** und **Nutzungsbedingungen**. Sie enthalten die rechtlichen Pflichtangaben (Anbieterkennzeichnung, Datenschutzerklärung mit Cookie-Hinweisen sowie die Nutzungsbedingungen) und sind **auch ohne Anmeldung** lesbar.
+
 ## Bereich / aktiver Kontext
 
 Daten im Basetool gehören jeweils einer **Org-Einheit** — das ist entweder eine **Staffel** oder ein **Spezialkommando (SK)**. Über ihnen steht die Hierarchie **Organisationsleitung → Bereich → Staffeln/SKs**. Mehr dazu: [Organisation](Organisation).
@@ -35,7 +53,7 @@ Welcher Bereich gerade **aktiv** ist, zeigt dir der **App-Titel** (die Marke obe
 
 | Wer | Was kann man umschalten? |
 |---|---|
-| **Staffel-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos), erscheint in der Sidebar der **Switcher „Aktiver Bereich"**, mit dem du zwischen ihnen wechselst. Lässt du ihn auf der leeren Option, gilt die **Vereinigung** aller eigenen Mitgliedschaften. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
+| **KRT-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos), erscheint in der Sidebar der **Switcher „Aktiver Bereich"**, mit dem du zwischen ihnen wechselst. Lässt du ihn auf der leeren Option, gilt die **Vereinigung** aller eigenen Mitgliedschaften. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
 | **Admin** | Du siehst standardmäßig **alle Org-Einheiten** und kannst per Switcher gezielt eine Staffel/ein SK „pinnen" oder „Alle Bereiche" wählen. Mit Pin siehst du dieselbe (eingeschränkte) Sicht wie ein Mitglied dieses Bereichs. |
 
 **Über die eigene Org-Einheit hinaus sichtbar** sind außerdem:
@@ -47,17 +65,16 @@ Der Switcher-Stand wird in deiner Session (Redis) gespeichert und überlebt Relo
 
 ## Dein Profil
 
-Sidebar → *Persönlich* → **Profil** (`/profile`). Dort siehst du deine Stammdaten aus Keycloak (Benutzername, Vor-/Nachname, E-Mail), deinen Rang, deinen Anzeigenamen, deine Beschreibung und wie lange du in der Staffel bist. Du kannst hier:
+Sidebar → *Persönlich* → **Profil** (`/profile`). Oben stehen deine schreibgeschützten Identitätsdaten als Faktenraster — Anzeigename, Rang, aktive Staffel sowie E-Mail, Beitrittsdatum und wie lange du in der Staffel bist (aus Keycloak). Darunter findest du die Einstellungen, je eine eigene Karte mit genau einer Aktion:
 
-- **Anzeigename** und **Beschreibung** bearbeiten,
-- deine **Standard-Auszahlungsart** wählen (`Auszahlen` oder `Spenden`) — sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,
-- den Schalter **„Meine Blueprints für alle freigeben"** setzen — dann zählst du in der [Blueprint-Verfügbarkeit](Materialien) für jede Org-Einheit mit (Default aus).
-
-Name/E-Mail änderst du über die Schaltfläche **„Daten in Keycloak bearbeiten"** (öffnet die Keycloak-Kontoverwaltung). Dort verbindest du auch nachträglich einen [Discord-Account](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen) mit deinem Account.
+- **Eigene Daten** — **Anzeigename** und **Beschreibung** bearbeiten,
+- **Standard-Auszahlung** — deine **Standard-Auszahlungsart** wählen (`Auszahlen` oder `Spenden`); sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,
+- **Blaupausen-Freigabe** — den Schalter **„Meine Blueprints für alle freigeben"** setzen; dann zählst du in der [Blueprint-Verfügbarkeit](Materialien) für jede Org-Einheit mit (Default aus),
+- **Zugang & Sicherheit** — Name/E-Mail änderst du über die Schaltfläche **„Daten in Keycloak bearbeiten"** (öffnet die Keycloak-Kontoverwaltung). Dort verbindest du auch nachträglich einen [Discord-Account](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen) mit deinem Account.
 
 ## Was du als Nächstes lesen solltest
 
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen) — wer darf was?
 - [Organisation](Organisation) — wie Sichtbarkeit, Bereiche und Mitgliedschaften funktionieren.
-- [Einsätze](Einsätze) — der häufigste Einstieg für Staffel-Mitglieder.
+- [Einsätze](Einsätze) — der häufigste Einstieg für KRT-Mitglieder.
 - [Warenaufträge](Warenauftraege) — auch für Gäste ohne Login zugänglich.

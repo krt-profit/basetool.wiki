@@ -19,7 +19,7 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | **Offizier** | `OFFICER` | Führungsebene der Staffel | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen, Hangar-Reset; Beförderungssystem der eigenen Staffel. Erbt Logistiker + Einsatz-Manager. |
 | **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Flag pro Mitgliedschaft**, nicht global. |
 | **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Flag pro Mitgliedschaft**. |
-| **Staffel-Mitglied** | `SQUADRON_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
+| **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
 | **Gast** | `GUEST` | Default ohne Rechte | Angemeldet, aber ohne jede Rolle — sieht z. B. das eigene (leere) Inventar, scheitert aber an jedem Rollen-Check. |
 | **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
 | **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
@@ -27,6 +27,15 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
 
 > **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-Account **ganz ohne** zugewiesene Rolle. Auf der **Einsatz-Fläche** werden beide gleich („Outsider") behandelt; außerhalb der Einsätze passiert ein Gast immerhin die „angemeldet"-Tore (sieht sein leeres Inventar), scheitert aber an jedem Rollen-Check.
+
+### Zwei Redaktionsstufen beim Einsatz-Detail
+
+Wer einen Einsatz ansieht, ohne dazu vollberechtigt zu sein, bekommt das Detail **gefiltert** zu sehen — und zwar in **zwei** Stufen, je nachdem, wie „weit innen" man steht:
+
+- **Angemeldetes Mitglied unterhalb Logistiker** bekommt die **leichtere Redaktion** (Mitglied-Peer): interne Eigentümer-/Verwalter-Bezüge sowie interne Lager-/Raffinerie-Verweise verschwinden, und bei den Teilnehmern werden **E-Mail, Klarname und Rollen** ausgeblendet. Die Teilnehmerliste an sich bleibt aber sichtbar.
+- **Outsider** (also **anonym UND Gast**) bekommen **zusätzlich** noch die **Beschreibung** des Einsatzes, die **Auszahlungsart** jedes Teilnehmers und dessen **Freitext-Kommentar** entfernt. Sichtbar bleiben bei nicht-internen Einsätzen nur Name, Zeitplan, Status, Organisation, die (PII-bereinigte) Teilnehmerliste, Einheiten, Frequenzen und der Party-Lead. Interne sowie bereits abgeschlossene/abgesagte Einsätze sehen Outsider **gar nicht**.
+
+Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und bleibt in **beiden** Stufen mitglieder-only. Namen, E-Mails und Zugangsdaten landen **nie** in einer Outsider-Antwort.
 
 ## Rollenhierarchie
 
@@ -47,7 +56,8 @@ Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags p
 
 - Trägt **irgendeine** deiner Mitgliedschaften ein Flag, passierst du grundsätzlich alle zugehörigen Gates.
 - Bei **schreibenden** Aktionen wird zusätzlich geprüft, ob das Flag für **genau die Org-Einheit** gilt, deren Daten du änderst. So bleibt ein Logistiker auf seine Org-Einheit(en) beschränkt.
-- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung); für ein SK kann das auch der **SK-Lead** auf der [SK-Detailseite](Organisation).
+- Ein Mitglied kann **bis zu zwei Staffeln** angehören (plus beliebig vielen SKs), und **jede** dieser Mitgliedschaften trägt ihre **eigenen** Logistiker-/Einsatz-Manager-Flags. Du kannst also in der einen Staffel Logistiker sein und in der anderen nicht — die Flags gelten je Staffel getrennt.
+- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) — je Staffel in den Mitglied-Details; für ein SK kann das auch der **SK-Lead** auf der [SK-Detailseite](Organisation).
 
 ## SK-Lead (Sonderfall)
 
@@ -65,6 +75,36 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 - Ein **SK-Leiter** sitzt zwar organisatorisch in der Bereichsleitung seines Bereichs, das erweitert seine Rechte aber **nicht** auf den Bereich (er bleibt SK-only).
 
 Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter, Bereichsleitung und OL gehören **keiner** Staffel an. Mehr: [Organisation](Organisation).
+
+### Wo die Offizier-Rolle operativ mitläuft
+
+Die Keycloak-Rolle **Offizier** wird nicht nur an die Staffel-Führung vergeben, sondern **operativ** zusätzlich an **alle Mitglieder der Organisationsleitung, der Bereichsleitung und jedes Spezialkommandos** — sowie an die **Bankleitung**. Hintergrund: einige Frontend-Flächen (z. B. die Seite „Leitung") sind an die Schaltfläche „Offizier" geknüpft, und diese Rolle öffnet sie. **Wichtig:** Die Offizier-Rolle öffnet damit nur die rollen-geschützten *Flächen* — die tatsächliche **Daten-Reichweite** im Backend bleibt **mitgliedschaftsbasiert** (Bereich/SK/Staffel, über den Owner-Scope). Ein SK-Mitglied mit Offizier-Rolle bekommt also dadurch **nicht** Zugriff auf fremde Staffeln; es bleibt bei dem, was seine Mitgliedschaft hergibt.
+
+Bankmitarbeiter sind mindestens **KRT-Mitglied**, aber **nicht** automatisch Offizier — die Bank-Tore hängen ausschließlich an den Bank-Rollen, nie an „Offizier".
+
+### Eigentümer-Ausnahme für persönliche Zeilen
+
+Eine Sonderregel gilt für **persönliche Einträge**: Das eigene **Schiff**, der eigene **Lagereintrag** und der eigene **Raffinerieauftrag** sind für ihren **Eigentümer immer** sicht- und bearbeitbar — **unabhängig vom Org-Stempel** der Zeile, auch nach einem Wechsel der Org-Einheit oder ganz ohne aktive Mitgliedschaft. Für **Nicht-Eigentümer** greift dagegen weiterhin der strikte Owner-Scope (man sieht/bearbeitet nur, was der eigenen Org-Einheit zugeordnet ist).
+
+### Zwei verschiedene Achsen: Führungsrang und numerischer Rang
+
+Nicht verwechseln: Es gibt **zwei** voneinander unabhängige „Rang"-Achsen.
+
+- Der **Führungsrang** (z. B. Staffelleiter, Kommandoleiter, Bereichsleiter, SK-Leiter) regelt **Zuständigkeit und Ernennungsrechte** — siehe unten „Führungsränge & delegierte Ernennung".
+- Der **numerische Rang 1–20** ist reine **Anzeige-Ordnung** (Sortierung in Listen, Anforderungen im [Beförderungssystem](Befoerderungssystem)) — siehe unten „Ränge (Ranks)".
+
+Die beiden hängen **nicht** voneinander ab: Ein hoher numerischer Rang macht niemanden zur Führungskraft, und ein Führungsrang verändert die numerische Rang-Nummer nicht.
+
+### Führungsränge & delegierte Ernennung (Seite „Leitung")
+
+Die Führung ist in **abgestufte Ränge** gegliedert, die **niemand sich selbst** verleihen kann — jeder Rang wird von einer **höheren** Ebene ernannt, entlang einer festen Leiter. Vergeben werden sie auf der Seite **Organisation → Leitung**, die jedem nur die Einheiten zeigt, die er selbst verwalten darf:
+
+- Die **Organisationsleitung (OL)** ernennt die **Bereichsleiter**.
+- **Bereichsleiter** ernennen die **Staffelleiter**, **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** ihres eigenen Bereichs.
+- **Staffelleiter** verwalten innerhalb ihrer Staffel die **Kommandoleiter**, deren **Stellvertreter** und die **Ensigns** sowie bis zu **vier Kommandogruppen** (anlegen, umbenennen, löschen).
+- Ein **Admin** darf jeden dieser Ränge setzen.
+
+Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** und **OL** haben **offiziersgleiche** Reichweite über ihre untergeordneten Einheiten (siehe oben), aber **keine** Admin-Rechte. Jede Vergabe, Änderung und Entziehung steht im Audit-Log und spiegelt sich automatisch ins [Organigramm](Organigramm). Mehr: [Organisation](Organisation).
 
 ## Profit-Fähigkeit steuert den Auftrags-Workflow
 
@@ -97,7 +137,7 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | Raffinerieaufträge der Org-Einheit / für andere verwalten | | | x | | x | x |
 | Hangar / Lager ansehen | | x | x | x | x | x |
 | Lager bearbeiten / ein- & ausbuchen | | x³ | x | x³ | x | x |
-| Eigentümer-Detail im Staffel-Hangar aufklappen | | | | | x | x |
+| Eigentümer-Detail in der Org-Einheitsübersicht aufklappen | | | | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | | x | x | x | x | x |
 | Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | x⁴ | | x | x |
@@ -128,7 +168,9 @@ Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den
 | Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x | x |
 | Bank-**Audit-Log** lesen, Wipe-Reset | | | | x |
 
-Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Offiziere/Leads sehen über **Org-Einheits-Bank** nur den **Kontostand** ihrer Ebene und können **Anträge** stellen (siehe [Kartellbank](Kartellbank)).
+Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Offiziere/Leads sehen über **Org-Einheits-Bank** nur den **Kontostand** ihrer Ebene und können **Anträge** stellen.
+
+**Antragsberechtigung = Sichtberechtigung:** In der Org-Einheits-Bank darf jeder, der ein Konto **sehen** darf, darauf auch einen **Antrag** (Ein-/Auszahlung) stellen — das ist also nicht mehr nur den Führungsrängen vorbehalten, sondern erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde. Sonderkonten und das Kartellbank-Konto nehmen grundsätzlich keine Anträge entgegen. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 
 ## Default-Rolle
 
@@ -136,7 +178,7 @@ Wer sich neu anmeldet und noch keine Rolle hat, bekommt **Gast** (keine Rechte) 
 
 ## Ränge (Ranks)
 
-Offiziere haben Ränge **1–12**, Staffel-Mitglieder **13–20**. Der Rang ist eine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem).
+Offiziere haben Ränge **1–12**, KRT-Mitglieder **13–20**. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem). Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
 
 ---
 

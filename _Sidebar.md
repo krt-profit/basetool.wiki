@@ -4,6 +4,7 @@
 - [Erste Schritte](Erste-Schritte)
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
 - [Organisation](Organisation)
+- [Leitung](Leitung)
 - [Organigramm](Organigramm)
 - [Discord-Anmeldung](Discord-Anmeldung)
 

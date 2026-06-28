@@ -9,6 +9,7 @@ Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — nie
 Auf **jeder** angemeldeten Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene Benachrichtigungen hast, zeigt die Glocke einen Zähler/eine Markierung.
 
 - **Zähler bleibt aktuell:** Der ungelesene Zähler wird im Hintergrund regelmäßig nachgeladen (Polling) und nach jeder Aktion frisch vom Server geholt — er kann also nicht veralten. Zusätzlich gibt es eine Echtzeit-Push-Schicht (Server-Sent Events): Trifft eine neue Benachrichtigung ein, aktualisiert sich die Glocke sofort. Der Push ist „best effort"; das regelmäßige Nachladen ist der garantierte Rückfall, falls der Live-Stream einmal nicht durchkommt.
+- **Adaptiver Takt:** Das Nachladen passt sich selbst an. Solange der Live-Stream steht, fragt die Glocke nur im langsamen Takt nach — der Push erledigt die Echtzeit-Anzeige. Bricht der Stream ab oder bleibt er unbemerkt stehen (verbunden, aber ohne Lebenszeichen), schaltet die Glocke von selbst wieder auf den schnellen Takt, bis die Verbindung wieder trägt. Du musst dafür nichts tun; neue Benachrichtigungen erscheinen in beiden Fällen weiterhin in Echtzeit.
 - **Dropdown:** Ein Klick auf die Glocke öffnet ein Dropdown mit deinen jüngsten Benachrichtigungen. Die Liste wird erst beim Öffnen geladen.
 - **Alle als gelesen markieren:** Im Dropdown kannst du alle ungelesenen Benachrichtigungen auf einen Schlag als gelesen markieren — der Zähler verschwindet.
 
@@ -54,6 +55,43 @@ Reicht sich jemand neu über Discord an und wartet auf Freigabe, werden die zust
 ## Regeln verwalten (Admins)
 
 Admins konfigurieren die Empfänger-Regeln zur Laufzeit unter **`/admin/notification-rules`** („Notification rules"). Dort lassen sich Regeln anlegen, bearbeiten, aktivieren/deaktivieren und löschen, jeweils mit einem Editor für die Selektoren (welche Personen/Rollen/Einheiten eine Regel adressiert). Die Regelverwaltung ist Admin-only. Mehr dazu unter [Administration](Administration).
+
+### Die Regel-Liste
+
+Oben auf der Seite siehst du zuerst eine Tabelle **„Vorhandene Regeln"** mit allen bereits angelegten Regeln. Pro Regel zeigt sie:
+
+| Spalte | Inhalt |
+|:--|:--|
+| **Ereignis** | Der Auslöser, auf den die Regel reagiert. |
+| **Benachrichtigungstyp** | Welche Art Benachrichtigung beim Auslösen erzeugt wird. |
+| **Aktiv** | Häkchen, wenn die Regel aktiv ist, sonst ein Strich. |
+| **Empfänger-Selektoren** | Wie viele Selektoren die Regel hat (reine Anzahl). |
+| **Beschreibung** | Der frei vergebene Text zur Regel. |
+| **Aktion** | Buttons zum Bearbeiten und Löschen. |
+
+Ein Klick auf **Bearbeiten** füllt das Formular darunter mit allen Werten der Regel vor — Ereignis, Typ, Beschreibung, die Schalter und sämtliche Selektoren —, sodass du sie direkt anpassen kannst. **Löschen** entfernt die Regel nach einer Rückfrage. Ist noch keine Regel angelegt, steht stattdessen ein Hinweis in der Tabelle.
+
+### Der Regel-Editor
+
+Unter der Liste sitzt das Formular **„Regel anlegen"** (beim Bearbeiten vorbefüllt). Es hat diese Felder:
+
+- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört (z. B. neuer Warenauftrag oder ein Bank-Antrag).
+- **Benachrichtigungstyp** — Auswahlliste, welche Benachrichtigung beim Auslösen erstellt wird.
+- **Beschreibung** — kurzer Freitext, der die Regel in der Liste erklärt.
+- **Aktiv** — Schalter, der die Regel scharfschaltet oder pausiert, ohne sie zu löschen.
+- **Ersteller ausnehmen** — Schalter, der die auslösende Person aus den Empfängern herausnimmt (du benachrichtigst dich nicht selbst). Standardmäßig an.
+
+Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen"** legst du eine neue Zeile an, **„Entfernen"** löscht eine. Alle Selektoren einer Regel werden zusammengeführt — wer von mindestens einem getroffen wird, erhält die Benachrichtigung (Doppelte werden entfernt). Pro Selektor wählst du zunächst eine **Art**; je nach Art erscheinen die passenden Folgefelder:
+
+| Art des Selektors | Wen sie adressiert |
+|:--|:--|
+| **Org-relative Rolle** | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: **Offizier**, **Lead**, **Logistiker** oder **Einsatz-Manager**. Zusätzlich wählst du die **Kontext-Einheit** — die *verantwortliche* oder die *anfragende* Einheit des Vorgangs. |
+| **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (z. B. Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung, Gast). |
+| **Bestimmter Nutzer** | Genau eine Person, angegeben über ihre Benutzer-ID. |
+| **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. Welches Konto gemeint ist, ergibt sich aus dem Ereignis — du musst hier nichts weiter angeben. |
+| **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde). Auch das kommt aus dem Ereignis selbst. |
+
+Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.
 
 | Wer | Eigener Posteingang lesen/aufräumen | Benachrichtigungs-Regeln verwalten |
 |:--|:-:|:-:|

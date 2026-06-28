@@ -17,6 +17,8 @@
 
 `/refinery-orders` zeigt `ID`, `Besitzer`, `Status`, `Ende`, `Ort`, `Einsatz`, `Materialien` und `Aktionen`. Das Startdatum steht (zur Platzersparnis) nur noch in den Auftragsdetails. Im Admin-Modus „Alle Bereiche" gibt es zusätzlich die Spalte **Staffel**.
 
+Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Über die Seiten-Navigation blätterst du, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Die aktiven Filter (Status / „Meine Aufträge") bleiben beim Blättern erhalten.
+
 ### Filter
 
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen).
@@ -27,14 +29,50 @@
 `/refinery-orders/create`:
 
 - Ort (Refinery / Station)
-- Eingabe-Material(ien) mit Menge
-- Erwartete Ausgabe-Material(ien) mit Menge
-- Laufzeit (`Gestartet` / `Ende`)
+- Raffiniermethode (siehe unten)
+- Eingabe-Material(ien) mit Menge und Qualität
+- Erwartete Ausgabe-Material(ien) mit Menge (Units → SCU wird automatisch berechnet)
+- Laufzeit (`Gestartet` + Dauer in Stunden/Minuten; „Fertig am" wird daraus berechnet)
+- Auftragsfinanzen (siehe unten)
 - Verknüpfter [Einsatz](Einsätze) (optional)
+- Status (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen)
 
 Logistiker können Aufträge auch **für andere Nutzer** anlegen.
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit (Europe/Berlin) angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du einen 409-Konflikt-Hinweis („bitte neu laden").
+
+### Raffiniermethode und Methoden-Bewertung
+
+Pro Auftrag wählst du die **Raffiniermethode**. Sobald eine Methode gewählt ist, blendet das Basetool direkt daneben drei Bewertungen ein, damit du die Methoden vergleichen kannst:
+
+- **Ertrag** — wie viel Ausbeute die Methode liefert (Niedrig / Mittel / Hoch).
+- **Kosten** — wie teuer die Methode ist (Niedrig / Mittel / Hoch).
+- **Dauer** — wie schnell sie arbeitet (Langsam / Mittel / Schnell).
+
+Solange keine Methode gewählt ist, bleibt die Bewertung ausgeblendet.
+
+### Ertrags-Bonus/Malus je Material
+
+Hat die gewählte Raffinerie für ein Eingangsmaterial einen Ertrags-Modifikator (aus UEX-Daten), zeigt das Basetool neben „Erwartete Ausgangsmenge (Units)" ein kleines **Abzeichen** mit dem Prozentwert:
+
+- **Grün** mit `+`-Zeichen → Bonus (die Raffinerie liefert mehr).
+- **Rot** mit `-`-Zeichen → Malus (die Raffinerie liefert weniger).
+
+Das Abzeichen erscheint erst, wenn Raffinerie und Eingangsmaterial gesetzt sind und für diese Kombination UEX-Daten vorliegen; sonst bleibt es aus. Wechselst du die Raffinerie oder das Material, aktualisiert es sich ohne Neuladen.
+
+### Auftragsfinanzen
+
+Jeder Auftrag kann seine Wirtschaftlichkeit mitführen. Du trägst drei Beträge (in aUEC) ein:
+
+- **Auftragskosten** — die regulären Kosten des Refining-Jobs.
+- **Sonstige Kosten** — zusätzliche Kosten obendrauf.
+- **Ore Sales** — Erlös aus dem Verkauf des Erzes/Ergebnisses.
+
+Daraus berechnet das Basetool live ein schreibgeschütztes Feld **Gewinn/Verlust**:
+
+> Gewinn/Verlust = Ore Sales − Auftragskosten − Sonstige Kosten
+
+Der Wert aktualisiert sich sofort beim Tippen (ohne Speichern) und wird bei einem Verlust **rot** hervorgehoben. Leere Beträge zählen als 0. Maßgeblich gespeichert wird erst beim Klick auf **Speichern** — die Vorschau ist nur eine Anzeigehilfe.
 
 ## Auftrag aus Screenshot vorausfüllen (Extractor-Import)
 
@@ -68,6 +106,28 @@ Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt di
 ## Abschluss
 
 Wenn der Auftrag läuft und endet, setzt du den Status auf **Abgeschlossen**. Beim Abschluss kannst du die Ergebnis-Materialien direkt ins [Lager](Lager) buchen.
+
+### Einlagern-Dialog
+
+Über **Einlagern** öffnet sich ein Dialog mit einem Block je Ergebnis-Material. Pro Block füllst du:
+
+- **Menge** — die einzulagernde Menge. Die Einheit (Stück oder SCU) richtet sich nach dem Material; bei SCU bekommst du den passenden SCU-Hinweis eingeblendet.
+- **Qualität** — Qualitätswert (0–1000).
+- **Lagerort** — wohin das Material gebucht wird.
+- **Mitglied** — auf wessen Inventar die Buchung läuft.
+- **Org-Einheit** — in welche Org-Einheit (Staffel oder SK) eingelagert wird; vorbelegt mit der Org-Einheit des Auftrags.
+- **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
+- **Notiz (Optional)** — freier Hinweis, Zustand oder Kontext zum Lagereintrag.
+
+Über das **„+"** neben einem Material teilst du dessen Menge auf mehrere Einlager-Zeilen auf (z. B. zwei Lagerorte oder zwei Mitglieder). Materialien mit fester Menge lassen sich nicht aufteilen.
+
+Beim Einlagern bietet dir die Auswahl **„Auftrag"** alle aktiven [Warenaufträge](Warenauftraege) an, die das eingelagerte Material in der passenden Qualität benötigen — über beide Auftragsarten hinweg (Material- wie Item-Aufträge). So fallen Item-Aufträge nicht mehr aus der Liste, und die Auswahl bleibt befüllt, statt unter Umständen leer zu sein.
+
+## Auftrag bearbeiten, abbrechen oder löschen
+
+Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), öffnest du ihn aus der Liste und änderst die Felder direkt im Detail. **Speichern** schreibt die Änderungen; bei einem parallelen Speichern eines anderen Nutzers bekommst du den 409-Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
+
+Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht zusätzlich **Auftrag abbrechen** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste sichtbar (über den Status-Filter „Abgebrochen" findest du ihn wieder).
 
 ## Rundungsverhalten (Units → SCU)
 

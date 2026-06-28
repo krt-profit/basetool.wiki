@@ -86,13 +86,13 @@ Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder angemeldeten
 
 ### Was ist die Kartellbank / Org-Einheits-Bank?
 
-Die [Kartellbank](Kartellbank) ist ein eigenständiges Ledger für die Konten der Organisation (Staffeln, Spezialkommandos, Bereiche, Kartell). Bedient wird sie von eigenem Bankpersonal — Rolle **Bankmitarbeiter** (mit Konto-Grants) bzw. **Bankleitung** —, völlig unabhängig von Org-Einheit-Mitgliedschaften. Konten für einzelne Spieler gibt es nicht; jedes Konto wird stattdessen auf seine **Halter** (welcher Spieler welchen Teil physisch hält) aufgeteilt. **Offiziere/Leads** (sowie Bereichsleitung/OL) sehen zusätzlich nur den **Kontostand** ihrer eigenen Org-Einheit und können **Buchungsanträge** stellen, die ein Bankmitarbeiter bestätigt — ein einfaches Mitglied sieht von der Bank nichts.
+Die [Kartellbank](Kartellbank) ist ein eigenständiges Ledger für die Konten der Organisation (Staffeln, Spezialkommandos, Bereiche, Kartell). Bedient wird sie von eigenem Bankpersonal — Rolle **Bankmitarbeiter** (mit Konto-Grants) bzw. **Bankleitung** —, völlig unabhängig von Org-Einheit-Mitgliedschaften. Konten für einzelne Spieler gibt es nicht; jedes Konto wird stattdessen auf seine **Halter** (welcher Spieler welchen Teil physisch hält) aufgeteilt. Die Seite **Org-Einheits-Bank** steht jedem KRT-Mitglied offen: Das **KRT-/Kartell-Konto** ist immer für alle sichtbar, und für weitere Konten kann dich der jeweilige Kontoverantwortliche zusätzlich freischalten. Sichtbare Konten zeigst du schreibgeschützt mit Kontostand, Trend und Buchungshistorie an (die „Halter"-Spalte bleibt dabei ausgeblendet). Wer ein Konto sehen darf, darf darauf **Buchungsanträge** stellen (Ein-/Auszahlung sowie Transfer), die ein Bankmitarbeiter bestätigt.
 
 ## Hangar & Baupläne
 
 ### Welche Flotten-Exporte kann ich importieren?
 
-CCU Game Fleetview, HangarXPLOR und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+CCU Game Fleetview, HangarXPLOR, Fleetyards und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
 
 ### Mein SCMDB-Bauplan-Import ordnet einen Namen nicht zu — was tun?
 

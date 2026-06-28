@@ -44,7 +44,7 @@ Die Auswahl wird in deiner Session gespeichert und gegen deine echten Mitgliedsc
 
 ### Der SK-Lead
 
-Eine Mitgliedschaft mit `is_lead = true` (laut DB-CHECK nur auf SK-Zeilen möglich) macht den Nutzer innerhalb *dieses einen SK* automatisch zu **Logistiker und Einsatz-Manager** — analog dazu, dass ein Officer beide Rollen seiner eigenen Staffel innehat. Zusätzlich darf ein Lead die **Mitglieder seines SK verwalten** (hinzufügen/entfernen, Flags `is_logistician`/`is_mission_manager` togglen). Das **Lead-Flag selbst** kann nur ein **Admin** setzen — ein Lead kann sich nicht selbst eskalieren. Kein Carry-over auf andere SKs.
+Der Rang **SK-Lead** (laut DB-Regel nur auf SK-Mitgliedschaften möglich) macht den Nutzer innerhalb *dieses einen SK* automatisch zu **Logistiker und Einsatz-Manager** — analog dazu, dass ein Officer beide Rollen seiner eigenen Staffel innehat. Zusätzlich darf ein Lead die **Mitglieder seines SK verwalten** (hinzufügen/entfernen, die Logistiker-/Einsatz-Manager-Rollen togglen). Den **SK-Lead-Rang selbst** vergibt die Bereichsleitung (oder ein Admin) auf der Seite **Leitung** — ein Lead kann sich nicht selbst eskalieren. Kein Carry-over auf andere SKs.
 
 ## Spezialkommandos & Warenaufträge
 
@@ -58,12 +58,12 @@ Der wichtigste sichtbare Effekt eines SK zeigt sich bei den [Warenaufträgen](Wa
 
 Über Staffeln und SKs stehen zwei Leitungsebenen, deren Zuständigkeit **nach unten kaskadiert** (analog zu Admin > Officer > Logistiker/Einsatz-Manager):
 
-- Die **Bereichsleitung** (Rollen `is_bereichsleiter` / `is_bereichskoordinator` / `is_bereichsoperator`) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln und SKs ihres Bereichs** sowie über die eigenen Bereichsdaten.
-- Die **Organisationsleitung (OL)** (`is_ol_member`) hat dieselbe Zuständigkeit über **alles**.
+- Die **Bereichsleitung** (Ränge **Bereichsleiter** / **Bereichskoordinator** / **Bereichsoperator**) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln und SKs ihres Bereichs** sowie über die eigenen Bereichsdaten.
+- Die **Organisationsleitung (OL)** (Rang **OL-Mitglied**) hat dieselbe Zuständigkeit über **alles**.
 
 Wichtige Eigenschaften:
 
-- **Keine Adminrechte.** Die Reichweite ist eine konkrete Vereinigung von Einheiten, nie der „Alles“-Admin-Modus. Ein OL-/Bereichs-Principal ist **niemals** Admin — alle `hasRole('ADMIN')`-Funktionen (Admin-Bereich, SK-Lifecycle, System-Settings, Stammdaten, Beförderungs-Pflege, Bank-Admin/Audit) bleiben verschlossen.
+- **Keine Adminrechte.** Die Reichweite ist eine konkrete Vereinigung von Einheiten, nie der „Alles“-Admin-Modus. Ein OL-/Bereichs-Principal ist **niemals** Admin — alle reinen Admin-Funktionen (Admin-Bereich, SK-Lifecycle, System-Settings, Stammdaten, Bank-Admin/Audit) bleiben verschlossen.
 - **Strikte Trennung.** Eine Bereichsleitung sieht und bearbeitet **nur** den eigenen Bereich. Nur die OL ist bereichsübergreifend — keine Peer-Bereichs-Sicht.
 - **Eigene Daten + im Auftrag anlegen.** Bereich und OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können für untergeordnete Einheiten anlegen — z. B. einen Auftrag für eine Staffel ihres Bereichs. Gegatet wird das über die Bearbeitungs-Berechtigung an der Zieleinheit, nicht über Adminschaft.
 - **Drill-down-Picker.** In Auswahlfeldern erhalten Bereichsleitung/OL einen admin-ähnlichen Picker, aber nur in **untergeordnete** Einheiten (Bereichsleitung: Staffeln/SKs ihres Bereichs; OL: alles).
@@ -72,11 +72,30 @@ Wichtige Eigenschaften:
 
 ### Mitgliedschaftsregeln
 
-- Ein Mitglied darf in **bis zu zwei Staffeln** sein (auch aus verschiedenen Bereichen) und in **beliebig vielen SKs**.
+- Ein Mitglied darf in **bis zu zwei Staffeln** sein (auch aus verschiedenen Bereichen) und in **beliebig vielen SKs**. Die Rollen **Logistiker** und **Einsatz-Manager** werden dabei **je Staffel** vergeben — ein Mitglied kann also in der einen Staffel Logistiker sein und in der anderen nicht.
 - **SK-Leiter, Bereichsleitung und OL** gehören **keiner** Staffel an.
 - Ein **SK-Leiter** sitzt **immer** in der Bereichsleitung des Bereichs, zu dem sein SK gehört (organisatorisch, ohne erweiterte Reichweite).
 - **OL-Mitglieder** dürfen einem Bereich angehören.
 - Ein Nutzer kann in **mehr als einem** Bereich Leitungsfunktion haben (die Reichweiten vereinigen sich).
+
+### Wer ernennt die Leitung?
+
+Führungsränge werden auf der Seite **[Leitung](Leitung)** (Organisation → Leitung) vergeben, entlang einer festen, nach unten delegierten Delegationskette — niemand kann sich selbst befördern:
+
+- Die **Organisationsleitung** ernennt die **Bereichsleiter**.
+- Ein **Bereichsleiter** ernennt die **Staffel-** und **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** seines Bereichs.
+- Ein **Staffelleiter** ernennt die **Kommandoleiter**, **Stellvertreter** und **Ensigns** seiner Staffel und verwaltet deren **Kommandogruppen** (höchstens vier je Staffel).
+- **Admins** dürfen alles vergeben.
+
+Die Seite zeigt jeweils nur die Einheiten, die man selbst verwalten darf. Wie die Leitung-Seite im Detail aussieht und bedient wird, steht auf der eigenen Seite [Leitung](Leitung). Das [Organigramm](Organigramm) **spiegelt** diese kontogebundenen Sitze nur noch **lesend** — es vergibt keine Ränge mehr; frei eingetragene Halter ohne Account bleiben dort weiterhin pflegbar.
+
+#### Was bedeuten die Staffel-Ränge?
+
+Innerhalb einer Staffel haben die Ränge unterhalb des Staffelleiters folgende Bedeutung:
+
+- **Kommandoleiter** — führt eine **Kommandogruppe** (je Staffel sind bis zu vier Kommandogruppen möglich).
+- **Stellvertretender Kommandoleiter** — die Vertretung eines Kommandoleiters in seiner Kommandogruppe.
+- **Ensign** — einfaches Kommando- bzw. Staffelmitglied unterhalb der Kommandoleitung; entweder einer Kommandogruppe zugeordnet oder allgemein der Staffelleitung.
 
 ## Wer darf was?
 
@@ -106,7 +125,7 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 | SK anlegen/umbenennen/(de)aktivieren, profit-fähig markieren | `/admin/special-commands` ([Administration](Administration)) | Admin |
 | SK-Mitglieder verwalten (Detailseite des SK) | `/admin/special-commands/{id}` | Admin oder SK-Lead dieses SK |
 | Bereiche/OL anlegen und Eltern-Kanten setzen (Staffel/SK → Bereich, Bereich → OL) | `/admin/org-structure` | Admin |
-| Leitung besetzen (wer sitzt in welcher Bereichsleitung/OL) | [Organigramm](Organigramm) | Admin |
+| Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Organisation → Leitung) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) bzw. Admin |
 
 Ein **Löschen** eines SK ist ein Soft-Delete: Es flippt nur `active=false`, behält Mitgliedschaften und bereits zugeordnete Daten und ist über die Reaktivieren-Funktion umkehrbar. Inaktive SKs erscheinen nur mit „inaktive anzeigen“.
 

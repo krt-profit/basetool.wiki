@@ -28,7 +28,7 @@ Beim **ersten Mal** zeigt Discord einen Zustimmungs-Bildschirm; danach wird er �
 
 Eine **brandneue** Discord-Anmeldung (also ein Account, den es im Basetool noch nicht gibt) landet zunächst in einem **Wartezustand ganz ohne Rechte** — keine Rolle, nicht einmal „Gast". Du siehst eine Seite **„Freigabe ausstehend"** („Dein Account wurde erstellt und wartet auf die Freigabe durch einen Administrator.").
 
-- **Admins werden benachrichtigt** und geben dich unter **[Administration](Administration) → Discord-Registrierungen** frei (**Freigeben**) oder lehnen dich ab (**Ablehnen**, optional mit Begründung).
+- **Admins werden benachrichtigt** und geben dich unter **[Administration](Administration) → Discord-Registrierungen** frei (**Freigeben**) oder lehnen dich ab (**Ablehnen**, optional mit Begründung). In dieser Warteschlange steht neben deinem Namen auch dein **Discord-Server-Nickname** (der „Nick" im Kartell-Server), damit ein Admin eine neue Anmeldung leichter der richtigen Person zuordnen kann. Die Angabe dient ausschließlich der Anzeige für Admins und spielt für den Zugang keine Rolle.
 - Nach der **Freigabe** ist dein Account aktiv. **Rollen und Org-Einheiten vergibt danach ein Admin von Hand** — die Freigabe selbst schaltet noch keine Rolle frei (siehe [Rollen & Berechtigungen](Rollen-und-Berechtigungen)).
 
 > **Auch normale Neu-Accounts durchlaufen die Freigabe.** Als Absicherung gegen eine Fehlkonfiguration durchläuft seit v0.7.0 **jeder** neu angelegte Account ohne Admin-Rechte diese Freigabe — egal ob er über Discord oder über Benutzername/Passwort entstanden ist. **Bestehende** Accounts bleiben unverändert aktiv.
@@ -47,6 +47,7 @@ Hast du **bereits** einen Basetool-Account (per Benutzername/Passwort) und möch
 
 - **Deine Rechte ändern sich nicht.** Das Verknüpfen fügt deinem bereits aktiven Account nur eine weitere Anmeldemethode hinzu — es setzt **keine** Freigabe in Gang und ändert weder Rollen noch Daten. Der Wartezustand „Freigabe ausstehend" betrifft ausschließlich **brandneue** Selbst-Registrierungen, nicht das nachträgliche Verknüpfen.
 - **Ein Discord-Account pro Basetool-Account.** Jede Discord-Identität kann nur mit **einem** Basetool-Account verbunden sein. Ein Discord-Account, der bereits woanders verknüpft ist, lässt sich kein zweites Mal verknüpfen.
+- **Der Verknüpfungs-Status wird zuverlässig erkannt — egal wie und wann du verknüpft hast.** In der Mitgliederverwaltung erscheint bei verknüpften Konten ein Discord-Symbol. Dieser Hinweis stimmt unabhängig davon, ob der Account direkt über Discord entstanden ist oder ein bestehendes Passwort-Konto erst später mit Discord verknüpft wurde — und unabhängig vom Anmeldeweg (auch nach einem normalen Passwort-Login). Angezeigt wird stets nur, **ob** eine Verknüpfung besteht, nie die Discord-Kennung.
 - **Erst verknüpfen, dann mit Discord anmelden.** Verknüpfe am besten **zuerst** über die Kontoverwaltung. Klickst du als Bestandsnutzer einfach „Mit Discord anmelden", **ohne** vorher zu verknüpfen, wird die Discord-Identität nur über die Discord-Kennung erkannt (nie über deinen Benutzernamen) und kann als **neue** Registrierung im Wartezustand landen — nicht auf deinem bestehenden Account. Der zuverlässige Weg ist die Verknüpfung über die Kontoverwaltung.
 
 ## Verwandte Seiten

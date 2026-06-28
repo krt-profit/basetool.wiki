@@ -26,13 +26,53 @@ Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein L
 
 Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Besitzer. Praktisch für „wer hat 200 SCU Quantum?". Hier lassen sich Einträge auch einem [Warenauftrag](Warenauftraege) zuordnen.
 
+> **Auftrags-Zuordnung nur für passende Aufträge:** Ein Lagereintrag lässt sich nur noch Aufträgen zuordnen, die das jeweilige Material wirklich benötigen — das „Auftrag"-Dropdown bietet daher ausschließlich passende Aufträge an. Ältere Fehlzuordnungen zu Aufträgen, die das Material gar nicht auf der Materialliste haben, werden in der [Warenauftrag](Warenauftraege)-Ansicht als Warnhinweis aufgelistet, damit man sie auflösen kann.
+
 ## Einträge anlegen / ein- & ausbuchen
 
 - **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, optionale Verknüpfung zu Auftrag/Einsatz und Notiz. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
-- **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Transfer / Verkauf). Ein Teil-Transfer verringert die Quelle und legt am Ziel einen neuen Eintrag an.
-- **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen.
+- **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Umbuchung / Verkauf, siehe [Der Ausbuchen-Dialog](#der-ausbuchen-dialog)). Ein Teil-Transfer verringert die Quelle und legt am Ziel einen neuen Eintrag an.
+- **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen (siehe [Bearbeiten je Eintrag](#bearbeiten-je-eintrag)).
 
 Schreibende Aktionen sind für **Logistiker+** bzw. den Besitzer im Owner-Scope freigegeben; reine Ansicht steht allen Mitgliedern offen.
+
+### Beim Einbuchen: Nutzer zuordnen & persönlich markieren
+
+Je nach Weg ins Einbuchen-Formular hast du eine von zwei Zusatzoptionen:
+
+- **Nutzer zuordnen** — buchst du in das **globale Lager** ein, kannst du den Eintrag über das Feld „Nutzer zuordnen" gleich einem anderen Mitglied als Besitzer geben. Lässt du es auf **„Eigener Eintrag"**, gehört der Eintrag dir. Praktisch, wenn du für jemand anderen einlagerst.
+- **Als persönlicher Eintrag markieren** — buchst du über **„Mein Lager"** ein, kannst du den Eintrag als persönlich kennzeichnen. Ein persönlicher Eintrag ist nur für dich sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken wird der Eintrag als geteilter Beitrag ins Staffellager geführt.
+
+Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint genau die, die zum gewählten Weg passt.
+
+### Der Ausbuchen-Dialog
+
+Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
+
+- **Zielbestand** und **Menge** — du gibst entweder an, **wie viel übrig bleiben** soll (Zielbestand), oder **wie viel du entnimmst** (Menge); die beiden Felder rechnen sich gegenseitig aus. Der Zielbestand darf 0 sein („alles entnehmen").
+- **Ausbuchungsart** — drei Möglichkeiten:
+  - **Einfache Ausbuchung** (Verbrauch): Die Menge verschwindet aus dem Lager.
+  - **Umbuchung**: Die Menge wandert an einen anderen Ort und/oder zu einem anderen **Nutzer**. Hier wählst du den **Ziel-Nutzer** und den **Ziel-Ort**. Gehört der Ziel-Nutzer mehreren Org-Einheiten an, kannst du zusätzlich die **Ziel-Org-Einheit** wählen, in die gebucht wird — sonst bleibt die Heim-Staffel des Ziels erhalten.
+  - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
+
+### Markierte ausbuchen (Sammel-Ausbuchung)
+
+In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen, statt jeden einzeln abzuarbeiten:
+
+1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material-Zeile markierst du alle Einträge dieses Materials auf einmal.
+2. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
+3. Nach einem Klick erscheint eine Rückfrage („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
+
+### Bearbeiten je Eintrag
+
+Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeile bearbeiten — ohne Umweg über ein eigenes Formular:
+
+- **Auftrag** — ein Dropdown ordnet den Eintrag einem [Warenauftrag](Warenauftraege) zu (oder löst die Zuordnung). Es bietet nur Aufträge an, die das Material des Eintrags wirklich benötigen.
+- **Einsatz** — ein Dropdown verknüpft den Eintrag mit einem [Einsatz](Einsätze) (oder hebt die Verknüpfung auf).
+- **Notiz** — über das Stift-Symbol legst du eine Notiz an oder bearbeitest sie; eine vorhandene Notiz wird unter dem Eintrag angezeigt.
+- **Ausbuchen** — das Ausbuchen-Symbol öffnet den oben beschriebenen [Ausbuchen-Dialog](#der-ausbuchen-dialog) für genau diesen Eintrag.
+
+Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
 
 ## Mengen: SCU oder Stück
 

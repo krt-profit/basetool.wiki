@@ -22,7 +22,7 @@ Die Liste aktualisiert sich beim Filtern per AJAX ohne vollen Reload. Im Admin-M
 
 ## Einsatz anlegen
 
-Auf der Liste oben rechts → **Neuer Einsatz** (`/missions/new`, sichtbar für eingeloggte Nutzer). Pflichtfeld ist der Name; dazu kommen geplanter Start/Ende, Treffpunkt-Zeit, Beschreibung (Markdown), Kalender-Link, der **Intern**-Schalter und optional die Zuordnung zu einer [Operation](Operationen). Das Anlege-Formular wird ohne Tabs gerendert.
+Auf der Liste oben rechts → **Neuer Einsatz** (`/missions/new`, sichtbar für eingeloggte Nutzer). Pflichtfeld ist der Name; dazu kommen geplanter Start/Ende, Treffpunkt-Zeit, **Ziel**, **Treffpunkt** (Ort), Beschreibung (Markdown), Kalender-Link, der **Intern**-Schalter und optional die Zuordnung zu einer [Operation](Operationen). Das Anlege-Formular wird ohne Tabs gerendert.
 
 ### Einsatz ohne Org-Einheit (Bereichsleitung/OL)
 
@@ -39,18 +39,23 @@ Das Bearbeiten folgt dem üblichen Management-Gate (Owner, Co-Manager, Einsatz-M
 
 ## Einsatz-Detail
 
-Klick auf einen Einsatz → Detailansicht (`/missions/{id}`). Sie ist als **Mehrspalten-HUD** mit **Tabs** aufgebaut. Der aktive Tab steht in der URL (`?tab=ueb|crew|fin|verw`) — Deeplinks und der Browser-Zurück-Button funktionieren also direkt. Oben sitzt eine Kopfzeile (Titel, Org-Einheit-Badge, Status, „Anmelden") und eine Faktenleiste (geplanter Start, Treffpunkt, Teilnehmerzahl, eingecheckt, Finanzsumme für Mitglieder).
+Klick auf einen Einsatz → Detailansicht (`/missions/{id}`). Sie ist als **Mehrspalten-HUD** mit **Tabs** aufgebaut. Der aktive Tab steht in der URL (`?tab=ueb|crew|fin|verw`) — Deeplinks und der Browser-Zurück-Button funktionieren also direkt. Oben sitzt eine Kopfzeile (Titel, Org-Einheit-Badge, Status, „Anmelden") und eine Faktenleiste mit fünf Icon-Angaben (TS-Treffen, Server-Join, Ende, Einsatzleiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht. Die Finanz-Gesamtsumme steht im Finanzen-Tab, nicht in der Faktenleiste.
 
 ### Übersicht (`?tab=ueb`)
-Read-only-Landing-Tab: Briefing/Beschreibung (Markdown, nur Mitglieder), Zeitplan / Funk / Leitung als Liste, dein persönlicher Teilnahme-Status und eine Sprungkarte zur Wirtschaft.
+Read-only-Landing-Tab, in kompakte Karten aufgeteilt: **Mission auf einen Blick** (inkl. **Ziel**), **Weitere Leads**, **Funk**, **Teilnehmer-Fortschritt**, **Ablauf** und **Kalender** — dazu die ausklappbare Briefing/Beschreibung (Markdown, nur Mitglieder) und dein persönlicher Teilnahme-Status.
+
+- **Ablauf-Checkliste:** Der Einsatz hat einen sortierbaren Ablauf aus Schritten (Titel und optional Zeit/Ort), den Bearbeiter im Verwaltungs-Tab pflegen. In der Übersicht erscheint er als Checkliste; die **aktuelle Phase** ist der erste noch offene Schritt. Bearbeiter setzen die Häkchen **live für alle** — der Fortschritt aktualisiert sich auf allen geöffneten Einsatz-Seiten ohne Neuladen.
+- **Funk-Karte:** Neben den zentralen, einheitslosen Frequenzen listet die Karte zusätzlich die **Frequenz jeder Einheit**, die eine hat (mit „Einheit"-Hinweis). Leere Einträge werden ausgeblendet — zentrale Frequenztypen ohne hinterlegten Wert und Einheiten ohne Frequenz erscheinen nicht; ist gar nichts eingetragen, verschwindet die Karte. Sie aktualisiert sich beim Setzen einer Frequenz oder beim Bearbeiten einer Einheit ohne Neuladen.
 
 ### Teilnehmer & Einheiten (`?tab=crew`)
 Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Einheiten zugeordnet.
 
 - **Anmeldung:** Gäste ohne Login tragen einen freien Namen ein und wählen ihre Org-Einheit(en). Für angemeldete Nutzer werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet.
 - Je Teilnehmer: **Aufgabenwunsch** und vom Manager **zugewiesener Job**, **zugeordnete Einheit** (Schiff), **Check-In/Check-Out** (nur während der Einsatz läuft), errechneter **Teilnahme-Anteil (%)** und die **Auszahlungsart** (`Auszahlen` oder `Spenden`).
+- **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Für [Outsider](#outsider-sicht-zwei-redaktionsstufen) ist die Bemerkung nicht sichtbar.
+- **Funktion an Bord:** Drei Felder sind hier streng getrennt: der **Aufgabenwunsch** (was sich die Person wünscht), der vom Manager **zugewiesene Job** und die **Funktion an Bord**. Letztere setzt du als Bearbeiter direkt auf dem Crew-Board über einen **Schnellauswahl-Chip** an der Einheiten-Zeile — eine Funktion ist mit einem Klick gewählt. Über den Eintrag **„Funktionen bearbeiten…"** öffnet sich ein **Dialog mit Mehrfachauswahl**, falls eine Person an Bord mehrere Funktionen übernimmt (z. B. Pilot und Gunner); sind mehrere gesetzt, zeigt der Chip sie als zusammengefasste Liste.
 - **Auszahlungsart-Vorbelegung:** Beim Anmelden ist die Auszahlungsart aus deiner Profil-Einstellung **„Standard-Auszahlungsart"** (auf [Erste-Schritte](Erste-Schritte) bzw. im Profil gesetzt) vorbelegt — pro Einsatz aber weiter frei änderbar. Wer nie etwas einstellt, wird wie bisher als `Auszahlen` angemeldet; eine spätere Änderung der Profil-Vorgabe wirkt nur **vorwärts** und ändert bestehende Teilnahmen nicht. Gäste haben kein Profil und werden immer als `Auszahlen` angemeldet.
-- **Zuordnung** zu einer Einheit läuft per Drag & Drop, per Klick (Person wählen → Ziel klicken) oder per Tastatur; Ablegen im Pool „Ohne Einheit" hebt die Zuordnung auf.
+- **Zuordnung** zu einer Einheit läuft per Drag & Drop, per Klick (Person wählen → Ziel klicken) oder per Tastatur; Ablegen im Pool „Ohne Einheit" hebt die Zuordnung auf. Zieht man einen Teilnehmer aus einer Einheit und lässt ihn **im leeren Bereich** (über keiner anderen Einheit) los, wird er ebenfalls aus der Einheit entfernt und wieder unter „Ohne Einheit" geführt — man muss bei langen Listen nicht bis zum Pool scrollen. Während des Ziehens **scrollt die Seite automatisch**, sobald man den oberen oder unteren Fensterrand erreicht, sodass auch gerade nicht sichtbare Einheiten als Ziel erreichbar sind.
 - Versuchst du dich doppelt einzutragen, bekommst du eine klare Fehlermeldung.
 - **Einheiten** = Schiffe im Einsatz: Name, Schiffstyp/Schiff, Verantwortlicher, **High Value Unit**-Marker, **Frequenz** und Notiz. Das Schiff-Dropdown bietet nur Schiffe an, deren Besitzer als **Teilnehmer eingetragen** ist (auch aus anderen Org-Einheiten); ein zugewiesenes Schiff bleibt erhalten, selbst wenn sein Besitzer den Einsatz verlässt.
 
@@ -58,20 +63,25 @@ Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Ein
 Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only** — anonyme und rollenlose Gäste haben hier keinen Zugriff. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
 ### Verwaltung (`?tab=verw`)
-Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager** und die Löschaktion (nur Admin).
+Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager** und die Löschaktion (nur Admin).
 
+- **Ablauf** — die sortierbare Schrittliste (Titel und optional Zeit/Ort). Hier legst du Schritte an, sortierst sie um und entfernst sie; in der Übersicht erscheinen sie als Checkliste, deren Häkchen du live für alle setzt.
 - **Co-Manager** — weitere Nutzer, die den Einsatz mitverwalten dürfen.
 - **Besitzer** — Owner des Einsatzes (Standard: der Ersteller); übertragbar.
 - **Partyleiter** — ein bestehender Nutzer **oder** ein freier (auch anonymer) Name. Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
+- **Tatsächlicher Start / tatsächliches Ende** — neben den geplanten Zeiten trägst du im Stammdaten-Formular die **tatsächlichen** Start- und Endzeiten ein. Je Feld gibt es einen **„Jetzt"-Knopf**, der die aktuelle Uhrzeit übernimmt (er wird sofort gespeichert). Sobald ein **tatsächlicher Start** gesetzt ist, schaltet sich auf dem Crew-Board das **Ein-/Auschecken** frei; mit gesetztem **tatsächlichem Ende** werden die **Teilnahme-Anteile** für die Auszahlung endgültig.
 
 > Mehrere Einsätze klammert man über eine [Operation](Operationen) — dort läuft auch die gemeinsame **Auszahlung**.
+
+### Live-Aktualisierung
+Änderungen anderer Nutzer an einem Einsatz erscheinen **live, ohne die Seite neu zu laden**. Tritt jemand bei, wird die Crew umgestellt, ein Finanzeintrag erfasst oder eine Kern-/Termin-/Status-/Einsatzleiter-/Funk-/Ablauf-Änderung gemacht, aktualisiert sich die Ansicht auf allen anderen geöffneten Einsatz-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
 
 ## Outsider-Sicht (zwei Redaktionsstufen)
 
 „Outsider" sind **anonyme Besucher und angemeldete Gäste ohne Rolle** — beide werden auf der Einsatz-Fläche identisch behandelt. Sie sehen nur **nicht-interne** Einsätze, und die Detailantwort wird serverseitig bereinigt:
 
-- **Entfernt:** die Beschreibung und alle Teilnehmer-PII (E-Mail, Realname); sichtbar bleibt nur das öffentliche Callsign.
-- **Sichtbar bleiben:** Organisation, Teilnehmerliste (PII-bereinigt), Einheiten, Frequenzen, **Auszahlungsart**, dazu Name, Zeitplan, Status, Kalenderlink, Teilnehmerzähler und Partyleiter.
+- **Entfernt:** die Beschreibung und alle Teilnehmer-PII (E-Mail, Realname); sichtbar bleibt nur das öffentliche Callsign. Ebenfalls entfernt sind je Teilnehmer die **Auszahlungsabsicht (Auszahlungsart)** und die **Freitext-Notizen/Kommentare** — beide sind nur noch für angemeldete Mitglieder sichtbar.
+- **Sichtbar bleiben:** Organisation, Teilnehmerliste (PII-bereinigt), Einheiten/Schiff-Zuweisung, Funkfrequenzen, dazu Name, Zeitplan, Status, Kalenderlink, Teilnehmerzähler und Partyleiter.
 - **Nur für Mitglieder:** das Finanz-Ledger.
 - **Für Outsider unsichtbar:** interne sowie vergangene (`Abgeschlossen`/`Abgebrochen`) Einsätze.
 
@@ -90,7 +100,8 @@ Abgeschlossene/abgebrochene Einsätze tauchen im Banner nie auf, auch nicht mit 
 | Aktion | Outsider (Anonym/Gast) | Mitglied | Einsatz-Manager | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Nicht-interne Einsätze ansehen (redigiert) | x | x | x | x | x |
-| Als (Gast-)Teilnehmer beitreten / ein-/auschecken / Auszahlungsart wählen | x | x | x | x | x |
+| Als (Gast-)Teilnehmer beitreten / ein-/auschecken | x | x | x | x | x |
+| Eigene Auszahlungsart wählen | x | x | x | x | x |
 | Finanz-Ledger sehen / Finanz-Eintrag anlegen | | x | x | x | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |

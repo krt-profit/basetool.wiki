@@ -1,17 +1,17 @@
 # Profit Basetool — Handbuch
 
-Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App des Profit-Bereichs von DAS KARTELL für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als Staffel-Mitglied, Logistiker, Einsatz-Manager, Offizier, Bankpersonal, Bereichs-/Organisationsleitung oder Admin benutzt.
+Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App des Profit-Bereichs von DAS KARTELL für *Star Citizen*. Diese Wiki-Seiten erklären, wie du die App als KRT-Mitglied, Logistiker, Einsatz-Manager, Offizier, Bankpersonal, Bereichs-/Organisationsleitung oder Admin benutzt.
 
 ---
 
 ## Schnelleinstieg nach Rolle
 
 - **Du bist neu hier?** Lies zuerst [Erste Schritte](Erste-Schritte), [Rollen & Berechtigungen](Rollen-und-Berechtigungen) und [Organisation](Organisation). Wer sich mit Discord anmelden will: [Discord-Anmeldung](Discord-Anmeldung).
-- **Staffel-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, eigene [Bewertungen](Befoerderungssystem) prüfen, [Raffinerie](Raffinerie), [Lager](Lager).
+- **KRT-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, eigene [Bewertungen](Befoerderungssystem) prüfen, [Raffinerie](Raffinerie) und [Lager](Lager) nutzen. Du kannst in **bis zu zwei Staffeln** und beliebig vielen Spezialkommandos sein.
 - **Einsatz-Manager** — [Einsätze](Einsätze) planen, durchführen und über [Operationen](Operationen) abrechnen (Finanzen & Auszahlungen).
 - **Logistiker** — [Warenaufträge](Warenauftraege) (inkl. Item-Aufträge und Material-Eintragungen), [Raffinerie](Raffinerie), [Lager](Lager).
-- **Offizier** — alles oben plus stafffelinterne Einsatz-Verwaltung und das [Beförderungssystem](Befoerderungssystem) der eigenen Staffel. Der Admin-Bereich (Stammdaten) ist Admins vorbehalten.
-- **Bereichsleitung / Organisationsleitung** — offiziersgleiche Sicht auf alle untergeordneten Einheiten (Bereich bzw. alles), eigene Daten, Ebenen-Bankkonto. Siehe [Organisation](Organisation) und das [Organigramm](Organigramm).
+- **Offizier** — alles oben plus stafffelinterne Einsatz-Verwaltung und das [Beförderungssystem](Befoerderungssystem) der eigenen Staffel. Führungsränge der eigenen Staffel (Kommandoleiter/Stellvertreter/Ensigns, Kommandogruppen) ernennen Staffelleiter auf der Seite **Leitung** (Organisation → Leitung). Der Admin-Bereich (Stammdaten) ist Admins vorbehalten.
+- **Bereichsleitung / Organisationsleitung** — offiziersgleiche Sicht auf alle untergeordneten Einheiten (Bereich bzw. alles), eigene Daten, Ebenen-Bankkonto. Sie vergeben die ihnen zustehenden Führungsränge ebenfalls auf der Seite **Leitung** (Organisation → Leitung). Siehe [Organisation](Organisation) und das [Organigramm](Organigramm).
 - **Bankpersonal** — Konten, Buchungen und Anträge in der [Kartellbank](Kartellbank).
 - **Admin** — voller Zugriff plus [Administration](Administration) (inkl. Organisationsstruktur, Discord-Freigaben, Bank-Administration) und Bereichs-Switcher (siehe [Erste Schritte](Erste-Schritte#bereich--aktiver-kontext)).
 
@@ -38,12 +38,13 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen.
 - **[Raffinerie](Raffinerie)** — Refining-Jobs planen, per Screenshot-Import vorausfüllen und das Ergebnis ins Lager buchen.
 - **[Lager](Lager)** & **[Handel](Materialien)** — Bestände führen; Preis-Übersicht, Profitberechnung und Blueprint-Verfügbarkeit über UEX-Daten.
-- **[Hangar](Hangar)** — eigene Flotte + Staffelübersicht; Import aus den gängigen Flotten-Exporten.
+- **[Hangar](Hangar)** — eigene Flotte (serverseitig durchsuch- und seitenweise ladbar) + eine **Org-Einheitsübersicht** über alle sichtbaren Org-Einheiten; Import aus den gängigen Flotten-Exporten.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
-- **[Kartellbank](Kartellbank)** — internes Bankwesen: Konten, Buchungen, Berechtigungen und Anträge der Org-Einheiten.
-- **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht.
+- **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit.
+- **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht; kontogebundene Sitze spiegeln die auf der Seite **Leitung** vergebenen Führungsränge.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Inbox unter `/notifications`.
+- **Audit-Logs** — das gemeinsame Aktivitätsprotokoll (Administration → System & Daten) protokolliert lückenlos und unveränderbar **neun** Bereiche: Bank, Lager, Aufträge, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitglieder und Beförderung. Nur für Admins, je Bereich mit Filter (Zeitraum/Akteur/Ereignistyp), PDF-/JSON-Export und Aufbewahrungs-Bereinigung. Siehe [Administration](Administration).
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
 
 ---

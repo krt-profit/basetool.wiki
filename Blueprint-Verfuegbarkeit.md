@@ -5,7 +5,7 @@
 ## So liest du die Übersicht
 
 - **Tabelle** — eine Zeile je Produkt mit dem Namen und der Spalte **Verfügbar bei** (bei wie vielen Mitgliedern deiner Org-Einheit(en) der Bauplan vorhanden ist). Wie *oft* jemand ihn besitzt, ist bewusst nebensächlich — es geht um die reine Verfügbarkeit. Varianten einer Familie (Basis-Item plus kosmetische Varianten) stehen auf **einer** Zeile; der Zähler gilt für die ganze Familie.
-- **Suche** — das Feld über der Tabelle filtert die Blueprints sofort beim Tippen (clientseitig, kein Reload). Die Liste ist serverseitig seitenweise mit wählbarer Seitengröße (10 / 50 / 100).
+- **Suche** — das Feld über der Tabelle (Platzhalter „Nach Blueprint suchen…") filtert nach Produktnamen. Die Suche läuft **serverseitig** und greift **vor** der Seitenaufteilung, durchsucht also den **gesamten** Bestand, nicht nur die gerade sichtbare Seite. Die Trefferzahl und die Seitenzahl beziehen sich danach auf die gefilterte Liste; gibt es keinen Treffer, steht „Keine Treffer für diese Suche." in der Tabelle. Bei aktivierter Suche bleibt der Suchbegriff beim Blättern und beim Wechsel der Seitengröße erhalten. Die Liste ist seitenweise mit wählbarer Seitengröße (10 / 50 / 100); das Ergebnis aktualisiert sich beim Suchen und Blättern an Ort und Stelle, ohne die Seite neu zu laden.
 - **Details / Besitzer** — ein Klick auf **Details** klappt die Zeile auf und lädt die **Besitzer** nach: die Mitglieder, die diesen Bauplan haben. Angezeigt wird **nur der Anzeigename** — niemals E-Mail oder Account-Kürzel.
 
 ## Wer sieht die Seite?
@@ -15,18 +15,24 @@ Der Menüpunkt erscheint nur für Leitungsrollen; einfache Mitglieder, reine Log
 | Rolle | Sichtbarkeit |
 |:------|:-------------|
 | **Offizier** (OFFICER) | nur die **eigene Staffel** |
-| **SK-Lead** | die eigene(n) **SK** (über das `is_lead`-Flag, **nicht** über das reine Logistiker-Flag) — nicht automatisch die eigene Staffel |
+| **SK-Lead** | die eigene(n) **SK** (als **SK-Lead** ihres SK, **nicht** über das reine Logistiker-Recht) — nicht automatisch die eigene Staffel |
 | **Bereichsleitung / OL** | offiziersgleich über alle Staffeln/SKs ihres Bereichs bzw. (OL) über alles |
 | **Admin** | ohne Pin **alle** Org-Einheiten, mit gepinntem [aktiven Bereich](Erste-Schritte#bereich--aktiver-kontext) nur die angepinnte |
-| Logistiker, Einsatz-Manager, Staffel-Mitglied, Gast | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |
+| Logistiker, Einsatz-Manager, KRT-Mitglied, Gast | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |
 
 Die Übersicht aggregiert **enger** als die normalen Listen: maßgeblich sind die Einheiten, die der Aufrufer **beaufsichtigt**, nicht seine gesamte Mitgliedschaft. Der Zugriff lässt sich clientseitig nicht ausweiten. Die Sichtbarkeit folgt exakt der [Rollen-Matrix](Rollen-und-Berechtigungen#matrix-wer-siehtmacht-was).
 
+**Admin ohne Pin — Hinweis über der Tabelle.** Öffnet ein Admin die Seite, ohne einen [aktiven Bereich](Erste-Schritte#bereich--aktiver-kontext) angepinnt zu haben, fasst die Übersicht **alle** Org-Einheiten zusammen. Darauf weist ein Banner über der Tabelle hin: Die Summen reichen über sämtliche Einheiten, und ein Klick im Switcher auf eine bestimmte Org-Einheit grenzt die Anzeige auf genau diese ein. Mit gepinnter Einheit erscheint das Banner nicht — gezählt wird dann nur die angepinnte.
+
 ## Blueprints für alle freigeben
 
-Standardmäßig zählen die Blueprints einer Person nur in den Org-Einheiten, deren Mitglied sie ist. Über den Schalter **„Meine Blueprints für alle freigeben"** im eigenen [Profil](Erste-Schritte#dein-profil) kann sich ein Mitglied org-einheitsübergreifend einbeziehen lassen: Es taucht dann in dieser Übersicht (und in der [Blaupausen-Abdeckung von Item-Aufträgen](Warenauftraege)) auch bei Einheiten auf, denen es **nicht** angehört. Ein so eingeblendeter Besitzer wird mit dem dezenten Hinweis **„kein Einheitsmitglied"** markiert (in der Admin-Sicht „alle Org-Einheiten" entfällt die Markierung). Der Schalter ändert nur, **wessen** Blueprints gezählt werden — nie, **wer** die Übersicht öffnen darf. Default: aus.
+Standardmäßig zählen die Blueprints einer Person nur in den Org-Einheiten, deren Mitglied sie ist. Über den Schalter **„Meine Blueprints für alle freigeben"** im eigenen [Profil](Erste-Schritte#dein-profil) kann sich ein Mitglied org-einheitsübergreifend einbeziehen lassen: Es taucht dann in dieser Übersicht (und in der [Blaupausen-Abdeckung von Item-Aufträgen](Warenauftraege)) auch bei Einheiten auf, denen es **nicht** angehört. Klappst du bei so einem Bauplan die **Besitzer** auf, ist ein auf diesem Weg eingeblendetes Mitglied mit dem dezenten Hinweis **„kein Einheitsmitglied"** markiert; ein Tooltip darauf erklärt, dass es nur über die globale Blaupausen-Freigabe sichtbar ist und der gewählten Einheit nicht angehört. In der Admin-Sicht „alle Org-Einheiten" (ohne Pin) entfällt diese Markierung, weil dort ohnehin alle Einheiten zusammen betrachtet werden. Der Schalter ändert nur, **wessen** Blueprints gezählt werden — nie, **wer** die Übersicht öffnen darf. Default: aus.
 
 > Datenquelle ist die persönliche Blueprint-Liste jedes Mitglieds (siehe [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints)). Pflegt ein Mitglied seine freigeschalteten Baupläne nicht, taucht es hier auch nicht auf.
+
+## Varianten zählen (in Item-Aufträgen)
+
+Diese Übersicht zählt eine Variantenfamilie immer als Ganzes — Basis-Item plus kosmetische Varianten teilen sich eine Zeile. Die [Blaupausen-Abdeckung von Item-Aufträgen](Warenauftraege) lässt sich dagegen pro Auftrag umstellen: Direkt im Verfügbarkeits-Panel des Auftrags entscheidet die Logistik (Logistiker mit Bearbeitungsrecht für den Auftrag), ob die Abdeckung kosmetische **Varianten** der bestellten Items mitzählt (Standard) oder nur **exakt die bestellte Variante** — nützlich, wenn genau eine Variante gefordert ist und Mitglieder mit abweichenden Varianten die Zahl sonst verfälschen würden. Die Wahl wird am Auftrag gespeichert und gilt für **alle** Betrachter; das Panel aktualisiert sich dabei ohne Neuladen. Reine Betrachter ohne Bearbeitungsrecht sehen den Schalter nicht.
 
 ---
 

@@ -67,6 +67,10 @@ Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benö
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Wird im Cookie gemerkt.
 - **Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. Das ist ein **Anzeige-Filter** — die echte Sichtbarkeit regelt die bearbeitende Einheit (s. o.).
 
+### Seiten-Navigation
+
+Die Liste lädt **seitenweise** vom Server — nicht mehr alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Scope**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
+
 ### Drag-Reorder für Logistiker
 
 Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das schreibt die Priorität. Der Bulk-Update nutzt Pessimistic Locking, damit gleichzeitige Reorder-Aktionen sich nicht ins Gehege kommen.
@@ -87,10 +91,17 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 
 Auf der Detailseite (`/orders/{id}`):
 
-- **Info-Grid** — ID, Erstellt am, vergangene Tage, Priorität, **bearbeitende Einheit** (nur via Umschreiben änderbar), **Auftraggeber**, Handle, Auftragsart.
+- **Kopfbereich** — eine **Titelzeile** (Auftrags-Nr. + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
 - **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
 - **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet sich ein Modal (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
 - **Löschen** — nur Admin.
+
+### Bestellte Items (nur Item-Auftrag)
+
+Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, ihrem Bauplan, der bestellten Anzahl sowie **Geliefert** und **Ausstehend** (zählt mit jeder Item-Übergabe hoch).
+
+- **Unterbaugruppen-Markierung** — Items, die nicht direkt bestellt wurden, sondern als Teil eines übergeordneten Items aus dessen Bauplan stammen (z. B. eine verbaute Komponente), tragen die Markierung **„Unterbaugruppe"** hinter dem Namen. So ist auf einen Blick erkennbar, was eigenständig bestellt und was als Zwischenstufe abgeleitet wurde.
+- **Items ohne ableitbare Materialien** — Konnte für ein bestelltes Item aus seinem Bauplan **kein** Material abgeleitet werden (z. B. weil die Zutaten unbekannt sind oder selbst nur aus Items bestehen), erscheint über den Materiallisten ein **Warnhinweis** „Items ohne ableitbare Materialien" mit der Liste der betroffenen Items. Hinweis aus dem System: dann den Bauplan prüfen oder fehlende Zutaten manuell ergänzen — sonst taucht das Item in keiner Material- oder Sammelliste auf.
 
 ### Bearbeiter (mit Notiz)
 
@@ -113,6 +124,7 @@ Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern ei
 - Zusätzlich erscheinen Nutzer, die ihre Baupläne organisationsweit **freigegeben** haben, auch dann als Besitzer, wenn sie **nicht** Mitglied der bearbeitenden Einheit sind — mit einem dezenten „kein Einheits-Mitglied"-Hinweis.
 - Besitzer werden nur über ihren **Anzeigenamen** genannt.
 - Das Panel ist einklappbar (Überschrift = Umschalter, startet aufgeklappt).
+- Über den Schalter **„Varianten mitzählen"** legen Bearbeiter (Logistiker+) fest, ob die Abdeckung kosmetische Varianten der bestellten Items mitzählt (Standard) oder **nur exakt die bestellte Variante** — hilfreich, wenn genau eine Variante gefordert ist und Mitglieder mit anderen Varianten die Zahl sonst verfälschen. Die Wahl wird **am Auftrag gespeichert**, gilt für **alle Betrachter** und das Panel aktualisiert sich ohne Neuladen. Nur Bearbeiter sehen den Schalter.
 
 > **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Die namentliche Abdeckung sehen **nur Mitglieder der bearbeitenden Einheit** (und Admins). Ein SK-Auftrag ist zwar für alle profit-berechtigten Mitglieder lesbar — wer ihn aber nur über die öffentliche SK-Warteschlange sieht, bekommt für die Abdeckung `403`, und das Frontend blendet den Abschnitt einfach aus. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
 
@@ -125,6 +137,10 @@ Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe
 ### Materialsammelübersicht
 
 Über die Übergaben verlinkt: `/orders/{id}/material-collection`. Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
+
+### Lagerbestand zuordnen — nur an passende Aufträge
+
+Lagerbestand lässt sich nur einem Auftrag zuordnen, der das Material **wirklich benötigt**. Das **„Auftrag"-Dropdown** im [Lager](Lager) (und der Einlager-Dialog der [Raffinerie](Raffinerie)) bietet daher nur Aufträge an, die das jeweilige Material brauchen — über **beide** Auftragsarten hinweg, also auch bei Item-Aufträgen (deren Bedarf aus den Bauplänen abgeleitet ist). Bereits bestehende **Fehlzuordnungen** (Bestand an einem Auftrag, der das Material gar nicht enthält) werden auf der Auftrags-Detailseite als **Warnhinweis** aufgelistet, damit man sie auflösen kann.
 
 ## Material-Eintragungen (Material-Claims)
 

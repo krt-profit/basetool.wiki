@@ -18,22 +18,31 @@ Die Liste aktualisiert sich per AJAX ohne Seiten-Reload.
 
 ## Operation anlegen / bearbeiten
 
-**Operation anlegen / bearbeiten** dürfen Einsatz-Manager, Offiziere und Admins. Staffel-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
+**Operation anlegen / bearbeiten** dürfen Einsatz-Manager, Offiziere und Admins. KRT-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
 
 > **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine **ownerless** Operation anlegen (`owning_org_unit_id = NULL`). Sie ist die organisationsweite Entsprechung einer internen Operation: sichtbar für alle Mitglieder-oder-höher, unsichtbar für Gäste/Anonyme (es gibt keinen öffentlichen Escape). Bearbeiten darf eine ownerless Operation jeder Einsatz-Manager, löschen jeder Admin.
 
 ## Operation-Detail
 
-Die Detailseite (`/operations/{id}`) ist wie die Einsatz-Seite als Panel-HUD aufgebaut:
+Die Detailseite (`/operations/{id}`) nutzt dasselbe **Tab-Layout** wie die [Einsatz](Einsätze)-Seite: **Übersicht**, **Einsätze**, **Auszahlung**, **Finanzen** und **Verwaltung**.
 
-### Details
-Name, Status (`Geplant` / `Aktiv` / `Abgeschlossen` / `Abgebrochen`), Beschreibung — editierbar für Einsatz-Manager+, löschbar nur durch Admin.
+### Übersicht
+Die Operation auf einen Blick — Name und Status (`Geplant` / `Aktiv` / `Abgeschlossen` / `Abgebrochen`), das **Ergebnis je Einsatz**, die verknüpften Einsätze und die ausklappbare Beschreibung.
+
+**Ergebnis je Einsatz** zeigt für jeden verknüpften Einsatz seinen Namen, einen **proportionalen Balken** und sein Ergebnis als Zahl. Die Balkenlänge stellt den **Anteil des Einsatzes am Gesamtergebnis** dar (gemessen am größten Einsatz-Ergebnis), sodass du auf einen Blick siehst, welcher Einsatz wie viel beigetragen hat; negative Ergebnisse werden rot ausgewiesen. Darunter steht das **Gesamtergebnis** als Summe.
+
+Die **Beschreibung** ist auf dem Übersicht-Tab **nur lesend** und liegt hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt). Bearbeitet wird sie im [Verwaltung](#verwaltung)-Tab.
 
 ### Einsätze
-Paginierte Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Direktlink in die jeweilige Einsatz-Detailseite. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern.
+Paginierte Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Direktlink in die jeweilige Einsatz-Detailseite. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
 
 ### Finanzen
 Das **Gesamtergebnis** der Operation, aggregiert über die Finanz-Einträge **aller** verknüpften Einsätze. Je Einsatz gibt es eine aufklappbare Karte mit dessen Einnahmen/Ausgaben; auch verknüpfte [Raffinerieaufträge](Raffinerie) zählen als Ausgabe hinein.
+
+### Verwaltung
+Operation bearbeiten (Name, Status, Beschreibung) — für Einsatz-Manager+; löschen nur durch Admin.
+
+Die **Beschreibung** bearbeitest du hier mit einem **Markdown-Editor**: ein Eingabefeld mit einer Formatierungs-Leiste (**Fett**, *Kursiv*, Überschrift, Liste, Link) und zwei Umschaltern **Bearbeiten** / **Vorschau**. Die **Vorschau** wird **serverseitig** erzeugt und entspricht damit exakt der Darstellung, wie sie später auf dem Übersicht-Tab gespeichert erscheint.
 
 ### Auszahlung
 Die zentrale Abrechnungstabelle. Pro Teilnehmer:

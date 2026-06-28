@@ -11,17 +11,27 @@ Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inha
 ### Mitgliederverwaltung
 `/members` (Liste, durchsuchbar) bzw. `/members/{id}/edit` (Edit-Form). Pflegt je Mitglied:
 
-- **Rang** (1–12 für Offiziere, 13–20 für Staffel-Mitglieder),
+- **Rang** (1–12 für Offiziere, 13–20 für KRT-Mitglieder),
 - **Anzeigename** und **Beschreibung**, Beitrittsdatum,
-- die **Staffel-Zuordnung** sowie die Staffel-Flags **Logistiker** (LOGISTICIAN) / **Einsatz-Manager** (MISSION_MANAGER).
+- die **Staffel-Zuordnung**: ein Mitglied kann **bis zu zwei Staffeln** zugewiesen bekommen, jede mit eigenen Rollen **Logistiker** und **Einsatz-Manager**.
 
-Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** werden nicht hier, sondern auf der jeweiligen SK-Detailseite gesetzt; die Edit-Form verlinkt die SK-Mitgliedschaften eines Nutzers. Mehr zum Org-Modell: [Organisation](Organisation).
+Die Logistiker-/Einsatz-Manager-Schalter wurden aus der **Mitgliederliste** entfernt — diese Rollen werden jetzt **je Staffel** in den Mitglied-Details gesetzt; die **Staffel-Spalte** der Liste zeigt **beide** Staffeln. Speichern gleicht die Staffelmitgliedschaften in einem Schritt ab (Hinzufügen, Entfernen, Rollen). Die Rollen für ein **Spezialkommando** werden nicht hier, sondern auf der jeweiligen SK-Detailseite gesetzt; die Edit-Form verlinkt die SK-Mitgliedschaften eines Nutzers. Mehr zum Org-Modell: [Organisation](Organisation).
+
+Eine **Discord-Spalte** zeigt nur, **ob** ein Konto mit Discord verknüpft ist (das Discord-Symbol bei verknüpften Konten, sonst ein gedämpfter Strich) — nie die Discord-ID. Sie leuchtet auch bei Konten auf, die ihren bestehenden Account erst nachträglich mit Discord verknüpft haben.
+
+Die **Status-Spalte** zeigt, ob das Konto noch in Keycloak existiert: **„In Keycloak"** (grün) für aktive Login-Konten, **„Nicht in Keycloak"** (rot) für Mitglieder, deren Login bereits entfernt wurde (z. B. nach dem Ausscheiden aus der Organisation).
+
+#### Mitglied endgültig löschen
+
+Ausgeschiedene Mitglieder lassen sich aus der Liste **endgültig löschen** (Papierkorb-Symbol in der Aktion-Spalte). Diese Aktion erscheint **nur** für Konten, deren Login bereits aus Keycloak entfernt wurde (Status „Nicht in Keycloak") — ein aktives Login lässt sich hier nicht löschen. Das Löschen ist endgültig und entfernt den Datensatz vollständig; es ist etwas anderes als das reine **Deaktivieren** einer Org-Einheit (Soft-Delete), bei dem die Daten erhalten bleiben.
+
+Damit beim Löschen keine vom Mitglied erstellten Inhalte verlorengehen, werden seine Datenbestände automatisch **auf einen Administrator übertragen**: u. a. seine Einsatz-Eigentümerschaft, seine Schiffe im [Hangar](Hangar), seine Raffinerie-Aufträge und seine [Material-Eintragungen](Persoenliches-Inventar) wechseln auf einen verbleibenden Admin. Ein Bestätigungsdialog weist vor dem Löschen ausdrücklich darauf hin, dass alle Daten auf einen Administrator übertragen werden.
 
 ### Spezialkommandos
 `/admin/special-commands` — Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren; auf der Detailseite die Mitglieder verwalten. Ausführlich: [Organisation](Organisation).
 
 ### Organisationsstruktur
-`/admin/org-structure` — die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anlegen und Einheiten einordnen. Hier ordnest du Staffeln/Spezialkommandos einem Bereich zu und Bereiche der OL (Spalte „Übergeordnete Einheit"). Die **Besetzung der Leitungsrollen** (Bereichsleitung usw.) erfolgt nicht hier, sondern im [Organigramm](Organigramm) — die Seite verlinkt dorthin.
+`/admin/org-structure` — die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anlegen und Einheiten einordnen. Hier ordnest du Staffeln/Spezialkommandos einem Bereich zu und Bereiche der OL (Spalte „Übergeordnete Einheit"). Die **Besetzung der Leitungsrollen** (Bereichsleitung, Staffelleiter usw.) erfolgt nicht hier, sondern auf der In-App-Seite **[Leitung](Leitung)** (Organisation → Leitung); das [Organigramm](Organigramm) spiegelt diese kontogebundenen Sitze nur lesend.
 
 ### Informationen
 `/admin/announcement` — eine Ankündigung pflegen (anlegen/ändern/löschen). Eine aktive Ankündigung wird angemeldeten Nutzern eingeblendet.
@@ -29,7 +39,15 @@ Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** 
 ## Stammdaten
 
 ### Missionsdaten
-`/admin/mission-data` — Stammdaten für Einsätze in drei Spalten: **Aufgaben (Job-Typen)**, **Staffeln** und **Frequenztypen**. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus.
+`/admin/mission-data` — Stammdaten für Einsätze in drei Abschnitten: **Staffeln**, **Aufgaben (Job-Typen)** und **Frequenztypen**. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus. Jeder Abschnitt klappt sich auf/zu und hat einen eigenen **„Neuer …"**-Knopf sowie ein Bearbeiten- und ein Löschen-Symbol je Zeile.
+
+Je Eintrag erfasst du:
+
+- **Staffel** — Name, Kürzel und Beschreibung.
+- **Aufgabe (Job-Typ)** — Name, **Archetyp** (`MISSION` oder `CREW`), ob es eine **Führungsposition** ist, und eine Beschreibung.
+- **Frequenztyp** — Name und Beschreibung. Die Reihenfolge legst du per **Ziehen & Ablegen** (Drag & Drop) der Zeilen fest; sie bestimmt die Reihenfolge im Einsatz-Dropdown.
+
+**Aktiv/Inaktiv statt echtem Löschen:** Das Löschen eines Eintrags **deaktiviert** ihn (Soft-Delete) — er verschwindet aus den Dropdowns, bleibt aber als Stammdatum bestehen und behält seine Verknüpfungen zu alten Einsätzen. Über die Option **„Inaktive anzeigen"** je Abschnitt werden deaktivierte Einträge (abgeblendet, mit Badge **„Inaktiv"**) wieder eingeblendet und lassen sich per **„Aktivieren"** reaktivieren.
 
 ### Orte (Locations)
 `/admin/locations` — Stammdaten der Orte: Städte, Stationen, Refineries, Trading Posts (inkl. ausgeblendeter). Wird vom [Persönlichen Inventar](Persoenliches-Inventar), den [Raffinerie-Aufträgen](Raffinerie) und der [Preis-Übersicht](Materialien) genutzt.
@@ -41,7 +59,17 @@ Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** 
 `/admin/materials` — Stammdaten Materialien: Name, Kategorie, Standard-Preise, Sichtbarkeit. Über „versteckte anzeigen" sieht man auch nur aus dem SC-Wiki stammende, noch nicht freigegebene Einträge und kann sie sichtbar schalten. Speist die [Material-Übersicht](Materialien), das [Lager](Lager) und die Profitberechnung.
 
 ### Material-Aliase
-`/admin/material-aliases` — Zuordnungstabelle, die externe Namen/Codes (SC-Wiki, UEX) auf interne Materialien abbildet. Sorgt dafür, dass der Sync und die Anzeige dieselbe Ware erkennen, auch wenn sie unterschiedlich heißt.
+`/admin/material-aliases` — Zuordnungstabelle, die externe Namen/Codes auf interne Materialien abbildet. Sorgt dafür, dass der Sync und die Anzeige dieselbe Ware erkennen, auch wenn sie unterschiedlich heißt.
+
+Je Alias pflegst du:
+
+- **Quelle** — aus welchem System der Alias stammt: **SC Wiki**, **UEX** oder **Raffinerie-Bildschirm** (also ein im Spiel auf dem Refinery-Bildschirm abgelesener Name).
+- **Externer Name** — wie die Ware in der Quelle heißt.
+- **Material** — das interne Material, dem der Alias zugeordnet wird.
+- **Externer Key**, **Externe UUID** und **Externer Code** — optionale technische Kennungen, mit denen die Quelle die Ware identifiziert.
+- **Notiz** — freie Anmerkung.
+
+Die Liste der bestehenden Aliase zeigt zusätzlich, **wer** den Eintrag angelegt hat (Spalte „Erstellt von"; automatisch angelegte Aliase erscheinen als `system`).
 
 ### Blueprints
 `/admin/blueprints` — die gesyncten Crafting-Baupläne als Tabelle je Bau-Slot: welche Zutat über ihre Qualität welchen Stat-Beitrag liefert. Je Stat gibt es einen Schieberegler von min. bis max. Zutat-Qualität, der den finalen Stat-Wert live berechnet. Filterbar nach Output-Item oder Wiki-Schlüssel. (Reine Datenbank — getrennt von den persönlichen Bauplänen der Mitglieder, siehe [Persönliches Inventar](Persoenliches-Inventar).)
@@ -50,7 +78,22 @@ Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** 
 `/admin/default-blueprints` — Baupläne, die **jedem Account automatisch gutgeschrieben** werden. Per Produktsuche aufnehmen und wieder entfernen; bestehende Zuweisungen bleiben beim Entfernen erhalten.
 
 ### UEX-Daten
-`/admin/uex-data` — konsolidierte Sicht der UEX-Integration: Städte, Raumstationen, Outposts und POIs nach Sternensystem gruppiert, mit den Terminals unter dem jeweiligen Ort. Eingang für die Preis-Übersicht und die Profitberechnung (siehe [Materialien](Materialien)).
+`/admin/uex-data` — konsolidierte Sicht der UEX-Integration: Städte, Raumstationen, Outposts und POIs nach Sternensystem gruppiert, mit den Terminals unter dem jeweiligen Ort. Eingang für die Preis-Übersicht und die Profitberechnung (siehe [Materialien](Materialien)). Über das Suchfeld lässt sich nach System-, Orts- oder Terminalnamen filtern.
+
+Oben auf der Seite stehen der **letzte UEX-Sync** (Zeitpunkt des jüngsten automatischen Abgleichs, in deiner lokalen Zeit; „noch nicht gesynct", solange kein Lauf erfolgt ist) und eine Reihe **Zusammenfassungs-Zähler** — Anzahl der Sternsysteme, Städte, Raumstationen, Außenposten, POIs und Terminals. Jeder Ort führt zusätzlich seine eigene Anzahl Orte und Terminals mit.
+
+#### Überschreibungen je Ort und Terminal
+
+Pro Ort und Terminal kannst du die von UEX gelieferten Werte mit einem Dreifach-Schalter überschreiben:
+
+- **Loading Dock** (je Ort und je Terminal) — gibt an, ob es eine Ladebucht gibt. Drei Optionen: **UEX** (den von UEX gemeldeten Wert übernehmen), **Yes** oder **No** (manuell erzwingen).
+- **Autoload** (je Terminal) — analog mit **UEX / Yes / No**: legt fest, ob das Terminal automatisch belädt.
+
+Der aktive Schalter ist hervorgehoben. Unter dem Terminal-Schalter steht ein kleiner Hinweis **„UEX: …"** mit dem zuletzt gesyncten UEX-Wert; weicht deine manuelle Überschreibung davon ab, färbt sich dieser Hinweis warnend ein (Amber), damit eine Abweichung vom letzten Sync sofort auffällt.
+
+#### Terminal-Sichtbarkeit
+
+Je Terminal gibt es außerdem einen **Anzeigen/Ausblenden**-Schalter. Ausgeblendete Terminals tauchen in den nutzerseitigen Auswahlen (z. B. Preis-Übersicht, Profitberechnung) nicht mehr auf, bleiben hier aber für eine spätere Wiederanzeige erreichbar. Änderungen an Schaltern und Sichtbarkeit werden direkt gespeichert, ohne die Seite neu zu laden.
 
 ### P4K-Import
 `/admin/p4k-import` — einen aus dem Spiel extrahierten JSON-Katalog (Hersteller, Items, Schiffe, Commodities, Blueprints) hochladen. Der Import läuft im Hintergrund: jeder Upload erzeugt zunächst eine **Vorschau (Trockenlauf)**, die du prüfst und dann **anwendest** — erst das Anwenden schreibt in die Datenbank. Neue, bisher unbekannte Spiel-Datensätze werden nur angelegt, wenn du das Seeding aktivierst.
@@ -61,7 +104,7 @@ Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** 
 `/admin/bank` — gefährliche Wartungsaktionen der [Kartellbank](Kartellbank). Hier liegt der **Wipe-Reset**: setzt nach einem Star-Citizen-Wipe alle Kontosalden und Halter-Bestände der gesamten Bank auf 0. Die Aktion ist nicht umkehrbar und durch ein Tippen-zum-Bestätigen-Modal (`WIPE` eingeben) abgesichert; das Hauptbuch behält die historischen Buchungen und ergänzt je Bestand eine WIPE_RESET-Gegenbuchung.
 
 ### Bank-Audit-Log
-`/admin/bank-audit` — lückenloses, unveränderliches Protokoll **jeder** Bank-Mutation (Buchungen, Stornos, Konto-Lebenszyklus, Halter- und Berechtigungsänderungen, PDF-Exporte, Wipe-Reset, Buchungsanträge). Filterbar nach Zeitraum, Konto und Ereignistyp. Das Audit-Log ist **bewusst Admin-only** — selbst die Bankleitung sieht es nicht. Mehr zur Bank: [Kartellbank](Kartellbank).
+Die Bank-Mutationen stehen jetzt zusammen mit allen anderen Bereichen im einheitlichen **Audit-Log** unter System & Daten (siehe unten). Die alte Adresse `/admin/bank-audit` leitet dorthin weiter. Mehr zur Bank: [Kartellbank](Kartellbank).
 
 ## System & Daten
 
@@ -79,11 +122,16 @@ Die Flags wirken **pro Mitgliedschaft**. Die Flags für ein **Spezialkommando** 
 ### Benachrichtigungsregeln
 `/admin/notification-rules` — der datengetriebene Regel-Editor für die [Benachrichtigungen](Benachrichtigungen). Pro Regel legst du fest, welches Ereignis sie auslöst und über Selektoren (z. B. eine Rolle, eine OrgUnit-relative Rolle oder ein konkreter Nutzer), wer benachrichtigt wird. Regeln lassen sich zur Laufzeit anlegen, bearbeiten, an-/abschalten und löschen — ein neuer Auslöser braucht keine Schemaänderung.
 
+### Audit-Logs
+`/admin/audit-log` — das einheitliche Aktivitätsprotokoll **aller** mutierenden Aktionen, gebündelt auf einer Seite mit einem Reiter-Umschalter je Bereich. Es deckt **neun** Bereiche ab: **Bank**, **Lager**, **Aufträge**, **Raffinerie**, **Mein Inventar**, **Missionen**, **Operationen**, **Rollen & Mitglieder** und **Beförderung**. Jeder Eintrag ist lückenlos und unveränderlich; gefiltert wird nach **Zeitraum**, **Akteur** und **Ereignistyp** (je Bereich eigene Ereignistypen). Für einen gewählten Zeitraum lässt sich jedes Log als **PDF** im KRT-Design oder als **JSON** exportieren. Über die **Aufbewahrungs-Bereinigung** löschen Admins je Log alle Einträge, die älter als ein gewähltes Datum sind (vorher empfiehlt sich ein PDF-/JSON-Export; das Löschen ist unwiderruflich und wird selbst protokolliert). Die Seite ist **bewusst Admin-only** — selbst die Bankleitung sieht das Bank-Log nicht. Die alte Adresse `/admin/bank-audit` leitet hierher.
+
 ### Sync-Berichte
 `/admin/sync-reports` — Audit-Protokoll der automatischen Synchronisationen (UEX und SC-Wiki), mit Tabs für alle Quellen, nur SC-Wiki oder nur UEX. Berichte lassen sich nach **Alter aufräumen** (alle älter als X Tage löschen, je nach Tab gescopt).
 
 ### Discord-Registrierungen
-`/admin/discord-registrations` — offene [Discord-Anmeldungen](Discord-Anmeldung) **freigeben oder ablehnen**. Eine neue Discord-Registrierung landet ohne Freigabe in `PENDING` und hat bis dahin keinen Zugriff; nach der Freigabe wird der Account `ACTIVE`, Rollen und Einheiten werden danach manuell vergeben.
+`/admin/discord-registrations` — offene [Discord-Anmeldungen](Discord-Anmeldung) **freigeben oder ablehnen**. Eine neue Discord-Registrierung landet ohne Freigabe in `PENDING` und hat bis dahin keinen Zugriff; nach der Freigabe wird der Account `ACTIVE`, Rollen und Einheiten werden danach manuell vergeben. Die Liste zeigt zusätzlich den **Discord-Server-Nickname** (den „Nick" im Kartell-Server), damit sich eine neue Anmeldung der Person leichter zuordnen lässt; ist keiner gesetzt, erscheint ein gedämpfter Strich.
+
+Beim **Ablehnen** öffnet sich ein Dialog, in dem du eine **Begründung** angeben kannst (optional). Die freigegebene oder abgelehnte Anmeldung verschwindet danach direkt aus der Liste.
 
 ### Pers. Inventar (Admin)
 `/admin/personal-inventory` — Verwaltung **fremder** Inventare. Mitglied wählen, dessen Items ansehen/pflegen — z. B. wenn jemand offline ist und Items umgebucht werden müssen. Siehe [Persönliches Inventar](Persoenliches-Inventar).

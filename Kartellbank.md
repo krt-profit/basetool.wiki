@@ -2,7 +2,7 @@
 
 Die Kartellbank ist das interne Bankwesen des Basetools: ein eigener Bereich, in dem ein dediziertes Bankpersonal die Konten der Organisation verwaltet — für Staffeln, Spezialkommandos, Bereiche, das Kartell als Ganzes und die Bank selbst. Sie ist ein eigenständiges Hauptbuch und bewusst **unabhängig** von Saisons, Preislinien und den Profit-Flüssen aus Einsätzen, Operationen und Aufträgen.
 
-Es gibt **keine Konten für einzelne Spieler**. Weil aUEC in Star Citizen nur auf Spielerkonten existiert, führt jedes Bankkonto zusätzlich eine **Halterverteilung**: welcher Spieler welchen Teil des Kontostands physisch hält. Die Halter-Teilbeträge eines Kontos ergeben in Summe immer exakt den Kontostand.
+Es gibt **keine Konten für einzelne Spieler**. Weil aUEC in Star Citizen nur auf Spielerkonten existiert, führt die Bank zusätzlich eine **Halterverwahrung**: welcher Spieler wie viel Geld der Bank physisch hält. Der Bestand eines Halters ist eine **bankweite Gesamtgröße** und bewusst **von den einzelnen Konten entkoppelt** — das auf einem Konto verbuchte Geld und das, was ein Spieler physisch hält, werden parallel geführt und müssen pro Konto nicht übereinstimmen. Ein Halterbestand **darf ins Minus gehen**: ein Halter streckt notfalls eigenes Geld für eine Auszahlung vor und wird später per Umbuchung wieder ausgeglichen.
 
 > Beträge sind ganze aUEC. Zeiten werden in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
 
@@ -30,10 +30,13 @@ Alle Wertbewegungen landen in einem **fortschreibenden Hauptbuch** — Zeilen we
 
 - **Einzahlung** — benennt den Spieler, der das Geld physisch erhalten hat.
 - **Auszahlung** — benennt den Spieler, der es ausgezahlt hat.
-- **Transfer / Umbuchung** — zwischen zwei Konten **oder** innerhalb eines Kontos zwischen zwei Haltern (Umbuchung der Verwahrung; der Kontostand bleibt gleich). Ein Selbst-Transfer (gleiches Konto, gleicher Halter) wird abgewiesen.
+- **Konto-Transfer** — bewegt Geld zwischen **zwei Konten** (z. B. Staffel → SK); dabei ziehen sowohl der Kontostand als auch die Verwahrung mit (ein Quell- und ein Zielhalter, die derselbe Spieler sein können). Ein Selbst-Transfer (gleiches Quell- und Zielkonto) wird abgewiesen.
+- **Halter-Umbuchung** — verschiebt **nur die Verwahrung** zwischen zwei Haltern, ohne ein Konto zu berühren. So gleichen Bankmitarbeiter im Haltermenü ihre Bestände untereinander aus und holen Halter mit Minusbestand wieder auf null. Quell- und Zielhalter müssen verschieden sein.
 - **Storno** — korrigiert eine fehlerhafte Buchung als gespiegelte Gegenbuchung mit Verweis auf das Original. Ein Storno und ein Wipe-Reset sind selbst **nicht stornierbar**; zweimal stornieren wird abgewiesen.
 
-**Jede Buchung benennt genau einen Halter.** Es gibt **keine Überziehung**: weder der Kontostand noch der Teilbestand eines Halters darf unter null fallen — eine Auszahlung oder ein Transfer kann nur Geld bewegen, das der genannte Halter auf diesem Konto tatsächlich hält. Parallele Buchungen können ein Konto nicht gemeinsam überziehen (Prüfung innerhalb der Buchungstransaktion).
+**Jede Buchung benennt genau einen Halter.** Ein **Konto** darf nie unter null fallen: eine Auszahlung oder ein Transfer kann nur so viel bewegen, wie das Konto deckt; parallele Buchungen können ein Konto nicht gemeinsam überziehen (Prüfung innerhalb der Buchungstransaktion). Der **Halterbestand** dagegen darf ins Minus gehen — er wird nicht gedeckelt, sondern später per Umbuchung ausgeglichen.
+
+> **In-Game-Transfergebühr:** Wo ein Halter Geld aktiv im Spiel versendet, fällt eine Star-Citizen-Transfergebühr an (standardmäßig 0,5 %, organisationsweit unter `/admin/settings` einstellbar). Sie wird bei Auszahlungen, Halter-Umbuchungen und Konto-Transfers **mit Halterwechsel** berücksichtigt: Der eingegebene Betrag ist der Bruttobetrag, die Gebühr wird abgezogen, beim Ziel kommt entsprechend weniger an. Eine **Einzahlung** und ein Transfer **ohne Halterwechsel** sind gebührenfrei. Die Buchungsdialoge zeigen Gebühr und ankommenden Betrag als Vorschau an.
 
 ## Berechtigungen
 
@@ -57,7 +60,8 @@ Spalten: **Member** = beliebige Org-Rolle ohne Bankrolle · **Bankmitarbeiter** 
 | Bankbereich + Dashboard betreten, Konten **mit Grant** sehen | ❌ | ❌ | ✅ | ✅ | ✅ |
 | **Alle** Konten, Halter, Grants sehen | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Einzahlen / Auszahlen / Transfer | ❌ | ❌ | ✅ je Flag | ✅ | ✅ |
-| Konten anlegen/umbenennen/schließen/wiedereröffnen, Halter-Registry, Grants verwalten | ❌ | ❌ | ❌ | ✅ | ✅ |
+| **Sonderkonto** anlegen (mit Vollzugriff darauf) + Haltermenü/Halter-Umbuchung nutzen | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Andere Kontotypen anlegen/umbenennen/schließen/wiedereröffnen, Halter-Registry, Grants verwalten | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Storno einer Buchung | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Kontoauszug-PDF (gesehene Konten) | ❌ | ❌ | ✅ | ✅ | ✅ |
 | 3-Monats-Report über alle Konten | ❌ | ❌ | ❌ | ✅ | ✅ |
@@ -71,39 +75,69 @@ Die maßgebliche Rechtematrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](htt
 ## Im Bankbereich (Seitenleiste)
 
 - **Bank-Dashboard** (`/bank`) — eine Karte pro sichtbarem Konto mit aktuellem Stand und Netto-Veränderung der letzten 30 Tage plus 30-Tage-Trend. Bankmitarbeiter sehen ihre Grant-Konten; die Bankleitung (und Admins) sehen alle Konten plus Summenleiste. Einzelne Buchungen liegen auf der Konto-Detailseite, nicht im Dashboard.
-- **Bankverwaltung** (`/bank/manage`, Bankleitung) — Konten anlegen und schließen, Halter-Registry pflegen.
+- **Bankverwaltung** (`/bank/manage`) — Konten anlegen und schließen sowie die Halter-Registry pflegen. Bankmitarbeiter erreichen die Seite ebenfalls, dürfen dort aber nur **Sonderkonten** anlegen (und erhalten darauf automatisch Vollzugriff) und das **Haltermenü** nutzen; Umbenennen, Schließen, Wiedereröffnen, andere Kontotypen, die manuelle Halter-Registry und die Berechtigungen bleiben der Bankleitung vorbehalten. Im Reiter **Halter** stehen die bankweiten Halterbestände, die **Halter-Umbuchung** und der Klick auf einen Halter, der dessen Verwahrungs-Historie samt **Kontostand-Aufteilungsrechner** öffnet (siehe unten; Bankmitarbeiter sehen nur den eigenen Halter, die Bankleitung jeden).
 - **Berechtigungen** (`/bank/grants`, Bankleitung) — Grants pro (Mitarbeiter, Konto) verwalten.
 - **Anträge** (`/bank/requests`) — Warteschlange der offenen Buchungsanträge zum Bestätigen oder Ablehnen (siehe unten).
 
 Im Admin-Bereich liegen zusätzlich `/admin/bank` und das Audit-Log `/admin/bank-audit` (beide Admin-only). Mehr dazu unter [Administration](Administration).
 
+### Konto-Detailseite (Bankpersonal)
+
+Ein Klick auf eine Konto-Karte im Dashboard öffnet die **Konto-Detailseite** des Kontos. Sie zeigt den Kontokopf (Name, Kontoart, Status, Kontonummer), den aktuellen Kontostand, die 30-Tage-Veränderung und die Buchungszahl sowie die **paginierte Buchungshistorie** mit Datum, Buchungsart, Gegenkonto bzw. Halter, Notiz und vorzeichenfarbenem Betrag. Von hier lässt sich auch der **Kontoauszug (PDF)** für einen frei wählbaren Zeitraum erzeugen.
+
+Welche Aktionen verfügbar sind, hängt an den Grant-Flags: Buttons zum **Einzahlen**, **Auszahlen** und **Transferieren** erscheinen nur, wenn das jeweilige Flag auf diesem Konto gesetzt ist (und das Konto aktiv ist). Eine Grant-Zeile **ganz ohne Flags** macht die Seite zur reinen Lesesicht — die Historie und der Kontoauszug bleiben sichtbar, aber es lässt sich nichts buchen. Bankmitarbeiter sehen die vollständige Ansicht inklusive **Halter-Spalte**; auf einem geschlossenen Konto entfallen alle Buchungsaktionen. (Die schreibgeschützte, Halter-redigierte Variante derselben Seite für KRT-Mitglieder ohne Bankrolle ist weiter unten unter „Read-only-Detailansicht" beschrieben.)
+
+### Halter-Detailseite und Kontostand-Aufteilungsrechner
+
+Im Reiter **Halter** der Bankverwaltung öffnet ein Klick auf einen Halter dessen **Verwahrungs-Historie** (`/bank/holders/{id}`) — eine schreibgeschützte Detailseite. Bankmitarbeiter erreichen nur ihren **eigenen** Halter, die Bankleitung (und Admins) jeden. Oben stehen der globale Gesamtbestand des Halters und die Buchungszahl; darunter listet die paginierte Historie jede Buchung, die seinen Bestand bewegt hat — neueste zuerst, mit Datum, Buchungsart, **Bezug**, Notiz und vorzeichenfarbenem Betrag (Plus = erhalten, Minus = ausgezahlt). Die **Bezug**-Spalte nennt bei Ein-/Auszahlung, Transfer und Storno das betroffene **Konto** und bei einer **Halter-Umbuchung** den **Gegenhalter** (mit Richtungspfeil); bei einem Wipe-Reset bleibt sie leer. Die Seite ändert nichts und schreibt keine Audit-Zeile.
+
+Auf derselben Seite liegt der **Kontostand-Aufteilungsrechner** (Abschnitt „Kontostand-Aufteilung"). Der Halter trägt seinen **aktuellen In-Game-Kontostand** ein, und die Seite rechnet sofort aus, wie viel davon **bank-reserviert** ist (das entspricht seinem globalen Halterbestand) und wie viel **privat** ihm gehört (eingegebener Kontostand minus Halterbestand). Es ist ein **reiner Rechner** — alles passiert im Browser, **nichts wird gespeichert** und keine Buchung ausgelöst. So sieht ein Halter auf einen Blick, welcher Teil seines Spielguthabens der Bank gehört. Ist das Privat-Ergebnis negativ, hält er physisch weniger, als die Bank verbucht hat (eine Unterdeckung); ist sein Halterbestand selbst negativ, schuldet die Bank ihm Geld, und sein privates Guthaben liegt über dem eingegebenen Kontostand.
+
 ## PDF-Auswertungen
 
-- **Kontoauszug** — für jedes sichtbare Konto, über einen frei wählbaren Zeitraum: Anfangsbestand, jede Buchung im Zeitraum mit laufendem Saldo, Endbestand und die abschließende Halterverteilung.
-- **3-Monats-Report** (Bankleitung) — ein einziges PDF über **alle** Konten der letzten drei Monate mit Eröffnungs-/Schlussbestand, Ein-/Ausgängen, Netto-Veränderung, Halterverteilung und den einzelnen Buchungen je Konto.
+- **Kontoauszug** — für jedes sichtbare Konto, über einen frei wählbaren Zeitraum: Anfangsbestand, jede Buchung im Zeitraum mit laufendem Saldo, Endbestand. Jede Buchungszeile vermerkt ihren Halter; eine kontobezogene Halter*verteilung* gibt es seit der Entkopplung nicht mehr.
+- **3-Monats-Report** (Bankleitung) — ein einziges PDF über **alle** Konten der letzten drei Monate mit Eröffnungs-/Schlussbestand, Ein-/Ausgängen, Netto-Veränderung und den einzelnen Buchungen je Konto. Den Abschluss bildet ein **bankweiter Halterbestand-Abschnitt** (die aktuelle Gesamtverwahrung je Halter), nicht mehr eine Verteilung pro Konto.
 
 Beide PDFs folgen dem DAS-KARTELL-Design (Lato, KRT-Orange) und werden mit deutschen Beschriftungen erzeugt. Jeder Export wird auditiert.
 
 ## Wipe-Reset (Admin)
 
-Ein Star-Citizen-Wipe löscht die In-Game-Währung. Der Admin-Bereich hat **einen Knopf**, der **alle** Kontostände auf null zurücksetzt: pro Konto wird eine `WIPE_RESET`-Buchung pro Halter mit Restbestand gebucht. Historie, Auszüge und Audit-Trail bleiben vollständig **erhalten** — nichts wird gelöscht. Die Aktion erfordert `ADMIN`, eine Gefahren-Bestätigung mit Eingabe-zum-Bestätigen, und ist idempotent (ein zweiter Klick auf eine bereits leere Bank ist ein No-op).
+Ein Star-Citizen-Wipe löscht die In-Game-Währung. Der Admin-Bereich hat **einen Knopf**, der **beide** Dimensionen auf null zurücksetzt: jeden Kontostand **und** jeden bankweiten Halterbestand. Historie, Auszüge und Audit-Trail bleiben vollständig **erhalten** — nichts wird gelöscht. Die Aktion erfordert `ADMIN`, eine Gefahren-Bestätigung mit Eingabe-zum-Bestätigen, und ist idempotent (ein zweiter Klick auf eine bereits leere Bank ist ein No-op).
 
-## Org-Einheits-Bank — Zugang für Offiziere und Leitungen
+## Org-Einheits-Bank — Zugang für Mitglieder, Verantwortliche und Leitungen
 
-Offiziere und Leitungen können — **ohne Bankrolle** — eingeschränkt mit dem Konto ihrer eigenen Org-Einheit arbeiten. Diese Oberfläche liegt **außerhalb** des Bankbereichs unter der Seitenleisten-Position **„Org-Einheits-Bank"** (`/org-unit-bank`) und ändert nichts an der OrgUnit-Blindheit der Bank: das Hauptbuch und die Bankrechte bleiben unberührt.
+Außerhalb des Bankbereichs gibt es — **ohne Bankrolle** — die Seitenleisten-Position **„Org-Einheits-Bank"** (`/org-unit-bank`). Sie steht inzwischen **jedem KRT-Mitglied** offen (das KRT-/Kartell-Konto ist für alle sichtbar, einzelne Konten können zusätzlich freigeschaltet sein) und ändert nichts an der OrgUnit-Blindheit der Bank: Hauptbuch und Bankrechte bleiben unberührt. Welche Konten man hier sieht, entscheidet sich pro Konto und Person.
 
-- **Nur Kontostand:** Offiziere/Leads sehen ausschließlich den **Kontostand** des von ihnen beaufsichtigten Kontos — keine Buchungshistorie, keine Halterverteilung, kein Audit.
-- **Anträge stellen:** Sie können **Ein- oder Auszahlungsanträge** stellen. Ein Antrag bewegt zunächst **kein Geld** — er ist `PENDING` und außerhalb des Hauptbuchs. Erst wenn ein Bankmitarbeiter ihn **bestätigt**, wird real gebucht; dabei werden der Halter erfasst und die Überziehungs-/Halterprüfung erneut durchgeführt. Lehnt das Bankpersonal ab, bewegt sich nichts. Ein Antragsteller sieht nur **seine eigenen** Anträge und kann einen eigenen `PENDING`-Antrag **zurückziehen**. Gegen ein geschlossenes Konto kann kein Antrag gestellt werden.
+Die Seite hat zwei Reiter: **Konten** (die für dich sichtbaren Konten) und **Meine Anträge** (deine eigenen Anträge mit Status).
 
-Aufsichtsumfang (kaskadierend, vgl. [Organisation](Organisation)):
+### Wer welches Konto sieht
 
-- Ein **Offizier** beaufsichtigt seine eigene Staffel, ein **SK-Lead** sein Spezialkommando — jeweils das eigene `ORG_UNIT`-Konto.
-- Eine **Bereichsleitung** sieht zusätzlich kaskadierend die Konten der untergeordneten Staffeln/SKs (nur lesend); Anträge darf sie nur auf ihrem **eigenen** `AREA`-Konto stellen.
-- Die **Organisationsleitung (OL)** sieht kaskadierend `CARTEL` + alle `AREA`- und `ORG_UNIT`-Konten; Anträge nur auf dem `CARTEL`-Konto.
+- **KRT-/Kartell-Konto:** für **alle** Mitglieder sichtbar.
+- **Beaufsichtigte Konten (kaskadierend, vgl. [Organisation](Organisation)):** ein **Offizier** sieht das Konto seiner eigenen Staffel, ein **SK-Lead** das seines Spezialkommandos; eine **Bereichsleitung** zusätzlich kaskadierend die Konten der untergeordneten Staffeln/SKs; die **Organisationsleitung (OL)** das Kartell-Konto plus alle Bereichs- und Org-Einheits-Konten.
+- **Sonderkonten:** automatisch für OL-Mitglieder und Bereichsleiter (rein lesend).
+- **Freigeschaltete Konten:** der **Kontoverantwortliche** (siehe unten) kann ein Konto zusätzlich für weitere Personen sichtbar machen — etwa für bestimmte Unterränge, alle Mitglieder der Org-Einheit oder einzeln benannte Nutzer.
 
-Untergeordnete Konten, die per Drill-down erreichbar sind, bleiben **nur Lesesicht** — Anträge gehen ausschließlich auf das Konto der eigenen Ebene. Bankmitarbeiter und Bankleitung erreichen diese Offiziers-Oberfläche nur, soweit der Aufsichtsscope sie selbst abdeckt; ein einfaches Mitglied sieht hier nichts.
+Die Seite listet nur **aktive** Konten; geschlossene Konten erscheinen dort nicht. Pro Konto werden Kontostand, der **30-Tage-Trend** (vorzeichenfarbige Veränderung plus Sparkline, wie in der Bankübersicht) und — falls gesetzt — das **Kontostandsziel** mit Fortschritt angezeigt.
 
-Beim Anlegen eines Antrags werden die Bankleitung und die für das Konto berechtigten Bankmitarbeiter per [Benachrichtigung](Benachrichtigungen) informiert.
+### Kontoverantwortliche/r, Sichtbarkeit und Ziel
+
+Jedes Org-Einheits-Konto hat eine/n **Kontoverantwortliche/n**, abgeleitet aus der Führung: das Staffelkonto der Staffelleiter, das SK-Konto der SK-Leiter, das Bereichskonto der Bereichsleiter, das Kartell-Konto die OL-Mitglieder gemeinsam. Der/die Verantwortliche kann das **Kontostandsziel** setzen und die **Sichtbarkeit** des Kontos konfigurieren. (Sonderkonten haben keine/n Verantwortliche/n; ihre Sichtbarkeit pflegen OL-Mitglieder oder die Bankleitung.) Das Kontostandsziel dürfen außerdem zugriffsberechtigte Bankmitarbeiter setzen.
+
+### Read-only-Detailansicht
+
+Ein Klick auf ein sichtbares Konto öffnet eine **schreibgeschützte Detailansicht** wie für Bankmitarbeiter — inklusive **Buchungshistorie** und Abruf eines **Kontoauszugs (PDF)**. Es lässt sich nichts ein-, aus- oder umbuchen. Die **Halter-Spalte** (welcher Spieler das Geld physisch hält) ist hier ausgeblendet — auch im Kontoauszug; Bankmitarbeiter behalten die vollständige Ansicht.
+
+### Anträge stellen
+
+**Wer ein Konto sehen darf, darf darauf auch Anträge stellen.** Möglich sind **Einzahlung, Auszahlung und Transfer** (ein Transfer geht vom sichtbaren Quellkonto auf ein beliebiges aktives Zielkonto). Ein Antrag bewegt zunächst **kein Geld** — er ist offen (`PENDING`) und außerhalb des Hauptbuchs. Erst wenn ein **Bankmitarbeiter** ihn **bestätigt**, wird real gebucht; dabei werden Halter und Transfergebühr erfasst und die Kontodeckung erneut geprüft. Lehnt das Bankpersonal ab, bewegt sich nichts. Ein Antragsteller sieht nur **seine eigenen** Anträge und kann einen eigenen offenen Antrag **zurückziehen**. Gegen ein geschlossenes Konto kann kein Antrag gestellt werden. Sonderkonten und das Bankbetriebskonto können nicht **Quelle** eines Antrags sein.
+
+Beim Anlegen eines Antrags werden die Bankleitung und die für das Konto berechtigten Bankmitarbeiter per [Benachrichtigung](Benachrichtigungen) informiert; über das Ergebnis (Bestätigung/Ablehnung) wird der Antragsteller benachrichtigt.
+
+### Genehmigungslimits und „Fremde Anträge"
+
+Pro Konto und Personengruppe (Unterränge, alle Mitglieder, einzelne Nutzer) kann ein **Genehmigungslimit** gelten — ein Betrag, bis zu dem ohne zusätzliche Freigabe beantragt werden darf; ohne Limit gilt „unbegrenzt". Limits konfigurieren die/der Kontoverantwortliche, die Bankleitung oder ein Admin; allen Sichtberechtigten werden sie im Kontodetail nur angezeigt.
+
+Übersteigt ein Antrag das Limit, braucht er eine **zweistufige Freigabe**: Zuerst gibt die/der **Kontoverantwortliche** den Antrag im Reiter **„Fremde Anträge"** (die Anträge auf den von ihr/ihm verantworteten Konten) frei; danach kann ein **Bankmitarbeiter** bestätigen, muss dabei aber das Pflichtfeld **„Freigabe durch Kontoverantwortlichen erfolgt"** ankreuzen. Ohne diese Freigabe lässt sich ein solcher Antrag nicht bestätigen.
 
 ## Optimistic Locking
 
