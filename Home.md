@@ -7,7 +7,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 ## Schnelleinstieg nach Rolle
 
 - **Du bist neu hier?** Lies zuerst [Erste Schritte](Erste-Schritte), [Rollen & Berechtigungen](Rollen-und-Berechtigungen) und [Organisation](Organisation). Wer sich mit Discord anmelden will: [Discord-Anmeldung](Discord-Anmeldung).
-- **Staffel-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, eigene [Bewertungen](Befoerderungssystem) prüfen.
+- **Staffel-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, eigene [Bewertungen](Befoerderungssystem) prüfen, [Raffinerie](Raffinerie), [Lager](Lager).
 - **Einsatz-Manager** — [Einsätze](Einsätze) planen, durchführen und über [Operationen](Operationen) abrechnen (Finanzen & Auszahlungen).
 - **Logistiker** — [Warenaufträge](Warenauftraege) (inkl. Item-Aufträge und Material-Eintragungen), [Raffinerie](Raffinerie), [Lager](Lager).
 - **Offizier** — alles oben plus stafffelinterne Einsatz-Verwaltung und das [Beförderungssystem](Befoerderungssystem) der eigenen Staffel. Der Admin-Bereich (Stammdaten) ist Admins vorbehalten.
