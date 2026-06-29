@@ -92,7 +92,7 @@ Auf der [Startseite](Home) erscheinen alle Einsätze mit geplantem Start in den 
 
 - **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** öffentlich — **sowie alle öffentlichen Einsätze** anderer Einheiten. Anders als die frühere Einzel-Kachel ist die 7-Tage-Übersicht damit bewusst **organisationsweit** (fremde Einheiten nur mit ihren öffentlichen Einsätzen).
 - **Gäste/Outsider** sehen nur öffentliche geplante/aktive Einsätze; interne Einsätze und die Beschreibung bleiben verborgen.
-- **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu **deiner** Staffel, trägt die Kachel die Markierung **„Meine Einheit"**.
+- **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Kachel die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
 
 Jede Kachel zeigt dieselben Angaben wie früher die Einzel-Kachel: Name, **Verantwortliche Einheit** (bzw. **Keine**, wenn herrenlos), Status, Treffen im Teamspeak, Serverjoin, optionaler Kalenderlink und den Knopf **„Einsatz öffnen"**. Die **Beschreibung wird nach drei Zeilen abgeschnitten** — den vollständigen Text findest du auf der Einsatz-Detailseite.
 
