@@ -33,6 +33,16 @@ Eine **brandneue** Discord-Anmeldung (also ein Account, den es im Basetool noch 
 
 > **Auch normale Neu-Accounts durchlaufen die Freigabe.** Als Absicherung gegen eine Fehlkonfiguration durchläuft seit v0.7.0 **jeder** neu angelegte Account ohne Admin-Rechte diese Freigabe — egal ob er über Discord oder über Benutzername/Passwort entstanden ist. **Bestehende** Accounts bleiben unverändert aktiv.
 
+## Schon ein Konto? Doppelte Registrierung wird abgewiesen
+
+Damit Bestandsmitglieder beim ersten Discord-Login nicht **versehentlich ein zweites Konto** anlegen, prüft das Basetool eine **brandneue** Discord-Anmeldung gegen die vorhandenen Konten: Passt dein **Discord-Benutzername**, dein **Server-Nickname** (der „Nick" im Kartell-Server) oder deine **E-Mail** bereits zu einem bestehenden Account, wird die Discord-**Erstanmeldung abgewiesen**. Du bekommst dann den Hinweis, dein **bestehendes Konto** stattdessen mit Discord zu **verknüpfen** (siehe **„Bestehenden Account nachträglich mit Discord verknüpfen"** weiter unten) — statt dich neu zu registrieren.
+
+- Es entsteht dabei **kein** neues Konto und **kein** Wartezustand — die Anmeldung wird schlicht nicht durchgeführt.
+- Das nachträgliche **Verknüpfen** über die Kontoverwaltung wird davon **nie** blockiert (dort bist du ja bereits an deinem Account angemeldet).
+- Findet sich **keine** Übereinstimmung, läuft alles wie gewohnt: die Anmeldung landet im normalen Wartezustand „Freigabe ausstehend".
+
+> Diese Doppel-Konto-Prüfung ist eine **serverseitig eingerichtete** Absicherung und greift „fail-open": Lässt sie sich im Moment nicht zweifelsfrei durchführen, wird die Anmeldung **nicht** blockiert, sondern läuft normal in den Wartezustand — ein Admin erkennt eine doppelte Anmeldung dann weiterhin in der Freigabe-Warteschlange. Geprüfte Namen, E-Mail und Discord-Kennung landen dabei **nie** im Log.
+
 ## Bestehenden Account nachträglich mit Discord verknüpfen
 
 Hast du **bereits** einen Basetool-Account (per Benutzername/Passwort) und möchtest dich künftig auch mit Discord anmelden, **verknüpfst** du Discord mit deinem bestehenden Account. Das läuft über die **Keycloak-Kontoverwaltung**:
@@ -48,7 +58,7 @@ Hast du **bereits** einen Basetool-Account (per Benutzername/Passwort) und möch
 - **Deine Rechte ändern sich nicht.** Das Verknüpfen fügt deinem bereits aktiven Account nur eine weitere Anmeldemethode hinzu — es setzt **keine** Freigabe in Gang und ändert weder Rollen noch Daten. Der Wartezustand „Freigabe ausstehend" betrifft ausschließlich **brandneue** Selbst-Registrierungen, nicht das nachträgliche Verknüpfen.
 - **Ein Discord-Account pro Basetool-Account.** Jede Discord-Identität kann nur mit **einem** Basetool-Account verbunden sein. Ein Discord-Account, der bereits woanders verknüpft ist, lässt sich kein zweites Mal verknüpfen.
 - **Der Verknüpfungs-Status wird zuverlässig erkannt — egal wie und wann du verknüpft hast.** In der Mitgliederverwaltung erscheint bei verknüpften Konten ein Discord-Symbol. Dieser Hinweis stimmt unabhängig davon, ob der Account direkt über Discord entstanden ist oder ein bestehendes Passwort-Konto erst später mit Discord verknüpft wurde — und unabhängig vom Anmeldeweg (auch nach einem normalen Passwort-Login). Angezeigt wird stets nur, **ob** eine Verknüpfung besteht, nie die Discord-Kennung.
-- **Erst verknüpfen, dann mit Discord anmelden.** Verknüpfe am besten **zuerst** über die Kontoverwaltung. Klickst du als Bestandsnutzer einfach „Mit Discord anmelden", **ohne** vorher zu verknüpfen, wird die Discord-Identität nur über die Discord-Kennung erkannt (nie über deinen Benutzernamen) und kann als **neue** Registrierung im Wartezustand landen — nicht auf deinem bestehenden Account. Der zuverlässige Weg ist die Verknüpfung über die Kontoverwaltung.
+- **Erst verknüpfen, dann mit Discord anmelden.** Verknüpfe am besten **zuerst** über die Kontoverwaltung. Meldest du dich als Bestandsnutzer einfach über „Mit Discord anmelden" an, **ohne** vorher zu verknüpfen, erkennt das Tool deine Discord-Identität nur über die Discord-Kennung (**nie** über deinen Benutzernamen). Stimmt dein Discord-Benutzername, dein Server-Nickname oder deine E-Mail mit einem vorhandenen Konto überein, wird diese Erstanmeldung **abgewiesen** — mit der Bitte, stattdessen zu verknüpfen (siehe **„Schon ein Konto? Doppelte Registrierung wird abgewiesen"** oben); es entsteht also **kein** doppeltes Konto. Der zuverlässige Weg bleibt: zuerst verknüpfen.
 
 ## Verwandte Seiten
 

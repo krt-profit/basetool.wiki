@@ -8,7 +8,11 @@ In der Sidebar gibt es einen Discord-Login (auch direkt auf der Keycloak-Login-S
 
 ### Wie verbinde ich meinen bestehenden Account mit Discord?
 
-Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Daten in Keycloak bearbeiten"** und verbinde Discord dort unter **Kontosicherheit → Verknüpfte Konten**. Dabei greift dieselbe Mitgliedschafts-Prüfung (das-kartell + KRT-Mitglied), deine Rechte ändern sich aber nicht. Klicke **nicht** einfach „Mit Discord anmelden", ohne vorher zu verknüpfen — eine Discord-Anmeldung wird nur über die Discord-Identität erkannt und kann sonst als neue, freigabepflichtige Registrierung landen statt auf deinem Konto. Schritt für Schritt: [Discord-Anmeldung](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen).
+Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Daten in Keycloak bearbeiten"** und verbinde Discord dort unter **Kontosicherheit → Verknüpfte Konten**. Dabei greift dieselbe Mitgliedschafts-Prüfung (das-kartell + KRT-Mitglied), deine Rechte ändern sich aber nicht. Klicke **nicht** einfach „Mit Discord anmelden", ohne vorher zu verknüpfen: Passt dein Discord-Benutzername, Server-Nickname oder deine E-Mail zu deinem vorhandenen Konto, wird die Discord-Erstanmeldung **abgewiesen** mit der Bitte, stattdessen zu verknüpfen — so entsteht kein doppeltes Konto. Schritt für Schritt: [Discord-Anmeldung](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen).
+
+### Meine Discord-Anmeldung wird abgewiesen — „Konto existiert bereits". Warum?
+
+Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen Benutzername, Anzeigename oder E-Mail zu deinem Discord-Benutzernamen, deinem Server-Nickname oder deiner Discord-E-Mail passt. Damit kein zweites, doppeltes Konto entsteht, weist das Tool die **Discord-Erstanmeldung** in diesem Fall ab. Lösung: Melde dich mit deinem bestehenden Konto an und **verknüpfe** Discord über die Kontoverwaltung (siehe oben) — danach führt „Mit Discord anmelden" auf genau dieses Konto. Hast du gar kein Konto und der Name kollidiert nur zufällig, wende dich an einen Admin. Details: [Discord-Anmeldung](Discord-Anmeldung#schon-ein-konto-doppelte-registrierung-wird-abgewiesen).
 
 ### Warum bin ich plötzlich ausgeloggt?
 
