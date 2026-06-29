@@ -31,7 +31,8 @@ Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Be
 ## Einträge anlegen / ein- & ausbuchen
 
 - **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, optionale Verknüpfung zu Auftrag/Einsatz und Notiz. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
-- **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Umbuchung / Verkauf, siehe [Der Ausbuchen-Dialog](#der-ausbuchen-dialog)). Ein Teil-Transfer verringert die Quelle und legt am Ziel einen neuen Eintrag an.
+- **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Verkauf, siehe [Der Ausbuchen-Dialog](#der-ausbuchen-dialog)). „Ausbuchen" nimmt Bestand aus dem Lager.
+- **Umbuchen** — pro Eintrag in der Aktionen-Spalte (Doppelpfeil-Symbol, siehe [Der Umbuchen-Dialog](#der-umbuchen-dialog)): verschiebt Bestand, *ohne* ihn aus dem Lager zu nehmen — an einen anderen Ort/Nutzer oder zwischen deinem **persönlichen** Bestand und dem **gemeinsamen Lager**. Ein Teil-Transfer verringert die Quelle und legt einen neuen Eintrag an.
 - **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen (siehe [Bearbeiten je Eintrag](#bearbeiten-je-eintrag)).
 
 Schreibende Aktionen sind für **Logistiker+** bzw. den Besitzer im Owner-Scope freigegeben; reine Ansicht steht allen Mitgliedern offen.
@@ -50,10 +51,22 @@ Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint
 Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
 
 - **Zielbestand** und **Menge** — du gibst entweder an, **wie viel übrig bleiben** soll (Zielbestand), oder **wie viel du entnimmst** (Menge); die beiden Felder rechnen sich gegenseitig aus. Der Zielbestand darf 0 sein („alles entnehmen").
-- **Ausbuchungsart** — drei Möglichkeiten:
+- **Ausbuchungsart** — zwei Möglichkeiten:
   - **Einfache Ausbuchung** (Verbrauch): Die Menge verschwindet aus dem Lager.
-  - **Umbuchung**: Die Menge wandert an einen anderen Ort und/oder zu einem anderen **Nutzer**. Hier wählst du den **Ziel-Nutzer** und den **Ziel-Ort**. Gehört der Ziel-Nutzer mehreren Org-Einheiten an, kannst du zusätzlich die **Ziel-Org-Einheit** wählen, in die gebucht wird — sonst bleibt die Heim-Staffel des Ziels erhalten.
   - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
+
+> Das frühere **„Umbuchung"** (Verschieben an einen anderen Ort/Nutzer) ist aus dem Ausbuchen-Dialog in den eigenen [Umbuchen-Dialog](#der-umbuchen-dialog) gewandert. „Ausbuchen" nimmt Bestand also nur noch aus dem Lager (Verbrauch oder Verkauf).
+
+### Der Umbuchen-Dialog
+
+Beim Umbuchen eines Eintrags öffnet sich ein Dialog, der Bestand **innerhalb** des Lagers verschiebt (nichts wird verbraucht). Über **Zielbestand**/**Menge** legst du wie beim Ausbuchen fest, wie viel umgebucht wird; die **Umbuchungsart** bestimmt die Richtung:
+
+- **Ort / Nutzer** — die Menge wandert an einen anderen **Ort** und/oder zu einem anderen **Nutzer** (die frühere „Umbuchung"). Gehört der Ziel-Nutzer mehreren Org-Einheiten an, kannst du zusätzlich die **Ziel-Org-Einheit** wählen, in die gebucht wird — sonst bleibt die Heim-Staffel des Ziels erhalten.
+- **Persönlich ↔ Lager** — schaltet die Markierung „persönlich" um (nur in „Mein Lager"). Die Richtung ergibt sich aus dem Eintrag:
+  - Ein **persönlicher** Eintrag wird **ins gemeinsame Lager** umgebucht — die persönliche Markierung entfällt, die umgebuchte Menge gehört fortan zum Staffel-/SK-Bestand. Gehörst du mehreren Org-Einheiten an, wählst du die Ziel-Org-Einheit; bei genau einer wird diese automatisch verwendet.
+  - Ein **geteilter** Eintrag wird **als persönlich** umgebucht — die Menge ist danach nur für dich sichtbar. Einträge, die einem [Warenauftrag](Warenauftraege) oder [Einsatz](Einsätze) zugeordnet sind, lassen sich nicht als persönlich umbuchen.
+
+Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **globalen Lager** (`/inventory/all`) bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
 
 ### Markierte ausbuchen (Sammel-Ausbuchung)
 
@@ -71,6 +84,7 @@ Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeil
 - **Einsatz** — ein Dropdown verknüpft den Eintrag mit einem [Einsatz](Einsätze) (oder hebt die Verknüpfung auf).
 - **Notiz** — über das Stift-Symbol legst du eine Notiz an oder bearbeitest sie; eine vorhandene Notiz wird unter dem Eintrag angezeigt.
 - **Ausbuchen** — das Ausbuchen-Symbol öffnet den oben beschriebenen [Ausbuchen-Dialog](#der-ausbuchen-dialog) für genau diesen Eintrag.
+- **Umbuchen** — das Doppelpfeil-Symbol öffnet den [Umbuchen-Dialog](#der-umbuchen-dialog) für genau diesen Eintrag (Ort/Nutzer oder Persönlich ↔ Lager).
 
 Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
 
@@ -98,7 +112,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Aktion | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
 | Lager ansehen | x | x | x | x |
-| Eigene / persönliche Einträge ein- & ausbuchen | x | x | x | x |
+| Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x | x |
 | Bestände der Org-Einheit verwalten | | x | x | x |
 
 Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch, Admins org-übergreifend. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
