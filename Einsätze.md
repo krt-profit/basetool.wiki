@@ -63,11 +63,12 @@ Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Ein
 Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only** — anonyme und rollenlose Gäste haben hier keinen Zugriff. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
 ### Verwaltung (`?tab=verw`)
-Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager** und die Löschaktion (nur Admin).
+Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager**, die **Verantwortliche Einheit** und die Löschaktion (nur Admin).
 
 - **Ablauf** — die sortierbare Schrittliste (Titel und optional Zeit/Ort). Hier legst du Schritte an, sortierst sie um und entfernst sie; in der Übersicht erscheinen sie als Checkliste, deren Häkchen du live für alle setzt.
 - **Co-Manager** — weitere Nutzer, die den Einsatz mitverwalten dürfen.
 - **Besitzer** — Owner des Einsatzes (Standard: der Ersteller); übertragbar.
+- **Verantwortliche Einheit** — die Org-Einheit (Staffel/SK/Bereich/OL), der der Einsatz zugeordnet ist, lässt sich hier **nachträglich ändern** oder auf **Keine** (herrenloser Leitungs-Einsatz) setzen — früher war sie nach dem Anlegen fest. Die Auswahl bietet die dir zuweisbaren Einheiten; die **Sichtbarkeit** des Einsatzes richtet sich danach neu aus (siehe „Wer darf was?"), und die Änderung wird im [Aktivitätsprotokoll](Administration) erfasst. Wer den **Besitzer** wechseln darf, darf auch die Einheit ändern (Admin, zuständiger Offizier oder der Einsatz-Besitzer); Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können sie **nicht** ändern.
 - **Partyleiter** — ein bestehender Nutzer **oder** ein freier (auch anonymer) Name. Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
 - **Tatsächlicher Start / tatsächliches Ende** — neben den geplanten Zeiten trägst du im Stammdaten-Formular die **tatsächlichen** Start- und Endzeiten ein. Je Feld gibt es einen **„Jetzt"-Knopf**, der die aktuelle Uhrzeit übernimmt (er wird sofort gespeichert). Sobald ein **tatsächlicher Start** gesetzt ist, schaltet sich auf dem Crew-Board das **Ein-/Auschecken** frei; mit gesetztem **tatsächlichem Ende** werden die **Teilnahme-Anteile** für die Auszahlung endgültig.
 
@@ -93,6 +94,8 @@ Auf der [Startseite](Home) zeigt das Banner **„Nächster Einsatz"** den nächs
 - Bereichsleitung → der nächste über ihre untergeordneten Staffeln/SKs; Organisationsleitung → über alle Org-Einheiten.
 - Nutzer **ohne** Org-Einheit (anonym, brandneues Konto, Admin im „Alle Staffeln"-Modus) → der organisationsweit nächste Einsatz (für Gäste nur öffentlich).
 
+Neben Name, Status und Zeitplan zeigt das Banner auch die **Verantwortliche Einheit** des Einsatzes (bzw. **Keine**, wenn herrenlos).
+
 Abgeschlossene/abgebrochene Einsätze tauchen im Banner nie auf, auch nicht mit Zukunfts-Startzeit.
 
 ## Wer darf was?
@@ -105,7 +108,10 @@ Abgeschlossene/abgebrochene Einsätze tauchen im Banner nie auf, auch nicht mit 
 | Finanz-Ledger sehen / Finanz-Eintrag anlegen | | x | x | x | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |
+| Besitzer oder **Verantwortliche Einheit** ändern | | x¹ | x¹ | x | x |
 | Einsatz löschen | | | | | x |
+
+¹ Nur am **eigenen** Einsatz (als Besitzer). Offizier/Admin dürfen es auch ohne Besitz, im eigenen Org-Einheit-Scope; Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können den Besitzer/die Einheit **nicht** ändern.
 
 Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, autoritative Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
