@@ -86,17 +86,17 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 - **Nur für Mitglieder:** das Finanz-Ledger.
 - **Für Outsider unsichtbar:** interne sowie vergangene (`Abgeschlossen`/`Abgebrochen`) Einsätze.
 
-## Nächster Einsatz (Startseite)
+## Einsätze der nächsten 7 Tage (Startseite)
 
-Auf der [Startseite](Home) zeigt das Banner **„Nächster Einsatz"** den nächsten geplanten/aktiven Einsatz **deiner eigenen Org-Einheit(en)** — nicht den organisationsweit nächsten:
+Auf der [Startseite](Home) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** als Kacheln — der **nächstgelegene Start zuerst**, danach aufsteigend. (Früher zeigte die Startseite nur die eine Kachel „Nächster Einsatz".)
 
-- Einfaches Mitglied → der nächste Einsatz der eigenen Staffel/SK (intern **und** öffentlich).
-- Bereichsleitung → der nächste über ihre untergeordneten Staffeln/SKs; Organisationsleitung → über alle Org-Einheiten.
-- Nutzer **ohne** Org-Einheit (anonym, brandneues Konto, Admin im „Alle Staffeln"-Modus) → der organisationsweit nächste Einsatz (für Gäste nur öffentlich).
+- **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** öffentlich — **sowie alle öffentlichen Einsätze** anderer Einheiten. Anders als die frühere Einzel-Kachel ist die 7-Tage-Übersicht damit bewusst **organisationsweit** (fremde Einheiten nur mit ihren öffentlichen Einsätzen).
+- **Gäste/Outsider** sehen nur öffentliche geplante/aktive Einsätze; interne Einsätze und die Beschreibung bleiben verborgen.
+- **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu **deiner** Staffel, trägt die Kachel die Markierung **„Meine Einheit"**.
 
-Neben Name, Status und Zeitplan zeigt das Banner auch die **Verantwortliche Einheit** des Einsatzes (bzw. **Keine**, wenn herrenlos).
+Jede Kachel zeigt dieselben Angaben wie früher die Einzel-Kachel: Name, **Verantwortliche Einheit** (bzw. **Keine**, wenn herrenlos), Status, Treffen im Teamspeak, Serverjoin, optionaler Kalenderlink und den Knopf **„Einsatz öffnen"**. Die **Beschreibung wird nach drei Zeilen abgeschnitten** — den vollständigen Text findest du auf der Einsatz-Detailseite.
 
-Abgeschlossene/abgebrochene Einsätze tauchen im Banner nie auf, auch nicht mit Zukunfts-Startzeit.
+Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-Startzeit. Steht in den nächsten 7 Tagen nichts an, zeigt der Bereich einen entsprechenden Hinweis.
 
 ## Wer darf was?
 
