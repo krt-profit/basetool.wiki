@@ -21,10 +21,10 @@ Auf **jeder** angemeldeten Seite sitzt oben rechts ein Glocken-Symbol. Solange d
 |:--|:--|
 | **Einzelne als gelesen markieren** | Setzt genau diese Benachrichtigung auf gelesen. |
 | **Alle als gelesen markieren** | Markiert alle ungelesenen auf einmal. |
-| **Einzelne löschen** | Entfernt eine Benachrichtigung dauerhaft — egal ob gelesen oder ungelesen. |
-| **Gelesene aufräumen** | Löscht alle bereits gelesenen Benachrichtigungen in einem Schritt. |
+| **Einzelne löschen** | Entfernt eine Benachrichtigung sofort und dauerhaft — egal ob gelesen oder ungelesen. Ohne Rückfrage. |
+| **Gelesene aufräumen** | Löscht alle bereits gelesenen Benachrichtigungen in einem Schritt (mit Sicherheitsabfrage). |
 
-Löschen ist jederzeit möglich und unabhängig vom automatischen Aufräumen (siehe unten). Da der Posteingang an dein Konto gebunden ist, kannst du nur deine eigenen Benachrichtigungen lesen, markieren oder löschen.
+Löschen ist jederzeit möglich und unabhängig vom automatischen Aufräumen (siehe unten). Da der Posteingang an dein Konto gebunden ist, kannst du nur deine eigenen Benachrichtigungen lesen, markieren oder löschen. Das Löschen einer **einzelnen** Benachrichtigung erfolgt ohne Bestätigungsabfrage; nur das Sammel-Aufräumen der gelesenen Benachrichtigungen fragt vorher nach.
 
 ### Automatisches Aufräumen (~90 Tage)
 
