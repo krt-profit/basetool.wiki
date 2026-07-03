@@ -1,6 +1,6 @@
 # Benachrichtigungen
 
-Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, eine neue Discord-Anmeldung — bekommst du eine In-App-Benachrichtigung. Alles spielt sich innerhalb des Tools ab: Es gibt **keine** E-Mail-, Discord- oder Browser-Push-Benachrichtigungen.
+Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, eine neue Discord-Anmeldung — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab — es gibt keine Discord- oder Browser-Push-Benachrichtigungen. Rund um die Kontofreigabe verschickt das Tool zusätzlich zwei gezielte **E-Mails**: an neue Nutzer, sobald ihre Registrierung freigegeben oder abgelehnt wird, und an alle Admins, sobald eine neue Registrierung auf Freigabe wartet (siehe [Discord-Anmeldungen (für Admins)](#discord-anmeldungen-für-admins)). Diese beiden E-Mails setzen einen serverseitig eingerichteten Mailserver voraus; ohne ihn entfallen sie lautlos, während die In-App-Benachrichtigungen unverändert kommen.
 
 Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
 
@@ -50,7 +50,7 @@ Außerdem informiert das System über kontorelevante Vorgänge (z. B. Kontofreig
 
 ## Discord-Anmeldungen (für Admins)
 
-Reicht sich jemand neu über Discord an und wartet auf Freigabe, werden die zuständigen Stellen über das Benachrichtigungssystem informiert, damit die Anmeldung nicht liegen bleibt. Die Freigabe selbst läuft über den Admin-Bereich — siehe [Discord-Anmeldung](Discord-Anmeldung) und [Administration](Administration).
+Reicht sich jemand neu über Discord — oder per Benutzername/Passwort — an und wartet auf Freigabe, werden **alle Admins** informiert, damit die Anmeldung nicht liegen bleibt: über eine **In-App-Benachrichtigung** und zusätzlich per **E-Mail** an jeden Admin mit hinterlegter Adresse. So bekommst du eine offene Freigabe auch mit, wenn du gerade nicht im Tool angemeldet bist. Der E-Mail-Versand ist „best effort" und setzt einen konfigurierten Mailserver voraus — steht keiner bereit, entfällt die Mail lautlos, die In-App-Benachrichtigung kommt trotzdem. Die Freigabe selbst läuft über den Admin-Bereich — siehe [Discord-Anmeldung](Discord-Anmeldung) und [Administration](Administration).
 
 ## Regeln verwalten (Admins)
 
