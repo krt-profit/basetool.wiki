@@ -16,6 +16,7 @@
 
 **Material & Bestand**
 - [Lager](Lager)
+- [Materialbörse](Materialboerse)
 - [Handel](Materialien)
 - [Hangar](Hangar)
 - [Persönliches Inventar](Persoenliches-Inventar)

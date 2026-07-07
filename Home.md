@@ -38,13 +38,14 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen.
 - **[Raffinerie](Raffinerie)** — Refining-Jobs planen, per Screenshot-Import vorausfüllen und das Ergebnis ins Lager buchen.
 - **[Lager](Lager)** & **[Handel](Materialien)** — Bestände führen; Preis-Übersicht, Profitberechnung und Blueprint-Verfügbarkeit über UEX-Daten.
+- **[Materialbörse](Materialboerse)** — org-weiter Marktplatz: Überschüsse aus dem Lager zum Tausch freigeben, Angebote anderer entdecken und Interesse anmelden. Standort bleibt privat, Interessenten-Namen sieht nur der Anbieter.
 - **[Hangar](Hangar)** — eigene Flotte (serverseitig durchsuch- und seitenweise ladbar) + eine **Org-Einheitsübersicht** über alle sichtbaren Org-Einheiten; Import aus den gängigen Flotten-Exporten.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
 - **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit.
 - **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht; kontogebundene Sitze spiegeln die auf der Seite **Leitung** vergebenen Führungsränge.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Inbox unter `/notifications`.
-- **Audit-Logs** — das gemeinsame Aktivitätsprotokoll (Administration → System & Daten) protokolliert lückenlos und unveränderbar **neun** Bereiche: Bank, Lager, Aufträge, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitglieder und Beförderung. Nur für Admins, je Bereich mit Filter (Zeitraum/Akteur/Ereignistyp), PDF-/JSON-Export und Aufbewahrungs-Bereinigung. Siehe [Administration](Administration).
+- **Audit-Logs** — das gemeinsame Aktivitätsprotokoll (Administration → System & Daten) protokolliert lückenlos und unveränderbar **zehn** Bereiche: Bank, Lager, Aufträge, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitglieder, Beförderung und Materialbörse. Nur für Admins, je Bereich mit Filter (Zeitraum/Akteur/Ereignistyp), PDF-/JSON-Export und Aufbewahrungs-Bereinigung. Siehe [Administration](Administration).
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
 
 ---
