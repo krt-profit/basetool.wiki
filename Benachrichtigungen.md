@@ -1,6 +1,6 @@
 # Benachrichtigungen
 
-Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, eine neue Discord-Anmeldung — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab — es gibt keine Discord- oder Browser-Push-Benachrichtigungen. Rund um die Kontofreigabe verschickt das Tool zusätzlich zwei gezielte **E-Mails**: an neue Nutzer, sobald ihre Registrierung freigegeben oder abgelehnt wird, und an alle Admins, sobald eine neue Registrierung auf Freigabe wartet (siehe [Discord-Anmeldungen (für Admins)](#discord-anmeldungen-für-admins)). Diese beiden E-Mails setzen einen serverseitig eingerichteten Mailserver voraus; ohne ihn entfallen sie lautlos, während die In-App-Benachrichtigungen unverändert kommen.
+Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, Interesse an einem deiner Materialbörse-Angebote, eine neue Discord-Anmeldung — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab — es gibt keine Discord- oder Browser-Push-Benachrichtigungen. Rund um die Kontofreigabe verschickt das Tool zusätzlich zwei gezielte **E-Mails**: an neue Nutzer, sobald ihre Registrierung freigegeben oder abgelehnt wird, und an alle Admins, sobald eine neue Registrierung auf Freigabe wartet (siehe [Discord-Anmeldungen (für Admins)](#discord-anmeldungen-für-admins)). Diese beiden E-Mails setzen einen serverseitig eingerichteten Mailserver voraus; ohne ihn entfallen sie lautlos, während die In-App-Benachrichtigungen unverändert kommen.
 
 Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
 
@@ -43,6 +43,7 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | **Neuer Warenauftrag** angelegt | Offiziere der zuständigen Staffel bzw. Leads des zuständigen Spezialkommandos, die Logistiker dieser Einheit **und** die Admins — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenauftraege](Warenauftraege). |
 | **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
 | **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
+| **Interesse an einem Materialbörse-Angebot** angemeldet | Der **Anbieter** des Angebots — sobald ein Mitglied Interesse an einem seiner Angebote anmeldet, samt Name des Interessenten und Material. Da sich niemand in ein eigenes Angebot eintragen kann, betrifft es nie das eigene. Ein erneutes Anmelden nach einem Zurückziehen löst eine frische Benachrichtigung aus; ein doppeltes Anmelden nicht. Siehe [Materialboerse](Materialboerse). |
 
 Außerdem informiert das System über kontorelevante Vorgänge (z. B. Kontofreigaben), für die ebenfalls die Bank-Selektoren greifen. Welche Auslöser konkret aktiv sind, hängt von den geseedeten und admin-gepflegten Regeln ab — bei Abweichungen zählt immer der Code.
 
@@ -90,7 +91,7 @@ Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen
 | **Bestimmter Nutzer** | Genau eine Person, angegeben über ihre Benutzer-ID. |
 | **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. Welches Konto gemeint ist, ergibt sich aus dem Ereignis — du musst hier nichts weiter angeben. |
 | **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter, OL-Mitglieder bzw. Profit-Bereichsleiter — je nach Kontoart). Auch das Konto kommt aus dem Ereignis. |
-| **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde). Auch das kommt aus dem Ereignis selbst. |
+| **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde, oder der Anbieter, an dessen Materialbörse-Angebot jemand Interesse angemeldet hat). Auch das kommt aus dem Ereignis selbst. |
 
 Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.
 
@@ -111,6 +112,7 @@ Die maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://githu
 
 - [Warenauftraege](Warenauftraege) — löst die Standard-Auftragsbenachrichtigung aus
 - [Kartellbank](Kartellbank) — Antrags- und Kontobenachrichtigungen
+- [Materialboerse](Materialboerse) — benachrichtigt den Anbieter bei neuem Interesse
 - [Discord-Anmeldung](Discord-Anmeldung) — neue Anmeldungen zur Freigabe
 - [Administration](Administration) — Regelverwaltung
 - [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen) — wer welche Rolle hat

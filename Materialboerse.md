@@ -51,6 +51,8 @@ Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {
 
 Bei einem **fremden** Angebot klickst du **„Interesse anmelden"**. Damit trägst du dich als Interessent ein, sodass der Anbieter dich sehen und die Verhandlung aufnehmen kann. Der Knopf wechselt zu **„Interesse zurückziehen"** — du kannst dich also jederzeit wieder austragen. Für dein eigenes Angebot gibt es diesen Knopf nicht.
 
+Sobald du Interesse anmeldest, erhält der Anbieter automatisch eine **[Benachrichtigung](Benachrichtigungen)** (mit deinem Namen und dem Material) — er muss die Börse dafür nicht ständig im Blick behalten. Ein bloßes Zurückziehen benachrichtigt niemanden; meldest du dich nach einem Zurückziehen erneut an, wird eine frische Benachrichtigung ausgelöst.
+
 ## Eigene Angebote verwalten
 
 Bei deinem eigenen Angebot hast du zwei Aktionen:
