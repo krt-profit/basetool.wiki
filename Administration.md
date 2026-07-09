@@ -21,6 +21,12 @@ Eine **Discord-Spalte** zeigt nur, **ob** ein Konto mit Discord verknüpft ist (
 
 Die **Status-Spalte** zeigt, ob das Konto noch in Keycloak existiert: **„In Keycloak"** (grün) für aktive Login-Konten, **„Nicht in Keycloak"** (rot) für Mitglieder, deren Login bereits entfernt wurde (z. B. nach dem Ausscheiden aus der Organisation).
 
+#### Mitgliederdaten synchronisieren
+
+Die Mitgliederliste ist ein lokaler Spiegel der Login-Konten aus Keycloak. Das Basetool gleicht diesen Spiegel **automatisch stündlich** ab: neue Konten tauchen auf, entzogene Logins wechseln auf Status „Nicht in Keycloak", und geänderte Rollen/Ränge werden übernommen.
+
+Wer nicht bis zum nächsten stündlichen Lauf warten möchte, stößt den Abgleich mit dem Knopf **„Jetzt synchronisieren"** (oben rechts über der Liste) von Hand an. Nach Abschluss erscheint eine kurze Bestätigung und die Liste lädt direkt mit dem aktuellen Stand neu — ohne Seitenwechsel. Ist Keycloak gerade nicht erreichbar, meldet der Knopf das als Fehler, statt still nichts zu tun. Der Knopf ist Admins vorbehalten.
+
 #### Mitglied endgültig löschen
 
 Ausgeschiedene Mitglieder lassen sich aus der Liste **endgültig löschen** (Papierkorb-Symbol in der Aktion-Spalte). Diese Aktion erscheint **nur** für Konten, deren Login bereits aus Keycloak entfernt wurde (Status „Nicht in Keycloak") — ein aktives Login lässt sich hier nicht löschen. Das Löschen ist endgültig und entfernt den Datensatz vollständig; es ist etwas anderes als das reine **Deaktivieren** einer Org-Einheit (Soft-Delete), bei dem die Daten erhalten bleiben.

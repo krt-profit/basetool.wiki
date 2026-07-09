@@ -18,6 +18,10 @@ Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen 
 
 Deine Browser-Session hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
 
+### „This session has been expired (concurrent logins)" — was heißt das?
+
+Diese Meldung kommt nicht von einem Absturz, sondern von der Begrenzung gleichzeitiger Anmeldungen: pro Konto sind **bis zu 10** parallele Sitzungen erlaubt (verschiedene Browser/Geräte — mehrere Tabs im selben Browser zählen als **eine** Sitzung). Meldest du dich von einem weiteren Gerät an und überschreitest das Limit, wird die **älteste** Sitzung beendet und zeigt beim nächsten Aufruf diese Meldung. Du bist dabei **nicht** ausgesperrt — die neueste Anmeldung gilt, einfach neu einloggen. Das Limit lag früher bei 2 und wurde angehoben, weil es Nutzer mit mehreren Geräten unnötig oft traf.
+
 ## Allgemein
 
 ### Warum sehe ich Daten X nicht?
