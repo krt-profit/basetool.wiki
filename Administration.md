@@ -23,9 +23,9 @@ Die **Status-Spalte** zeigt, ob das Konto noch in Keycloak existiert: **„In Ke
 
 #### Mitgliederdaten synchronisieren
 
-Die Mitgliederliste ist ein lokaler Spiegel der Login-Konten aus Keycloak. Das Basetool gleicht diesen Spiegel **automatisch stündlich** ab: neue Konten tauchen auf, entzogene Logins wechseln auf Status „Nicht in Keycloak", und geänderte Rollen/Ränge werden übernommen.
+Die Mitgliederliste ist ein lokaler Spiegel der Login-Konten aus Keycloak. Das Basetool gleicht diesen Spiegel **automatisch einmal täglich (nachts um 05:00)** ab: neue Konten tauchen auf, entzogene Logins wechseln auf Status „Nicht in Keycloak", und geänderte Rollen/Ränge werden übernommen. Der Abgleich ist ein Sicherheitsnetz gegen Abweichungen — beim Anmelden werden die Rollen eines Nutzers ohnehin sofort übernommen.
 
-Wer nicht bis zum nächsten stündlichen Lauf warten möchte, stößt den Abgleich mit dem Knopf **„Jetzt synchronisieren"** (oben rechts über der Liste) von Hand an. Nach Abschluss erscheint eine kurze Bestätigung und die Liste lädt direkt mit dem aktuellen Stand neu — ohne Seitenwechsel. Ist Keycloak gerade nicht erreichbar, meldet der Knopf das als Fehler, statt still nichts zu tun. Der Knopf ist Admins vorbehalten.
+Wer nicht bis zum nächsten nächtlichen Lauf warten möchte, stößt den Abgleich mit dem Knopf **„Jetzt synchronisieren"** (oben rechts über der Liste) von Hand an. Nach Abschluss erscheint eine kurze Bestätigung und die Liste lädt direkt mit dem aktuellen Stand neu — ohne Seitenwechsel. Ist Keycloak gerade nicht erreichbar, meldet der Knopf das als Fehler, statt still nichts zu tun. Der Knopf ist Admins vorbehalten.
 
 #### Mitglied endgültig löschen
 
