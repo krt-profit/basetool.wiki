@@ -52,7 +52,7 @@ Ein Statuswechsel auf *Abgeschlossen* oder *Abgelehnt* trennt alle verknüpften 
 
 | Spalte | Inhalt |
 |---|---|
-| **ID** | Anzeige-ID + Art-Badge (Material / Item) |
+| **ID** | Anzeige-ID + Art-Badge (Material / Item) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip) |
 | **Prio / Status** | Priorität und Status untereinander |
 | **Auftraggeber** | Org-Einheit-Kürzel über dem Handle |
 | **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei **beiden** Auftragsarten. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler). |
