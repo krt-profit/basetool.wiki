@@ -183,6 +183,10 @@ Die Freigaben durch **Bereichsleiter Profit** bzw. **Organisationsleitung** erfo
 
 **Direktbuchungen sind ebenfalls gedeckelt:** eine **direkte** Auszahlung oder ein direkter Transfer eines **Bankmitarbeiters** vom KRT-Konto **über der ersten Schwelle** wird abgelehnt — der Betrag muss dann über den Antrags- und Freigabeweg laufen. Die Bankleitung und Admins buchen unbeschränkt direkt.
 
+## Live-Aktualisierung
+
+Betrachten mehrere Nutzer dieselbe Bank-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**. Bucht, bestätigt oder storniert jemand eine Kontobewegung, bearbeitet eine Freigabe, einen Antrag, ein Konto oder die Kontoeinstellungen, ziehen die anderen Betrachter derselben Ansicht — Konto-Detail, Dashboard, Antrags-Warteschlange, Verwaltung, KRT-Freigaben und Org-Einheits-Bank — automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Weil jede Ansicht dabei den frischen Stand samt aktueller Version nachlädt, läuft ein zweiter Bearbeiter seltener in den unten beschriebenen 409-Konflikt. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
+
 ## Optimistic Locking
 
 Schreibvorgänge tragen eine Version. Bearbeitet jemand parallel denselben Datensatz, erscheint ein 409-Konflikt-Hinweis („bitte neu laden"). Lade die Seite dann neu und wiederhole die Aktion.

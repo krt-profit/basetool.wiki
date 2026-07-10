@@ -170,6 +170,15 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 - Über **„Eintragen"** (je Materialzeile) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
 - **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel, der Logistiker bzw. Lead/Offizier des bearbeitenden SK sowie ein Admin.
 
+## Live-Aktualisierung
+
+Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
+
+- **Warteschlange (Liste):** Legt jemand einen Auftrag an — auch ein **Gast ohne Login** — oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
+- **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
+
+Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
+
 ## Wer darf was?
 
 | Aktion | Anonym/Gast | Mitglied | Logistiker | Offizier | Admin |

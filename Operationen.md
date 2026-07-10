@@ -56,6 +56,9 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 
 > **Asymmetrie beim „Bezahlt"-Status:** Jeder **Einsatz-Manager** darf eine Auszahlung als **bezahlt markieren** — aber ein bestätigtes „bezahlt" wieder **zurückzunehmen** dürfen nur **Offiziere/Admins**. Das verhindert versehentliches Zurücksetzen.
 
+### Live-Aktualisierung
+Änderungen anderer Nutzer an einer Operation erscheinen **live, ohne die Seite neu zu laden** — genau wie auf der [Einsatz](Einsätze)-Seite. Speichert jemand die Kern-Daten (Name, Status, Beschreibung) oder markiert er eine Auszahlung als **bezahlt** (bzw. nimmt das zurück), aktualisiert sich die Ansicht auf allen anderen geöffneten Operations-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
+
 ## Sichtbarkeit (wer sieht eine Operation?)
 
 Operationen sind nie anonym sichtbar. Für angemeldete Nutzer gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
