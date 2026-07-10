@@ -9,11 +9,11 @@
 
 Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. Nur wer Mitglied einer profit-berechtigten Staffel oder eines profit-berechtigten SK ist (`is_profit_eligible`), darf Aufträge **sehen**, **bearbeiten** und sich für Material-Teilmengen **eintragen**.
 
-Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge **nur anlegen** — sonst nichts (wie ein anonymer Gast):
+Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, sieht die allgemeine Auftrags-Warteschlange **nicht** — darf aber die **eigenen** (von der eigenen Einheit gestellten) Aufträge einsehen und eingeschränkt bearbeiten (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)). Für Aufträge **fremder** Einheiten und die bearbeitende Seite gilt weiterhin:
 
-- In der Sidebar steht statt „Aufträge" der Punkt **„Auftrag anlegen"**.
-- Ein direkter Aufruf von `/orders` bzw. `/orders/{id}` wird auf das Anlege-Formular umgeleitet.
-- Das Backend liefert für solche Nutzer eine **leere Liste** bzw. `403` (auch auf Schreib- und Eintragungs-Endpunkten).
+- In der Sidebar steht statt „Aufträge" der Punkt **„Meine Aufträge"** (bzw. **„Auftrag anlegen"**, wenn die Einheit noch keine Aufträge gestellt hat).
+- Ein direkter Aufruf von `/orders` zeigt die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags liefert `403`.
+- Das Backend liefert für solche Nutzer auf der **allgemeinen** Warteschlange sowie auf den Bearbeitungs-/Eintragungs-Endpunkten der bearbeitenden Seite weiterhin eine **leere Liste** bzw. `403`.
 
 Admins haben immer Zugriff.
 
@@ -34,6 +34,17 @@ Daraus folgt die Sichtbarkeitsregel:
 > Die bearbeitende Einheit wird beim Anlegen gewählt und ist danach **nicht** über das normale Bearbeiten-Formular änderbar, sondern nur über das gezielte **Umschreiben**: Admins frei, ein Staffel-Logistiker nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK (Staffel → SK).
 
 > **Anonym erstellte Aufträge** (ohne Login) werden automatisch dem konfigurierten **Eingangs-Spezialkommando** zugewiesen. Ein Gast kann einen Auftrag also *absenden*, ihn danach aber **nicht** in der Liste weiterverfolgen (Liste/Detail erfordern eine Anmeldung).
+
+### Eigene Aufträge des Auftraggebers
+
+Auch wenn der Auftraggeber grundsätzlich **keine** Sichtbarkeit auf die allgemeine Warteschlange gewährt, darf ein **Mitglied der auftraggebenden Einheit** die von seiner Einheit **gestellten** Aufträge einsehen und — solange **noch nichts geliefert** wurde — eingeschränkt bearbeiten (auch dann, wenn die Einheit **nicht** profit-berechtigt ist). Das gilt für **jedes** Mitglied der anfordernden Einheit (auf Einheiten-Ebene, nicht pro Person).
+
+- **Ansehen** — unter **„Meine Aufträge"** und auf der Detailseite, in einer **reduzierten** Ansicht: **ohne** den Bearbeiter-Bereich, **ohne** die interne Materialübersicht/den Sammelfortschritt und ohne die Blaupausen-Abdeckung. Sichtbar bleiben die eigenen bestellten Positionen, der Kommentar und der Status.
+- **Bearbeiten** (nur solange **keine** Übergabe protokolliert ist) — Mengen ändern, **noch nicht gelieferte** Materialien/Items hinzufügen oder entfernen, die **Mindestqualität** anpassen (Keine / 650) und den **Kommentar** bearbeiten. Wird ein Material/Item entfernt, werden die zugeordneten **Lagerbestände** automatisch gelöst. Ab der **ersten Übergabe** ist der Auftrag für den Auftraggeber komplett **eingefroren**.
+- Der Auftraggeber kann **nicht** die bearbeitende oder auftraggebende Einheit, den Status, die Priorität oder das Handle ändern — das bleibt der bearbeitenden Seite vorbehalten.
+- Ändert der Auftraggeber einen Auftrag, werden die **Offiziere und Leads der bearbeitenden Einheit** benachrichtigt (siehe [Benachrichtigungen](Benachrichtigungen)).
+
+> Hinweis: In dieser Version ist im UI nur die **Material**-Bearbeitung durch den Auftraggeber enthalten; **Item-Aufträge** sind für den Auftraggeber ansehbar, aber noch nicht über die Oberfläche editierbar.
 
 ## Lifecycle
 
@@ -94,6 +105,7 @@ Auf der Detailseite (`/orders/{id}`):
 - **Kopfbereich** — eine **Titelzeile** (Auftrags-Nr. + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
 - **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
 - **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet sich ein Modal (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
+- **Auftraggeber-Bearbeitung** (Mitglied der auftraggebenden Einheit, auch ohne Logistiker-Flag) — dasselbe Material-Modal in reduzierter Form (nur Materialzeilen, Mindestqualität und Kommentar), solange der Auftrag **noch keine Übergabe** hat; siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
 - **Löschen** — nur Admin.
 
 ### Bestellte Items (nur Item-Auftrag)
@@ -114,6 +126,8 @@ Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **5
 - Ein leerer Text löscht die Notiz. Das Bearbeiten einer Notiz kollidiert nie mit einer Auftrags-Änderung (eigene Version) — eine veraltete Notiz-Änderung wird als Konflikt abgewiesen.
 
 Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Ändern **ohne Seiten-Reload**.
+
+> Der **Auftraggeber** in seiner reduzierten Ansicht (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)) sieht den Bearbeiter-Bereich **nicht**.
 
 ### Blaupausen-Abdeckung (nur Item-Auftrag)
 
@@ -161,7 +175,9 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 | Aktion | Anonym/Gast | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Auftrag anlegen (Material & Item) | x | x | x | x | x |
-| Liste / Detail ansehen | | x¹ | x¹ | x¹ | x |
+| Liste / Detail ansehen (allgemeine Warteschlange) | | x¹ | x¹ | x¹ | x |
+| Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | | x⁵ | x⁵ | x⁵ | x |
+| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe) | | x⁵ | x⁵ | x⁵ | x |
 | Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | | x¹ | x¹ | x¹ | x |
 | Fremde Bearbeiter/Notizen ändern | | | x¹ | x¹ | x |
 | Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x² | x² | x² | x |
@@ -170,9 +186,10 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 | Bearbeitende Einheit umschreiben | | | x³ | x³ | x |
 | Auftrag löschen | | | | | x |
 
-¹ Nur für Mitglieder einer **profit-berechtigten** Org-Einheit (s. o.); wer nur in nicht-profit-berechtigten Einheiten ist, kann ausschließlich anlegen.
+¹ Nur für Mitglieder einer **profit-berechtigten** Org-Einheit (s. o.); wer nur in nicht-profit-berechtigten Einheiten ist, kann anlegen **und** die eigenen gestellten Aufträge eingeschränkt einsehen/bearbeiten (Fußnote ⁵), aber die allgemeine Warteschlange nicht durchsuchen.
 ² Nur für Mitglieder der **bearbeitenden** Einheit (strenger als die normale Auftrags-Sichtbarkeit) — plus Admins.
 ³ Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
+⁵ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-berechtigt) — reduzierte Ansicht **ohne** Bearbeiter und Materialübersicht; Bearbeitung nur solange der Auftrag **noch nicht geliefert** ist. Siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
 
 Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 

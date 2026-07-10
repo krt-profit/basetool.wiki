@@ -108,7 +108,7 @@ Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** 
 
 ## Profit-Fähigkeit steuert den Auftrags-Workflow
 
-Am [Warenauftrags](Warenauftraege)-Workflow nehmen **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen Aufträge **sehen, bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge **nur anlegen** — wie ein anonymer Gast. Im Frontend wird der Menüpunkt „Aufträge" dann durch „Auftrag anlegen" ersetzt.
+Am [Warenauftrags](Warenauftraege)-Workflow nehmen für die **allgemeine Warteschlange** **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen die Warteschlange sehen, fremde Aufträge **bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge anlegen **und** die von der eigenen Einheit **gestellten** Aufträge einsehen und — solange noch nichts geliefert wurde — eingeschränkt bearbeiten (reduzierte Ansicht ohne Bearbeiter/Materialübersicht; siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)), aber die allgemeine Warteschlange nicht durchsuchen. Im Frontend zeigt die Sidebar dann „Meine Aufträge" (bzw. „Auftrag anlegen", wenn noch keine eigenen Aufträge existieren).
 
 ## Discord-Wartezustand (noch weniger als Gast)
 
@@ -127,7 +127,9 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | | x | x | x |
 | Auszahlung „bezahlt" wieder zurücknehmen | | | | | x | x |
 | Warenauftrag anlegen | x | x | x | x | x | x |
-| Auftrags-Liste/-Detail ansehen¹ | | x | x | x | x | x |
+| Auftrags-Liste/-Detail ansehen (allgemeine Warteschlange)¹ | | x | x | x | x | x |
+| Eigene gestellte Aufträge ansehen — reduziert⁶ | | x | x | x | x | x |
+| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe)⁶ | | x | x | x | x | x |
 | Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | | x | | x | x |
 | Material-Eintragung auf SK-Auftrag¹ | | | x | | x | x |
 | Bearbeitende Einheit umschreiben | | | x² | | x² | x |
@@ -148,11 +150,12 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | Organisationsstruktur pflegen (Bereiche/OL) | | | | | | x |
 | Aktiven Bereich umschalten | | x | x | x | x | x |
 
-¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen*). Admins immer.
+¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶). Admins immer.
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
 ⁵ **SK-Mitgliederverwaltung** ist **Admin oder der Lead dieses SK** — *nicht* an die globale Offiziers-Rolle gebunden. (Offiziere stehen hier nur stellvertretend für „Lead".)
+⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles), ohne Admin-Rechte. Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs, kann aber keinen Admin-Bereich öffnen.
 
