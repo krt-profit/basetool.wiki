@@ -4,6 +4,8 @@ Die Seite **Leitung** (Organisation → Leitung, `/organisation/leitung`) ist de
 
 Die Seite zeigt dir immer nur die **Einheiten und Ränge, die du selbst verwalten darfst**. Verwaltest du gerade keine Einheit, erscheint stattdessen der Hinweis „Sie verwalten derzeit keine Einheiten.“
 
+**Wer hat Zugriff?** Die Leitung-Seite ist **Offizieren und Admins** vorbehalten. Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — tragen die Offizier-Rolle und kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (in der Seitenleiste taucht der Punkt „Leitung“ für sie gar nicht auf).
+
 ## Wer darf wen ernennen?
 
 Die Delegationskette ist fest und wird serverseitig erzwungen — um einen Rang zu vergeben, musst du einen **strikt höheren** Rang halten:
