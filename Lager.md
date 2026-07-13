@@ -9,7 +9,7 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 | Sicht | URL | Was sie zeigt |
 |---|---|---|
 | **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit Gesamtmenge und Qualität, gebündelt über alle Lager-Standorte der Org-Einheit. |
-| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Mindest-Qualität, verknüpftem Auftrag/Einsatz und „nur persönliche Einträge" (siehe unten). |
+| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
 | **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. |
 
 Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
@@ -20,9 +20,9 @@ In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Ma
 
 **Zusammenführen (Merge):** Beim Einbuchen, Ändern und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort und Besitzer **und** in ihren **Auftrags- und Einsatz-Zuordnungen** exakt übereinstimmen — ihre Gesamtmenge und ihre Mengen je Zuordnung werden summiert, ihre Notizen vereint. Einträge mit abweichenden Zuordnungen bleiben eigene Einträge (der „Rest"). Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Merge-Option aktivierst. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie automatisch zusammengeführt — sein Angebot soll unverändert bleiben.
 
-## „Mein Lager": Filter „Nur persönliche Einträge"
+## „Mein Lager": Filter „Nur persönliche" / „Nur nicht-persönliche Einträge"
 
-Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein Lager" einen Filter **„Nur persönliche Einträge"**. Ist er aktiv, werden nur deine privaten Bestände gezeigt — deine geteilten Beiträge ans Staffellager werden ausgeblendet. Ohne den Filter siehst du wie bisher beides (geteilt + persönlich). Der Filter ist über die URL steuerbar und damit teilbar, lässt sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es ist ein reiner **Einschränkungs**-Filter (er weitet die Sichtbarkeit nie) und existiert nur in „Mein Lager", nicht in der staffelweiten Sicht.
+Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
 
 ## Material-Detail (`/inventory/material/{id}`)
 
