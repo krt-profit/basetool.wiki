@@ -14,9 +14,11 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 
 Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
 
-### Stapel & Einträge (Gruppierung)
+### Stapel, Einträge & Zusammenführung
 
-Jede Einlagerung ist ein **eigener Eintrag** — das Lager fasst nichts beim Speichern zusammen, sondern bewahrt jeden Beitrag (wer, wann, mit welcher Notiz). In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Material, Ort, Qualität, Besitzer und Verknüpfung übereinstimmen, nur für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
+In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Material, Ort, Qualität und Besitzer übereinstimmen, für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
+
+**Zusammenführen (Merge):** Beim Einbuchen, Ändern und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort und Besitzer **und** in ihren **Auftrags- und Einsatz-Zuordnungen** exakt übereinstimmen — ihre Gesamtmenge und ihre Mengen je Zuordnung werden summiert, ihre Notizen vereint. Einträge mit abweichenden Zuordnungen bleiben eigene Einträge (der „Rest"). Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Merge-Option aktivierst. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie automatisch zusammengeführt — sein Angebot soll unverändert bleiben.
 
 ## „Mein Lager": Filter „Nur persönliche Einträge"
 
@@ -80,8 +82,7 @@ In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen,
 
 Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeile bearbeiten — ohne Umweg über ein eigenes Formular:
 
-- **Auftrag** — ein Dropdown ordnet den Eintrag einem [Warenauftrag](Warenauftraege) zu (oder löst die Zuordnung). Es bietet nur Aufträge an, die das Material des Eintrags wirklich benötigen.
-- **Einsatz** — ein Dropdown verknüpft den Eintrag mit einem [Einsatz](Einsätze) (oder hebt die Verknüpfung auf).
+- **Aufträge & Einsätze (Mengen-Aufteilung)** — statt je eines einzelnen Auftrags/Einsatzes lässt sich die Menge eines Eintrags **getrennt auf mehrere Aufträge und mehrere Einsätze aufteilen**. Über **„+ Zuordnen"** fügst du je einen Auftrag bzw. Einsatz als **Chip mit Menge** hinzu (Auftrag orange, Einsatz blau); ein Klick auf einen Chip ändert dessen Menge oder entfernt ihn. Aufträge und Einsätze werden **unabhängig** voneinander aufgeteilt; je Dimension darf die Summe der zugeordneten Mengen die Eintragsmenge nicht überschreiten (Übermengen werden abgelehnt), ein **unverteilter Rest** ist erlaubt und wird angezeigt. Das Auftrags-Feld bietet nur Aufträge an, die das Material des Eintrags wirklich benötigen. Persönliche Einträge lassen sich nicht zuordnen.
 - **Notiz** — über das Stift-Symbol legst du eine Notiz an oder bearbeitest sie; eine vorhandene Notiz wird unter dem Eintrag angezeigt.
 - **Ausbuchen** — das Ausbuchen-Symbol öffnet den oben beschriebenen [Ausbuchen-Dialog](#der-ausbuchen-dialog) für genau diesen Eintrag.
 - **Umbuchen** — das Doppelpfeil-Symbol öffnet den [Umbuchen-Dialog](#der-umbuchen-dialog) für genau diesen Eintrag (Ort/Nutzer oder Persönlich ↔ Lager).
@@ -120,5 +121,7 @@ Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfülle
 
 ## Gut zu wissen
 
+- Wird durch eine Aktivität in einem [Warenauftrag](Warenauftraege) — etwa eine Materialübergabe — zugeordneter Bestand aus dem Lager entnommen, verschwindet **nur die dem Auftrag zugeordnete Menge**: Der Eintrag bleibt mit seiner restlichen Menge und seinen übrigen Zuordnungen erhalten, statt ganz gelöscht zu werden.
+- Sinkt die Menge eines Eintrags (Ausbuchen, Umbuchen, Ändern) unter die Summe seiner zugeordneten Mengen, wird die Aktion abgelehnt — reduziere dann zuerst die betroffenen Zuordnungen.
 - Zeiten werden in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
 - Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint ein Konflikt-Hinweis (409) mit der Bitte, die Seite **neu zu laden**.
