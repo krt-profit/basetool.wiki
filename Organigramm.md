@@ -6,7 +6,7 @@ Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsr
 
 ## Was du siehst
 
-- **Organisationsleitung (OL)** als oberste Ebene mit ihren **OL-Mitgliedern**.
+- **Organisationsleitung (OL)** als oberste Ebene. Ganz oben — direkt unter der OL-Kachel — steht der **Grand Admiral** (falls besetzt), darunter fächern die übrigen **OL-Mitglieder** nebeneinander auf.
 - Darunter fächern die **Bereiche** nebeneinander auf, jeweils mit Verbindungslinien zur OL. Jeder Bereich hat seine eigene Bereichsleitung: **Bereichsleiter**, **Bereichskoordinatoren** und **Bereichsoperatoren**.
 - Unter jedem Bereich hängen seine **Staffeln** und **Spezialkommandos**. Jede Staffel erscheint als eigene **Einheitsbox** (Kürzel + Name), darunter ihr **Staffelleiter**.
 - Unter einem Staffelleiter können **Kommandogruppen** hängen — jede mit ihrem **Kommandoleiter**, darunter ggf. ein **Stellvertretender Kommandoleiter** und mehrere **Ensigns**. Eine Kommandogruppe trägt entweder einen eigenen Namen oder ist mit **„Ohne Namen"** gekennzeichnet. Ensigns können auch **direkt** an der Staffel hängen, also ohne Kommandogruppe.
@@ -20,14 +20,23 @@ Pro Eintrag steht der **Funktionsrang** und der **Name** der Person — oder, we
 
 | Ebene | Sitzart(en) |
 | --- | --- |
-| Organisationsleitung | OL-Mitglied |
+| Organisationsleitung | Grand Admiral (höchstens einer, ganz oben), OL-Mitglied |
 | Bereich | Bereichsleiter, Bereichskoordinator, Bereichsoperator |
 | Staffel | Staffelleiter; darunter Kommandogruppe(n) mit Kommandoleiter, Stellvertretender Kommandoleiter und Ensigns; zusätzlich direkte Ensigns an der Staffel |
 | Spezialkommando | ein oder zwei SK-Leiter |
 
-Ein mit einem echten Basetool-Account besetzter Sitz trägt zusätzlich den Hinweis **„Leitung"** (kontogebunden, siehe unten). Ein per Freitext eingetragener Name ohne Account ist mit **„Kein Account"** markiert.
+Ein per Freitext eingetragener Name ohne Account ist **im Bearbeiten-Modus** mit **„Kein Account"** markiert; in der normalen Ansicht bleibt dieser Hinweis ausgeblendet, damit die Ansicht ruhig bleibt. Kontogebundene Sitze (aus der Leitung) tragen **keinen eigenen Marker mehr** — dass sie hier schreibgeschützt sind, erkennt man im Bearbeiten-Modus daran, dass sie keine Bearbeiten-Schaltflächen haben.
 
 > Sichtbarkeit im Organigramm hängt **nur** davon ab, dass eine Einheit aktiv ist — **nicht** davon, ob sie für Warenaufträge freigeschaltet ("profit-eligible") ist. Auch eine nicht-profit-fähige, aber aktive Staffel/SK taucht unter ihrem Bereich auf und kann dort Ränge tragen.
+
+## Grand Admiral
+
+Ganz oben in der Organisationsleitung — direkt unter der OL-Kachel und über den übrigen OL-Mitgliedern — steht der **Grand Admiral**. Es gibt immer **höchstens einen**.
+
+- **Rechte:** Der Grand Admiral hat **exakt die Rechte eines OL-Mitglieds** — der Posten ist ein Titel, kein eigenes Rechtemodell.
+- **Mit Account (über Leitung):** Auf der Seite [Leitung](Leitung) ernennt ein Admin ein OL-Mitglied zum Grand Admiral. Wer noch kein OL-Mitglied ist, wird dabei automatisch eines; beim Entfernen bleibt die Person ein normales OL-Mitglied.
+- **Als Freitext-Name (im Organigramm):** Wie bei den anderen Posten lässt sich der Grand Admiral auch als **Freitext-Name** für ein Mitglied ohne Account eintragen — im Bearbeiten-Modus über **Grand Admiral hinzufügen** (und später ändern oder entfernen). Ein Freitext-Grand-Admiral vergibt, wie jeder Freitext-Eintrag, **keine Rechte**.
+- **Entweder/oder:** Account und Freitext schließen sich aus. Wird ein Account-Grand-Admiral ernannt, verschwindet ein etwaiger Freitext-Eintrag automatisch.
 
 ## Bedienung
 
@@ -39,7 +48,7 @@ Ein mit einem echten Basetool-Account besetzter Sitz trägt zusätzlich den Hinw
 
 Kontogebundene Sitze — also Positionen, die mit einem echten Basetool-Account besetzt sind — werden **nicht mehr von Hand im Organigramm gesetzt**. Sie entstehen ausschließlich über die Seite [Leitung](Leitung) (Organisation → Leitung), wo Bereichsleiter, Staffelleiter, die Organisationsleitung und Admins ihre Führungsränge vergeben. Wird dort ein Bereichs-, Staffel-, Kommando- oder SK-Führungsrang vergeben, geändert oder entzogen, **spiegelt sich das in derselben Aktion automatisch ins Organigramm** — so kann es keine Abweichung zwischen Rang und Diagramm geben.
 
-Im Organigramm erscheinen solche Sitze deshalb **nur lesend**, mit dem Hinweis **„Leitung"**. Sie lassen sich hier nicht besetzen, umbenennen oder leeren — das geht alles über die Seite Leitung. Auch eine über die Seite Leitung angelegte **Kommandogruppe** ist im Organigramm komplett schreibgeschützt: kein Umbenennen, Entfernen, Leiter-Zuweisen oder Hinzufügen von Stellvertreter/Ensign; ihre Mitglieder werden ausschließlich dort verwaltet.
+Im Organigramm erscheinen solche Sitze deshalb **nur lesend** (im Bearbeiten-Modus fehlen ihnen die Bearbeiten-Schaltflächen). Sie lassen sich hier nicht besetzen, umbenennen oder leeren — das geht alles über die Seite Leitung. Auch eine über die Seite Leitung angelegte **Kommandogruppe** ist im Organigramm komplett schreibgeschützt: kein Umbenennen, Entfernen, Leiter-Zuweisen oder Hinzufügen von Stellvertreter/Ensign; ihre Mitglieder werden ausschließlich dort verwaltet.
 
 > **Ein besetzter Sitz vergibt keinerlei Rechte** — er ist eine rein organisatorische Angabe.
 
@@ -51,13 +60,13 @@ Im Organigramm bleiben nur die **Freitext-Namen für Mitglieder ohne Account** p
 
 Ist eine Position noch offen, erscheint im Bearbeiten-Modus an der passenden Stelle ein **Hinzufügen-/Zuweisen-Button**, über den du einen Freitext-Namen (Mitglied ohne Account) eintragen kannst. Das geht für jede Sitzart:
 
-- **OL-Mitglied** an der Organisationsleitung.
+- **Grand Admiral** und **OL-Mitglied** an der Organisationsleitung.
 - **Bereichsleiter**, **Bereichskoordinator** und **Bereichsoperator** je Bereich.
 - **Staffelleiter** an einer Staffel.
 - **SK-Leiter** an einem Spezialkommando — solange die Obergrenze von zwei nicht erreicht ist.
 - **Stellvertretender Kommandoleiter** und **Ensigns** innerhalb einer (frei angelegten) Kommandogruppe sowie **direkte Ensigns** an der Staffel.
 
-Einen bereits eingetragenen Freitext-Namen kannst du über **Neu zuweisen** ändern oder über **Entfernen** löschen. Kontogebundene Sitze (Hinweis „Leitung") zeigen hier keine solchen Buttons — sie werden ausschließlich auf der Seite [Leitung](Leitung) gepflegt.
+Einen bereits eingetragenen Freitext-Namen kannst du über **Neu zuweisen** ändern oder über **Entfernen** löschen. Kontogebundene Sitze zeigen hier keine solchen Buttons — sie werden ausschließlich auf der Seite [Leitung](Leitung) gepflegt.
 
 ### Kommandogruppe anlegen und einen Kommandoleiter zuweisen
 
@@ -83,7 +92,7 @@ An einer Staffel kannst du im Bearbeiten-Modus über **Kommandogruppe hinzufüge
 
 Ein Admin kann eine Position auch mit dem **Namen eines Kartell-Mitglieds besetzen, das noch keinen Basetool-Account hat**. Im Bearbeiten-Dialog trägt man dazu einfach einen Namen ein. Solche Freitext-Einträge sind im Organigramm als **"Kein Account"** markiert — sie sind kein leerer Platzhalter, vergeben aber ebenfalls keine Rechte. **Nur diese Namen ohne Account bleiben im Organigramm pflegbar**; kontogebundene Sitze kommen aus der Leitung (siehe oben).
 
-Bekommt die Person später einen Account, vergibt man den entsprechenden Führungsrang auf der Seite Leitung — der kontogebundene Sitz erscheint dann automatisch im Organigramm (gespiegelt von der Seite Leitung); den frei eingetragenen Namen ohne Account kann ein Admin danach entfernen.
+Bekommt die Person später einen Account, vergibt man den entsprechenden Führungsrang auf der Seite Leitung — der kontogebundene Sitz erscheint dann automatisch im Organigramm (gespiegelt von der Seite Leitung). Trägt derselbe Posten bereits einen **gleichnamigen Freitext-Eintrag**, wird dieser dabei **automatisch übernommen** (aus dem Freitext-Namen wird der kontogebundene Sitz) — es entsteht keine Dublette, und niemand muss den alten Freitext-Eintrag von Hand löschen.
 
 ## Hinweise
 

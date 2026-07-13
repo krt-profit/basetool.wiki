@@ -69,6 +69,7 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 
 - **Bereichsleitung** (Bereichsleiter / -koordinator / -operator) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln + SKs ihres Bereichs** und über die eigenen Bereichsdaten.
 - **Organisationsleitung (OL)** hat dieselbe Zuständigkeit über **alles**.
+- Der **Grand Admiral** ist ein OL-Mitglied mit einem **Titel** — er hat **exakt die Rechte eines OL-Mitglieds**, keine zusätzlichen (kein eigenes Rechtemodell). Er wird nur im Organigramm ganz oben angezeigt; es gibt höchstens einen.
 - **Keine Adminrechte:** Beide erfüllen **niemals** einen `ADMIN`-Check — der Admin-Bereich, Stammdaten, System-Einstellungen, SK-Lifecycle und das Bank-Audit bleiben ihnen verschlossen.
 - **Strikte Trennung:** Eine Bereichsleitung sieht/bearbeitet **nur** den eigenen Bereich; **nur** die OL übergreift Bereiche.
 - **Eigene Daten + im Auftrag anlegen:** Bereich/OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können stellvertretend für eine untergeordnete Einheit anlegen.

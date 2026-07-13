@@ -21,7 +21,7 @@ Dadurch sieht ein Bereichsleiter nur die Staffeln und SKs seines Bereichs, ein S
 
 Die Seite ist nach **Ebenen** gegliedert. Sichtbar sind nur die Abschnitte, in denen du selbst etwas verwalten darfst:
 
-- **Organisationsleitung** — die OL-Einheiten mit ihren OL-Mitgliedern.
+- **Organisationsleitung** — die OL-Einheiten mit ihren OL-Mitgliedern und dem **Grand Admiral**.
 - **Bereiche** — deine Bereiche mit Bereichsleitern, -koordinatoren und -operatoren.
 - **Staffeln** — deine Staffeln mit Rang-Auswahl je Mitglied und der Kommandogruppen-Verwaltung.
 - **Spezialkommandos** — deine SKs mit dem SK-Lead-Schalter je Mitglied.
@@ -36,6 +36,12 @@ In der Organisationsleitung und in den Bereichen fügst du ein Mitglied über di
 - **Rang** — wähle den zu vergebenden Rang. Angeboten werden nur die Ränge, die du auf dieser Ebene vergeben darfst.
 
 Mit **Zuweisen** wird der Rang gesetzt; **Abbrechen** schließt den Dialog ohne Änderung. Zum Entfernen eines vergebenen Rangs nutzt du in der Mitgliederliste die Aktion **Entfernen**.
+
+## Grand Admiral ernennen
+
+In der Organisationsleitung trägt jede OL-Mitglied-Zeile die Aktion **„Zum Grand Admiral ernennen“**. Ein Klick macht dieses Mitglied zum **Grand Admiral** — dem einzelnen Posten, der im [Organigramm](Organigramm) ganz oben über den übrigen OL-Mitgliedern steht. Der aktuelle Grand Admiral ist mit dem Abzeichen **„Grand Admiral“** gekennzeichnet und trägt die Aktion **„Grand Admiral entfernen“** (danach ist er wieder ein normales OL-Mitglied).
+
+Es gibt immer **höchstens einen** Grand Admiral; ernennst du ein anderes Mitglied, wechselt der Posten. Zusätzliche Rechte bekommt er dadurch nicht — es sind exakt die eines OL-Mitglieds. Ein **Freitext-Grand-Admiral** für ein Mitglied ohne Account wird stattdessen direkt im [Organigramm](Organigramm) gepflegt.
 
 ## Rang-Auswahl in der Staffel
 
@@ -68,6 +74,7 @@ Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistik
 - **Keine Selbstbeförderung.** Auf keiner Ebene kannst du dir den Rang geben, den du selbst hältst oder einen höheren — die Vergabe greift immer nur eine Stufe nach unten.
 - **Alles wird protokolliert.** Jede Vergabe, Änderung oder Entfernung eines Rangs landet im Audit-Bereich **Rollen & Mitglieder** (siehe [Administration](Administration)).
 - **Automatische Spiegelung ins Organigramm.** Kontogebundene Sitze, die hier vergeben werden, erscheinen automatisch im [Organigramm](Organigramm) — dort werden sie nur noch **lesend** gespiegelt; frei eingetragene Halter ohne Account bleiben im Organigramm weiterhin pflegbar.
+- **Freitext-Einträge werden übernommen, nicht dupliziert.** Wird ein Posten hier mit einem Account besetzt und existiert dort bereits ein **gleichnamiger Freitext-Eintrag** (ein Platzhalter für dieselbe Person, bevor sie einen Account hatte), wird dieser automatisch in den kontogebundenen Sitz umgewandelt — es bleibt keine Dublette stehen, die man von Hand löschen müsste.
 
 ## Siehe auch
 
