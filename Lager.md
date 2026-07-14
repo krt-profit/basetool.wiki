@@ -55,7 +55,8 @@ Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
 - **Zielbestand** und **Menge** — du gibst entweder an, **wie viel übrig bleiben** soll (Zielbestand), oder **wie viel du entnimmst** (Menge); die beiden Felder rechnen sich gegenseitig aus. Der Zielbestand darf 0 sein („alles entnehmen").
 - **Ausbuchungsart** — zwei Möglichkeiten:
   - **Einfache Ausbuchung** (Verbrauch): Die Menge verschwindet aus dem Lager.
-  - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Ist der Eintrag einem oder mehreren **Einsätzen** zugeordnet, kannst du über **„Ertrag auf Einsätze aufteilen"** festlegen, welche Missionen wie viel des Ertrags erhalten; die Summe der Zuordnungen darf den Verkaufsbetrag nicht überschreiten, der **nicht zugeordnete Rest** wird dir persönlich gutgeschrieben. Ohne Zuordnung geht der gesamte Ertrag persönlich an dich. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
+  - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Der Erlös ist an die **Herkunft** der verkauften Menge gekoppelt (siehe unten): Jeder Einsatz, von dessen Marke du etwas abziehst, erhält einen entsprechenden Anteil des Ertrags (`Verkaufsbetrag × verkaufte SCU des Einsatzes ÷ verkaufte Gesamtmenge`); der Rest — also die vom nicht zugewiesenen Rest verkaufte Menge sowie Einsätze, an denen du nicht teilnimmst — wird dir persönlich gutgeschrieben. Weist du keinem Einsatz etwas zu, geht der gesamte Ertrag persönlich an dich. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
+- **Herkunft der Menge** — ist der Eintrag Aufträgen und/oder Einsätzen zugeordnet, erscheint je Marke ein Mengenfeld. Damit legst du fest, wie viel der ausgebuchten Menge aus welcher Auftrags- bzw. Einsatz-Marke stammt; alles, was du nicht zuweist, wird vom **noch nicht zugewiesenen Rest** abgezogen (Voreinstellung: alle Felder auf 0, also alles aus dem Rest). Übersteigt die ausgebuchte Menge den Rest einer Dimension, nennt der Dialog die Mindestmenge, die auf Marken verteilt werden muss, und sperrt das Absenden, bis die Aufteilung stimmt. Hat der Eintrag keine Zuordnungen, entfällt der Abschnitt.
 
 > Das frühere **„Umbuchung"** (Verschieben an einen anderen Ort/Nutzer) ist aus dem Ausbuchen-Dialog in den eigenen [Umbuchen-Dialog](#der-umbuchen-dialog) gewandert. „Ausbuchen" nimmt Bestand also nur noch aus dem Lager (Verbrauch oder Verkauf).
 
@@ -69,6 +70,8 @@ Beim Umbuchen eines Eintrags öffnet sich ein Dialog, der Bestand **innerhalb** 
   - Ein **geteilter** Eintrag wird **als persönlich** umgebucht — die Menge ist danach nur für dich sichtbar. Einträge, die einem [Warenauftrag](Warenauftraege) oder [Einsatz](Einsätze) zugeordnet sind, lassen sich nicht als persönlich umbuchen.
 
 Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **globalen Lager** (`/inventory/all`) bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
+
+Auch beim Umbuchen an einen anderen **Ort / Nutzer** erscheint der **Herkunft**-Abschnitt (wie beim Ausbuchen): Du wählst, von welchen Auftrags- und Einsatz-Marken die verschobene Menge abgezogen wird — und die verschobene Menge **nimmt diese Marken mit**, d. h. der neue Eintrag bleibt für die abgezogene Menge denselben Aufträgen/Einsätzen zugeordnet. Weist du nichts zu, wird alles vom nicht zugewiesenen Rest verschoben (der neue Eintrag trägt dann keine Marken).
 
 ### Markierte ausbuchen (Sammel-Ausbuchung)
 
