@@ -8,7 +8,7 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 
 | Sicht | URL | Was sie zeigt |
 |---|---|---|
-| **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit Gesamtmenge und Qualität, gebündelt über alle Lager-Standorte der Org-Einheit. |
+| **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
 | **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
 | **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. |
 
@@ -32,7 +32,7 @@ Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Be
 
 ## Einträge anlegen / ein- & ausbuchen
 
-- **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, optionale Verknüpfung zu Auftrag/Einsatz und Notiz. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
+- **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, Notiz und — wie bei der Bearbeitung — eine bereits beim Einbuchen **auf mehrere Aufträge und Einsätze aufteilbare Zuordnung** mit Mengen (Chips; die Summe je Dimension darf die eingebuchte Menge nicht überschreiten, ein unverteilter Rest bleibt frei). Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
 - **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Verkauf, siehe [Der Ausbuchen-Dialog](#der-ausbuchen-dialog)). „Ausbuchen" nimmt Bestand aus dem Lager.
 - **Umbuchen** — pro Eintrag in der Aktionen-Spalte (Doppelpfeil-Symbol, siehe [Der Umbuchen-Dialog](#der-umbuchen-dialog)): verschiebt Bestand, *ohne* ihn aus dem Lager zu nehmen — an einen anderen Ort/Nutzer oder zwischen deinem **persönlichen** Bestand und dem **gemeinsamen Lager**. Ein Teil-Transfer verringert die Quelle und legt einen neuen Eintrag an.
 - **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen (siehe [Bearbeiten je Eintrag](#bearbeiten-je-eintrag)).
@@ -55,7 +55,7 @@ Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
 - **Zielbestand** und **Menge** — du gibst entweder an, **wie viel übrig bleiben** soll (Zielbestand), oder **wie viel du entnimmst** (Menge); die beiden Felder rechnen sich gegenseitig aus. Der Zielbestand darf 0 sein („alles entnehmen").
 - **Ausbuchungsart** — zwei Möglichkeiten:
   - **Einfache Ausbuchung** (Verbrauch): Die Menge verschwindet aus dem Lager.
-  - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
+  - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Ist der Eintrag einem oder mehreren **Einsätzen** zugeordnet, kannst du über **„Ertrag auf Einsätze aufteilen"** festlegen, welche Missionen wie viel des Ertrags erhalten; die Summe der Zuordnungen darf den Verkaufsbetrag nicht überschreiten, der **nicht zugeordnete Rest** wird dir persönlich gutgeschrieben. Ohne Zuordnung geht der gesamte Ertrag persönlich an dich. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
 
 > Das frühere **„Umbuchung"** (Verschieben an einen anderen Ort/Nutzer) ist aus dem Ausbuchen-Dialog in den eigenen [Umbuchen-Dialog](#der-umbuchen-dialog) gewandert. „Ausbuchen" nimmt Bestand also nur noch aus dem Lager (Verbrauch oder Verkauf).
 
