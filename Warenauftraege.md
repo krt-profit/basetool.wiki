@@ -105,7 +105,7 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 Die Detailseite (`/orders/{id}`) ist in **Reiter** gegliedert: Der Kopf-/Übersichtsbereich bleibt oben, darunter steht ein **Kennzahlen-Band**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**, sodass man nicht mehr durch alle Bereiche scrollen muss.
 
 - **Kennzahlen-Band** — direkt unter dem Kopf; vier Kacheln mit den wichtigsten Zahlen. Bei **Material-Aufträgen**: erfüllte Materialien (mit Fortschrittsbalken), offene Menge, Eingetragen (Claims, nur bei SK-Aufträgen) und Übergaben. Bei **Item-Aufträgen**: gelieferte Items, offene Materialmenge, Eingetragen (Claims) und Übergaben.
-- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Herstellung · Übergaben*. Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter lässt sich per Link (`?tab=`) und mit den **Pfeiltasten** wechseln.
+- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Übergaben*. Die **Herstellung** ist kein eigener Reiter mehr, sondern in **Bestellte Items** integriert (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter lässt sich per Link (`?tab=`) und mit den **Pfeiltasten** wechseln.
 
 Der Inhalt der Abschnitte ist unverändert — sie sind nur auf Reiter verteilt.
 
@@ -117,7 +117,7 @@ Der Inhalt der Abschnitte ist unverändert — sie sind nur auf Reiter verteilt.
 
 ### Bestellte Items (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, ihrem Bauplan, der bestellten Anzahl sowie **Hergestellt** (siehe [Herstellung](#herstellung-nur-item-auftrag)), **Geliefert** und **Ausstehend** (zählt mit jeder Item-Übergabe hoch).
+Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, der bestellten Anzahl sowie **Hergestellt** und **Geliefert** (jeweils mit **Fortschrittsbalken**) und **Ausstehend** (zählt mit jeder Item-Übergabe hoch). Für Logistiker+ enthält dieselbe Tabelle auch die **Herstellung** (siehe [Herstellung](#herstellung-nur-item-auftrag)): je Zeile ein **Pfeil**, der den **Bedarf je Stück** ausklappt, und als letzte Spalte die Aktion **„Herstellung erfassen"**.
 
 - **Unterbaugruppen-Markierung** — Items, die nicht direkt bestellt wurden, sondern als Teil eines übergeordneten Items aus dessen Bauplan stammen (z. B. eine verbaute Komponente), tragen die Markierung **„Unterbaugruppe"** hinter dem Namen. So ist auf einen Blick erkennbar, was eigenständig bestellt und was als Zwischenstufe abgeleitet wurde.
 - **Items ohne ableitbare Materialien** — Konnte für ein bestelltes Item aus seinem Bauplan **kein** Material abgeleitet werden (z. B. weil die Zutaten unbekannt sind oder selbst nur aus Items bestehen), erscheint über den Materiallisten ein **Warnhinweis** „Items ohne ableitbare Materialien" mit der Liste der betroffenen Items. Hinweis aus dem System: dann den Bauplan prüfen oder fehlende Zutaten manuell ergänzen — sonst taucht das Item in keiner Material- oder Sammelliste auf.
@@ -153,7 +153,7 @@ Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inven
 
 ### Herstellung (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** erfassen Bearbeiter (Logistiker+) über den Reiter **Herstellung**, wie viele Einheiten eines bestellten Items bereits **hergestellt** wurden — unabhängig von der Auslieferung. Die Tabelle zeigt je Item den Fortschritt **Hergestellt** (`hergestellt / bestellt` mit Balken), den **Bedarf je Stück** (aus dem Bauplan abgeleitet) und die Aktion **„Herstellung erfassen"**. Vollständig hergestellte Items sind mit **„vollständig"** markiert.
+Bei einem **Item-Auftrag** erfassen Bearbeiter (Logistiker+) direkt im Reiter **Bestellte Items**, wie viele Einheiten eines bestellten Items bereits **hergestellt** wurden — unabhängig von der Auslieferung. Je Item lässt sich über den **Pfeil** der **Bedarf je Stück** (aus dem Bauplan abgeleitet) ausklappen, und die letzte Spalte trägt die Aktion **„Herstellung erfassen"**. Vollständig hergestellte Items sind mit **„vollständig"** markiert.
 
 Beim Buchen (Dialog **„Herstellung erfassen"**):
 
