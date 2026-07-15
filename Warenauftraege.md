@@ -76,11 +76,13 @@ Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benö
 ### Filter
 
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Wird im Cookie gemerkt.
-- **Scope** — `Eigene Staffel` (Default) oder `Alle Staffeln`. Das ist ein **Anzeige-Filter** — die echte Sichtbarkeit regelt die bearbeitende Einheit (s. o.).
+- **Staffeln** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Nutzer) gespeichert und bleibt über Neuladen erhalten.
+
+Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter je Zeile, **standardmäßig eingeklappt**); ob eine Zeile auf- oder zugeklappt ist, wird ebenfalls **lokal im Browser** (pro Nutzer) gemerkt und bleibt über Filterwechsel und Neuladen erhalten.
 
 ### Seiten-Navigation
 
-Die Liste lädt **seitenweise** vom Server — nicht mehr alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Scope**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
+Die Liste lädt **seitenweise** vom Server — nicht mehr alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Staffel**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
 
 ### Drag-Reorder für Logistiker
 
@@ -100,7 +102,12 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 
 ## Auftrag bearbeiten / Detail
 
-Auf der Detailseite (`/orders/{id}`):
+Die Detailseite (`/orders/{id}`) ist in **Reiter** gegliedert: Der Kopf-/Übersichtsbereich bleibt oben, darunter steht ein **Kennzahlen-Band**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**, sodass man nicht mehr durch alle Bereiche scrollen muss.
+
+- **Kennzahlen-Band** — direkt unter dem Kopf; vier Kacheln mit den wichtigsten Zahlen. Bei **Material-Aufträgen**: erfüllte Materialien (mit Fortschrittsbalken), offene Menge, Eingetragen (Claims, nur bei SK-Aufträgen) und Übergaben. Bei **Item-Aufträgen**: gelieferte Items, offene Materialmenge, Eingetragen (Claims) und Übergaben.
+- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Herstellung · Übergaben*. Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter lässt sich per Link (`?tab=`) und mit den **Pfeiltasten** wechseln.
+
+Der Inhalt der Abschnitte ist unverändert — sie sind nur auf Reiter verteilt.
 
 - **Kopfbereich** — eine **Titelzeile** (Auftrags-Nr. + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
 - **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
@@ -110,7 +117,7 @@ Auf der Detailseite (`/orders/{id}`):
 
 ### Bestellte Items (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, ihrem Bauplan, der bestellten Anzahl sowie **Geliefert** und **Ausstehend** (zählt mit jeder Item-Übergabe hoch).
+Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, ihrem Bauplan, der bestellten Anzahl sowie **Hergestellt** (siehe [Herstellung](#herstellung-nur-item-auftrag)), **Geliefert** und **Ausstehend** (zählt mit jeder Item-Übergabe hoch).
 
 - **Unterbaugruppen-Markierung** — Items, die nicht direkt bestellt wurden, sondern als Teil eines übergeordneten Items aus dessen Bauplan stammen (z. B. eine verbaute Komponente), tragen die Markierung **„Unterbaugruppe"** hinter dem Namen. So ist auf einen Blick erkennbar, was eigenständig bestellt und was als Zwischenstufe abgeleitet wurde.
 - **Items ohne ableitbare Materialien** — Konnte für ein bestelltes Item aus seinem Bauplan **kein** Material abgeleitet werden (z. B. weil die Zutaten unbekannt sind oder selbst nur aus Items bestehen), erscheint über den Materiallisten ein **Warnhinweis** „Items ohne ableitbare Materialien" mit der Liste der betroffenen Items. Hinweis aus dem System: dann den Bauplan prüfen oder fehlende Zutaten manuell ergänzen — sonst taucht das Item in keiner Material- oder Sammelliste auf.
@@ -144,9 +151,21 @@ Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern ei
 
 Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inventar) gepflegt; diese Ansicht ist nur lesend.
 
+### Herstellung (nur Item-Auftrag)
+
+Bei einem **Item-Auftrag** erfassen Bearbeiter (Logistiker+) über den Reiter **Herstellung**, wie viele Einheiten eines bestellten Items bereits **hergestellt** wurden — unabhängig von der Auslieferung. Die Tabelle zeigt je Item den Fortschritt **Hergestellt** (`hergestellt / bestellt` mit Balken), den **Bedarf je Stück** (aus dem Bauplan abgeleitet) und die Aktion **„Herstellung erfassen"**. Vollständig hergestellte Items sind mit **„vollständig"** markiert.
+
+Beim Buchen (Dialog **„Herstellung erfassen"**):
+
+- **Anzahl herstellen** wählen (höchstens die noch offene Menge).
+- Pro benötigtem Material wird der **Bedarf** angezeigt (Rezeptmenge je Stück × Anzahl). Du weist die Menge aus den dem Auftrag **zugeordneten Lagereinträgen** zu — je Eintrag mit Besitzer, Ort, Qualität und verfügbarer Menge. Ein Abgleich-Chip zeigt live **benötigt · zugewiesen · Rest**; **„Herstellung buchen"** ist erst möglich, wenn jeder Materialblock den Bedarf **exakt** deckt.
+- Beim Buchen werden die zugewiesenen **Lagerbestände entsprechend reduziert** (ein vollständig aufgebrauchter Eintrag wird entfernt) und der Hergestellt-Zähler des Items erhöht. Der verknüpfte Bestand und die Materialübersicht aktualisieren sich ohne Neuladen.
+
+> **Auslieferung setzt Herstellung voraus.** Ein Item kann höchstens so oft **übergeben** werden, wie es bereits **hergestellt** wurde. Die Item-Übergabe selbst verbraucht **kein** Material mehr — der Materialabzug passiert ausschließlich bei der Herstellung. Für Altbestand gilt bereits Ausgeliefertes automatisch als hergestellt.
+
 ### Material-Übergabe (mit PDF-Protokoll)
 
-Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe protokollieren"** (Zeitpunkt, Empfänger, Staffel, übergebene Lagereinträge mit Menge). Mehrere Teil-Übergaben sind möglich; zu jeder gibt es ein **PDF-Übergabeprotokoll** zum Download (vor dem Speichern auch als Vorschau). Bei Item-Aufträgen werden Items stückweise übergeben (**Item-Übergabe**), und der Auftrag schließt automatisch ab, sobald alle Items geliefert sind.
+Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe protokollieren"** (Zeitpunkt, Empfänger, Staffel, übergebene Lagereinträge mit Menge). Mehrere Teil-Übergaben sind möglich; zu jeder gibt es ein **PDF-Übergabeprotokoll** zum Download (vor dem Speichern auch als Vorschau). Bei Item-Aufträgen werden Items stückweise übergeben (**Item-Übergabe**, höchstens die bereits **hergestellte** Menge), und der Auftrag schließt automatisch ab, sobald alle Items geliefert sind.
 
 ### Materialsammelübersicht
 
@@ -175,7 +194,7 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
 
 - **Warteschlange (Liste):** Legt jemand einen Auftrag an — auch ein **Gast ohne Login** — oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
-- **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
+- **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, **Herstellung**, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
 
 Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
 
@@ -191,6 +210,7 @@ Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über
 | Fremde Bearbeiter/Notizen ändern | | | x¹ | x¹ | x |
 | Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x² | x² | x² | x |
 | Bearbeiten (Status, Material/Items, Priorität, Übergabe) | | | x¹ | x¹ | x |
+| Herstellung erfassen (Item-Auftrag) | | | x¹ | x¹ | x |
 | Material-Eintragung (SK-Auftrag) | | | x¹ | x¹ | x |
 | Bearbeitende Einheit umschreiben | | | x³ | x³ | x |
 | Auftrag löschen | | | | | x |

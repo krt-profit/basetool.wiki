@@ -124,7 +124,7 @@ Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfülle
 
 ## Gut zu wissen
 
-- Wird durch eine Aktivität in einem [Warenauftrag](Warenauftraege) — etwa eine Materialübergabe — zugeordneter Bestand aus dem Lager entnommen, verschwindet **nur die dem Auftrag zugeordnete Menge**: Der Eintrag bleibt mit seiner restlichen Menge und seinen übrigen Zuordnungen erhalten, statt ganz gelöscht zu werden.
+- Wird durch eine Aktivität in einem [Warenauftrag](Warenauftraege) — etwa eine **Herstellung** (Item-Auftrag) oder eine Materialübergabe — zugeordneter Bestand aus dem Lager entnommen, verschwindet **nur die dem Auftrag zugeordnete Menge**: Der Eintrag bleibt mit seiner restlichen Menge und seinen übrigen Zuordnungen erhalten, statt ganz gelöscht zu werden.
 - Sinkt die Menge eines Eintrags (Ausbuchen, Umbuchen, Ändern) unter die Summe seiner zugeordneten Mengen, wird die Aktion abgelehnt — reduziere dann zuerst die betroffenen Zuordnungen.
 - Zeiten werden in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
 - Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint ein Konflikt-Hinweis (409) mit der Bitte, die Seite **neu zu laden**.
