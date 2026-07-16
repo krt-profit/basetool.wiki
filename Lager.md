@@ -2,6 +2,8 @@
 
 `/inventory` — die Lagerverwaltung deiner Org-Einheit. **Org-scoped**: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
 
+> **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
+
 Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im App-Titel (Kopfzeile und Browser-Tab) und wird über den Switcher **„Aktiver Bereich"** in der Seitenleiste umgeschaltet.
 
 ## Drei Sichten

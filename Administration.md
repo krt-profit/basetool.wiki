@@ -65,6 +65,8 @@ Je Eintrag erfasst du:
 `/admin/materials` — Stammdaten Materialien: Name, Kategorie, Standard-Preise, Sichtbarkeit. Über „versteckte anzeigen" sieht man auch nur aus dem SC-Wiki stammende, noch nicht freigegebene Einträge und kann sie sichtbar schalten. Speist die [Material-Übersicht](Materialien), das [Lager](Lager) und die Profitberechnung.
 
 ### Material-Aliase
+
+> **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 `/admin/material-aliases` — Zuordnungstabelle, die externe Namen/Codes auf interne Materialien abbildet. Sorgt dafür, dass der Sync und die Anzeige dieselbe Ware erkennen, auch wenn sie unterschiedlich heißt.
 
 Je Alias pflegst du:
