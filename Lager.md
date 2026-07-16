@@ -16,6 +16,23 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 
 Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
 
+## Materialien & Items: zwei Ansichten
+
+Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Schiffskomponenten oder Waffen, die über einen **Bauplan herstellbar** sind. Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt).
+
+Für Items gilt:
+
+- **Keine Qualität** — Items haben keine Qualitätsdimension; gezählt wird immer in **ganzen Stück**.
+- **Einbuchen** über denselben Dialog (`/inventory/input`): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan). Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
+- **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge.
+- **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
+- **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
+- **Item-Detail** (`/inventory/game-item/{id}`): Detailansicht pro Item — wer hat wie viele, an welchem Ort.
+
+Der Item-Filter der Items-Ansicht listet nur Items, die aktuell Bestand in deinem Sichtbereich haben — nicht den ganzen Katalog.
+
+> **Abgrenzung zum [Persönlichen Inventar](Persoenliches-Inventar):** Lager-Items sind katalog-gebundener Bestand deiner Org-Einheit (mit Zuordnungen und Buchungsflüssen); das Persönliche Inventar bleibt deine private Freitext-Liste. Ein als „persönlich" markierter Lager-Item-Eintrag ist trotzdem ein Lager-Eintrag.
+
 ### Stapel, Einträge & Zusammenführung
 
 In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Material, Ort, Qualität und Besitzer übereinstimmen, für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
