@@ -27,7 +27,7 @@ Für Items gilt:
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
 - **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
-- **Item-Detail** (`/inventory/game-item/{id}`): Detailansicht pro Item — wer hat wie viele, an welchem Ort.
+- **Item-Detail** (`/inventory/game-item/{id}`): Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
 
 Der Item-Filter der Items-Ansicht listet nur Items, die aktuell Bestand in deinem Sichtbereich haben — nicht den ganzen Katalog.
 
@@ -45,9 +45,11 @@ Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein L
 
 ## Material-Detail (`/inventory/material/{id}`)
 
-Tiefe Material-Ansicht: alle Bestände eines Materials gruppiert nach Ort und Besitzer. Praktisch für „wer hat 200 SCU Quantum?". Hier lassen sich Einträge auch einem [Warenauftrag](Warenauftraege) zuordnen.
+Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?".
 
-> **Auftrags-Zuordnung nur für passende Aufträge:** Ein Lagereintrag lässt sich nur noch Aufträgen zuordnen, die das jeweilige Material wirklich benötigen — das „Auftrag"-Dropdown bietet daher ausschließlich passende Aufträge an. Ältere Fehlzuordnungen zu Aufträgen, die das Material gar nicht auf der Materialliste haben, werden in der [Warenauftrag](Warenauftraege)-Ansicht als Warnhinweis aufgelistet, damit man sie auflösen kann.
+Die Liste **blättert serverseitig**: Über die Seitensteuerung am unteren Rand wechselst du die Seite und stellst die Seitengröße ein (50 / 100 / 200 Zeilen). So bleibt auch ein Material mit sehr vielen Einträgen vollständig durchblätterbar — keine Zeile wird stillschweigend abgeschnitten. Ändert jemand parallel den Bestand, aktualisiert sich die angezeigte Seite automatisch.
+
+> **Zuordnung von Beständen** zu [Warenaufträgen](Warenauftraege) und [Einsätzen](Einsätze) erfolgt nicht auf dieser Übersicht, sondern über die Mengen-Marken der Stapel-Einträge in **Mein Lager** bzw. **Globales Lager**.
 
 ## Einträge anlegen / ein- & ausbuchen
 
