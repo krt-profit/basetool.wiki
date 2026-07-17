@@ -172,6 +172,8 @@ Beim Buchen (Dialog **„Herstellung erfassen"**):
 
 Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe protokollieren"** (Zeitpunkt, Empfänger, Staffel, übergebene Lagereinträge mit Menge). Mehrere Teil-Übergaben sind möglich; zu jeder gibt es ein **PDF-Übergabeprotokoll** zum Download (vor dem Speichern auch als Vorschau). Bei Item-Aufträgen werden Items stückweise übergeben (**Item-Übergabe**, höchstens die bereits **hergestellte** Menge), und der Auftrag schließt automatisch ab, sobald alle Items geliefert sind.
 
+> **Item-Bestand bei der Lieferung.** Bei der Item-Übergabe bucht das Tool automatisch so viele Stück aus dem dem Auftrag zugeordneten [Item-Lagerbestand](Lager#materialien--items-zwei-ansichten) aus, wie geliefert wurden — höchstens den zugeordneten Bestand, älteste Einträge zuerst. Der bei der Herstellung eingelagerte und dem Auftrag zugeordnete Bestand verschwindet damit nach vollständiger Lieferung wieder aus dem Lager. Fehlt zugeordneter Bestand (etwa bei Positionen, die vor Einführung der Item-Bestandsführung hergestellt wurden), wird die Lieferung trotzdem gebucht — die Übergabe wird nie blockiert. Die Abbuchung ist im „Item-Bestand"-Panel des Auftrags und im Lager sofort (auch bei anderen Betrachtern) sichtbar.
+
 ### Materialsammelübersicht
 
 Über die Übergaben verlinkt: `/orders/{id}/material-collection`. Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
