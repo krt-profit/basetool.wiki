@@ -19,6 +19,15 @@ Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfl�
 
 Material, Qualität und Menge werden **live aus dem Lager-Posten** gelesen — das Angebot zeigt also immer den aktuellen Stand. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
 
+## Items anbieten
+
+Neben Materialien lassen sich auch **Items** (herstellbare Gegenstände, für die ein Bauplan existiert) anbieten — in zwei Varianten:
+
+- **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile (Haken „Für Börse freigeben" bzw. über den Auswahldialog). Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
+- **Frei angeboten** (auf Zuruf herstellbar): Über **„Item anbieten"** wählst du ein herstellbares Item aus dem Katalog und gibst eine **Stückzahl** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
+
+Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-weit sichtbar und verschieben keinen Bestand.
+
 ## Die Börse (`/materialboerse`)
 
 Die Börse ist eine **Master-Detail**-Ansicht: links eine schlanke, scanbare Liste der Angebote, rechts das vollständige Angebot mit Bemerkung und Interessenten. Auf schmalen Bildschirmen zeigt sie erst die Liste; ein Tippen öffnet das Detail mit einem **„Liste"**-Zurück-Knopf.
