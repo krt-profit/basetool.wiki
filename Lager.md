@@ -26,6 +26,7 @@ Für Items gilt:
 - **Einbuchen** über denselben Dialog (`/inventory/input`): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan). Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
+- **Für Börse freigeben**: Wie Materialzeilen tragen Item-Bestandszeilen in „Mein Lager" den Haken **„Für Börse freigeben"** — er stellt den Eintrag als **bestandsgedecktes Item-Angebot** auf die [Materialbörse](Materialboerse) (Stückzahl an den Bestand gekoppelt, ohne Qualität, ohne Standort). Details unter [Items anbieten](Materialboerse#items-anbieten).
 - **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
 - **Item-Detail** (`/inventory/game-item/{id}`): Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
 
@@ -110,7 +111,7 @@ Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeil
 - **Notiz** — über das Stift-Symbol legst du eine Notiz an oder bearbeitest sie; eine vorhandene Notiz wird unter dem Eintrag angezeigt.
 - **Ausbuchen** — das Ausbuchen-Symbol öffnet den oben beschriebenen [Ausbuchen-Dialog](#der-ausbuchen-dialog) für genau diesen Eintrag.
 - **Umbuchen** — das Doppelpfeil-Symbol öffnet den [Umbuchen-Dialog](#der-umbuchen-dialog) für genau diesen Eintrag (Ort/Nutzer oder Persönlich ↔ Lager).
-- **Für Börse freigeben** — der Haken „Für Börse" stellt den Eintrag auf die [Materialbörse](Materialboerse) (öffnet den Bemerkung-Dialog); der Status daneben zeigt „Auf Börse" oder „privat". Der **Standort** wird dabei nie an die Börse übertragen.
+- **Für Börse freigeben** — der Haken „Für Börse" stellt den Eintrag auf die [Materialbörse](Materialboerse) (öffnet den Bemerkung-Dialog); der Status daneben zeigt „Auf Börse" oder „privat". Der Haken sitzt an **Material- und Item-Einträgen**: bei einem Item entsteht ein bestandsgedecktes Item-Angebot (ohne Qualität), sonst ein Material-Angebot. Der **Standort** wird dabei nie an die Börse übertragen.
 
 Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
 
