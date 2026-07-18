@@ -99,9 +99,10 @@ Auch beim Umbuchen an einen anderen **Ort / Nutzer** erscheint der **Herkunft**-
 
 In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen, statt jeden einzeln abzuarbeiten:
 
-1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material-Zeile markierst du alle Einträge dieses Materials auf einmal.
-2. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
-3. Nach einem Klick erscheint eine Rückfrage („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
+1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material- bzw. Item-Zeile markierst du alle **aktuell geladenen** Einträge dieser Gruppe auf einmal.
+2. Willst du die **gesamte Ansicht** ausbuchen, nutze die Schaltfläche **„Alle markieren"** über der Liste (direkt vor „Markierte ausbuchen", in der Material- wie in der Items-Ansicht). Sie markiert **jeden** Eintrag der aktuellen (gefilterten) Ansicht — auch in noch zugeklappten Stapeln und über die Seitenblätterung hinweg —, sodass du nicht erst jeden Stapel aufklappen und jeden Eintrag einzeln anhaken musst. Ein erneuter Klick (**„Auswahl aufheben"**) hebt die Auswahl wieder auf; änderst du danach einen Filter, wird die Auswahl zurückgesetzt.
+3. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
+4. Nach einem Klick erscheint eine Rückfrage („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
 
 ### Bearbeiten je Eintrag
 
