@@ -15,7 +15,7 @@ Ein Angebot entsteht aus einem deiner eigenen **Lager**-Posten:
 3. Es öffnet sich der **Bemerkung-Dialog**: eine kleine Fakten-Leiste (Material · Qualität · Menge) und ein Textfeld für deine **Bemerkung** — beschreibe hier in **Markdown**, was du im Gegenzug suchst (max. 20.000 Zeichen; ein Zähler zeigt die verbleibende Länge). Nach dem Freigeben erscheint der Posten **sofort** in der Börse.
 4. Entfernst du den Haken wieder, wird der Posten von der Börse genommen (nach einer kurzen Rückfrage). Der Eintrag im Lager bleibt unverändert.
 
-Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfläche **„Material anbieten"** und wählst dort einen deiner freigebbaren Lager-Posten aus.
+Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfläche **„Material anbieten"**. Dort legst du zuerst mit dem Umschalter **Material / Item** fest, welche Art von Posten du anbieten willst (Standard: Material) — die Auswahlliste zeigt dann nur deine freigebbaren **Material**- bzw. **Item**-Lagerposten — und suchst darin den passenden Posten heraus. Die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst; ein Wechsel der Art setzt eine bereits getroffene Auswahl zurück.
 
 Material, Qualität und Menge werden **live aus dem Lager-Posten** gelesen — das Angebot zeigt also immer den aktuellen Stand. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
 
@@ -23,7 +23,7 @@ Material, Qualität und Menge werden **live aus dem Lager-Posten** gelesen — d
 
 Neben Materialien lassen sich auch **Items** (herstellbare Gegenstände, für die ein Bauplan existiert) anbieten — in zwei Varianten:
 
-- **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile (Haken „Für Börse freigeben" bzw. über den Auswahldialog). Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
+- **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile — über den Haken „Für Börse freigeben" im Lager oder im Dialog **„Material anbieten"** mit dem Umschalter auf **Item**. Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
 - **Frei angeboten** (auf Zuruf herstellbar): Über **„Item anbieten"** wählst du ein herstellbares Item aus dem Katalog und gibst eine **Stückzahl** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
 
 Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-weit sichtbar und verschieben keinen Bestand.
