@@ -174,14 +174,14 @@ Braucht ein Antrag eine Freigabe — weil er das Limit übersteigt **oder** weil
 Für das **KRT-/Kartell-Konto** (`CARTEL` — nicht das Kartellbank-Betriebskonto) gelten statt der personengruppen-basierten Limits **drei betragsabhängige Freigabe-Stufen** für Geld, das das Konto verlässt (Auszahlung oder Transfer). Die **Bankleitung** legt dazu im Reiter **„KRT-Freigaben"** der Bankverwaltung zwei Schwellen fest:
 
 - **bis zur ersten Schwelle** gibt ein **Bankmitarbeiter** selbst frei (er bestätigt bzw. bucht direkt);
-- **über der ersten bis zur zweiten Schwelle** muss der **Bereichsleiter Profit** freigeben;
+- **über der ersten bis zur zweiten Schwelle** muss die **Bankleitung** freigeben;
 - **über der zweiten Schwelle** muss die **Organisationsleitung** freigeben.
 
-Lässt die Bankleitung die erste Schwelle leer, kann ein Bankmitarbeiter nichts selbst freigeben; lässt sie die zweite leer, gibt es keine OL-Stufe (der Bereichsleiter Profit gibt dann alles oberhalb der ersten Schwelle frei). Die Stufen werden jedem Betrachter im Kontodetail **schreibgeschützt angezeigt**, und **jede Änderung der Schwellen wird im Audit-Log festgehalten**.
+Lässt die Bankleitung die erste Schwelle leer, kann ein Bankmitarbeiter nichts selbst freigeben; lässt sie die zweite leer, gibt es keine OL-Stufe (die Bankleitung gibt dann alles oberhalb der ersten Schwelle frei). Die Stufen werden jedem Betrachter im Kontodetail **schreibgeschützt angezeigt**, und **jede Änderung der Schwellen wird im Audit-Log festgehalten**.
 
-Die Freigaben durch **Bereichsleiter Profit** bzw. **Organisationsleitung** erfolgen — wie sonst die/der Kontoverantwortliche — im Reiter **„Fremde Anträge"** der Org-Einheits-Bank, jeweils **nur für ihre eigene Betragsstufe** (der Bereichsleiter Profit sieht dort die Anträge der mittleren Stufe, die OL die der obersten; Admins sehen alles). Anschließend bestätigt ein **Bankmitarbeiter** mit dem Pflicht-Häkchen wie oben. Beträge bis zur ersten Schwelle braucht der Bankmitarbeiter **nicht** extern freigeben zu lassen — er bestätigt direkt.
+Die Freigaben durch **Bankleitung** bzw. **Organisationsleitung** erfolgen im Reiter **„Fremde Anträge"** der Org-Einheits-Bank, jeweils **nur für ihre eigene Betragsstufe** (die Bankleitung sieht dort die Anträge der mittleren Stufe, die OL die der obersten; Admins sehen alles). Anschließend bestätigt ein **Bankmitarbeiter** mit dem Pflicht-Häkchen wie oben — die Bankleitung, die in der Rollen-Hierarchie ohnehin die Mitarbeiter-Rechte einschließt, kann den Antrag auch selbst in der Anträge-Warteschlange bestätigen und buchen. Beträge bis zur ersten Schwelle braucht der Bankmitarbeiter **nicht** extern freigeben zu lassen — er bestätigt direkt.
 
-**Direktbuchungen sind ebenfalls gedeckelt:** eine **direkte** Auszahlung oder ein direkter Transfer eines **Bankmitarbeiters** vom KRT-Konto **über der ersten Schwelle** wird abgelehnt — der Betrag muss dann über den Antrags- und Freigabeweg laufen. Die Bankleitung und Admins buchen unbeschränkt direkt.
+**Über der ersten Schwelle wird eine Direktbuchung automatisch zum Antrag:** eine **direkte** Auszahlung oder ein direkter Transfer eines **Bankmitarbeiters** vom KRT-Konto **über der ersten Schwelle** wird **nicht gebucht**, sondern automatisch als Freigabeantrag angelegt (band-geroutet an Bankleitung bzw. Organisationsleitung). Der Bankmitarbeiter erhält den Hinweis, dass der Antrag erst genehmigt werden muss und er der Bankleitung Bescheid geben soll; Halter und ggf. Empfänger trägt der bestätigende Bankmitarbeiter beim Buchen erneut ein. Die Bankleitung und Admins buchen unbeschränkt direkt.
 
 ## Live-Aktualisierung
 
