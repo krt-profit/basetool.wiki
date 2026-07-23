@@ -33,7 +33,7 @@ Die Filter (Material / System / Loading-Dock / Auto-Load) werden serverseitig an
 1. Oben ein **Schiff** aus der Liste wählen (jeder Eintrag zeigt seine Kapazität in SCU). Erst danach füllt sich die Tabelle — ohne Schiff bleibt sie leer.
 2. Optional über **„Systeme einschränken"** die berücksichtigten Sternsysteme eingrenzen (Mehrfachauswahl; Standard ist „Alle Systeme").
 
-Die Tabelle aktualisiert sich bei jeder Änderung automatisch. Pro Material zeigt sie:
+Die Tabelle aktualisiert sich bei jeder Änderung automatisch. Schiffs- und Systemauswahl werden **pro Browser gemerkt** und beim nächsten Öffnen der Seite wiederhergestellt. Pro Material zeigt sie:
 
 - **Einkauf (min)** — der niedrigste Kaufpreis je SCU
 - **Verkauf (max)** — der höchste Verkaufspreis je SCU

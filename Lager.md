@@ -44,6 +44,8 @@ In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Ma
 
 Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
 
+Alle Lager-Filter (Material, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
+
 ## Material-Detail (`/inventory/material/{id}`)
 
 Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?".

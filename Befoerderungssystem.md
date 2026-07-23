@@ -45,7 +45,7 @@ Oben auf der Seite steht der Abschnitt **Beförderbarkeit**. Er zeigt pro Rangsp
 - Eine **Fortschrittsleiste** je Karte zeigt, wie viele der geforderten Bewertungen du insgesamt schon zusammen hast.
 - Eine **Tabelle** schlüsselt die Voraussetzungen auf: Themenbereich, Kategorie, geforderte **Mindeststufe**, **deine Stufe**, die Spalte **Erfüllt** (deine erreichte Anzahl im Verhältnis zur geforderten, z. B. `1 / 3`) und die Beschreibung. So siehst du genau, welche Kategorien dir noch fehlen.
 - Steht ein Rang als **dein Rang** fest, ist die Karte deines **nächsten Sprungs** markiert („Dein nächster Sprung"), damit du gleich das Relevante im Blick hast.
-- Mit dem Schalter **Nur offene Voraussetzungen** blendest du erfüllte Voraussetzungen aus und siehst nur noch das, woran du arbeiten musst.
+- Mit dem Schalter **Nur offene Voraussetzungen** blendest du erfüllte Voraussetzungen aus und siehst nur noch das, woran du arbeiten musst. Der Schalter wird **pro Browser gemerkt** und ist beim nächsten Besuch wieder so gesetzt.
 
 Darunter folgt wie gehabt **Meine Stufen je Kategorie** mit deiner Stufe und der maximal benötigten Stufe je Kategorie.
 
@@ -53,7 +53,7 @@ Darunter folgt wie gehabt **Meine Stufen je Kategorie** mit deiner Stufe und der
 
 - **Bewertungsverwaltung** (`/promotion/manage`) — Mitglieder bewerten / Stufen setzen. Die Bewertungsmatrix führt ausschließlich die **einfachen Mitglieder** einer Staffel: Offiziere und Admins werden ausgeblendet, weil sie die Bewertung durchführen und nicht selbst bewertet werden.
   - **Suche** — ein Suchfeld filtert die Liste nach Mitgliedsname.
-  - **Filter** — die Schalter **Nur Beförderbare** und **Nur ohne Bewertung** grenzen die Liste auf die Mitglieder ein, die gerade interessant sind. Suche und Filter wirken zusammen.
+  - **Filter** — die Schalter **Nur Beförderbare** und **Nur ohne Bewertung** grenzen die Liste auf die Mitglieder ein, die gerade interessant sind. Suche und Filter wirken zusammen. Filter, Sortierung und der Auf-/Zuklapp-Zustand werden **pro Browser gemerkt** und bleiben jetzt auch über das Schließen des Browsers hinaus erhalten (die Suche startet bewusst leer).
   - **Sortierung** — ein Klick auf die Spaltenüberschrift **Mitglied** schaltet die Reihenfolge durch: Original → Name A–Z → Name Z–A → Rang aufsteigend → Rang absteigend.
   - **Alle aus-/einklappen** — klappt alle Mitglieds-Zeilen auf einmal auf oder zu.
   - **Sammelbewertung** — über die Auswahl-Kästchen markierst du mehrere Mitglieder, wählst im eingeblendeten Bereich eine **Kategorie** und eine **Stufe** und setzt sie mit **Anwenden** in einem Schritt für alle ausgewählten Mitglieder. Vor dem Speichern erscheint eine Rückfrage; **Auswahl aufheben** verwirft die Markierung wieder.

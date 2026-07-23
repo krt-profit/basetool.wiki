@@ -12,7 +12,7 @@ Operationen sind **angemeldet-only** (keine anonyme Sicht). Eine Operation gehö
 
 - **Suche** — Freitext über den Operationsnamen.
 - **Von / Bis** — Datumsbereich; gerechnet wird über die **verknüpften Einsätze** (Operationen selbst haben keine eigene Startzeit): „Von" begrenzt den geplanten Start des frühesten, „Bis" das geplante Ende des spätesten verknüpften Einsatzes.
-- **Vergangene Operationen anzeigen** — Umschalter für abgeschlossene/abgebrochene.
+- **Vergangene Operationen anzeigen** — Umschalter für abgeschlossene/abgebrochene. Der Umschalter wird **pro Browser gemerkt**; Suche und Datumsbereich starten bewusst frisch.
 
 Die Liste aktualisiert sich per AJAX ohne Seiten-Reload.
 

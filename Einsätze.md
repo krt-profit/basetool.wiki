@@ -16,7 +16,7 @@ Die Liste ist auch für **Outsider** offen — sowohl für anonyme Besucher als 
 
 - **Suche** — Freitext über den Einsatznamen.
 - **Von / Bis** — Datumsbereich über den geplanten Start.
-- **Vergangene anzeigen** (nur angemeldet) — per Default werden nur geplante/aktive Einsätze gelistet; Haken setzen für abgeschlossene/abgebrochene.
+- **Vergangene anzeigen** (nur angemeldet) — per Default werden nur geplante/aktive Einsätze gelistet; Haken setzen für abgeschlossene/abgebrochene. Der Haken wird **pro Browser gemerkt**; Suche und Datumsbereich starten bewusst frisch.
 
 Die Liste aktualisiert sich beim Filtern per AJAX ohne vollen Reload. Im Admin-Modus „Alle Bereiche" gibt es zusätzlich die Spalte **Staffel** mit dem Kürzel der Owner-Org-Einheit. Den aktiven Bereich/Kontext schaltest du über den Sidebar-Switcher **„Aktiver Bereich"** um; er steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 

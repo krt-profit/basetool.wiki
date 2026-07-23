@@ -54,6 +54,8 @@ Die Zahl neben dem Tab-Namen ist die jeweilige Gesamtanzahl (unabhängig von den
 - **Mindestqualität** (0–1000) und **Mindestmenge** (SCU).
 - **Sortierung** — Qualität ↓ · Menge ↓ · Material A–Z · Neueste zuerst.
 
+Der aktive Tab sowie Mindestqualität, Mindestmenge und Sortierung (je Board getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
+
 ### Die Angebotsliste
 
 Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {Menge} SCU · vor …" und einen kleinen Interessenten-Zähler. Deine eigenen Angebote sind markiert.

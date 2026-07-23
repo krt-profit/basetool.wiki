@@ -48,7 +48,7 @@ Der Detailbereich zeigt Produktname, „Erhalten am“ (UTC gespeichert, lokal a
 
 ### Craftbarkeit aus dem eigenen Lager
 
-Zu jedem Bauplan zeigt die Seite, ob und **wie oft** du ihn gerade aus deinem eigenen „Mein Lager“-Bestand craften kannst, welche **Output-Stats** die Qualität deiner gelagerten Materialien dabei liefern würde und welches **Material fehlt** (mit Bedarf, Bestand und Fehlmenge). Ein Schalter **„Raffinerie-Ertrag einrechnen“** (standardmäßig **aus**) zählt zusätzlich den Ertrag deiner offenen und laufenden Raffinerie-Aufträge mit; der Schalter behält seinen Zustand, wenn die Liste nach Hinzufügen, Import oder Entfernen aktualisiert wird.
+Zu jedem Bauplan zeigt die Seite, ob und **wie oft** du ihn gerade aus deinem eigenen „Mein Lager“-Bestand craften kannst, welche **Output-Stats** die Qualität deiner gelagerten Materialien dabei liefern würde und welches **Material fehlt** (mit Bedarf, Bestand und Fehlmenge). Ein Schalter **„Raffinerie-Ertrag einrechnen“** (standardmäßig **aus**) zählt zusätzlich den Ertrag deiner offenen und laufenden Raffinerie-Aufträge mit; der Schalter behält seinen Zustand, wenn die Liste nach Hinzufügen, Import oder Entfernen aktualisiert wird. Beide Schalter — Raffinerie-Ertrag und der „Nur craftbare“-Filter — werden zudem **pro Browser gemerkt** und sind beim nächsten Öffnen wieder so gesetzt.
 
 **Craftbarkeits-Badge je Listenzeile.** Direkt in der Bauplan-Liste (links) trägt jede Zeile am rechten Rand ein kleines Status-Badge, das den Schalter-Zustand widerspiegelt:
 

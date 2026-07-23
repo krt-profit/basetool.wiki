@@ -26,6 +26,8 @@ Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Über di
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen).
 - **Meine Aufträge** — Haken setzen, um nur die eigenen Aufträge zu sehen.
 
+Beide Filter werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt — wie bei der Warenauftrags-Warteschlange.
+
 ## Auftrag anlegen
 
 `/refinery-orders/create`:
