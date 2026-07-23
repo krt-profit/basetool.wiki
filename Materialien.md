@@ -22,7 +22,7 @@ Die Pflege der Stammdaten erfolgt im [Admin-Bereich](Administration#materialien)
 
 Die Terminal-Spalten sind nach **Standort gruppiert** (Planet bzw. Location), sodass die Terminals eines Ortes zusammenstehen statt quer über die Matrix verstreut. Wie bei der Material-Übersicht lässt sich die **Kategorie-Gruppierung der Zeilen** über den Schalter **„Nach Kategorie gruppieren"** an- und abschalten; die Einstellung wird pro Browser und pro Seite getrennt gemerkt.
 
-Filter (Material / System / Loading-Dock / Auto-Load) laufen komplett clientseitig. Die Matrix wird im Browser ~10 Minuten gecacht — Übersichtspreise können einem UEX-Sync daher um bis zu 10 Minuten nacheilen; die Detailseite ist tagesaktuell.
+Die Filter (Material / System / Loading-Dock / Auto-Load) werden serverseitig angewendet — die Seite lädt bei jeder Filteränderung nur den passenden Ausschnitt der Matrix nach. Die gesetzte Filterauswahl wird pro Browser gemerkt und beim nächsten Öffnen der Seite automatisch wiederhergestellt; ein Reload setzt sie nicht mehr zurück. Die ungefilterte Matrix wird ~10 Minuten gecacht — Übersichtspreise können einem UEX-Sync daher um bis zu 10 Minuten nacheilen; die Detailseite ist tagesaktuell.
 
 ## Profitberechnung
 
