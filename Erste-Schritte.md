@@ -16,7 +16,7 @@ Zusätzlich zum Passwort-Login kannst du dich **mit Discord** anmelden — aber 
 
 ## Seite „Freigabe ausstehend"
 
-Wurde dein Account neu angelegt und ist noch nicht von einem Admin freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. Sobald ein Admin dich freigeschaltet hat, melde dich einfach **erneut an** — dann steht dir die App offen.
+Wurde dein Account neu angelegt und ist noch nicht von einem Admin freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. **Ab- und wieder anmelden musst du dich nicht**: Sobald ein Admin dich freigeschaltet hat, leitet die Seite von selbst ins Tool weiter — spätestens ein paar Sekunden später. Auch wenn du die Seite zwischenzeitlich geschlossen hast, kommst du beim nächsten Aufruf direkt hinein.
 
 ## Die Startseite nach dem Login
 

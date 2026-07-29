@@ -178,7 +178,7 @@ Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only.
 
 ## Default-Rolle
 
-Wer sich neu anmeldet und noch keine Rolle hat, bekommt **Gast** (keine Rechte) — bzw. landet nach einer Discord-/Neu-Registrierung im Wartezustand (siehe oben). Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst.
+Wer sich neu anmeldet und noch keine Rolle hat, bekommt **Gast** (keine Rechte) — bzw. landet nach einer Discord-/Neu-Registrierung im Wartezustand (siehe oben). Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb von einer bis wenigen Minuten. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche.
 
 ## Ränge (Ranks)
 
