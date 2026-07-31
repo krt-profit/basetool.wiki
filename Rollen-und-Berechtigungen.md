@@ -149,6 +149,7 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | Spezialkommandos anlegen/löschen | | | | | | x |
 | SK-Mitglieder verwalten | | | | | x⁵ | x |
 | Organisationsstruktur pflegen (Bereiche/OL) | | | | | | x |
+| Mitglied endgültig löschen ⁷ | | | | | | x |
 | Aktiven Bereich umschalten | | x | x | x | x | x |
 
 ¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶). Admins immer.
@@ -156,7 +157,9 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
 ⁵ **SK-Mitgliederverwaltung** ist **Admin oder der Lead dieses SK** — *nicht* an die globale Offiziers-Rolle gebunden. (Offiziere stehen hier nur stellvertretend für „Lead".)
+
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
+⁷ **Mitglied endgültig löschen** ist **Admin-only** und **unwiderruflich**. Es greift nur bei Konten, deren Keycloak-Login bereits entfernt ist — das prüft das Tool direkt bei Keycloak nach, nicht nur am angezeigten Stand. Was dabei gelöscht wird, was erhalten bleibt und wo der Betroffene als „Gelöschter Nutzer“ erscheint: [Administration](Administration#mitglied-endgültig-löschen).
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles), ohne Admin-Rechte. Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs, kann aber keinen Admin-Bereich öffnen.
 

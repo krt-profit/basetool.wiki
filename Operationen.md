@@ -51,6 +51,7 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 - **Auszahlungsart** — `Auszahlen` oder `Spenden` (vom Teilnehmer gewählt).
 - **Auszahlungsbetrag** — errechnet aus Anteil × Operations-Profit; mit Unterzeilen für **Auslagen** (erstattete persönliche Ausgaben) und die bereits abgezogene **Überweisungsgebühr** (konfigurierbar, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
 - **Bezahlt** — Häkchen, das die erfolgte Auszahlung protokolliert (mit „bezahlt von" und Zeitstempel).
+- **Gelöschte Konten:** Ein zwischenzeitlich [endgültig gelöschtes](Administration#mitglied-endgültig-löschen) Mitglied bleibt mit seinem Anteil in der Tabelle und erscheint als **„Gelöschter Nutzer“**. Eine bereits abgerechnete Operation verändert sich dadurch **nicht** — weder die Prozente noch die Beträge der übrigen Teilnehmer verschieben sich, und seine Auslagen bleiben ihm zugerechnet.
 
 > **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — die Seite weist oben darauf hin.
 
