@@ -107,6 +107,24 @@ In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen,
 3. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
 4. Nach einem Klick erscheint eine Rückfrage („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
 
+### Markierte umbuchen (Sammel-Umbuchung)
+
+Dieselbe Markierung lässt sich statt auszubuchen auch **umbuchen** — der Bestand bleibt also im Lager und wechselt nur den Ort, den Nutzer oder die persönliche Markierung. Die Schaltfläche **„Markierte umbuchen"** steht direkt neben „Markierte ausbuchen" und ist ebenfalls nur aktiv, wenn mindestens ein Eintrag markiert ist.
+
+Im Dialog wählst du **eine** von drei Richtungen:
+
+- **Ort / Nutzer** — verschiebt alle markierten Einträge an den gewählten Ziel-Ort und/oder zum gewählten Ziel-Nutzer. Mindestens eines von beiden musst du angeben. Das Ort-Feld startet bewusst **leer**, weil die Auswahl Einträge von vielen verschiedenen Orten enthalten kann.
+- **Als persönlich umbuchen** — markiert alle markierten Einträge als persönlichen Bestand.
+- **Ins gemeinsame Lager umbuchen** — hebt die persönliche Markierung auf.
+
+Anders als beim Umbuchen eines einzelnen Eintrags gibst du hier **keine Menge** an: Jeder markierte Eintrag wandert **vollständig**. Seine Auftrags- und Einsatz-Marken nimmt er dabei in voller Höhe mit, und eine Notiz am Eintrag bleibt erhalten.
+
+**Einträge, die bereits am Ziel liegen, werden übersprungen.** Buchst du z. B. die ganze Ansicht nach Lorville um, bleiben die Einträge, die schon dort liegen, einfach unverändert — die Aktion schlägt deswegen nicht fehl. Die Rückmeldung nennt beide Zahlen („12 Einträge umgebucht, 3 übersprungen"); liegt am Ende alles schon am Ziel, sagt sie das ausdrücklich, statt einen Erfolg zu melden.
+
+Abgebrochen wird dagegen **komplett** (es wird dann gar nichts umgebucht), wenn in der Auswahl etwas steckt, das grundsätzlich nicht geht: ein Eintrag, der dir nicht gehört, ein Eintrag, den es nicht mehr gibt — oder, beim Umbuchen auf *persönlich*, ein Eintrag, der einem Auftrag oder Einsatz zugeordnet ist (persönlicher Bestand darf keine solche Zuordnung tragen). Die Meldung nennt dann, wie viele Einträge betroffen sind, damit du sie gezielt abwählen kannst.
+
+Die Option **„Mit vorhandenem Bestand zusammenführen"** gilt wie beim einzelnen Umbuchen für diese eine Buchung und wird auf jeden verschobenen Eintrag angewendet.
+
 ### Bearbeiten je Eintrag
 
 Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeile bearbeiten — ohne Umweg über ein eigenes Formular:
