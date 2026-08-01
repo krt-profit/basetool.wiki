@@ -121,9 +121,23 @@ Wenn der Auftrag läuft und endet, setzt du den Status auf **Abgeschlossen**. Be
 - **Mitglied** — auf wessen Inventar die Buchung läuft.
 - **Org-Einheit** — in welche Org-Einheit (Staffel oder SK) eingelagert wird; vorbelegt mit der Org-Einheit des Auftrags.
 - **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
+- **Als persönlichen Eintrag einlagern** — bucht diese Zeile direkt in den **privaten** Bestand des gewählten Mitglieds statt ins geteilte Staffellager (siehe unten).
 - **Notiz (Optional)** — freier Hinweis, Zustand oder Kontext zum Lagereintrag.
 
 Über das **„+"** neben einem Material teilst du dessen Menge auf mehrere Einlager-Zeilen auf (z. B. zwei Lagerorte oder zwei Mitglieder). Materialien mit fester Menge lassen sich nicht aufteilen.
+
+### Persönlich einlagern
+
+Setzt du bei einer Zeile den Haken **„Als persönlichen Eintrag einlagern"**, landet diese Menge als **persönlicher** Lagereintrag beim gewählten Mitglied — genau wie beim Einbuchen über [Mein Lager](Lager). Der Eintrag ist nur für den Besitzer sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken bleibt es wie bisher ein geteilter Beitrag ins Staffellager.
+
+Weil die Markierung pro Zeile gilt, kannst du eine Ausbeute über das **„+"** aufteilen: ein Teil geht ins gemeinsame Lager, der andere in den privaten Bestand.
+
+Persönliche Einträge tragen **keine Zuordnung**:
+
+- Das Feld **„Auftrag"** wird gesperrt und geleert, solange der Haken gesetzt ist — die Kombination aus „persönlich" und Warenauftrag wird abgelehnt.
+- Ist der Raffinerieauftrag mit einem [Einsatz](Einsätze) verknüpft, wird dieser Einsatz für die persönliche Zeile **nicht** vermerkt (geteilte Zeilen desselben Dialogs behalten ihn). Persönlich einlagern heißt gerade, die Menge aus dem Einsatz-Topf herauszunehmen.
+
+Du musst also nicht mehr erst geteilt einlagern und den Eintrag danach im [Lager](Lager) auf „persönlich" umbuchen — das bleibt aber weiterhin möglich, wenn du dich erst später entscheidest.
 
 Beim Einlagern bietet dir die Auswahl **„Auftrag"** alle aktiven [Warenaufträge](Warenauftraege) an, die das eingelagerte Material in der passenden Qualität benötigen — über beide Auftragsarten hinweg (Material- wie Item-Aufträge). So fallen Item-Aufträge nicht mehr aus der Liste, und die Auswahl bleibt befüllt, statt unter Umständen leer zu sein.
 

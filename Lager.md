@@ -72,6 +72,8 @@ Je nach Weg ins Einbuchen-Formular hast du eine von zwei Zusatzoptionen:
 
 Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint genau die, die zum gewählten Weg passt.
 
+Den Haken **„persönlich"** gibt es außerdem beim Einlagern aus einem [Raffinerieauftrag](Raffinerie) (dort pro Ergebnis-Zeile) und beim Buchen einer Herstellung auf einem Item-[Warenauftrag](Warenauftraege). Entscheidest du dich erst später, buchst du den Eintrag jederzeit über **Persönlich ↔ Lager** im [Umbuchen-Dialog](#der-umbuchen-dialog) um.
+
 ### Der Ausbuchen-Dialog
 
 Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
