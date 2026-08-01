@@ -75,10 +75,10 @@ Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benö
 
 ### Filter
 
-- **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Wird im Cookie gemerkt.
-- **Staffeln** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Nutzer) gespeichert und bleibt über Neuladen erhalten.
+- **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
+- **Staffeln** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 
-Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter je Zeile, **standardmäßig eingeklappt**); ob eine Zeile auf- oder zugeklappt ist, wird ebenfalls **lokal im Browser** (pro Nutzer) gemerkt und bleibt über Filterwechsel und Neuladen erhalten.
+Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter je Zeile, **standardmäßig eingeklappt**); ob eine Zeile auf- oder zugeklappt ist, wird ebenfalls **lokal im Browser** (pro Browser) gemerkt und bleibt über Filterwechsel und Neuladen erhalten.
 
 ### Seiten-Navigation
 
