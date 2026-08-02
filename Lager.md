@@ -46,6 +46,8 @@ Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein L
 
 Alle Lager-Filter (Material, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
+Die Filterzeile in „Mein Lager" lässt sich außerdem **einklappen** — über die Schaltfläche **„Filter"** über der Liste. Beim ersten Öffnen ist sie zugeklappt, solange nichts gefiltert ist; ist ein Filter aktiv, startet sie ausgeklappt. Danach gilt deine Wahl, ebenfalls pro Browser gemerkt. Solange ein Filter aktiv ist, zeigt die Schaltfläche deren Anzahl an — eine zugeklappte Filterzeile verbirgt also nie, warum die Liste kürzer ist als erwartet.
+
 ## Material-Detail (`/inventory/material/{id}`)
 
 Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?".
