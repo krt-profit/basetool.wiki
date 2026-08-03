@@ -28,6 +28,8 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
 
   Der SCMDB-Log-Watcher und der Basetool Blueprint Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
 
+  **Deutscher Spielclient:** Der Name wird genau so übernommen, wie das Spiel ihn schreibt — ein deutscher Client benennt Munition abweichend, etwa „S71 Rifle Magazine (30 Schuss)“ statt „(30 cap)“. Diese Schreibweisen sind hinterlegt und werden direkt erkannt. Taucht doch einmal eine unbekannte Variante auf (z. B. bei brandneuer Munition), landet sie nicht als Fehler, sondern als **Vorschlag mit dem richtigen Produkt an erster Stelle** — einmal bestätigen genügt, danach ist die Zuordnung dauerhaft gelernt.
+
 ### Import-Vorschau
 
 Eine **Vorschau** ordnet jeden Namen einer von fünf Kategorien zu:
