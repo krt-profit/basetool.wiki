@@ -93,6 +93,8 @@ Was das für dich heißt:
 - Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
 - Möchtest du etwas Eigenes an die Schnittstelle anbinden, **frag vorher bei @greluc**. Eine Freigabe ist möglich, aber sie wird vergeben und nicht vorausgesetzt.
 
+Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
+
 Der **Datei-Upload im Browser bleibt davon völlig unberührt** — er steht jedem Mitglied jederzeit offen, egal womit du dein JSON erzeugt hast.
 
 ### Verfügbarkeit
