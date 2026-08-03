@@ -81,6 +81,20 @@ Es braucht **keine besondere Rolle** — jedes angemeldete Mitglied darf seine e
 
 Bist du im Browser noch nicht angemeldet, führt dich das Basetool zuerst durch den normalen Login und bringt dich danach wieder auf das vorausgefüllte Formular. Ist eine Übertragung abgelaufen oder bereits verbraucht, bekommst du einfach das leere Anlege-Formular mit einem kurzen Hinweis — nichts geht kaputt, nichts wird ungefragt gespeichert.
 
+### Nur der offizielle Extractor darf senden
+
+Die Übertragungs-Schnittstelle ist **ausschließlich für den offiziellen Basetool-SC-Extractor freigegeben**. Andere Programme werden abgewiesen, auch wenn du dich damit gültig anmelden könntest.
+
+Das ist Absicht und hat zwei Gründe: für fremde Tools kann niemand zusichern, wie sorgsam sie mit deinem Zugang umgehen — bei der Anmeldung bekommt das Programm ein Token, das in deinem Namen handeln darf —, und der Betrieb kann keine Software unterstützen, die er nicht kennt.
+
+Was das für dich heißt:
+
+- Nutze den Extractor aus der offiziellen Quelle: <https://github.com/krt-profit/basetool-sc-extractor>. Dann merkst du von dieser Regel nichts.
+- Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
+- Möchtest du etwas Eigenes an die Schnittstelle anbinden, **frag vorher bei @greluc**. Eine Freigabe ist möglich, aber sie wird vergeben und nicht vorausgesetzt.
+
+Der **Datei-Upload im Browser bleibt davon völlig unberührt** — er steht jedem Mitglied jederzeit offen, egal womit du dein JSON erzeugt hast.
+
 ### Verfügbarkeit
 
 Die Direkt-Übertragung setzt eine serverseitige Freischaltung durch die Betreiber voraus (eigenes Ingest-Gateway und Keycloak-Konfiguration). Ist diese in eurer Umgebung noch nicht aktiv, nutzt den **Datei-Upload** — er funktioniert immer und liefert exakt dasselbe Ergebnis.
@@ -101,6 +115,8 @@ Importe selbst brauchen keine erhöhte Rolle. Beim **Speichern** des geprüften 
 - **„Unbestätigter Auftrag":** Du hast vor dem Screenshot kein **GET QUOTE** gezogen — ohne Quote fehlen die Mengen. Im Spiel Quote ziehen und neu aufnehmen.
 - **Falsch zugeordnete Materialien:** Nutze die Vorschläge, die das Basetool an der Zeile anbietet, oder korrigiere das Material-Feld von Hand. Wiederkehrende Namensvarianten kann die Administration über Material-Aliasse pflegen (siehe [Administration](Administration)).
 - **Direkt-Übertragung tut nichts:** Prüfe, ob der Extractor angemeldet ist (ggf. neu anmelden) und ob die Funktion in eurer Umgebung freigeschaltet ist — sonst den Datei-Upload verwenden.
+- **„Dieses Programm ist für den Import nicht freigegeben":** Du sendest mit einem Programm, das nicht der offizielle Extractor ist — oder mit einer Version, die der Betrieb nicht kennt. Hol dir den Extractor aus der offiziellen Quelle bzw. aktualisiere ihn (siehe [Nur der offizielle Extractor darf senden](#nur-der-offizielle-extractor-darf-senden)). Erneutes Senden hilft hier nicht; der Datei-Upload im Browser funktioniert weiterhin.
+- **Extrakt ohne Zeilen oder ohne Quell-Screenshot wird abgelehnt:** Ein Raffinerie-Auftrag muss mindestens eine Material-Zeile und mindestens ein Quellbild mitbringen — sonst gibt es nichts zu importieren. Tritt das bei einer echten Aufnahme auf, war die Erkennung unvollständig: Panel neu und vollständig aufnehmen (Spaltenbereich mit QTY nicht abschneiden) und erneut auswerten.
 - **Parallele Bearbeitung:** Speicherst du einen Entwurf, während jemand anderes denselben Datensatz ändert, kann es einen Konflikt geben (Hinweis „bitte neu laden"). Seite neu laden und erneut speichern.
 
 Weitere Hilfe: [FAQ und Troubleshooting](FAQ-und-Troubleshooting) · Fehler melden unter <https://github.com/krt-profit/basetool/issues>.

@@ -105,6 +105,8 @@ Solche Hinweise blockieren das Speichern nicht pauschal — leere Pflichtfelder 
 
 > **Große Aufträge:** Lange Materiallisten, die über mehrere Screenshots aufgenommen wurden, werden unterstützt — der Extractor fügt die Bilder zu einer zusammenhängenden Auftragsliste zusammen.
 
+> **Vollständig muss es sein:** Ein Extrakt wird abgelehnt, wenn es **keine einzige Material-Zeile** oder **kein Quellbild** enthält — beides kann bei einer echten Aufnahme nicht vorkommen und deutet auf eine unvollständige Erkennung hin. Nimm das Panel in dem Fall neu und vollständig auf (den Spaltenbereich mit QTY nicht abschneiden) und werte erneut aus. Das gilt gleichermaßen für den Datei-Upload und den Ein-Klick-Versand.
+
 Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt die Seite **[Desktop-Extractor](Desktop-Extractor)**.
 
 ## Abschluss
