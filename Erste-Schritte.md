@@ -18,6 +18,19 @@ Zusätzlich zum Passwort-Login kannst du dich **mit Discord** anmelden — aber 
 
 Wurde dein Account neu angelegt und ist noch nicht von einem Admin freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. **Ab- und wieder anmelden musst du dich nicht**: Sobald ein Admin dich freigeschaltet hat, leitet die Seite von selbst ins Tool weiter — spätestens ein paar Sekunden später. Auch wenn du die Seite zwischenzeitlich geschlossen hast, kommst du beim nächsten Aufruf direkt hinein.
 
+## Nutzungsbedingungen bestätigen
+
+Beim ersten Öffnen des Basetool wirst du gebeten, die [Nutzungsbedingungen](https://profit-base.online/terms) zu bestätigen. Ohne Zustimmung ist keine Nutzung möglich — das gilt auch für die Übertragung aus dem [Desktop-Extractor](Desktop-Extractor).
+
+Auf der Seite steht der vollständige Text in einem scrollbaren Feld, darunter zwei Knöpfe:
+
+- **„Ich stimme zu"** — du landest direkt auf der Startseite und wirst nicht wieder gefragt.
+- **„Ablehnen und abmelden"** — du wirst abgemeldet. Es passiert sonst nichts: du kannst dich jederzeit erneut anmelden und dann zustimmen.
+
+Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung und das Impressum. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann.
+
+**Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder.
+
 ## Die Startseite nach dem Login
 
 Bist du angemeldet, landest du auf der **Startseite** (`/`). Sie begrüßt dich oben namentlich mit deinem Anzeigenamen. Darunter findest du:
