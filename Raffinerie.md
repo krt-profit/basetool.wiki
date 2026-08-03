@@ -28,6 +28,10 @@ Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Über di
 
 Beide Filter werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt — wie bei der Warenauftrags-Warteschlange.
 
+### Live-Aktualisierung
+
+Legt jemand einen Raffinerie-Auftrag an, bearbeitet, lagert ein oder bricht ihn ab, aktualisiert sich deine offene Liste **ohne Neuladen** — mit deinen eigenen Filtern und deiner eigenen Seite. Der Haken „Meine Aufträge" eines anderen Nutzers wirkt sich dabei nie auf deine Ansicht aus. Beim **Einlagern** wird zusätzlich ein offenes [Lager](Lager) aktualisiert, weil die eingelagerte Ausbeute dort sofort auftaucht.
+
 ## Auftrag anlegen
 
 `/refinery-orders/create`:

@@ -127,6 +127,8 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 | Bereiche/OL anlegen und Eltern-Kanten setzen (Staffel/SK → Bereich, Bereich → OL) | `/admin/org-structure` | Admin |
 | Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Organisation → Leitung) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) bzw. Admin |
 
+Die Seite **Organisationsstruktur** (`/admin/org-structure`) lädt beim Anlegen eines Bereichs oder beim Umhängen einer Einheit **nicht mehr die ganze Seite neu** — nur der betroffene Abschnitt wird neu gezeichnet. Arbeiten zwei Admins gleichzeitig, sehen beide die Änderung des anderen sofort; dasselbe erreicht auch jedes offene [Organigramm](Organigramm), weil beide Ansichten dieselbe Hierarchie zeigen. Eine halb ausgefüllte Anlegen-Maske wird dabei nicht überschrieben: Sie wird erst aktualisiert, wenn du auf den Hinweis **„Aktualisierungen verfügbar"** klickst.
+
 Ein **Löschen** eines SK ist ein Soft-Delete: Es flippt nur `active=false`, behält Mitgliedschaften und bereits zugeordnete Daten und ist über die Reaktivieren-Funktion umkehrbar. Inaktive SKs erscheinen nur mit „inaktive anzeigen“.
 
 ---

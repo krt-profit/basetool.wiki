@@ -98,6 +98,7 @@ Bekommt die Person später einen Account, vergibt man den entsprechenden Führun
 
 - **Zeiten** werden intern in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
 - **Paralleles Bearbeiten:** Speichert jemand anders die gleiche Position zwischendurch, erscheint ein Konflikt-Hinweis ("bitte neu laden") — der Dialog schließt sich und das Organigramm wird frisch geladen, damit du den nächsten Versuch gegen den aktuellen Stand machst.
+- **Live-Aktualisierung:** Ändert jemand anderes eine Position — oder hängt ein Admin unter [Organisationsstruktur](Organisation) eine Einheit um —, aktualisiert sich dein offenes Organigramm **ohne Neuladen**. Das gilt für alle Betrachter, nicht nur für Admins. Hast du gerade den Bearbeiten-Dialog offen, wird die Aktualisierung aufgeschoben statt aufgedrängt: Der Baum wird dir nicht unter der Hand weggezogen, und dein nächstes Speichern läuft nicht in einen unnötigen Konflikt.
 
 ## Verwandte Seiten
 

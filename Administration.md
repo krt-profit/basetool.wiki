@@ -27,6 +27,10 @@ Die Mitgliederliste ist ein lokaler Spiegel der Login-Konten aus Keycloak. Das B
 
 Wer nicht bis zum nächsten nächtlichen Lauf warten möchte, stößt den Abgleich mit dem Knopf **„Jetzt synchronisieren"** (oben rechts über der Liste) von Hand an. Nach Abschluss erscheint eine kurze Bestätigung und die Liste lädt direkt mit dem aktuellen Stand neu — ohne Seitenwechsel. Ist Keycloak gerade nicht erreichbar, meldet der Knopf das als Fehler, statt still nichts zu tun. Der Knopf ist Admins vorbehalten.
 
+#### Live-Aktualisierung der Mitgliederliste
+
+Arbeiten mehrere Admins gleichzeitig, aktualisiert sich die Mitgliederliste **ohne Neuladen**: bearbeitet jemand ein Mitglied (Rang, Anzeigename, Staffel-Zuordnung samt Logistiker-/Einsatz-Manager-Schaltern), löscht eines oder stößt den Keycloak-Abgleich an, zieht deine offene Liste den frischen Stand nach — mit deiner eigenen Suche und deiner eigenen Seite.
+
 #### Mitglied endgültig löschen
 
 Ausgeschiedene Mitglieder lassen sich aus der Liste **endgültig löschen** (Papierkorb-Symbol in der Aktion-Spalte). Diese Aktion erscheint **nur** für Konten, deren Login bereits aus Keycloak entfernt wurde (Status „Nicht in Keycloak“) — ein aktives Login lässt sich hier nicht löschen. Vor dem Löschen fragt das Tool zusätzlich **direkt bei Keycloak nach**, ob das Konto dort wirklich weg ist: Ein Anzeigestand, der wegen eines fehlgeschlagenen Abgleichs veraltet ist, genügt also nicht mehr, um ein noch aktives Mitglied zu löschen. Ist Keycloak in dem Moment nicht erreichbar, wird das Löschen abgelehnt statt auf Verdacht ausgeführt. Das Löschen ist endgültig und entfernt den Datensatz vollständig; es ist etwas anderes als das reine **Deaktivieren** einer Org-Einheit (Soft-Delete), bei dem die Daten erhalten bleiben.
