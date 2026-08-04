@@ -184,6 +184,40 @@ Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe
 
 Lagerbestand lässt sich nur einem Auftrag zuordnen, der das Material **wirklich benötigt**. Das **„Auftrag"-Dropdown** im [Lager](Lager) (und der Einlager-Dialog der [Raffinerie](Raffinerie)) bietet daher nur Aufträge an, die das jeweilige Material brauchen — über **beide** Auftragsarten hinweg, also auch bei Item-Aufträgen (deren Bedarf aus den Bauplänen abgeleitet ist). Bereits bestehende **Fehlzuordnungen** (Bestand an einem Auftrag, der das Material gar nicht enthält) werden auf der Auftrags-Detailseite als **Warnhinweis** aufgelistet, damit man sie auflösen kann.
 
+## Materialbedarf (auftragsübergreifend)
+
+Die Auftrags-Detailseite beantwortet „was braucht **dieser** Auftrag". Die Seite **Materialbedarf**
+(`/orders/material-demand`, in der Navigation unter *Flotte & Logistik*) beantwortet die Frage davor:
+**was muss meine Einheit über alle laufenden Aufträge hinweg insgesamt noch beschaffen?**
+
+Berücksichtigt werden alle Aufträge, die du sehen darfst und die **offen** oder **in Bearbeitung**
+sind. Abgeschlossene und abgelehnte Aufträge zählen nie mit. Beide Auftragsarten fließen ein:
+Material-Aufträge über ihre Materialzeilen, Item-Aufträge über den aus den Bauplänen abgeleiteten
+Materialbedarf.
+
+Die Seite ist nach **bearbeitender Einheit** gegliedert — also nach der Staffel bzw. dem
+Spezialkommando, das den Auftrag abarbeitet und das Material folglich beschaffen muss. Innerhalb
+einer Einheit steht eine Zeile je Material und Qualitätsstufe mit vier Werten:
+
+| Spalte | Bedeutung |
+|---|---|
+| **Bedarf** | Was über alle Aufträge dieser Einheit zusammen noch gebraucht wird. Bereits übergebene bzw. hergestellte Anteile sind schon abgezogen. |
+| **Bestand** | Wie viel Lagerbestand diesen Aufträgen bereits **zugeordnet** ist (ab der geforderten Qualität) — dieselbe Zahl wie im jeweiligen Auftrag. |
+| **Eintragungen** | Wie viel Staffeln auf Spezialkommando-Aufträgen **zugesagt** haben. |
+| **Offen** | `Bedarf − Bestand` — was tatsächlich noch zu sammeln ist. |
+
+> **Eintragungen zählen nicht als Bestand.** Eine Eintragung ist eine Zusage, kein eingelagertes
+> Material — sie verringert die Spalte **Offen** deshalb bewusst nicht. Sonst würde eine Sammelfahrt
+> mit Mengen planen, die noch niemand gebucht hat.
+
+Jede Materialzeile lässt sich **aufklappen** und zeigt dann, aus welchen Aufträgen sich der Bedarf
+zusammensetzt — mit Auftragsnummer (verlinkt), Status und dem jeweiligen Anteil an Bedarf, Bestand
+und Eintragungen. Die Zeilen starten **eingeklappt**; welche du geöffnet hast, merkt sich der Browser
+lokal und bleibt über Neuladen und Live-Aktualisierungen erhalten.
+
+Die Seite ist reine Anzeige — gebucht und zugeordnet wird weiterhin im [Lager](Lager) und in der
+Materialsammelübersicht des einzelnen Auftrags.
+
 ## Material-Eintragungen (Material-Claims)
 
 Nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird, erscheinen in der Materialtabelle zwei zusätzliche Spalten:
@@ -203,6 +237,7 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
 
 - **Warteschlange (Liste):** Legt jemand einen Auftrag an — auch ein **Gast ohne Login** — oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
+- **Materialbedarf:** Legt jemand einen Auftrag an, schließt ihn ab oder ändert den einem Auftrag zugeordneten Lagerbestand, rechnet die Übersicht bei allen Betrachtern neu — ohne Neuladen und ohne die aufgeklappten Zeilen zu schließen.
 - **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, **Herstellung**, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
 
 Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
@@ -213,6 +248,7 @@ Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über
 |---|:-:|:-:|:-:|:-:|:-:|
 | Auftrag anlegen (Material & Item) | x | x | x | x | x |
 | Liste / Detail ansehen (allgemeine Warteschlange) | | x¹ | x¹ | x¹ | x |
+| Materialbedarf ansehen (auftragsübergreifend) | | x¹ | x¹ | x¹ | x |
 | Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | | x⁵ | x⁵ | x⁵ | x |
 | Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe) | | x⁵ | x⁵ | x⁵ | x |
 | Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | | x¹ | x¹ | x¹ | x |
