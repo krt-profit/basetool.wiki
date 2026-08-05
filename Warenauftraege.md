@@ -215,6 +215,29 @@ zusammensetzt — mit Auftragsnummer (verlinkt), Status und dem jeweiligen Antei
 und Eintragungen. Die Zeilen starten **eingeklappt**; welche du geöffnet hast, merkt sich der Browser
 lokal und bleibt über Neuladen und Live-Aktualisierungen erhalten.
 
+### Filtern und sortieren
+
+Über dem ersten Block sitzt ein **Filter**-Knopf. Er klappt die Filterzeile auf und zu — genauso wie
+im [Lager](Lager) — und zeigt, wie viele Filter gerade aktiv sind, damit eine verkürzte Tabelle nie
+unerklärt bleibt. Gefiltert werden kann nach:
+
+- **Material** — Mehrfachauswahl aller Materialien, die auf der Seite vorkommen, mit Suchfeld für
+  lange Listen. Die Suche blendet nur Einträge im Auswahlfeld aus, sie ändert die Tabelle nicht.
+- **Qualität** — „Gut (650+)" und/oder „Keine".
+- **Gedeckte ausblenden** — versteckt alle Materialien, deren Spalte **Offen** auf 0 steht, deren
+  Bedarf also bereits durch zugeordneten Bestand gedeckt ist.
+
+> **Nur Bestand zählt als gedeckt.** Ein Material, für das es lediglich **Eintragungen** gibt, bleibt
+> sichtbar — zugesagt ist nicht eingelagert.
+
+Die Spaltenüberschriften **Material**, **Bedarf**, **Bestand**, **Eintragungen** und **Offen** sind
+anklickbar: erster Klick sortiert aufsteigend, der zweite absteigend, der dritte stellt die
+ursprüngliche Reihenfolge wieder her. Die Sortierung gilt für **alle** Einheiten-Tabellen gleich,
+damit sie vergleichbar bleiben.
+
+Filter- und Sortierauswahl merkt sich der Browser lokal und stellt sie nach dem Neuladen sowie nach
+einer Live-Aktualisierung wieder her.
+
 Die Seite ist reine Anzeige — gebucht und zugeordnet wird weiterhin im [Lager](Lager) und in der
 Materialsammelübersicht des einzelnen Auftrags.
 
