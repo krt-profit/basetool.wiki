@@ -18,6 +18,8 @@ Zusätzlich zum Passwort-Login kannst du dich **mit Discord** anmelden — aber 
 
 Wurde dein Account neu angelegt und ist noch nicht von einem Admin freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. **Ab- und wieder anmelden musst du dich nicht**: Sobald ein Admin dich freigeschaltet hat, leitet die Seite von selbst ins Tool weiter — spätestens ein paar Sekunden später. Auch wenn du die Seite zwischenzeitlich geschlossen hast, kommst du beim nächsten Aufruf direkt hinein.
 
+Wurde deine Registrierung dagegen **abgelehnt**, zeigt dieselbe Seite das jetzt auch so an: **„Registrierung abgelehnt"**, mit dem Hinweis, dass keine automatische Freischaltung erfolgt. Sie wartet also nicht länger auf eine Entscheidung, die bereits gefallen ist. Eine Ablehnung wird nicht von selbst rückgängig — hältst du sie für einen Irrtum, wende dich an einen Administrator im DAS-KARTELL-Discord.
+
 ## Nutzungsbedingungen bestätigen
 
 Beim ersten Öffnen des Basetool wirst du gebeten, die [Nutzungsbedingungen](https://profit-base.online/terms) zu bestätigen. Ohne Zustimmung ist keine Nutzung möglich — das gilt auch für die Übertragung aus dem [Desktop-Extractor](Desktop-Extractor).

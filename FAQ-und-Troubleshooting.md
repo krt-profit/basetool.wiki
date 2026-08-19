@@ -6,6 +6,14 @@
 
 In der Sidebar gibt es einen Discord-Login (auch direkt auf der Keycloak-Login-Seite als Social-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung landet zunächst im Status **PENDING**: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis ein Admin dich freigibt. Erst danach werden Rollen und Org-Einheiten (manuell) vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
+### Ich warte seit Ewigkeiten auf meine Freigabe — was ist da los?
+
+Prüfe zuerst, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Ein Admin hat deine Registrierung abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an einen Administrator im DAS-KARTELL-Discord.
+
+Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung gefallen — die Freigabe läuft von Hand und kann ein bis zwei Tage dauern. Du musst dafür nichts tun und dich auch nicht neu anmelden; die Seite lässt dich von selbst hinein, sobald die Freigabe erteilt ist.
+
+> Bis August 2026 zeigte die Seite auch nach einer Ablehnung weiter die Wartemeldung — abgelehnte Registrierungen warteten deshalb auf eine Entscheidung, die längst gefallen war. Das ist behoben.
+
 ### Wie verbinde ich meinen bestehenden Account mit Discord?
 
 Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Daten in Keycloak bearbeiten"** und verbinde Discord dort unter **Kontosicherheit → Verknüpfte Konten**. Dabei greift dieselbe Mitgliedschafts-Prüfung (das-kartell + KRT-Mitglied), deine Rechte ändern sich aber nicht. Klicke **nicht** einfach „Mit Discord anmelden", ohne vorher zu verknüpfen: Passt dein Discord-Benutzername, Server-Nickname oder deine E-Mail zu deinem vorhandenen Konto, wird die Discord-Erstanmeldung **abgewiesen** mit der Bitte, stattdessen zu verknüpfen — so entsteht kein doppeltes Konto. Schritt für Schritt: [Discord-Anmeldung](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen).
