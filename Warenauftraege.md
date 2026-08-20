@@ -243,16 +243,18 @@ Materialsammelübersicht des einzelnen Auftrags.
 
 ## Material-Eintragungen (Material-Claims)
 
-Nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird, erscheinen in der Materialtabelle zwei zusätzliche Spalten:
+Nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird, erscheinen in der Materialtabelle zusätzliche Spalten:
 
-- **Eingetragen** — welche Staffel welche Teilmenge übernommen hat.
-- **Offen** — benötigt minus Summe der Eintragungen.
+- **Eingetragen** — welche Staffel welche Teilmenge übernommen hat. Gibt es bei beiden Auftragsarten.
+- **Offen** — benötigt minus Summe der Eintragungen. Gibt es **nur bei Material-Aufträgen**.
+
+Im Reiter *Aggregierte Materialien* eines **Item-Auftrags** fehlt die Spalte „Offen" bewusst: Eintragungen zielen dort auf den **vollen** Auftragsbedarf, während „Gesamtmenge" daneben nur den Bedarf der **noch nicht hergestellten** Einheiten zeigt. Sobald etwas hergestellt war, stand in derselben Zeile also mehr „offen" als überhaupt „gebraucht" — kein Fehler in den Zahlen, sondern zwei verschiedene Bezugsgrößen nebeneinander. Wie viel du höchstens eintragen kannst, nennt weiterhin der Eintragen-Dialog.
 
 So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 
 - Pro Material-/Qualitäts-Eimer hat eine Staffel **genau eine** Eintragung (erneutes Eintragen aktualisiert sie); die Summe darf die benötigte Menge **nicht** überschreiten (kein Overclaim — schon im Browser geprüft).
 - Eintragungen sind reine **Signale** — sie verschieben kein Lager und sind für alle sichtbar.
-- Über **„Eintragen"** (je Materialzeile) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
+- Über **„Eintragen"** (je Materialzeile — bei Item-Aufträgen in der Spalte *Eingetragen*, bei Material-Aufträgen in der Spalte *Offen*) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
 - **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel, der Logistiker bzw. Lead/Offizier des bearbeitenden SK sowie ein Admin.
 
 ## Live-Aktualisierung
