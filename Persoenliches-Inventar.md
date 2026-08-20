@@ -22,13 +22,15 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
 - **Tippsuche mit Mehrfachauswahl** — rund 1600 Produkte, daher kein einfaches Dropdown. Gefundene Baupläne sammelst du als Chips und fügst die Auswahl gebündelt über „Hinzufügen“ hinzu (der Button bleibt deaktiviert, bis etwas vorgemerkt ist).
 - **JSON-Import** — du kannst einen JSON-Export importieren. Es werden vier Quellen akzeptiert:
   - der **SCMDB-Log-Watcher**,
-  - der **Basetool Blueprint Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-bp-extractor>),
+  - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
   - ein blankes JSON-Array von Einträgen.
 
-  Der SCMDB-Log-Watcher und der Basetool Blueprint Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
+  Der SCMDB-Log-Watcher und der Basetool SC Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
 
   **Deutscher Spielclient:** Der Name wird genau so übernommen, wie das Spiel ihn schreibt — ein deutscher Client benennt Munition abweichend, etwa „S71 Rifle Magazine (30 Schuss)“ statt „(30 cap)“. Diese Schreibweisen sind hinterlegt und werden direkt erkannt. Taucht doch einmal eine unbekannte Variante auf (z. B. bei brandneuer Munition), landet sie nicht als Fehler, sondern als **Vorschlag mit dem richtigen Produkt an erster Stelle** — einmal bestätigen genügt, danach ist die Zuordnung dauerhaft gelernt.
+
+- **„SC Extractor laden“** — direkt neben „JSON importieren“ führt dich ein Knopf zum **neuesten Release** des Basetool SC Extractor auf GitHub. Wenn du das Desktop-Tool noch nicht hast, musst du also nicht danach suchen. Der Link öffnet sich in einem neuen Tab — deine Bauplan-Liste und eine offene Auswahl bleiben stehen.
 
 ### Import-Vorschau
 

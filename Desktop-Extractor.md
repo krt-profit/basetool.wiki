@@ -1,14 +1,14 @@
 # Desktop-Extractor & Importe
 
-Daten ins Basetool bekommst du nicht nur über die Web-Oberfläche. Zwei Wege füttern das Basetool aus dem Spiel heraus: der **Refinery-Screenshot-Import** (aus deinen Raffinerie-Screenshots wird ein vorausgefüllter [Raffinerie](Raffinerie)-Auftrag) und der **Blueprint-Import** (deine freigeschalteten Baupläne landen im [Persönlichen Inventar](Persoenliches-Inventar)). Beides erzeugt ein Desktop-Tool auf deinem eigenen Rechner — der **Basetool Blueprint Extractor**.
+Daten ins Basetool bekommst du nicht nur über die Web-Oberfläche. Zwei Wege füttern das Basetool aus dem Spiel heraus: der **Refinery-Screenshot-Import** (aus deinen Raffinerie-Screenshots wird ein vorausgefüllter [Raffinerie](Raffinerie)-Auftrag) und der **Blueprint-Import** (deine freigeschalteten Baupläne landen im [Persönlichen Inventar](Persoenliches-Inventar)). Beides erzeugt ein Desktop-Tool auf deinem eigenen Rechner — der **Basetool SC Extractor**.
 
 Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.** Egal über welchen Weg die Daten ins Basetool kommen — du landest immer auf einem vorausgefüllten Formular und musst die Daten prüfen und selbst speichern. Es gibt keinen Weg, der unter Umgehung der Prüfung etwas anlegt.
 
 ## Das Desktop-Tool
 
-Der **Basetool Blueprint Extractor** läuft lokal auf deinem Windows-Rechner. Er liest Spiel-Screenshots aus und erzeugt daraus JSON-Dateien — für Raffinerie-Aufträge und für Baupläne.
+Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner. Er liest Spiel-Screenshots aus und erzeugt daraus JSON-Dateien — für Raffinerie-Aufträge und für Baupläne.
 
-- Repo & Downloads: <https://github.com/krt-profit/basetool-bp-extractor>
+- Repo & Downloads: <https://github.com/krt-profit/basetool-sc-extractor> — den gleichen Weg zum neuesten Release nimmt der Knopf **„SC Extractor laden“** auf der Seite [Meine Blueprints](Persoenliches-Inventar).
 - Die Bildverarbeitung passiert **vollständig auf deinem Rechner**. Screenshots bzw. Bilddaten verlassen deine Maschine nie — nur das fertige JSON wird (wenn du es willst) übertragen.
 
 ## Refinery-Screenshot-Import
@@ -49,7 +49,7 @@ Mehr zu Raffinerie-Aufträgen selbst: [Raffinerie](Raffinerie).
 
 Der Extractor kann auch deine im Spiel freigeschalteten **Baupläne** erfassen und als Blueprints-JSON exportieren. Diese Datei importierst du im [Persönlichen Inventar](Persoenliches-Inventar) unter **Meine Blueprints**.
 
-Der Blueprint-Import erkennt mehrere Quellen: neben dem Basetool Blueprint Extractor auch den **SCMDB-Log-Watcher** und den **Profil-/Tracking-Export von scmdb.net**. Der scmdb.net-Export ist eine gepflegte Checkliste statt einer Spiel-Log-Aufnahme — er übernimmt nur die **freigeschalteten** Baupläne (noch nicht freigeschaltete Einträge werden übersprungen). Zusätzlich trägt jeder scmdb.net-Eintrag einen strukturellen Bauplan-Schlüssel (Tag) mit sich, über den ein Produkt zuverlässig erkannt wird — auch dann, wenn der angezeigte Name vom Stammdaten-Namen abweicht.
+Der Blueprint-Import erkennt mehrere Quellen: neben dem Basetool SC Extractor auch den **SCMDB-Log-Watcher** und den **Profil-/Tracking-Export von scmdb.net**. Der scmdb.net-Export ist eine gepflegte Checkliste statt einer Spiel-Log-Aufnahme — er übernimmt nur die **freigeschalteten** Baupläne (noch nicht freigeschaltete Einträge werden übersprungen). Zusätzlich trägt jeder scmdb.net-Eintrag einen strukturellen Bauplan-Schlüssel (Tag) mit sich, über den ein Produkt zuverlässig erkannt wird — auch dann, wenn der angezeigte Name vom Stammdaten-Namen abweicht.
 
 So läuft der Import dort:
 
