@@ -27,6 +27,8 @@ Du dokumentierst Raffinerie-Aufträge ohnehin per Screenshot? Daraus macht der E
 
 Auf der Seite **Raffinerie-Auftrag anlegen** gibt es einen Import-Button: Du wählst die vom Extractor erzeugte JSON-Datei aus, und das Formular wird direkt im Seitenkontext mit dem Entwurf gefüllt (kein Neuladen nötig). Was du vorher schon ins Formular getippt hattest, wird dabei **verworfen** — der Import ersetzt den Formularinhalt komplett.
 
+Direkt daneben steht der Knopf **„SC Extractor laden“**, der dich zum neuesten Release des Desktop-Tools auf GitHub führt — falls du es noch nicht hast. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Knopf gibt es auf [Meine Blueprints](Persoenliches-Inventar).
+
 ### Prüfen vor dem Speichern
 
 Der Import liest „best effort" — er zeigt dir also auch, was er **nicht** sicher zuordnen konnte. Typische Hinweise:
