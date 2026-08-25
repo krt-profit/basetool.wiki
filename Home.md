@@ -47,6 +47,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Inbox unter `/notifications`.
 - **Audit-Logs** — das gemeinsame Aktivitätsprotokoll (Administration → System & Daten) protokolliert lückenlos und unveränderbar **zehn** Bereiche: Bank, Lager, Aufträge, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitglieder, Beförderung und Materialbörse. Nur für Admins, je Bereich mit Filter (Zeitraum/Akteur/Ereignistyp), PDF-/JSON-Export und Aufbewahrungs-Bereinigung. Siehe [Administration](Administration).
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
+- **[Android-App](Android-App)** — das Basetool am Telefon und am Tablet: dieselben Daten mit denselben Rechten, für Mitglieder gedacht. Die Administration bleibt im Browser.
 
 ---
 
