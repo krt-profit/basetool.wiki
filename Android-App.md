@@ -4,10 +4,6 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 Die App ist ein eigenes Projekt: <https://github.com/krt-profit/basetool-android>
 
-> **Noch nicht veröffentlicht.** Es gibt bis jetzt kein Release, die Download-Adressen unten
-> laufen also noch ins Leere. Diese Seite beschreibt, wie es geht, sobald die erste Version
-> da ist — dieser Hinweis verschwindet dann.
-
 ---
 
 ## Installieren
@@ -101,6 +97,8 @@ Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, K
 ## Ist das die echte App?
 
 Weil es keinen Store gibt, der das für dich prüft, veröffentlichen wir bei jedem Release zwei Prüfsummen. Beide stehen in den Release-Notizen.
+
+Den Fingerabdruck vergleichst du aber am besten **nicht** mit den Notizen desselben Releases — das beweist nur, dass ein Release zu sich selbst passt. Der unabhängige Vergleichswert steht in der [README des Projekts](https://github.com/krt-profit/basetool-android#readme); er wurde beim Erzeugen des Schlüssels festgehalten, bevor er irgendetwas signiert hat.
 
 **Der wichtigere Wert ist der Fingerabdruck des Signaturzertifikats.** Der ändert sich **nie** ohne eine angekündigte Schlüsselumstellung. Steht in einem Release ein anderer, stammt die Datei nicht von uns — Android würde ein Update damit ohnehin verweigern.
 
