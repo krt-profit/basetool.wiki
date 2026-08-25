@@ -88,7 +88,7 @@ Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, K
 
 **App-Sperre.** In den Einstellungen kannst du die App hinter Fingerabdruck oder Gesichtsentsperrung legen. Dein Anmelde-Token liegt dann verschlüsselt und ist ohne Entsperrung nicht lesbar.
 
-**Screenshots sind aus.** Die App verbietet Bildschirmfotos und Aufnahmen — überall, nicht nur auf einzelnen Seiten.
+**Screenshots sind aus — du kannst sie freigeben.** Ab Werk verbietet die App Bildschirmfotos und Aufnahmen, überall und nicht nur auf einzelnen Seiten. Brauchst du ein Bild, etwa für eine Fehlermeldung, schaltest du in den Einstellungen unter „App" den Schalter **Screenshots erlauben** ein. Dann zeigt allerdings auch die App-Übersicht deines Handys deine Daten — schalte ihn danach wieder aus.
 
 **Auf dem Tablet** liegen Liste und Detail nebeneinander, und wo der Browser eine Tabelle zeigt, zeigt die App auch eine.
 
