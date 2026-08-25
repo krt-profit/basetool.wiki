@@ -4,6 +4,10 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 Die App ist ein eigenes Projekt: <https://github.com/krt-profit/basetool-android>
 
+> **Noch nicht veröffentlicht.** Es gibt bis jetzt kein Release, die Download-Adressen unten
+> laufen also noch ins Leere. Diese Seite beschreibt, wie es geht, sobald die erste Version
+> da ist — dieser Hinweis verschwindet dann.
+
 ---
 
 ## Installieren
