@@ -203,9 +203,22 @@ Betrachten mehrere Nutzer dieselbe Bank-Fläche, erscheinen Änderungen **live, 
 
 Schreibvorgänge tragen eine Version. Bearbeitet jemand parallel denselben Datensatz, erscheint ein 409-Konflikt-Hinweis („bitte neu laden"). Lade die Seite dann neu und wiederhole die Aktion.
 
+## In der Android-App
+
+Die [App](Android-App) hat die Org-Einheits-Bank: die Konten, die du sehen darfst, und einen Tab
+**Anträge**. Dort stellst du eine Ein-, Aus- oder Umbuchung, änderst oder ziehst deinen eigenen
+Antrag zurück und gibst — auf Konten, für die du verantwortlich bist — fremde Anträge frei oder
+nimmst die Freigabe wieder zurück. Unter dem Betrag steht das für dich geltende Freigabe-Limit;
+liegst du darüber, sagt die App das, bevor du einreichst. Bei einer Einzahlung steht dort nichts,
+denn Einzahlungen brauchen nie eine Freigabe.
+
+**Bestätigen und Ablehnen bleiben im Browser.** Das ist die Bankangestellten-Ansicht, und die hat
+die App nicht.
+
 ## Siehe auch
 
 - [Organisation](Organisation) — Staffeln, Spezialkommandos und die Hierarchie Bereich/OL
+- [Android-App](Android-App) — was die App von der Bank kann
 - [Benachrichtigungen](Benachrichtigungen) — In-App-Hinweise zum Antrags-Lebenszyklus
 - [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen) — alle Rollen im Überblick
 - [Administration](Administration) — Audit-Log und Wipe-Reset

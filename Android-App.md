@@ -51,7 +51,7 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 - [Warenaufträge](Warenauftraege) samt Materialbedarf
 - [Lager](Lager) — Bestände bis auf die einzelne Buchung
 - [Hangar](Hangar) — deine Schiffe und die Flotte der Staffel
-- [Kartellbank](Kartellbank) — die Konten, die du sehen darfst
+- [Kartellbank](Kartellbank) — die Konten, die du sehen darfst, und der Tab „Anträge"
 - [Persönliches Inventar](Persoenliches-Inventar) und deine Blueprints
 - [Materialbörse](Materialboerse) — Angebote und Gesuche
 - [Raffinerie](Raffinerie) — deine eigenen Orders
@@ -62,9 +62,11 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 - an Einsätzen an- und abmelden, ein- und auschecken, Auszahlung wählen
 - Einsatz-Finanzen buchen
 - Schiffe im Hangar anlegen, ändern, löschen
-- ein- und ausbuchen im Lager
+- ein-, aus- und umbuchen im Lager
 - dich auf Aufträge setzen, Notizen schreiben, als Logistiker den Status ändern
 - eigenes Inventar und eigene Blueprints pflegen
+- Buchungen bei der Bank beantragen, den eigenen Antrag ändern oder zurückziehen — und, wenn du
+  für ein Konto verantwortlich bist, fremde Anträge freigeben oder die Freigabe zurücknehmen
 - Kontoeinstellungen, wenn du für ein Konto verantwortlich bist
 - auf der Materialbörse anbieten, suchen und „Ich kann liefern" melden
 - Raffinerie-Erträge ins Lager buchen
