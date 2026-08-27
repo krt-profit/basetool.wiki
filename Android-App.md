@@ -51,7 +51,8 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 - [Warenaufträge](Warenauftraege) samt Materialbedarf
 - [Lager](Lager) — Bestände bis auf die einzelne Buchung
 - [Hangar](Hangar) — deine Schiffe und die Flotte der Staffel
-- [Kartellbank](Kartellbank) — die Konten, die du sehen darfst, und der Tab „Anträge"
+- [Kartellbank](Kartellbank) — die Konten, die du sehen darfst, der Tab „Anträge", und für
+  Bankmitarbeiter die Verwaltungsansicht
 - [Persönliches Inventar](Persoenliches-Inventar) und deine Blueprints
 - [Materialbörse](Materialboerse) — Angebote und Gesuche
 - [Raffinerie](Raffinerie) — deine eigenen Orders
@@ -74,7 +75,7 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 
 **Was die App nicht kann, und auch nicht können soll**
 
-Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, Kataloge, Einsatzplanung. Ebenso die Bankangestellten-Ansicht (Ein- und Auszahlungen, Überweisungen) und das [Beförderungssystem](Befoerderungssystem). Die Datei-Importe des [Desktop-Extractors](Desktop-Extractor) — Fleetview, Blueprints, Raffinerie-Screenshots — kommen später.
+Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, Kataloge, Einsatzplanung — ebenso das [Beförderungssystem](Befoerderungssystem). Aus der Bank bleiben drei Dinge im Browser: der Admin-Bereich (Wipe-Zurücksetzung, Bank-Audit), die direkten Buchungsformulare für eine Buchung ohne Antrag, und der KRT-Stufeneditor. Die Datei-Importe des [Desktop-Extractors](Desktop-Extractor) — Fleetview, Blueprints, Raffinerie-Screenshots — kommen später.
 
 ---
 

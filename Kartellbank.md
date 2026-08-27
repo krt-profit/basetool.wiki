@@ -212,8 +212,16 @@ nimmst die Freigabe wieder zurück. Unter dem Betrag steht das für dich geltend
 liegst du darüber, sagt die App das, bevor du einreichst. Bei einer Einzahlung steht dort nichts,
 denn Einzahlungen brauchen nie eine Freigabe.
 
-**Bestätigen und Ablehnen bleiben im Browser.** Das ist die Bankangestellten-Ansicht, und die hat
-die App nicht.
+Bist du **Bankmitarbeiter oder Bankleitung**, hat die App oben zusätzlich einen Umschalter
+**Mitglied | Verwaltung**. Unter „Verwaltung" siehst du alle Konten der Einheit — auch solche, für
+die du keine eigene Sichtfreigabe hast, und auch geschlossene. Konten, die du nur wegen deiner
+Rolle siehst, sind entsprechend gekennzeichnet.
+
+Wer keine Rolle in der Bank hat, sieht den Umschalter trotzdem, mit einem Schloss. Das ist Absicht:
+wer gerade zum Bankmitarbeiter ernannt wurde, soll die Ansicht finden können.
+
+**Drei Dinge bleiben im Browser:** der Admin-Bereich der Bank, die direkten Buchungsformulare für
+eine Buchung, zu der es keinen Antrag gibt, und der KRT-Stufeneditor.
 
 ## Siehe auch
 
