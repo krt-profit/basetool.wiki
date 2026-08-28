@@ -63,7 +63,7 @@ Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Ein
 - **Einheiten** = Schiffe im Einsatz: **Anzeigename** (Pflichtfeld, mit `*` markiert — das einzige Pflichtfeld der Einheit), Schiffstyp/Schiff (optional), Verantwortlicher, **High Value Unit**-Marker, **Frequenz** und Notiz. Das Schiff-Dropdown bietet nur Schiffe an, deren Besitzer als **Teilnehmer eingetragen** ist (auch aus anderen Org-Einheiten); ein zugewiesenes Schiff bleibt erhalten, selbst wenn sein Besitzer den Einsatz verlässt.
 
 ### Finanzen & Auszahlung (`?tab=fin`)
-Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only** — anonyme und rollenlose Gäste haben hier keinen Zugriff. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
+Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only** — anonyme und rollenlose Gäste haben hier keinen Zugriff. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
 ### Verwaltung (`?tab=verw`)
 Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager**, die **Verantwortliche Einheit** und die Löschaktion (nur Admin).
@@ -108,13 +108,18 @@ Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-S
 | Nicht-interne Einsätze ansehen (redigiert) | x | x | x | x | x |
 | Als (Gast-)Teilnehmer beitreten / ein-/auschecken | x | x | x | x | x |
 | Eigene Auszahlungsart wählen | x | x | x | x | x |
-| Finanz-Ledger sehen / Finanz-Eintrag anlegen | | x | x | x | x |
+| Finanz-Ledger sehen | | x | x | x | x |
+| Finanz-Eintrag anlegen | | x² | x³ | x³ | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |
 | Besitzer oder **Verantwortliche Einheit** ändern | | x¹ | x¹ | x | x |
 | Einsatz löschen | | | | | x |
 
 ¹ Nur am **eigenen** Einsatz (als Besitzer). Offizier/Admin dürfen es auch ohne Besitz, im eigenen Org-Einheit-Scope; Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können den Besitzer/die Einheit **nicht** ändern.
+
+² Nur auf den **eigenen** Namen und nur, solange man am Einsatz angemeldet ist.
+
+³ Für jeden Beteiligten, aber nur an Einsätzen der **eigenen** Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur sehen zu dürfen, genügt zum Buchen nicht.
 
 Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, autoritative Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 

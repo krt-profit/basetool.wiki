@@ -124,13 +124,13 @@ Wenn der Auftrag läuft und endet, setzt du den Status auf **Abgeschlossen**. Be
 - **Menge** — die einzulagernde Menge. Die Einheit (Stück oder SCU) richtet sich nach dem Material; bei SCU bekommst du den passenden SCU-Hinweis eingeblendet.
 - **Qualität** — Qualitätswert (0–1000).
 - **Lagerort** — wohin das Material gebucht wird.
-- **Mitglied** — auf wessen Inventar die Buchung läuft.
+- **Mitglied** — auf wessen Inventar die Buchung läuft. Ein **anderes** Mitglied auswählen dürfen nur Logistiker (sowie Offiziere und Admins); allen anderen zeigt das Feld unveränderlich den eigenen Namen. Sonst ließen sich beliebige Mengen in fremde Bestände buchen.
 - **Org-Einheit** — in welche Org-Einheit (Staffel oder SK) eingelagert wird; vorbelegt mit der Org-Einheit des Auftrags.
 - **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
 - **Als persönlichen Eintrag einlagern** — bucht diese Zeile direkt in den **privaten** Bestand des gewählten Mitglieds statt ins geteilte Staffellager (siehe unten).
 - **Notiz (Optional)** — freier Hinweis, Zustand oder Kontext zum Lagereintrag.
 
-Über das **„+"** neben einem Material teilst du dessen Menge auf mehrere Einlager-Zeilen auf (z. B. zwei Lagerorte oder zwei Mitglieder). Materialien mit fester Menge lassen sich nicht aufteilen.
+Über das **„+"** neben einem Material teilst du dessen Menge auf mehrere Einlager-Zeilen auf (z. B. zwei Lagerorte — oder, als Logistiker, zwei Mitglieder). Materialien mit fester Menge lassen sich nicht aufteilen.
 
 ### Persönlich einlagern
 
@@ -165,5 +165,6 @@ Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Konvertierung rundet 
 | Eigene Aufträge anlegen / bearbeiten / abschließen | x | x | x | x |
 | Auftrag aus Screenshot vorausfüllen (Import-Entwurf) | x | x | x | x |
 | Aufträge der Org-Einheit verwalten / für andere anlegen | | x | x | x |
+| Ausbeute auf **ein anderes Mitglied** einlagern | | x | x | x |
 
 Den Screenshot-Import darf jedes angemeldete Mitglied nutzen — er erzeugt nur einen Entwurf, keine gespeicherten Daten. Bearbeiten, löschen und ins Lager buchen darf neben dem Besitzer der Auftrags-Zeile auch ein Logistiker. Die maßgebliche Rollen-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

@@ -120,7 +120,7 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | Funktion | Anonym | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Öffentliche (nicht-interne) Einsätze ansehen / als Gast beitreten | x | x | x | x | x | x |
-| Finanz-Eintrag eines Einsatzes anlegen | | x | x | x | x | x |
+| Finanz-Eintrag eines Einsatzes anlegen | | x⁸ | x⁸ | x⁹ | x⁹ | x |
 | Eigenen Einsatz anlegen & verwalten | | x | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | | x | x | x |
 | Einsatz löschen | | | | | | x |
@@ -160,6 +160,10 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 ⁷ **Mitglied endgültig löschen** ist **Admin-only** und **unwiderruflich**. Es greift nur bei Konten, deren Keycloak-Login bereits entfernt ist — das prüft das Tool direkt bei Keycloak nach, nicht nur am angezeigten Stand. Was dabei gelöscht wird, was erhalten bleibt und wo der Betroffene als „Gelöschter Nutzer“ erscheint: [Administration](Administration#mitglied-endgültig-löschen).
+
+⁸ Nur ein Eintrag auf den **eigenen** Namen, und nur solange man am Einsatz angemeldet ist.
+
+⁹ Für **jeden** Beteiligten, aber nur an Einsätzen der eigenen Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur *sehen* zu dürfen, genügt zum Buchen nicht — Buchen ist eine Verwaltungshandlung am Einsatz, kein Leserecht.
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles), ohne Admin-Rechte. Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs, kann aber keinen Admin-Bereich öffnen.
 
