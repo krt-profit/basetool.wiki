@@ -150,6 +150,8 @@ Die Bank-Mutationen stehen jetzt zusammen mit allen anderen Bereichen im einheit
 
 Beim **Ablehnen** öffnet sich ein Dialog, in dem du eine **Begründung** angeben kannst (optional). Die freigegebene oder abgelehnte Anmeldung verschwindet danach direkt aus der Liste.
 
+Steht neben einem Namen die Markierung **„Callsign doppelt“**, trägt bereits ein anderes Konto denselben Benutzernamen. Das ist kein Fehler der Anmeldung, sondern genau der Fall, den sie dir zeigen soll: Bis dahin übernahm eine Anmeldung ohne bekanntes Konto stillschweigend das gleichnamige — seit dieser Version entsteht stattdessen eine ganz neue Registrierung, und **nichts wird geerbt**. Gibst du sie einfach frei, hat dieses Mitglied danach **zwei** Konten. Kläre also zuerst, ob es sich wirklich um dieselbe Person handelt — dann gehören die beiden Konten zusammengeführt und nicht nebeneinander freigegeben.
+
 Darunter steht eine zweite Tabelle mit den **abgelehnten Registrierungen** — samt Zeitpunkt der Ablehnung. Hast du jemanden versehentlich abgelehnt, holst du ihn dort mit **Wiederöffnen** zurück: Ein Bestätigungsdialog erlaubt eine optionale Notiz, danach wandert die Registrierung wieder nach oben in die Warteschlange und du gibst sie wie jede andere frei. Das Wiederöffnen allein schaltet also **noch nichts** frei — es macht nur die Ablehnung rückgängig.
 
 Beide Schritte landen im Freigabe-Protokoll, die Ablehnung und die Wiederöffnung getrennt voneinander. Bereits **freigegebene** Accounts lassen sich nicht wiederöffnen — sie würden dabei ihren Zugang verlieren.
