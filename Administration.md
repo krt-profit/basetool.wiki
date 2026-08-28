@@ -135,7 +135,6 @@ Die Bank-Mutationen stehen jetzt zusammen mit allen anderen Bereichen im einheit
 - **Beförderungssystem pro Staffel** — schaltet das gesamte [Beförderungssystem](Befoerderungssystem) je Staffel an/aus (Daten bleiben beim Deaktivieren erhalten).
 - **Auftragsbearbeitung pro Staffel** — legt fest, welche Staffeln als **verantwortliche (bearbeitende) Einheit** eines [Warenauftrags](Warenauftraege) wählbar sind.
 - **Auftragsbearbeitung pro Spezialkommando** — legt fest, welche SKs Aufträge abarbeiten dürfen (SKs anderer Bereiche können Aufträge aufgeben, aber nicht bearbeiten).
-- **Eingangs-Spezialkommando** — welchem SK anonym (ohne Login) erstellte Aufträge zugewiesen werden; eingeloggte Nutzer wählen die verantwortliche Einheit selbst.
 
 ### Benachrichtigungsregeln
 `/admin/notification-rules` — der datengetriebene Regel-Editor für die [Benachrichtigungen](Benachrichtigungen). Pro Regel legst du fest, welches Ereignis sie auslöst und über Selektoren (z. B. eine Rolle, eine OrgUnit-relative Rolle oder ein konkreter Nutzer), wer benachrichtigt wird. Regeln lassen sich zur Laufzeit anlegen, bearbeiten, an-/abschalten und löschen — ein neuer Auslöser braucht keine Schemaänderung.

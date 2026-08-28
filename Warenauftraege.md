@@ -33,7 +33,7 @@ Daraus folgt die Sichtbarkeitsregel:
 
 > Die bearbeitende Einheit wird beim Anlegen gewählt und ist danach **nicht** über das normale Bearbeiten-Formular änderbar, sondern nur über das gezielte **Umschreiben**: Admins frei, ein Staffel-Logistiker nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK (Staffel → SK).
 
-> **Anonym erstellte Aufträge** (ohne Login) werden automatisch dem konfigurierten **Eingangs-Spezialkommando** zugewiesen. Ein Gast kann einen Auftrag also *absenden*, ihn danach aber **nicht** in der Liste weiterverfolgen (Liste/Detail erfordern eine Anmeldung).
+> **Aufträge anlegen setzt eine Anmeldung voraus** (seit 28.08.2026). Bis dahin ging es auch ohne Login; solche Aufträge hatten keinen Ersteller und wurden deshalb automatisch einem konfigurierten **Eingangs-Spezialkommando** zugewiesen. Dieses Formular und die zugehörige Einstellung gibt es nicht mehr — wer der Organisation einen Auftrag geben will, braucht ein Konto.
 
 ### Eigene Aufträge des Auftraggebers
 
@@ -90,11 +90,11 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 
 ## Auftrag anlegen
 
-`/orders/create` — auch für **Gäste ohne Login** zugänglich (Sidebar → „Auftrag anlegen"). Oben wählst du die **Auftragsart**.
+`/orders/create` — erfordert eine Anmeldung (Sidebar → „Auftrag anlegen"). Oben wählst du die **Auftragsart**.
 
 **Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
-- **Auftraggeber:** Für **angemeldete** Nutzer kann der Auftraggeber eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein. Das **anonyme** Formular bietet als Auftraggeber weiterhin nur Staffeln/SKs an.
+- **Auftraggeber:** Der Auftraggeber kann eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein.
 - **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** (`650` oder `Keine`, wenn keine bestimmte Qualität gefordert ist — Voreinstellung `650`). Über die Klappspalte **scmdb.net-Import** lassen sich Materialien aus einem externen Export einlesen.
 - **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualität (*Gut* / *Keine*) und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
 
@@ -261,7 +261,7 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 
 Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
 
-- **Warteschlange (Liste):** Legt jemand einen Auftrag an — auch ein **Gast ohne Login** — oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
+- **Warteschlange (Liste):** Legt jemand einen Auftrag an oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
 - **Materialbedarf:** Legt jemand einen Auftrag an, schließt ihn ab oder ändert den einem Auftrag zugeordneten Lagerbestand, rechnet die Übersicht bei allen Betrachtern neu — ohne Neuladen und ohne die aufgeklappten Zeilen zu schließen.
 - **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, **Herstellung**, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
 
@@ -271,7 +271,7 @@ Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über
 
 | Aktion | Anonym/Gast | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Auftrag anlegen (Material & Item) | x | x | x | x | x |
+| Auftrag anlegen (Material & Item) | | x | x | x | x |
 | Liste / Detail ansehen (allgemeine Warteschlange) | | x¹ | x¹ | x¹ | x |
 | Materialbedarf ansehen (auftragsübergreifend) | | x¹ | x¹ | x¹ | x |
 | Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | | x⁵ | x⁵ | x⁵ | x |
@@ -302,4 +302,4 @@ Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag
 - [Lager](Lager) — die Lagereinträge, die einem Auftrag zugeordnet und übergeben werden.
 - [Materialien](Materialien) — der Material-Katalog hinter den Auftragszeilen.
 - [Persönliches Inventar](Persoenliches-Inventar) — Bauplan-Besitzstände hinter der Blaupausen-Abdeckung.
-- [Administration](Administration) — Systemeinstellungen (Eingangs-SK, Alters-Schwellen, Profit-Berechtigung).
+- [Administration](Administration) — Systemeinstellungen (Alters-Schwellen, Profit-Berechtigung).
