@@ -6,10 +6,11 @@ Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.**
 
 ## Das Desktop-Tool
 
-Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner. Er liest Spiel-Screenshots aus und erzeugt daraus JSON-Dateien — für Raffinerie-Aufträge und für Baupläne.
+Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner und erzeugt JSON-Dateien für zwei Zwecke — aus **zwei verschiedenen Quellen**: Raffinerie-Aufträge liest er aus deinen **Screenshots** des SETUP-Bildschirms, Baupläne dagegen aus den **`Game.log`-Dateien** deiner Star-Citizen-Installation (dafür braucht er keine Screenshots).
 
 - Repo & Downloads: <https://github.com/krt-profit/basetool-sc-extractor> — den gleichen Weg zum neuesten Release nimmt der Knopf **„SC Extractor laden“** auf der Seite [Meine Blueprints](Persoenliches-Inventar).
 - Die Bildverarbeitung passiert **vollständig auf deinem Rechner**. Screenshots bzw. Bilddaten verlassen deine Maschine nie — nur das fertige JSON wird (wenn du es willst) übertragen.
+- **Eigenes Handbuch:** Installation, beide Workflows, Ollama-Einrichtung, Datenschutz und Fehlerbehebung stehen im [Handbuch des SC Extractors](https://github.com/krt-profit/basetool-sc-extractor/wiki). Warnt Windows Defender beim Download, erklärt dort die Seite [Virenwarnung & Echtheit prüfen](https://github.com/krt-profit/basetool-sc-extractor/wiki/Virenwarnung-und-Echtheit), warum das ein Fehlalarm ist und wie du deine Datei selbst überprüfst.
 
 ## Refinery-Screenshot-Import
 
