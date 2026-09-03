@@ -220,8 +220,18 @@ Rolle siehst, sind entsprechend gekennzeichnet.
 Wer keine Rolle in der Bank hat, sieht den Umschalter trotzdem, mit einem Schloss. Das ist Absicht:
 wer gerade zum Bankmitarbeiter ernannt wurde, soll die Ansicht finden können.
 
-**Drei Dinge bleiben im Browser:** der Admin-Bereich der Bank, die direkten Buchungsformulare für
-eine Buchung, zu der es keinen Antrag gibt, und der KRT-Stufeneditor.
+**Direkt buchen kannst du auch in der App.** Im Tab **Konten** liegt unten „Direktbuchung": ein
+Blatt mit drei Modi — Einzahlung, Auszahlung, Umbuchung — für eine Buchung, zu der es keinen
+Antrag gibt. Ein Halter ist in allen drei Modi Pflicht, „Stand nach Buchung" rechnet mit, und das
+Blatt sagt dir vorher, dass es hier **keine zweite Freigabe** gibt: korrigiert wird nur über eine
+Storno-Gegenbuchung. Welche Konten du so bebuchen darfst, entscheidet deine Freigabe je Konto —
+liegt sie nicht vor, sagt die App das nach dem Tippen.
+
+Liegt der Betrag über deinem Direktbuchungs-Limit, wird **nichts gebucht**: die Buchung geht als
+Antrag in die Freigabe, und die App sagt es dir. Der Kontostand ändert sich dann erst nach der
+Freigabe.
+
+**Zwei Dinge bleiben im Browser:** der Admin-Bereich der Bank und der KRT-Stufeneditor.
 
 ## Siehe auch
 

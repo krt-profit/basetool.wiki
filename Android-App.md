@@ -69,13 +69,14 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 - Buchungen bei der Bank beantragen, den eigenen Antrag ändern oder zurückziehen — und, wenn du
   für ein Konto verantwortlich bist, fremde Anträge freigeben oder die Freigabe zurücknehmen
 - Kontoeinstellungen, wenn du für ein Konto verantwortlich bist
+- als Bankmitarbeiter direkt buchen — ein-, aus- und umbuchen ohne Antrag, im Tab „Konten" der Verwaltung
 - auf der Materialbörse anbieten, suchen und „Ich kann liefern" melden
 - Raffinerie-Erträge ins Lager buchen
 - Benachrichtigungen als gelesen markieren und löschen
 
 **Was die App nicht kann, und auch nicht können soll**
 
-Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, Kataloge, Einsatzplanung — ebenso das [Beförderungssystem](Befoerderungssystem). Aus der Bank bleiben drei Dinge im Browser: der Admin-Bereich (Wipe-Zurücksetzung, Bank-Audit), die direkten Buchungsformulare für eine Buchung ohne Antrag, und der KRT-Stufeneditor. Die Datei-Importe des [Desktop-Extractors](Desktop-Extractor) — Fleetview, Blueprints, Raffinerie-Screenshots — kommen später.
+Die [Administration](Administration) bleibt im Browser — Rollen, Mitglieder, Kataloge, Einsatzplanung — ebenso das [Beförderungssystem](Befoerderungssystem). Aus der Bank bleiben zwei Dinge im Browser: der Admin-Bereich (Wipe-Zurücksetzung, Bank-Audit) und der KRT-Stufeneditor. Die Datei-Importe des [Desktop-Extractors](Desktop-Extractor) — Fleetview, Blueprints, Raffinerie-Screenshots — kommen später.
 
 ---
 
