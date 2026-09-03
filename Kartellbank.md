@@ -231,6 +231,14 @@ Liegt der Betrag über deinem Direktbuchungs-Limit, wird **nichts gebucht**: die
 Antrag in die Freigabe, und die App sagt es dir. Der Kontostand ändert sich dann erst nach der
 Freigabe.
 
+Das Blatt fragt dasselbe wie das Webtool: **Begründung** (bei KRT-Konto, Bank-Konto und
+Sonderkonten Pflicht — ohne sie nimmt der Server die Buchung nicht an), eine interne **Notiz
+Bankmitarbeiter**, wer eingezahlt bzw. das Geld bekommen hat samt Einheit, und bei einer Einzahlung
+die **Aufteilung auf die Staffelkonten** mit Vorschau.
+
+Auch die **Freigabe-Limits** eines Kontos lassen sich in der App setzen und entfernen — für alle
+Mitglieder, den Bereich, eine Rolle oder eine einzelne Person.
+
 **Zwei Dinge bleiben im Browser:** der Admin-Bereich der Bank und der KRT-Stufeneditor.
 
 ## Siehe auch
