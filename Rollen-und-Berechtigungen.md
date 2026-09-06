@@ -26,16 +26,17 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 
 Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
 
-> **Anonym ≠ Rolle „Gast".** *Anonym* heißt gar nicht eingeloggt (kein Account) und erreicht nur die öffentliche Fläche (siehe [Erste Schritte](Erste-Schritte#auch-ohne-login-nutzbar)). Die Rolle *Gast* ist ein angemeldeter Keycloak-Account **ganz ohne** zugewiesene Rolle. Auf der **Einsatz-Fläche** werden beide gleich („Outsider") behandelt; außerhalb der Einsätze passiert ein Gast immerhin die „angemeldet"-Tore (sieht sein leeres Inventar), scheitert aber an jedem Rollen-Check.
+> **Jedes Konto ist mindestens Mitglied.** Die Rolle *Gast* gibt es seit dem 06.09.2026 nicht mehr. Ein angemeldeter Account, dem keine Rolle zugeordnet werden kann, wird abgewiesen und sieht einen eigenen Hinweis — „Keine Rolle vergeben" — bis die Administration eine Rolle vergibt. Er bekommt also **nicht** mehr stillschweigend eine eingeschränkte Ansicht.
+>
+> *Anonym* heißt gar nicht angemeldet. Ohne Anmeldung erreichst du nur die Startseite und die Rechtsseiten (siehe [Erste Schritte](Erste-Schritte#ohne-anmeldung)).
 
-### Zwei Redaktionsstufen beim Einsatz-Detail
+### Eine Redaktionsstufe beim Einsatz-Detail
 
-Wer einen Einsatz ansieht, ohne dazu vollberechtigt zu sein, bekommt das Detail **gefiltert** zu sehen — und zwar in **zwei** Stufen, je nachdem, wie „weit innen" man steht:
+Ein **Mitglied unterhalb Logistiker** bekommt das Detail gefiltert: interne Eigentümer-/Verwalter-Bezüge sowie interne Lager-/Raffinerie-Verweise verschwinden, und bei den Teilnehmern werden **E-Mail und Klarname** ausgeblendet. Die Teilnehmerliste selbst, die Beschreibung, die Auszahlungsart und die Kommentare bleiben sichtbar — ein Mitglied ist Teil der Organisation.
 
-- **Angemeldetes Mitglied unterhalb Logistiker** bekommt die **leichtere Redaktion** (Mitglied-Peer): interne Eigentümer-/Verwalter-Bezüge sowie interne Lager-/Raffinerie-Verweise verschwinden, und bei den Teilnehmern werden **E-Mail, Klarname und Rollen** ausgeblendet. Die Teilnehmerliste an sich bleibt aber sichtbar.
-- **Outsider** (also **anonym UND Gast**) bekommen **zusätzlich** noch die **Beschreibung** des Einsatzes, die **Auszahlungsart** jedes Teilnehmers und dessen **Freitext-Kommentar** entfernt. Sichtbar bleiben bei nicht-internen Einsätzen nur Name, Zeitplan, Status, Organisation, die (PII-bereinigte) Teilnehmerliste, Einheiten, Frequenzen und der Party-Lead. Interne sowie bereits abgeschlossene/abgesagte Einsätze sehen Outsider **gar nicht**.
+> Bis zum 06.09.2026 gab es eine zweite, strengere Stufe für „Outsider" (anonym oder ohne Rolle), die zusätzlich Beschreibung, Auszahlungsart und Kommentar entfernt hat. Diese Stufe ist weggefallen, weil es die Leser dafür nicht mehr gibt.
 
-Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und bleibt in **beiden** Stufen mitglieder-only. Namen, E-Mails und Zugangsdaten landen **nie** in einer Outsider-Antwort.
+Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und braucht zusätzlich das Recht, den Einsatz zu sehen. Namen, E-Mails und Zugangsdaten landen **nie** in einer redigierten Antwort.
 
 ## Rollenhierarchie
 

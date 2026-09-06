@@ -40,15 +40,13 @@ Bist du angemeldet, landest du auf der **Startseite** (`/`). Sie begrüßt dich 
 - **„Information"** — eine Ankündigungskarte über die volle Breite, sobald die Organisationsleitung eine Mitteilung hinterlegt hat. Eine ungelesene Ankündigung ist aufgeklappt und trägt den Knopf **„Als gelesen markieren"**; danach klappt sie zu und die Karte zeigt fortan nur noch den Titel, den du bei Bedarf wieder aufklappst. Eingeklappt nimmt sie nur minimal Platz ein.
 - **„Einsätze der nächsten 7 Tage"** — alle anstehenden [Einsätze](Einsätze) der kommenden Woche als Kacheln, der nächstgelegene Start zuerst. Jede Kachel zeigt Name, verantwortliche Einheit, Status, Treffen im Teamspeak und Serverjoin-Zeit; die Beschreibung wird nach drei Zeilen abgeschnitten (vollständig auf der Einsatz-Detailseite). Über **„Einsatz öffnen"** springst du direkt in die Details. Einsätze deiner eigenen Einheit sind mit **„Meine Einheit"** markiert. Steht in den nächsten 7 Tagen nichts an, erscheint ein Hinweis.
 
-## Auch ohne Login nutzbar
+## Ohne Anmeldung
 
-Ein Teil der App ist bewusst öffentlich, damit Auftraggeber und Gäste ohne Account mitarbeiten können. Ohne Anmeldung kannst du:
+Ohne Anmeldung siehst du nur die **Startseite** und die **Rechtsseiten** ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen). Jeder Link in eine Ansicht führt zur Anmeldung und danach zurück auf die Seite, die du aufrufen wolltest.
 
-- **öffentliche [Einsätze](Einsätze)** ansehen und dich als Gast (mit frei wählbarem Namen) anmelden, ein-/auschecken und deine Auszahlungsart wählen,
-- **[Warenaufträge](Warenauftraege) anlegen** (Sidebar → „Auftrag anlegen"),
-- die Rechtsseiten ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen) lesen.
+Das Basetool ist ab dem 06.09.2026 ein reines Mitglieder-Werkzeug. Vorher waren Einsätze, Operationen, die Auftragswarteschlange und die Spieldaten-Kataloge ohne Login lesbar, und man konnte sich als Gast selbst zu einem Einsatz anmelden. Beides gibt es nicht mehr.
 
-Alles andere (Lager, Hangar, Raffinerie, persönliches Inventar, Operationen-Details, Bank, Admin) erfordert eine Anmeldung.
+**Wer keinen Account hat, kann trotzdem mitfliegen:** Die Einsatzleitung trägt die Person als **externen Teilnehmer** ein und pflegt ihre Zeile. Was entfällt, ist die Selbstanmeldung ohne Konto — nicht die Teilnahme.
 
 ## Sprache wechseln
 

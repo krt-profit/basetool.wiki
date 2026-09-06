@@ -33,7 +33,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 
 ## Was die App kann (Überblick)
 
-- **[Einsätze](Einsätze)** — Operationen planen, Teilnehmer (auch Gäste ohne Login) verwalten, Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
+- **[Einsätze](Einsätze)** — Operationen planen, Teilnehmer verwalten (auch externe Personen ohne Konto, eingetragen von der Einsatzleitung), Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
 - **[Operationen](Operationen)** — mehrere Einsätze zu einer Kampagne bündeln und zentral abrechnen: Profit-Verteilung, Auszahlungen, Überweisungsgebühr.
 - **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen.
 - **[Raffinerie](Raffinerie)** — Refining-Jobs planen, per Screenshot-Import vorausfüllen und das Ergebnis ins Lager buchen.

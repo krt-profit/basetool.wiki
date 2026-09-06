@@ -64,10 +64,6 @@ Ein **Material-Auftrag** bestellt konkrete Materialien mit Menge und Mindestqual
 
 Die Mindestqualität gibt an, mit welchem Reinheits-/Qualitätswert das bestellte Material mindestens geliefert werden soll. Sie ist Teil der Material-Position eines Auftrags. Mehr dazu unter [Warenaufträge](Warenauftraege).
 
-### Ich habe als Gast einen Auftrag angelegt — warum finde ich ihn nicht?
-
-Auftrags-Liste und -Detail erfordern eine Anmeldung. Anonym erstellte Aufträge laufen automatisch in das konfigurierte **Eingangs-Spezialkommando**; ein eingeloggtes Mitglied dort kümmert sich darum. Absenden ohne Login geht, Weiterverfolgen nicht.
-
 ### Was bedeuten die Spalten „Eingetragen" und „Offen" bei einem Auftrag?
 
 Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird: Staffeln tragen sich per **Material-Eintragung** für Teilmengen ein. „Eingetragen" = wer welche Teilmenge übernommen hat, „Offen" = benötigt minus Eintragungen. Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).

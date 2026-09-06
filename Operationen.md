@@ -20,7 +20,7 @@ Die Liste aktualisiert sich per AJAX ohne Seiten-Reload.
 
 **Operation anlegen / bearbeiten** dürfen Einsatz-Manager, Offiziere und Admins. KRT-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
 
-> **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine **ownerless** Operation anlegen (`owning_org_unit_id = NULL`). Sie ist die organisationsweite Entsprechung einer internen Operation: sichtbar für alle Mitglieder-oder-höher, unsichtbar für Gäste/Anonyme (es gibt keinen öffentlichen Escape). Bearbeiten darf eine ownerless Operation jeder Einsatz-Manager, löschen jeder Admin.
+> **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine **ownerless** Operation anlegen (`owning_org_unit_id = NULL`). Sie ist die organisationsweite Entsprechung einer internen Operation: sichtbar für alle Mitglieder-oder-höher (es gibt keinen organisationsweiten Escape für Nicht-Mitglieder — und seit dem 06.09.2026 auch keine Nicht-Mitglieder mehr). Bearbeiten darf eine ownerless Operation jeder Einsatz-Manager, löschen jeder Admin.
 
 ## Operation-Detail
 
@@ -65,7 +65,7 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 Operationen sind nie anonym sichtbar. Für angemeldete Nutzer gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
 
 1. **Eigene Org-Einheit** — die normale Sicht: du siehst die Operationen deiner eigenen Org-Einheit(en). Admins ohne Pin sehen alles, mit Pin nur die angepinnte Einheit.
-2. **Ownerless Leitungs-Operation** — eine Operation ohne Org-Einheit (`owning_org_unit_id = NULL`, von der Bereichsleitung angelegt) ist für **alle Mitglieder-oder-höher** sichtbar. **Keinen öffentlichen Escape:** für Gäste und anonyme Besucher bleibt sie unsichtbar.
+2. **Ownerless Leitungs-Operation** — eine Operation ohne Org-Einheit (`owning_org_unit_id = NULL`, von der Bereichsleitung angelegt) ist für **alle Mitglieder-oder-höher** sichtbar. **Keinen Escape:** ohne Mitgliedschaft in der Organisation bleibt sie unsichtbar.
 3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und seine **eigene Auszahlung** — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht (kein Bearbeiten); anonyme Aufrufer haben sie nie (es gibt keinen angemeldeten Nutzer).
 
 ## Operation vs. Einsatz

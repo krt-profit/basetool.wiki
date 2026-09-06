@@ -52,7 +52,7 @@ Read-only-Landing-Tab, in kompakte Karten aufgeteilt: links **Ziele**, **Ablauf*
 ### Teilnehmer & Einheiten (`?tab=crew`)
 Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Einheiten zugeordnet.
 
-- **Anmeldung:** Gäste ohne Login tragen einen freien Namen ein und wählen ihre Org-Einheit(en). Für angemeldete Nutzer werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet — die Auswahl entfällt. Im Bearbeiten-Dialog erscheint die Org-Einheiten-**Auswahl daher nur bei Gästen**; bei angemeldeten Mitgliedern werden **alle** ihre Einheiten aus dem Account **schreibgeschützt angezeigt**.
+- **Anmeldung:** Für Mitglieder werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet — die Auswahl entfällt. Trägt die Einsatzleitung einen **externen Teilnehmer** ein (freier Name, kein Konto), wählt sie dessen Org-Einheit(en) selbst. Im Bearbeiten-Dialog erscheint die Org-Einheiten-**Auswahl deshalb nur bei externen Zeilen**; bei Mitgliedern werden **alle** ihre Einheiten aus dem Account **schreibgeschützt angezeigt**.
 - Je Teilnehmer: **Aufgabenwunsch** und vom Manager **zugewiesener Job**, **zugeordnete Einheit** (Schiff), **Check-In/Check-Out** (nur während der Einsatz läuft), errechneter **Teilnahme-Anteil (%)** und die **Auszahlungsart** (`Auszahlen` oder `Spenden`).
 - **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Für [Outsider](#outsider-sicht-zwei-redaktionsstufen) ist die Bemerkung nicht sichtbar.
 - **Funktion an Bord:** Drei Felder sind hier streng getrennt: der **Aufgabenwunsch** (was sich die Person wünscht), der vom Manager **zugewiesene Job** und die **Funktion an Bord**. Letztere setzt du als Bearbeiter direkt auf dem Crew-Board über einen **Schnellauswahl-Chip** an der Einheiten-Zeile — eine Funktion ist mit einem Klick gewählt. Über den Eintrag **„Funktionen bearbeiten…"** öffnet sich ein **Dialog mit Mehrfachauswahl**, falls eine Person an Bord mehrere Funktionen übernimmt (z. B. Pilot und Gunner); sind mehrere gesetzt, zeigt der Chip sie als zusammengefasste Liste.
@@ -84,7 +84,7 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 
 „Outsider" sind **anonyme Besucher und angemeldete Gäste ohne Rolle** — beide werden auf der Einsatz-Fläche identisch behandelt. Sie sehen nur **nicht-interne** Einsätze, und die Detailantwort wird serverseitig bereinigt:
 
-- **Entfernt:** die Beschreibung und alle Teilnehmer-PII (E-Mail, Realname); sichtbar bleibt nur das öffentliche Callsign. Ebenfalls entfernt sind je Teilnehmer die **Auszahlungsabsicht (Auszahlungsart)** und die **Freitext-Notizen/Kommentare** — beide sind nur noch für angemeldete Mitglieder sichtbar.
+- **Entfernt:** die Teilnehmer-PII (E-Mail, Realname); sichtbar bleibt das Callsign. Beschreibung, Auszahlungsart und Kommentare bleiben seit dem 06.09.2026 sichtbar — sie waren nur vor „Outsidern" verborgen, und die gibt es nicht mehr.
 - **Sichtbar bleiben:** Organisation, Teilnehmerliste (PII-bereinigt), Einheiten/Schiff-Zuweisung, Funkfrequenzen, dazu Name, Zeitplan, Status, Kalenderlink, Teilnehmerzähler und Partyleiter.
 - **Nur für Mitglieder:** das Finanz-Ledger.
 - **Für Outsider unsichtbar:** interne sowie vergangene (`Abgeschlossen`/`Abgebrochen`) Einsätze.
@@ -94,7 +94,7 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 Auf der [Startseite](Home) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** als Kacheln — der **nächstgelegene Start zuerst**, danach aufsteigend. (Früher zeigte die Startseite nur die eine Kachel „Nächster Einsatz".)
 
 - **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** öffentlich — **sowie alle öffentlichen Einsätze** anderer Einheiten. Anders als die frühere Einzel-Kachel ist die 7-Tage-Übersicht damit bewusst **organisationsweit** (fremde Einheiten nur mit ihren öffentlichen Einsätzen).
-- **Gäste/Outsider** sehen nur öffentliche geplante/aktive Einsätze; interne Einsätze und die Beschreibung bleiben verborgen.
+- Ohne Anmeldung ist die Übersicht gar nicht erreichbar (seit 06.09.2026). Für Mitglieder gilt: interne Einsätze fremder Einheiten bleiben verborgen.
 - **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Kachel die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
 
 Jede Kachel zeigt dieselben Angaben wie früher die Einzel-Kachel: Name, **Verantwortliche Einheit** (bzw. **Keine**, wenn herrenlos), Status, Treffen im Teamspeak, Serverjoin, optionaler Kalenderlink und den Knopf **„Einsatz öffnen"**. Die **Beschreibung wird nach drei Zeilen abgeschnitten** — den vollständigen Text findest du auf der Einsatz-Detailseite.
