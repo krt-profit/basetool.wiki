@@ -7,10 +7,10 @@ Einsätze sind das Herz der App: gemeinsame Operationen planen, briefen, durchf�
 `/missions` zeigt alle Einsätze, die du sehen darfst:
 
 - **Eigene Org-Einheit** — alle Einsätze deiner Staffel / deines SK.
-- **Öffentliche Einsätze** (nicht intern) — staffelübergreifend sichtbar, auch von anderen Org-Einheiten.
-- **Interne Einsätze** — nur für die eigene Org-Einheit (für Mitglieder-oder-höher).
+- **Organisationsweite Einsätze** (nicht intern) — staffelübergreifend für **jedes Mitglied** sichtbar, auch aus anderen Org-Einheiten.
+- **Interne Einsätze** — nur für die eigene Org-Einheit.
 
-Die Liste ist auch für **Outsider** offen — sowohl für anonyme Besucher als auch für angemeldete Nutzer ganz ohne Rolle (Gast). Sie sehen nur geplante/aktive, nicht-interne Einsätze; sensible Felder sind serverseitig entfernt (siehe [Outsider-Sicht](#outsider-sicht-zwei-redaktionsstufen)).
+**Ohne Anmeldung ist die Liste nicht erreichbar** (seit 06.09.2026). Sie war es bis dahin: anonyme Besucher und angemeldete Konten ganz ohne Rolle sahen die geplanten und aktiven, nicht-internen Einsätze. Beides gibt es nicht mehr — jedes Konto ist mindestens Mitglied, und wer nicht angemeldet ist, sieht die Startseite. Was für Mitglieder untereinander weiterhin ausgeblendet wird, steht unter [Was Mitglieder voneinander sehen](#was-mitglieder-voneinander-sehen).
 
 ### Filtern
 
@@ -28,8 +28,8 @@ Auf der Liste oben rechts → **Neuer Einsatz** (`/missions/new`, sichtbar für 
 
 Ein angemeldeter Nutzer **ohne** Staffel-/SK-Mitgliedschaft (z. B. die Bereichsleitung oder Organisationsleitung) kann trotzdem einen Einsatz anlegen. Statt einer Ablehnung entsteht ein **ownerless** Einsatz, der weiterhin über den Ersteller zurechenbar bleibt:
 
-- **nicht intern → für alle sichtbar** (auch anonym/Gast),
-- **intern → nur für Mitglieder-oder-höher** sichtbar.
+- **nicht intern → für jedes Mitglied der Organisation sichtbar**,
+- **intern → nur für die eigene Einheit**.
 
 Das Bearbeiten folgt dem üblichen Management-Gate (Owner, Co-Manager, Einsatz-Manager/Offizier, Admin) — ohne Staffel-Scope-Einengung.
 
@@ -54,16 +54,16 @@ Das **Crew-Board**: Mitglieder **und Gäste** melden sich hier an und werden Ein
 
 - **Anmeldung:** Für Mitglieder werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet — die Auswahl entfällt. Trägt die Einsatzleitung einen **externen Teilnehmer** ein (freier Name, kein Konto), wählt sie dessen Org-Einheit(en) selbst. Im Bearbeiten-Dialog erscheint die Org-Einheiten-**Auswahl deshalb nur bei externen Zeilen**; bei Mitgliedern werden **alle** ihre Einheiten aus dem Account **schreibgeschützt angezeigt**.
 - Je Teilnehmer: **Aufgabenwunsch** und vom Manager **zugewiesener Job**, **zugeordnete Einheit** (Schiff), **Check-In/Check-Out** (nur während der Einsatz läuft), errechneter **Teilnahme-Anteil (%)** und die **Auszahlungsart** (`Auszahlen` oder `Spenden`).
-- **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Für [Outsider](#outsider-sicht-zwei-redaktionsstufen) ist die Bemerkung nicht sichtbar.
+- **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Sie ist für jedes Mitglied sichtbar, das den Einsatz sehen darf — bis zum 06.09.2026 war sie vor „Outsidern" verborgen, und die gibt es nicht mehr.
 - **Funktion an Bord:** Drei Felder sind hier streng getrennt: der **Aufgabenwunsch** (was sich die Person wünscht), der vom Manager **zugewiesene Job** und die **Funktion an Bord**. Letztere setzt du als Bearbeiter direkt auf dem Crew-Board über einen **Schnellauswahl-Chip** an der Einheiten-Zeile — eine Funktion ist mit einem Klick gewählt. Über den Eintrag **„Funktionen bearbeiten…"** öffnet sich ein **Dialog mit Mehrfachauswahl**, falls eine Person an Bord mehrere Funktionen übernimmt (z. B. Pilot und Gunner); sind mehrere gesetzt, zeigt der Chip sie als zusammengefasste Liste.
-- **Auszahlungsart-Vorbelegung:** Beim Anmelden ist die Auszahlungsart aus deiner Profil-Einstellung **„Standard-Auszahlungsart"** (auf [Erste-Schritte](Erste-Schritte) bzw. im Profil gesetzt) vorbelegt — pro Einsatz aber weiter frei änderbar. Wer nie etwas einstellt, wird wie bisher als `Auszahlen` angemeldet; eine spätere Änderung der Profil-Vorgabe wirkt nur **vorwärts** und ändert bestehende Teilnahmen nicht. Gäste haben kein Profil und werden immer als `Auszahlen` angemeldet.
+- **Auszahlungsart-Vorbelegung:** Beim Anmelden ist die Auszahlungsart aus deiner Profil-Einstellung **„Standard-Auszahlungsart"** (auf [Erste-Schritte](Erste-Schritte) bzw. im Profil gesetzt) vorbelegt — pro Einsatz aber weiter frei änderbar. Wer nie etwas einstellt, wird wie bisher als `Auszahlen` angemeldet; eine spätere Änderung der Profil-Vorgabe wirkt nur **vorwärts** und ändert bestehende Teilnahmen nicht. Externe Teilnehmer haben kein Profil und werden immer als `Auszahlen` eingetragen.
 - **Zuordnung** zu einer Einheit läuft per Drag & Drop, per Klick (Person wählen → Ziel klicken) oder per Tastatur; Ablegen im Pool „Ohne Einheit" hebt die Zuordnung auf. Zieht man einen Teilnehmer aus einer Einheit und lässt ihn **im leeren Bereich** (über keiner anderen Einheit) los, wird er ebenfalls aus der Einheit entfernt und wieder unter „Ohne Einheit" geführt — man muss bei langen Listen nicht bis zum Pool scrollen. Während des Ziehens **scrollt die Seite automatisch**, sobald man den oberen oder unteren Fensterrand erreicht, sodass auch gerade nicht sichtbare Einheiten als Ziel erreichbar sind.
-- **Gelöschte Konten:** Wird ein Mitglied [endgültig gelöscht](Administration#mitglied-endgültig-löschen), bleibt seine Teilnehmerzeile im Einsatz bestehen und wird als **„Gelöschter Nutzer“** ausgewiesen — die Historie des Einsatzes bleibt damit vollständig. Solche Zeilen sind **kein Gast**: sie tragen kein Gast-Kennzeichen und lassen sich nur noch von Einsatzberechtigten bearbeiten.
+- **Gelöschte Konten:** Wird ein Mitglied [endgültig gelöscht](Administration#mitglied-endgültig-löschen), bleibt seine Teilnehmerzeile im Einsatz bestehen und wird als **„Gelöschter Nutzer“** ausgewiesen — die Historie des Einsatzes bleibt damit vollständig. Solche Zeilen sind **nicht extern**: sie tragen kein „Extern"-Kennzeichen und lassen sich nur noch von Einsatzberechtigten bearbeiten.
 - Versuchst du dich doppelt einzutragen, bekommst du eine klare Fehlermeldung.
 - **Einheiten** = Schiffe im Einsatz: **Anzeigename** (Pflichtfeld, mit `*` markiert — das einzige Pflichtfeld der Einheit), Schiffstyp/Schiff (optional), Verantwortlicher, **High Value Unit**-Marker, **Frequenz** und Notiz. Das Schiff-Dropdown bietet nur Schiffe an, deren Besitzer als **Teilnehmer eingetragen** ist (auch aus anderen Org-Einheiten); ein zugewiesenes Schiff bleibt erhalten, selbst wenn sein Besitzer den Einsatz verlässt.
 
 ### Finanzen & Auszahlung (`?tab=fin`)
-Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only** — anonyme und rollenlose Gäste haben hier keinen Zugriff. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
+Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das **Finanz-Ledger ist Mitglieder-only**. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
 ### Verwaltung (`?tab=verw`)
 Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager**, die **Verantwortliche Einheit** und die Löschaktion (nur Admin).
@@ -72,7 +72,7 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 - **Co-Manager** — weitere Nutzer, die den Einsatz mitverwalten dürfen.
 - **Besitzer** — Owner des Einsatzes (Standard: der Ersteller); übertragbar.
 - **Verantwortliche Einheit** — die Org-Einheit (Staffel/SK/Bereich/OL), der der Einsatz zugeordnet ist, lässt sich hier **nachträglich ändern** oder auf **Keine** (herrenloser Leitungs-Einsatz) setzen — früher war sie nach dem Anlegen fest. Die Auswahl bietet die dir zuweisbaren Einheiten; die **Sichtbarkeit** des Einsatzes richtet sich danach neu aus (siehe „Wer darf was?"), und die Änderung wird im [Aktivitätsprotokoll](Administration) erfasst. Wer den **Besitzer** wechseln darf, darf auch die Einheit ändern (Admin, zuständiger Offizier oder der Einsatz-Besitzer); Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können sie **nicht** ändern.
-- **Partyleiter** — ein bestehender Nutzer **oder** ein freier (auch anonymer) Name. Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
+- **Partyleiter** — ein bestehendes Mitglied **oder** ein freier Name (eine Person ohne Konto). Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
 - **Tatsächlicher Start / tatsächliches Ende** — neben den geplanten Zeiten trägst du im Stammdaten-Formular die **tatsächlichen** Start- und Endzeiten ein. Je Feld gibt es einen **„Jetzt"-Knopf**, der die aktuelle Uhrzeit übernimmt (er wird sofort gespeichert). Sobald ein **tatsächlicher Start** gesetzt ist, schaltet sich auf dem Crew-Board das **Ein-/Auschecken** frei; mit gesetztem **tatsächlichem Ende** werden die **Teilnahme-Anteile** für die Auszahlung endgültig.
 
 > Mehrere Einsätze klammert man über eine [Operation](Operationen) — dort läuft auch die gemeinsame **Auszahlung**.
@@ -80,20 +80,22 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 ### Live-Aktualisierung
 Änderungen anderer Nutzer an einem Einsatz erscheinen **live, ohne die Seite neu zu laden**. Tritt jemand bei, wird die Crew umgestellt, ein Finanzeintrag erfasst oder eine Kern-/Termin-/Status-/Einsatzleiter-/Funk-/Ablauf-Änderung gemacht, aktualisiert sich die Ansicht auf allen anderen geöffneten Einsatz-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
 
-## Outsider-Sicht (zwei Redaktionsstufen)
+## Was Mitglieder voneinander sehen
 
-„Outsider" sind **anonyme Besucher und angemeldete Gäste ohne Rolle** — beide werden auf der Einsatz-Fläche identisch behandelt. Sie sehen nur **nicht-interne** Einsätze, und die Detailantwort wird serverseitig bereinigt:
+Bis zum 06.09.2026 gab es hier **zwei** Stufen: eine für Mitglieder untereinander und eine strengere für „Outsider" — anonyme Besucher und angemeldete Konten ohne Rolle. Beide Gruppen gibt es nicht mehr, und mit ihnen ist die strengere Stufe entfallen. Geblieben ist die eine:
 
-- **Entfernt:** die Teilnehmer-PII (E-Mail, Realname); sichtbar bleibt das Callsign. Beschreibung, Auszahlungsart und Kommentare bleiben seit dem 06.09.2026 sichtbar — sie waren nur vor „Outsidern" verborgen, und die gibt es nicht mehr.
-- **Sichtbar bleiben:** Organisation, Teilnehmerliste (PII-bereinigt), Einheiten/Schiff-Zuweisung, Funkfrequenzen, dazu Name, Zeitplan, Status, Kalenderlink, Teilnehmerzähler und Partyleiter.
-- **Nur für Mitglieder:** das Finanz-Ledger.
-- **Für Outsider unsichtbar:** interne sowie vergangene (`Abgeschlossen`/`Abgebrochen`) Einsätze.
+**Ein Mitglied unterhalb der Rolle „Logistiker"** sieht den Einsatz mit bereinigten Personendaten:
+
+- **Entfernt:** die **E-Mail und der Realname** der Teilnehmer; sichtbar bleibt das Callsign. Ebenfalls entfernt: Besitzer und Co-Manager.
+- **Sichtbar bleiben:** Organisation, Teilnehmerliste (ohne die genannten Personendaten), Einheiten und Schiff-Zuweisung, Funkfrequenzen, Ablauf, Ziele, Treffpunkt, dazu Name, Beschreibung, Zeitplan, Status, Kalenderlink, Teilnehmerzähler, Partyleiter — und die Auszahlungsart und Bemerkung der Teilnehmer. Beschreibung, Auszahlungsart und Bemerkung waren nur vor „Outsidern" verborgen; unter Mitgliedern sind sie genau das, wofür die Anmeldeliste da ist.
+- **Nur für Mitglieder-oder-höher:** das Finanz-Ledger, auf eigenen Endpunkten.
+- **Welche Einsätze du überhaupt siehst,** entscheidet die Einheit: die eigene komplett, fremde nur mit ihren organisationsweiten Einsätzen.
 
 ## Einsätze der nächsten 7 Tage (Startseite)
 
 Auf der [Startseite](Home) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** als Kacheln — der **nächstgelegene Start zuerst**, danach aufsteigend. (Früher zeigte die Startseite nur die eine Kachel „Nächster Einsatz".)
 
-- **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** öffentlich — **sowie alle öffentlichen Einsätze** anderer Einheiten. Anders als die frühere Einzel-Kachel ist die 7-Tage-Übersicht damit bewusst **organisationsweit** (fremde Einheiten nur mit ihren öffentlichen Einsätzen).
+- **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Anders als die frühere Einzel-Kachel ist die 7-Tage-Übersicht damit bewusst **organisationsweit** (fremde Einheiten nur mit ihren nicht-internen Einsätzen).
 - Ohne Anmeldung ist die Übersicht gar nicht erreichbar (seit 06.09.2026). Für Mitglieder gilt: interne Einsätze fremder Einheiten bleiben verborgen.
 - **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Kachel die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
 
@@ -103,17 +105,21 @@ Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-S
 
 ## Wer darf was?
 
-| Aktion | Outsider (Anonym/Gast) | Mitglied | Einsatz-Manager | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Nicht-interne Einsätze ansehen (redigiert) | x | x | x | x | x |
-| Als (Gast-)Teilnehmer beitreten / ein-/auschecken | x | x | x | x | x |
-| Eigene Auszahlungsart wählen | x | x | x | x | x |
-| Finanz-Ledger sehen | | x | x | x | x |
-| Finanz-Eintrag anlegen | | x² | x³ | x³ | x |
-| Eigenen Einsatz anlegen & verwalten | | x | x | x | x |
-| Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |
-| Besitzer oder **Verantwortliche Einheit** ändern | | x¹ | x¹ | x | x |
-| Einsatz löschen | | | | | x |
+| Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |
+|---|:-:|:-:|:-:|:-:|
+| Einsätze in Reichweite ansehen (Personendaten bereinigt) | x | x | x | x |
+| Selbst beitreten / ein-/auschecken | x | x | x | x |
+| Eigene Auszahlungsart wählen | x | x | x | x |
+| Externen Teilnehmer eintragen | x | x | x | x |
+| Fremde Teilnehmerzeile ändern oder entfernen | | x | x | x |
+| Finanz-Ledger sehen | x | x | x | x |
+| Finanz-Eintrag anlegen | x² | x³ | x³ | x |
+| Eigenen Einsatz anlegen & verwalten | x | x | x | x |
+| Fremde Einsätze der eigenen Org-Einheit verwalten | | x | x | x |
+| Besitzer oder **Verantwortliche Einheit** ändern | x¹ | x¹ | x | x |
+| Einsatz löschen | | | | x |
+
+> **Die Spalte „Outsider" ist entfallen, nicht leer.** Ohne Anmeldung erreichst du keinen Einsatz mehr, und ein Konto ohne Rolle gibt es nicht: es wird abgewiesen, bis ein Admin eine Rolle vergibt.
 
 ¹ Nur am **eigenen** Einsatz (als Besitzer). Offizier/Admin dürfen es auch ohne Besitz, im eigenen Org-Einheit-Scope; Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können den Besitzer/die Einheit **nicht** ändern.
 

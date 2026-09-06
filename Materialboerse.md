@@ -124,14 +124,14 @@ Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, Filter, Auswahl eines Ei
 
 ## Wer darf was?
 
-| Aktion | Gast | Mitglied | Logistiker | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Börse ansehen (`/materialboerse`) | | x | x | x | x |
-| Eigenen Lager-Posten freigeben / Bemerkung bearbeiten / Angebot deaktivieren | | x¹ | x¹ | x¹ | x¹ |
-| Interesse an fremdem Angebot an-/abmelden | | x | x | x | x |
-| Eigenes Gesuch einstellen / bearbeiten / zurückziehen | | x¹ | x¹ | x¹ | x¹ |
-| „Ich kann liefern" bei fremdem Gesuch an-/abmelden | | x | x | x | x |
-| Interessenten- bzw. Lieferanten-Namen sehen | | nur Ersteller | nur Ersteller | nur Ersteller | nur Ersteller |
+| Aktion | Mitglied | Logistiker | Offizier | Admin |
+|---|:-:|:-:|:-:|:-:|
+| Börse ansehen (`/materialboerse`) | x | x | x | x |
+| Eigenen Lager-Posten freigeben / Bemerkung bearbeiten / Angebot deaktivieren | x¹ | x¹ | x¹ | x¹ |
+| Interesse an fremdem Angebot an-/abmelden | x | x | x | x |
+| Eigenes Gesuch einstellen / bearbeiten / zurückziehen | x¹ | x¹ | x¹ | x¹ |
+| „Ich kann liefern" bei fremdem Gesuch an-/abmelden | x | x | x | x |
+| Interessenten- bzw. Lieferanten-Namen sehen | nur Ersteller | nur Ersteller | nur Ersteller | nur Ersteller |
 
 ¹ Nur für **eigene** Angebote/Gesuche bzw. eigene Lager-Posten. Gäste (angemeldet, aber ohne Mitgliedsrolle) sehen die Börse nicht. Die maßgebliche Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 

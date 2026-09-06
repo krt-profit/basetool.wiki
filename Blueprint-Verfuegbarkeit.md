@@ -18,7 +18,7 @@ Der Menüpunkt erscheint nur für Leitungsrollen; einfache Mitglieder, reine Log
 | **SK-Lead** | die eigene(n) **SK** (als **SK-Lead** ihres SK, **nicht** über das reine Logistiker-Recht) — nicht automatisch die eigene Staffel |
 | **Bereichsleitung / OL** | offiziersgleich über alle Staffeln/SKs ihres Bereichs bzw. (OL) über alles |
 | **Admin** | ohne Pin **alle** Org-Einheiten, mit gepinntem [aktiven Bereich](Erste-Schritte#bereich--aktiver-kontext) nur die angepinnte |
-| Logistiker, Einsatz-Manager, KRT-Mitglied, Gast | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |
+| Logistiker, Einsatz-Manager, KRT-Mitglied | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |
 
 Die Übersicht aggregiert **enger** als die normalen Listen: maßgeblich sind die Einheiten, die der Aufrufer **beaufsichtigt**, nicht seine gesamte Mitgliedschaft. Der Zugriff lässt sich clientseitig nicht ausweiten. Die Sichtbarkeit folgt exakt der [Rollen-Matrix](Rollen-und-Berechtigungen#matrix-wer-siehtmacht-was).
 

@@ -52,7 +52,7 @@ Der wichtigste sichtbare Effekt eines SK zeigt sich bei den [Warenaufträgen](Wa
 
 - Ist ein **SK** die **bearbeitende Einheit** eines Auftrags, ist der Auftrag für **alle profit-berechtigten Staffeln sichtbar** und bildet eine gemeinsame Warteschlange. Jede Staffel kann sich per **Material-Claim** für Teilmengen melden.
 - Ist eine **Staffel** die bearbeitende Einheit, bleibt der Auftrag **privat** (nur diese Staffel + Admins).
-- **Anonym (ohne Login) erstellte Aufträge** werden automatisch dem konfigurierten **Eingangs-Spezialkommando** zugewiesen, damit sie in einer definierten Warteschlange landen.
+- **Aufträge ohne Login** gab es bis zum 28.08.2026; sie wurden automatisch einem konfigurierten **Eingangs-Spezialkommando** zugewiesen, weil sie keinen Ersteller hatten. Das öffentliche Anfrageformular ist entfallen, die Einstellung mit ihm — jeder Auftrag nennt heute die Einheit, die sein Ersteller gewählt hat.
 
 ## Bereichsleitung & Organisationsleitung
 
@@ -99,15 +99,15 @@ Innerhalb einer Staffel haben die Ränge unterhalb des Staffelleiters folgende B
 
 ## Wer darf was?
 
-| Funktion | Anonym | Member | SK-Lead | Bereichsleitung | OL | Officer | Admin |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Staffel-/aktive-OrgUnit-Liste lesen | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| SK-Liste lesen (inaktive + SK-Detail nur Admin) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Aktiven Bereich umschalten (Switcher) | ❌ | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅ |
-| Eigene Bereichs-/OL-Daten + im Auftrag für untergeordnete Einheiten anlegen | ❌ | ❌ | ❌ | ✅ (eigener Bereich) | ✅ (alles) | ❌ | ✅ |
-| SK-Mitglieder verwalten (add/remove/Flags) | ❌ | ❌ | ✅ (eigenes SK) | ❌ | ❌ | ❌ | ✅ |
-| SK-Lead-Flag setzen | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Staffel-/SK-Lifecycle, Profit-Flag, Bereich/OL-Struktur | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Funktion | Member | SK-Lead | Bereichsleitung | OL | Officer | Admin |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Staffel-/aktive-OrgUnit-Liste lesen | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SK-Liste lesen (inaktive + SK-Detail nur Admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Aktiven Bereich umschalten (Switcher) | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅ |
+| Eigene Bereichs-/OL-Daten + im Auftrag für untergeordnete Einheiten anlegen | ❌ | ❌ | ✅ (eigener Bereich) | ✅ (alles) | ❌ | ✅ |
+| SK-Mitglieder verwalten (add/remove/Flags) | ❌ | ✅ (eigenes SK) | ❌ | ❌ | ❌ | ✅ |
+| SK-Lead-Flag setzen | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Staffel-/SK-Lifecycle, Profit-Flag, Bereich/OL-Struktur | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
 ¹ Nur zwischen den eigenen Mitgliedschaften; Admins zusätzlich „Alle Bereiche“ inkl. Pin.
 
@@ -116,7 +116,7 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 ## Daten ohne Org-Einheit (ownerless)
 
 - Mitglieder **ganz ohne** Staffel/SK behalten rein **persönliche** Aggregate: ihr eigenes Schiff, Inventar oder ihr Raffinerieauftrag bleibt für sie selbst (und Admins) sichtbar und bearbeitbar — unabhängig vom Org-Stempel.
-- Leitung **ohne** Org-Einheit kann **ownerlose** Einsätze und Operationen anlegen: ein nicht-interner Einsatz ist dann für alle sichtbar (auch anonym), ein interner nur für Mitglieder-oder-höher; eine ownerlose Operation ist für Mitglieder-oder-höher sichtbar.
+- Leitung **ohne** Org-Einheit kann **ownerlose** Einsätze und Operationen anlegen: ein nicht-interner Einsatz ist dann für jedes Mitglied sichtbar, ein interner nur für die eigene Einheit; eine ownerlose Operation ist für Mitglieder-oder-höher sichtbar.
 
 ## Wo wird das verwaltet?
 

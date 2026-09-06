@@ -6,7 +6,7 @@ Das Basetool trennt Zugriffe sehr genau. Dieses Dokument erklärt das **Rollen- 
 
 Jeder Zugriff wird auf **zwei** unabhängigen Ebenen geprüft und ist nur erlaubt, wenn er **beide** passiert:
 
-1. **URL-Ebene** — legt pro Pfad fest, ob er anonym, angemeldet oder nur mit einer Rolle erreichbar ist.
+1. **URL-Ebene** — legt pro Pfad fest, ob er ohne Anmeldung, angemeldet oder nur mit einer Rolle erreichbar ist. Ohne Anmeldung erreichbar sind nur die Startseite, die Rechtsseiten und ein paar technische Pfade.
 2. **Methoden-Ebene** (`@PreAuthorize`) — verfeinert pro Aktion, oft zusätzlich **gescopt auf deine Org-Einheit** (du darfst z. B. nur Daten *deiner* Staffel bearbeiten).
 
 Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Schaltfläche, die du nicht sehen darfst, ist nur die halbe Miete — das Backend erzwingt die Berechtigung in jedem Fall.
@@ -20,7 +20,6 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Flag pro Mitgliedschaft**, nicht global. |
 | **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Flag pro Mitgliedschaft**. |
 | **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
-| **Gast** | `GUEST` | Default ohne Rechte | Angemeldet, aber ohne jede Rolle — sieht z. B. das eigene (leere) Inventar, scheitert aber an jedem Rollen-Check. |
 | **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
 | **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
 
@@ -112,46 +111,46 @@ Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** 
 
 Am [Warenauftrags](Warenauftraege)-Workflow nehmen für die **allgemeine Warteschlange** **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen die Warteschlange sehen, fremde Aufträge **bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge anlegen **und** die von der eigenen Einheit **gestellten** Aufträge einsehen und — solange noch nichts geliefert wurde — eingeschränkt bearbeiten (reduzierte Ansicht ohne Bearbeiter/Materialübersicht; siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)), aber die allgemeine Warteschlange nicht durchsuchen. Im Frontend zeigt die Sidebar dann „Meine Aufträge" (bzw. „Auftrag anlegen", wenn noch keine eigenen Aufträge existieren).
 
-## Discord-Wartezustand (noch weniger als Gast)
+## Discord-Wartezustand (noch weniger als ein Konto ohne Rolle)
 
-Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Account) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen, ohne Org-Einheit, **nicht einmal** mit `GUEST`. Erst die Freigabe durch einen Admin macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Account) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen und ohne Org-Einheit. Auch das Kennzeichen für „angemeldet, aber ohne Rolle“ bekommt der Account nicht — die Reihenfolge zählt: wer auf die Freigabe wartet, soll das lesen und nicht „dir fehlt eine Rolle“. Erst die Freigabe durch einen Admin macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
 ## Matrix: Wer sieht/macht was?
 
-| Funktion | Anonym | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Öffentliche (nicht-interne) Einsätze ansehen / als Gast beitreten | x | x | x | x | x | x |
-| Finanz-Eintrag eines Einsatzes anlegen | | x⁸ | x⁸ | x⁹ | x⁹ | x |
-| Eigenen Einsatz anlegen & verwalten | | x | x | x | x | x |
-| Fremde Einsätze der eigenen Org-Einheit verwalten | | | | x | x | x |
-| Einsatz löschen | | | | | | x |
-| Operationen ansehen | | x | x | x | x | x |
-| Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | | x | x | x |
-| Auszahlung „bezahlt" wieder zurücknehmen | | | | | x | x |
-| Warenauftrag anlegen | x | x | x | x | x | x |
-| Auftrags-Liste/-Detail ansehen (allgemeine Warteschlange)¹ | | x | x | x | x | x |
-| Eigene gestellte Aufträge ansehen — reduziert⁶ | | x | x | x | x | x |
-| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe)⁶ | | x | x | x | x | x |
-| Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | | x | | x | x |
-| Material-Eintragung auf SK-Auftrag¹ | | | x | | x | x |
-| Bearbeitende Einheit umschreiben | | | x² | | x² | x |
-| Warenauftrag löschen | | | | | | x |
-| Raffinerieauftrag ansehen | | x | x | x | x | x |
-| Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | | x | x | x | x | x |
-| Raffinerieaufträge der Org-Einheit / für andere verwalten | | | x | | x | x |
-| Hangar / Lager ansehen | | x | x | x | x | x |
-| Lager bearbeiten / ein- & ausbuchen | | x³ | x | x³ | x | x |
-| Eigentümer-Detail in der Org-Einheitsübersicht aufklappen | | | | | x | x |
-| Schiffe anderer Mitglieder verwalten | | | | | | x |
-| Persönl. Inventar & Baupläne (eigene) | | x | x | x | x | x |
-| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | x⁴ | | x | x |
-| Mitglieder pflegen / Stammdaten / Systemeinstellungen | | | | | | x |
-| Beförderungssystem pflegen (eigene Staffel) | | | | | x | x |
-| Spezialkommandos anlegen/löschen | | | | | | x |
-| SK-Mitglieder verwalten | | | | | x⁵ | x |
-| Organisationsstruktur pflegen (Bereiche/OL) | | | | | | x |
-| Mitglied endgültig löschen ⁷ | | | | | | x |
-| Aktiven Bereich umschalten | | x | x | x | x | x |
+| Funktion | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Organisationsweite (nicht-interne) Einsätze ansehen / beitreten | x | x | x | x |
+| Finanz-Eintrag eines Einsatzes anlegen | x⁸ | x⁸ | x⁹ | x⁹ | x |
+| Eigenen Einsatz anlegen & verwalten | x | x | x | x | x |
+| Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |
+| Einsatz löschen | | | | | x |
+| Operationen ansehen | x | x | x | x | x |
+| Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | x | x | x |
+| Auszahlung „bezahlt" wieder zurücknehmen | | | | x | x |
+| Warenauftrag anlegen | x | x | x | x | x |
+| Auftrags-Liste/-Detail ansehen (allgemeine Warteschlange)¹ | x | x | x | x | x |
+| Eigene gestellte Aufträge ansehen — reduziert⁶ | x | x | x | x | x |
+| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe)⁶ | x | x | x | x | x |
+| Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | x | | x | x |
+| Material-Eintragung auf SK-Auftrag¹ | | x | | x | x |
+| Bearbeitende Einheit umschreiben | | x² | | x² | x |
+| Warenauftrag löschen | | | | | x |
+| Raffinerieauftrag ansehen | x | x | x | x | x |
+| Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | x | x | x | x | x |
+| Raffinerieaufträge der Org-Einheit / für andere verwalten | | x | | x | x |
+| Hangar / Lager ansehen | x | x | x | x | x |
+| Lager bearbeiten / ein- & ausbuchen | x³ | x | x³ | x | x |
+| Eigentümer-Detail in der Org-Einheitsübersicht aufklappen | | | | x | x |
+| Schiffe anderer Mitglieder verwalten | | | | | x |
+| Persönl. Inventar & Baupläne (eigene) | x | x | x | x | x |
+| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | x⁴ | | x | x |
+| Mitglieder pflegen / Stammdaten / Systemeinstellungen | | | | | x |
+| Beförderungssystem pflegen (eigene Staffel) | | | | x | x |
+| Spezialkommandos anlegen/löschen | | | | | x |
+| SK-Mitglieder verwalten | | | | x⁵ | x |
+| Organisationsstruktur pflegen (Bereiche/OL) | | | | | x |
+| Mitglied endgültig löschen ⁷ | | | | | x |
+| Aktiven Bereich umschalten | x | x | x | x | x |
 
 ¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶). Admins immer.
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
@@ -186,7 +185,7 @@ Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only.
 
 ## Default-Rolle
 
-Wer sich neu anmeldet und noch keine Rolle hat, bekommt **Gast** (keine Rechte) — bzw. landet nach einer Discord-/Neu-Registrierung im Wartezustand (siehe oben). Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb von einer bis wenigen Minuten. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche.
+Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Bis zum 06.09.2026 bekam ein Konto ohne passende Rolle stattdessen **Gast** (keine Rechte); heute wird es abgewiesen, bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb von einer bis wenigen Minuten. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche.
 
 ## Ränge (Ranks)
 

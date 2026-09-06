@@ -2,7 +2,7 @@
 
 `/operations` — Operationen sind die **Klammer über mehrere [Einsätze](Einsätze)** (z. B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative) **und der Ort für die gemeinsame Abrechnung**: Profit-Verteilung und Auszahlungen laufen auf Operations-Ebene.
 
-Operationen sind **angemeldet-only** (keine anonyme Sicht). Eine Operation gehört einer Org-Einheit (Staffel oder Spezialkommando) und wird über deren Stempel (`owning_org_unit_id`) sichtbar — wer welche Operation sieht, klärt der Abschnitt [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation). Admins können den aktiven Kontext über den Switcher „Aktiver Bereich" in der Seitenleiste umschalten; der aktive Kontext steht im Anwendungstitel (Kopfzeile + Browser-Tab).
+Operationen sind **Mitglieder-only** — wie inzwischen das ganze Basetool. Eine Operation gehört einer Org-Einheit (Staffel oder Spezialkommando) und wird über deren Stempel (`owning_org_unit_id`) sichtbar — wer welche Operation sieht, klärt der Abschnitt [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation). Admins können den aktiven Kontext über den Switcher „Aktiver Bereich" in der Seitenleiste umschalten; der aktive Kontext steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
 ## Liste
 
@@ -62,11 +62,11 @@ Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 
 ## Sichtbarkeit (wer sieht eine Operation?)
 
-Operationen sind nie anonym sichtbar. Für angemeldete Nutzer gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
+Für Mitglieder gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
 
 1. **Eigene Org-Einheit** — die normale Sicht: du siehst die Operationen deiner eigenen Org-Einheit(en). Admins ohne Pin sehen alles, mit Pin nur die angepinnte Einheit.
 2. **Ownerless Leitungs-Operation** — eine Operation ohne Org-Einheit (`owning_org_unit_id = NULL`, von der Bereichsleitung angelegt) ist für **alle Mitglieder-oder-höher** sichtbar. **Keinen Escape:** ohne Mitgliedschaft in der Organisation bleibt sie unsichtbar.
-3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und seine **eigene Auszahlung** — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht (kein Bearbeiten); anonyme Aufrufer haben sie nie (es gibt keinen angemeldeten Nutzer).
+3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und seine **eigene Auszahlung** — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht (kein Bearbeiten).
 
 ## Operation vs. Einsatz
 

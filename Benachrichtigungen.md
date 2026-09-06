@@ -88,7 +88,7 @@ Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen
 | Art des Selektors | Wen sie adressiert |
 |:--|:--|
 | **Org-relative Rolle** | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: **Offizier**, **Lead**, **Logistiker** oder **Einsatz-Manager**. Zusätzlich wählst du die **Kontext-Einheit** — die *verantwortliche* oder die *anfragende* Einheit des Vorgangs. |
-| **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (z. B. Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung, Gast). |
+| **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (z. B. Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung). Die Auswahl kennt nur Rollen, die es wirklich gibt — eine Regel auf eine gelöschte Rolle erreicht für immer niemanden und sagt es nicht. |
 | **Bestimmter Nutzer** | Genau eine Person, angegeben über ihre Benutzer-ID. |
 | **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. Welches Konto gemeint ist, ergibt sich aus dem Ereignis — du musst hier nichts weiter angeben. |
 | **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter, OL-Mitglieder bzw. Profit-Bereichsleiter — je nach Kontoart). Auch das Konto kommt aus dem Ereignis. |

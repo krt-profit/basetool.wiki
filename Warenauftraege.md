@@ -269,21 +269,21 @@ Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über
 
 ## Wer darf was?
 
-| Aktion | Anonym/Gast | Mitglied | Logistiker | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Auftrag anlegen (Material & Item) | | x | x | x | x |
-| Liste / Detail ansehen (allgemeine Warteschlange) | | x¹ | x¹ | x¹ | x |
-| Materialbedarf ansehen (auftragsübergreifend) | | x¹ | x¹ | x¹ | x |
-| Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | | x⁵ | x⁵ | x⁵ | x |
-| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe) | | x⁵ | x⁵ | x⁵ | x |
-| Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | | x¹ | x¹ | x¹ | x |
-| Fremde Bearbeiter/Notizen ändern | | | x¹ | x¹ | x |
-| Blaupausen-Abdeckung eines Item-Auftrags ansehen | | x² | x² | x² | x |
-| Bearbeiten (Status, Material/Items, Priorität, Übergabe) | | | x¹ | x¹ | x |
-| Herstellung erfassen (Item-Auftrag) | | | x¹ | x¹ | x |
-| Material-Eintragung (SK-Auftrag) | | | x¹ | x¹ | x |
-| Bearbeitende Einheit umschreiben | | | x³ | x³ | x |
-| Auftrag löschen | | | | | x |
+| Aktion | Mitglied | Logistiker | Offizier | Admin |
+|---|:-:|:-:|:-:|:-:|
+| Auftrag anlegen (Material & Item) | x | x | x | x |
+| Liste / Detail ansehen (allgemeine Warteschlange) | x¹ | x¹ | x¹ | x |
+| Materialbedarf ansehen (auftragsübergreifend) | x¹ | x¹ | x¹ | x |
+| Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | x⁵ | x⁵ | x⁵ | x |
+| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe) | x⁵ | x⁵ | x⁵ | x |
+| Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | x¹ | x¹ | x¹ | x |
+| Fremde Bearbeiter/Notizen ändern | | x¹ | x¹ | x |
+| Blaupausen-Abdeckung eines Item-Auftrags ansehen | x² | x² | x² | x |
+| Bearbeiten (Status, Material/Items, Priorität, Übergabe) | | x¹ | x¹ | x |
+| Herstellung erfassen (Item-Auftrag) | | x¹ | x¹ | x |
+| Material-Eintragung (SK-Auftrag) | | x¹ | x¹ | x |
+| Bearbeitende Einheit umschreiben | | x³ | x³ | x |
+| Auftrag löschen | | | | x |
 
 ¹ Nur für Mitglieder einer **profit-berechtigten** Org-Einheit (s. o.); wer nur in nicht-profit-berechtigten Einheiten ist, kann anlegen **und** die eigenen gestellten Aufträge eingeschränkt einsehen/bearbeiten (Fußnote ⁵), aber die allgemeine Warteschlange nicht durchsuchen.
 ² Nur für Mitglieder der **bearbeitenden** Einheit (strenger als die normale Auftrags-Sichtbarkeit) — plus Admins.

@@ -77,18 +77,18 @@ Feinrechte sind **app-verwaltete Grant-Zeilen**, keine Keycloak-Rollen: eine Zei
 
 Spalten: **Member** = beliebige Org-Rolle ohne Bankrolle · **Bankmitarbeiter** = `BANK_EMPLOYEE` (mit Grants) · **Bankleitung** = `BANK_MANAGEMENT`.
 
-| Funktion | Anonym | Member | Bankmitarbeiter | Bankleitung | Admin |
-|----------|:------:|:------:|:---------------:|:-----------:|:-----:|
-| Bankbereich + Dashboard betreten, Konten **mit Grant** sehen | ❌ | ❌ | ✅ | ✅ | ✅ |
-| **Alle** Konten, Halter, Grants sehen | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Einzahlen / Auszahlen / Transfer | ❌ | ❌ | ✅ je Flag | ✅ | ✅ |
-| **Sonderkonto** anlegen (mit Vollzugriff darauf) + Haltermenü/Halter-Umbuchung nutzen | ❌ | ❌ | ✅ | ✅ | ✅ |
-| Andere Kontotypen anlegen/umbenennen/schließen/wiedereröffnen, Halter-Registry, Grants verwalten | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Storno einer Buchung | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Kontoauszug-PDF (gesehene Konten) | ❌ | ❌ | ✅ | ✅ | ✅ |
-| 3-Monats-Report über alle Konten | ❌ | ❌ | ❌ | ✅ | ✅ |
-| **Audit-Log** lesen | ❌ | ❌ | ❌ | ❌ | ✅ |
-| **Wipe-Reset** auslösen | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Funktion | Member | Bankmitarbeiter | Bankleitung | Admin |
+|----------|:------:|:---------------:|:-----------:|:-----:|
+| Bankbereich + Dashboard betreten, Konten **mit Grant** sehen | ❌ | ✅ | ✅ | ✅ |
+| **Alle** Konten, Halter, Grants sehen | ❌ | ❌ | ✅ | ✅ |
+| Einzahlen / Auszahlen / Transfer | ❌ | ✅ je Flag | ✅ | ✅ |
+| **Sonderkonto** anlegen (mit Vollzugriff darauf) + Haltermenü/Halter-Umbuchung nutzen | ❌ | ✅ | ✅ | ✅ |
+| Andere Kontotypen anlegen/umbenennen/schließen/wiedereröffnen, Halter-Registry, Grants verwalten | ❌ | ❌ | ✅ | ✅ |
+| Storno einer Buchung | ❌ | ❌ | ✅ | ✅ |
+| Kontoauszug-PDF (gesehene Konten) | ❌ | ✅ | ✅ | ✅ |
+| 3-Monats-Report über alle Konten | ❌ | ❌ | ✅ | ✅ |
+| **Audit-Log** lesen | ❌ | ❌ | ❌ | ✅ |
+| **Wipe-Reset** auslösen | ❌ | ❌ | ❌ | ✅ |
 
 Das **Audit-Log ist bewusst nur für Admins** sichtbar — die Bankleitung sieht es nicht. Jede Bankänderung (Buchungen, Stornos, Konto-Lebenszyklus, **Wechsel des/der Kontoverantwortlichen**, Halter- und Grant-Änderungen, PDF-Exporte, Wipe-Reset) schreibt genau eine unveränderliche Audit-Zeile.
 
