@@ -60,7 +60,9 @@ Der [Discord-Login](Discord-Anmeldung) funktioniert auf demselben Weg.
 
 **Ändern**
 
-- an Einsätzen an- und abmelden, ein- und auschecken, Auszahlung wählen
+- an Einsätzen an- und abmelden, ein- und auschecken — und im Drei-Punkte-Menü deiner Zeile im
+  Reiter „Teilnehmer" die Auszahlungsart und deine Wunschfunktion ändern, auch nach der
+  Anmeldung
 - Einsatz-Finanzen buchen
 - Schiffe im Hangar anlegen, ändern, löschen
 - ein-, aus- und umbuchen im Lager
