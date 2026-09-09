@@ -43,6 +43,25 @@ Beim Löschen wird zwischen **persönlichen Daten** und **gemeinsamen Aufzeichnu
 
 Der Bestätigungsdialog benennt diese Aufteilung vor dem Löschen ausdrücklich. Das Löschen selbst wird im Aktivitätsprotokoll festgehalten.
 
+#### Doppelte Konten zusammenführen
+
+Manchmal hat ein Mitglied zwei Konten — typischerweise, weil es sich zusätzlich über [Discord](Discord-Anmeldung) angemeldet hat und der Discord-Name nicht dem Namen im Tool entspricht. Die automatische Prüfung erkennt das nicht immer, und dann landet die Anmeldung als scheinbar neue Registrierung in der Freigabe-Warteschlange.
+
+> **Am billigsten ist es vor der Freigabe.** Steht die Registrierung noch in der Warteschlange, erledigt dort die Aktion **„Verknüpfen“** alles mit einem Klick: die Discord-Anmeldung wandert auf das bestehende Konto, das neue wird verworfen. Schau also in die Warteschlange, bevor du „Freigeben“ drückst.
+
+Ist die Freigabe bereits erfolgt, verschwindet die Zeile aus der Warteschlange und damit auch diese Aktion. Dafür gibt es in der Mitgliederverwaltung das **Zusammenführen** (Symbol mit zwei Personen in der Aktion-Spalte). Es steht bei **jeder** Zeile zur Verfügung — anders als der Papierkorb, der nur bei bereits entfernten Logins erscheint.
+
+Du öffnest es auf der Zeile des **doppelten** Kontos und wählst im Dialog das Konto aus, das **bleiben** soll. Dann passiert Folgendes:
+
+- **Es wandert mit**, was dem doppelten Konto *gehört*: Bestand im [Lager](Lager), Schiffe im [Hangar](Hangar), [persönliches Inventar](Persoenliches-Inventar) und Baupläne, Einheiten-Mitgliedschaften und Positionen im [Organigramm](Organigramm), Anmeldungen zu [Einsätzen](Einsätze), Zuweisungen in [Warenaufträgen](Warenauftraege), Angebote und Interessen der [Materialbörse](Materialboerse), Bank-Berechtigungen, [Benachrichtigungen](Benachrichtigungen) und Bewertungsstufen.
+- **Es bleibt stehen**, was festhält, *wer etwas getan hat*: das Aktivitätsprotokoll, wer gewährt, beantragt, entschieden oder ausgezahlt hat, und die Zustimmung zu den Nutzungsbedingungen. Diese Einträge umzuhängen würde keine Identität reparieren, sondern die Geschichte fälschen.
+- **Die Discord-Anmeldung wechselt** auf das bleibende Konto — auch in Keycloak. Danach landet das Mitglied mit seinem Discord-Login wieder auf seinem ursprünglichen Konto.
+- **Das doppelte Konto wird entfernt**, in der Mitgliederliste und in Keycloak.
+
+Das Tool weigert sich, statt zu raten: ein Konto lässt sich nicht mit sich selbst zusammenführen, du kannst dein eigenes Konto nicht auflösen, das bleibende Konto muss aktiv sein, und es darf nicht bereits mit einer **anderen** Discord-Identität verknüpft sein. Halten beide Konten ein Bankkonto als Halter, bricht die Aktion ebenfalls ab — das sind zwei Kassenbücher, und welche Buchung zu wem gehört, ist eine Entscheidung mit Geld darin und keine, die ein Datenumzug treffen darf.
+
+Das Zusammenführen wird im Aktivitätsprotokoll festgehalten.
+
 ### Spezialkommandos
 `/admin/special-commands` — Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren; auf der Detailseite die Mitglieder verwalten. Ausführlich: [Organisation](Organisation).
 
