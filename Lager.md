@@ -11,8 +11,8 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 | Sicht | URL | Was sie zeigt |
 |---|---|---|
 | **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
-| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
-| **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. |
+| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
+| **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne die beiden Bestandsart-Filter. |
 
 Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
 
@@ -44,7 +44,15 @@ In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Ma
 
 Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
 
-Alle Lager-Filter (Material, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
+## Filter „Standort"
+
+Beide Lager-Seiten — „Mein Lager" und das globale Lager — lassen sich in **beiden** Ansichten (Material und Items) auf einzelne **Standorte** einschränken. Damit beantwortest du die Frage „was liegt eigentlich noch auf dieser Station, und lohnt der Weg?", ohne jede Material-Gruppe aufklappen zu müssen.
+
+Zur Auswahl stehen **nur Standorte, an denen aktuell Bestand liegt** — in „Mein Lager" dein eigener, im globalen Lager der deiner Org-Einheit sichtbare. Der vollständige Standort-Katalog des Universums taucht hier bewusst nicht auf. Auch bei aktivem Standort-Filter bleiben die übrigen Standorte in der Auswahlliste stehen, du kommst also jederzeit wieder heraus.
+
+Der Filter lässt sich mit allen anderen kombinieren, ist über die URL teilbar — und **„Alle markieren" erfasst genau den gefilterten Bestand**, also nur Einträge an den gewählten Standorten.
+
+Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
 Die Filterzeile lässt sich außerdem **einklappen** — in „Mein Lager" wie im globalen Lager, jeweils über die Schaltfläche **„Filter"** über der Liste. Beim ersten Öffnen ist sie zugeklappt, solange nichts gefiltert ist; ist ein Filter aktiv, startet sie ausgeklappt. Danach gilt deine Wahl, ebenfalls pro Browser gemerkt — und zwar getrennt für beide Seiten. Solange ein Filter aktiv ist, zeigt die Schaltfläche deren Anzahl an — eine zugeklappte Filterzeile verbirgt also nie, warum die Liste kürzer ist als erwartet.
 
