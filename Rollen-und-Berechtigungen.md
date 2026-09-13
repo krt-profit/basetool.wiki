@@ -185,7 +185,7 @@ Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only.
 
 ## Default-Rolle
 
-Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Bis zum 06.09.2026 bekam ein Konto ohne passende Rolle stattdessen **Gast** (keine Rechte); heute wird es abgewiesen, bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb von einer bis wenigen Minuten. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche.
+Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Bis zum 06.09.2026 bekam ein Konto ohne passende Rolle stattdessen **Gast** (keine Rechte); heute wird es abgewiesen, bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.
 
 ## Ränge (Ranks)
 
