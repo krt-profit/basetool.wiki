@@ -44,6 +44,10 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 
 ## Gut zu wissen
 
+- **Die Ansicht ist fürs Handy gemacht.** Die Fußzeile klebt dort nicht mehr am unteren Rand,
+  sondern scrollt mit — der Platz gehört dem Inhalt. Die Kopfzeile ist schlanker, breite Tabellen
+  lassen sich seitlich schieben, und Knöpfe sind groß genug zum Treffen.
+
 - **Ohne Netz geht nichts.** Die installierte Version kann nicht offline arbeiten. Das ist eine
   bewusste Entscheidung: damit offline etwas anzeigbar wäre, müsste das Gerät Kontostände,
   Einsatzlisten und Lagerbestände zwischenspeichern — und diese Kopie läge außerhalb von allem, was
