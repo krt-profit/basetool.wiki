@@ -10,6 +10,12 @@ Die App ist ein eigenes Projekt: <https://github.com/krt-profit/basetool-android
 
 ---
 
+> **Wichtig, 13.09.2026: Update erforderlich.** Die Anmeldung des Basetools ist auf eine neue
+> Adresse umgezogen (`profit-base.online/auth` statt eines eigenen Hostnamens). Eine ältere
+> Installation der App zeigt noch auf die alte Adresse, die es nicht mehr gibt, und kann sich
+> deshalb **gar nicht mehr anmelden**. Einen Übergangsweg gibt es bewusst nicht: installiere die
+> neue Version und melde dich einmal neu an.
+
 ## Installieren
 
 Die App gibt es **nicht im Play Store**. Sie wird über GitHub veröffentlicht, und der bequemste Weg ist **Obtainium** — eine kleine App, die Updates von GitHub holt, so wie ein Store es täte.

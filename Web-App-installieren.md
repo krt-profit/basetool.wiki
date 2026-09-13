@@ -54,6 +54,10 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
   sie beim Abmelden wieder entfernt. Deshalb speichert das Basetool auf dem Gerät nichts davon.
 - **Einmal neu anmelden.** Die installierte App bringt ihre eigene Sitzung mit. Beim ersten Start
   meldest du dich also noch einmal an; danach bleibt die Anmeldung wie im Browser bestehen.
+- **Die Anmeldung bleibt im App-Fenster.** Seit dem 13.09.2026 liegt die Anmeldeseite unter
+  derselben Adresse wie das Basetool selbst. Vorher lag sie auf einer eigenen Adresse, und iOS
+  behandelt einen Wechsel der Adresse als Verlassen der App — die Anmeldung konnte dann in einem
+  Browserfenster landen statt in der App. Das kann jetzt nicht mehr passieren.
 - **Sprache.** Die App übernimmt die Sprache, die du im Basetool eingestellt hast — auch für den
   Namen unter dem Symbol. Wenn du die Sprache später wechselst, ändert sich der Name beim nächsten
   Mal, nicht sofort.
