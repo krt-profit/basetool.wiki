@@ -90,4 +90,6 @@ Sidebar → *Persönlich* → **Profil** (`/profile`). Oben stehen deine schreib
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen) — wer darf was?
 - [Organisation](Organisation) — wie Sichtbarkeit, Bereiche und Mitgliedschaften funktionieren.
 - [Einsätze](Einsätze) — der häufigste Einstieg für KRT-Mitglieder.
-- [Warenaufträge](Warenauftraege) — auch für Gäste ohne Login zugänglich.
+- [Warenaufträge](Warenauftraege) — die Auftragswarteschlange der Organisation.
+- [Web-App installieren](Web-App-installieren) — das Basetool als App auf dem Startbildschirm,
+  insbesondere auf iPhone und iPad.

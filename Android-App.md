@@ -4,6 +4,10 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 Die App ist ein eigenes Projekt: <https://github.com/krt-profit/basetool-android>
 
+> **iPhone oder iPad?** Dafür gibt es diese App nicht — die Wege, über die Apple Apps verteilt,
+> stehen einem Fan-Projekt nicht offen. Lege das Basetool stattdessen als App auf den
+> Startbildschirm: [Web-App installieren](Web-App-installieren).
+
 ---
 
 ## Installieren

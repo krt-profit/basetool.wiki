@@ -29,6 +29,7 @@
 **Mehr**
 - [Beförderungssystem](Befoerderungssystem)
 - [Desktop-Extractor](Desktop-Extractor)
+- [Web-App installieren](Web-App-installieren)
 - [Android-App](Android-App)
 - [Administration](Administration)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)
