@@ -7,7 +7,7 @@ Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsr
 ## Was du siehst
 
 - **Organisationsleitung (OL)** als oberste Ebene. Ganz oben — direkt unter der OL-Kachel — steht der **Grand Admiral** (falls besetzt), darunter fächern die übrigen **OL-Mitglieder** nebeneinander auf.
-- Darunter fächern die **Bereiche** nebeneinander auf, jeweils mit Verbindungslinien zur OL. Jeder Bereich hat seine eigene Bereichsleitung: **Bereichsleiter**, **Bereichskoordinatoren** und **Bereichsoperatoren**.
+- Darunter fächern die **Bereiche** nebeneinander auf, jeweils mit Verbindungslinien zur OL. Jeder Bereich hat seine eigene Bereichsleitung: ganz oben der **Bereichsleiter**, darunter die **Bereichskoordinatoren** nebeneinander in einer Reihe, darunter die **Bereichsoperatoren** — ebenfalls nebeneinander. Gleichrangige stehen also immer auf einer Höhe; eine Reihe ohne Besetzung wird gar nicht erst gezeichnet.
 - Unter jedem Bereich hängen seine **Staffeln** und **Spezialkommandos**. Jede Staffel erscheint als eigene **Einheitsbox** (Kürzel + Name), darunter ihr **Staffelleiter**.
 - Unter einem Staffelleiter können **Kommandogruppen** hängen — jede mit ihrem **Kommandoleiter**, darunter ggf. ein **Stellvertretender Kommandoleiter** und mehrere **Ensigns**. Eine Kommandogruppe trägt entweder einen eigenen Namen oder ist mit **„Ohne Namen"** gekennzeichnet. Ensigns können auch **direkt** an der Staffel hängen, also ohne Kommandogruppe.
 - Ein **Spezialkommando (SK)** erscheint ebenfalls als Einheitsbox, darunter sein bzw. seine **SK-Leiter** (bis zu zwei nebeneinander).
