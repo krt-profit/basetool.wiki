@@ -140,6 +140,15 @@ Abmelden löscht alles Lokale. Die vollständige Datenschutzerklärung erreichst
 
 **„Signal Lost"** — der Bereich ließ sich nicht laden. Meist ist das die Verbindung; bleibt es, sag Bescheid.
 
+**Die Anmeldung landet im Browser statt in der App** — du siehst eine Seite „Diese Adresse gehört zur App" und die Anmeldung geht nicht weiter. Android hat dann vergessen, dass diese App die Adresse öffnen darf. Das passiert vor allem auf Geräten, die eine sehr frühe Version installiert hatten. So stellst du es wieder ein:
+
+1. Einstellungen → Apps → Profit Basetool
+2. „Standardmäßig öffnen"
+3. „Unterstützte Links öffnen" aktivieren und den Haken bei `profit-base.online` setzen
+4. Anmeldung in der App noch einmal starten
+
+Es ist dabei nichts kaputtgegangen und dein Konto ist nicht betroffen — die Anmeldung wurde nur nicht zu Ende geführt.
+
 **Die App startet nach einem Update nicht mehr** oder Android verweigert die Installation: dann wurde die neue Datei mit einem anderen Schlüssel signiert. Nicht deinstallieren, sondern fragen — Deinstallieren löscht deine App-Sperre und deine Anmeldung mit.
 
 Weitere Stolpersteine: [FAQ & Troubleshooting](FAQ-und-Troubleshooting). Fehler und Wünsche gehören nach <https://github.com/krt-profit/basetool-android/issues> oder in den üblichen Discord-Kanal.
