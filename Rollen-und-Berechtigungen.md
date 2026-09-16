@@ -183,6 +183,32 @@ Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only.
 
 **Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Org-Einheits-Bank kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Das **KRT-/Kartell-Konto** hat dabei eine Sonderregel: Auszahlungen/Transfers werden je nach Betrag freigegeben — bis zur ersten Schwelle durch einen **Bankmitarbeiter**, darüber durch die **Bankleitung**, über der zweiten Schwelle durch die **Organisationsleitung**; die Schwellen pflegt allein die Bankleitung. Bucht ein Bankmitarbeiter direkt über seiner Stufe, wird die Buchung automatisch als Freigabeantrag angelegt statt abgewiesen. Die **Organisationsleitung** ist als Kontoverantwortliche des KRT-Kontos von dieser Staffel **ausgenommen** und braucht für eigene Anträge keine Freigabe. Allgemein gilt: **wer für ein Konto verantwortlich ist** (Staffelleiter, SK-Leiter, Bereichsleiter, OL beim KRT-Konto), **unterliegt auf diesem Konto keinem Genehmigungslimit** — gebucht wird der Antrag aber weiterhin durch einen Bankmitarbeiter. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 
+### Datenschutz
+
+| Funktion | Mitglied | Offizier | Bankleitung | Admin |
+|:---------|:--------:|:--------:|:-----------:|:-----:|
+| **Eigene** Daten exportieren (PDF/JSON) | x | x | x | x |
+| **Eigene** Löschung beantragen / zurückziehen | x | x | x | x |
+| Löschanträge sehen und entscheiden | | | | x |
+| Konto endgültig löschen | | | | x |
+| Spielernamen in Protokollen anonymisieren | | | | x |
+| Personensuche | | | | x |
+| Datenauskunft für ein **anderes** Mitglied | | | | x |
+
+Die beiden oberen Zeilen sind bewusst für **jedes** Mitglied offen — es sind deine Rechte. Sicher ist
+das, weil diese Funktionen **keine Mitglieds-ID annehmen**: sie arbeiten immer mit dem angemeldeten
+Konto, also gibt es keinen Parameter, mit dem man an fremde Daten käme.
+
+Die übrigen Zeilen sind **Admin-only, auch die reinen Leseansichten**: die Warteschlange nennt jedes
+Mitglied, das eine Löschung beantragt hat, und die Personensuche liefert jede Stelle, an der ein
+Name vorkommt — zusammengenommen ein Profil dieser Person über das ganze System. Genau das braucht
+eine Auskunfts- oder Löschanfrage, und genau deshalb darf es sonst niemand.
+
+Eine Admin-Datenauskunft ist **nicht umfangreicher** als der Selbstexport: gleiche Abschnitte, gleiche
+Anonymisierung. Daten Dritter sind einem Administrator nicht eher zugänglich als dem Mitglied
+selbst. Mehr: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz) und
+[Administration](Administration#datenschutz).
+
 ## Default-Rolle
 
 Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Bis zum 06.09.2026 bekam ein Konto ohne passende Rolle stattdessen **Gast** (keine Rechte); heute wird es abgewiesen, bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.

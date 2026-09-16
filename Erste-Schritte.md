@@ -84,9 +84,14 @@ Sidebar → *Persönlich* → **Profil** (`/profile`). Oben stehen deine schreib
 - **Standard-Auszahlung** — deine **Standard-Auszahlungsart** wählen (`Auszahlen` oder `Spenden`); sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,
 - **Blaupausen-Freigabe** — den Schalter **„Meine Blueprints für alle freigeben"** setzen; dann zählst du in der [Blueprint-Verfügbarkeit](Materialien) für jede Org-Einheit mit (Default aus),
 - **Zugang & Sicherheit** — Name/E-Mail änderst du über die Schaltfläche **„Daten in Keycloak bearbeiten"** (öffnet die Keycloak-Kontoverwaltung). Dort verbindest du auch nachträglich einen [Discord-Account](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen) mit deinem Account.
+- **Meine Daten exportieren** — eine vollständige Kopie aller Daten, die das Tool zu dir gespeichert hat, als **PDF** (lesbare Zusammenfassung) oder **JSON** (Vollauskunft),
+- **Konto löschen** — die Löschung deines Kontos beantragen. Mit dem Absenden wird nichts gelöscht: ein Administrator entscheidet den Antrag, und du kannst ihn bis dahin zurückziehen.
+
+Was der Export enthält, was bei einer Löschung genau passiert und wie lange welche Daten gespeichert bleiben: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
 
 ## Was du als Nächstes lesen solltest
 
+- [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz) — Auskunft, Löschantrag und Speicherfristen.
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen) — wer darf was?
 - [Organisation](Organisation) — wie Sichtbarkeit, Bereiche und Mitgliedschaften funktionieren.
 - [Einsätze](Einsätze) — der häufigste Einstieg für KRT-Mitglieder.

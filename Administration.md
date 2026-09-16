@@ -71,6 +71,52 @@ Das Zusammenführen wird im Aktivitätsprotokoll festgehalten.
 ### Informationen
 `/admin/announcement` — eine Ankündigung pflegen (anlegen/ändern/löschen). Eine aktive Ankündigung wird angemeldeten Nutzern eingeblendet.
 
+## Datenschutz
+
+Zwei Seiten unter *Benutzer & Inhalte* bzw. *System & Daten*, beide **nur für Admins**. Was
+Mitglieder davon sehen, steht in [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
+
+### Löschanträge (`/admin/deletion-requests`)
+
+Die Warteschlange der Anträge von Mitgliedern auf Löschung ihres Kontos, **ältester zuerst**.
+
+> [!IMPORTANT]
+> Ein Antrag ist **innerhalb eines Monats** zu beantworten. Die Überwachung meldet einen Antrag, der
+> länger als 14 Tage offen ist.
+
+- **Ablehnen** verlangt eine **Begründung**. Sie wird gespeichert und dem Mitglied mitgeteilt — das
+  ist bei einer Ablehnung vorgeschrieben. Ohne Begründung lässt sich der Antrag nicht ablehnen.
+- **Konto löschen** entfernt das Konto **und** den Keycloak-Zugang in einem Schritt. Das lässt sich
+  nicht zurücknehmen. Der Dialog nennt das betroffene Mitglied und zählt auf, was entfernt wird.
+- Die Spalte **Protokolle** zeigt, ob das Mitglied zusätzlich beantragt hat, seinen Spielernamen in
+  den Protokollen und der Buchungshistorie zu anonymisieren. **Der Haken im Ausführen-Dialog ist
+  nicht vorausgewählt**, auch wenn das Mitglied ihn gesetzt hat: das ist eine eigene Abwägung gegen
+  das Interesse an nachvollziehbaren Organisations- und Finanzdaten, keine Formsache. Gewährt man
+  ihn, bleiben die Einträge bestehen und nur der Name wird ersetzt.
+
+### Personensuche (`/admin/person-search`)
+
+Findet jede Stelle, an der ein Name vorkommt — auch dort, wo kein Konto verknüpft ist: externe
+Einsatzteilnehmer, Übergabe-Empfänger in [Warenaufträgen](Warenauftraege), Organigramm-Platzhalter,
+Notizen, Buchungsgründe, Ablehnungsbegründungen.
+
+**Vor jeder Auskunfts-, Berichtigungs- oder Löschanfrage ausführen**, auch bei Anfragen von
+Mitgliedern: eine Korrektur, die eines von vier Vorkommen ändert, ist keine Korrektur.
+
+- Groß-/Kleinschreibung ist egal, mindestens 3 Zeichen.
+- Die Liste ist bei 25 Treffern pro Feld und 300 insgesamt **gekürzt** — und sagt das dann auch.
+  Dann den Suchbegriff eingrenzen, sonst bleibt eine Löschung unvollständig.
+- Die Suche selbst wird protokolliert, **der Suchbegriff nicht**.
+
+### Datenauskunft für ein Mitglied
+
+Auf der Mitglieder-Bearbeitungsseite, für eine Anfrage von jemandem, der sich nicht selbst anmelden
+kann. Inhalt und Anonymisierung sind identisch mit dem Selbstexport — Namen anderer Mitglieder sind
+entfernt. **Freitexte vor der Herausgabe lesen**: automatisch entfernt werden nur Namen von
+Mitgliedern mit Konto.
+
+---
+
 ## Stammdaten
 
 ### Missionsdaten
