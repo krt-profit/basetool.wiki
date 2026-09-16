@@ -46,6 +46,14 @@ Ausnahmen von der Org-Trennung:
 
 Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn dich ein Admin einer Org-Einheit zuordnet. Deine eigenen persönlichen Einträge bleiben dir immer sichtbar und bearbeitbar — auch nach einem Org-Einheit-Wechsel.
 
+### Beim Anlegen erscheint „Bitte oben eine Organisationseinheit auswählen" — was soll ich tun?
+
+Du gehörst mehr als einer Org-Einheit an (z. B. zwei Staffeln, oder Staffel plus Spezialkommando). Die App legt einen neuen Eintrag immer **einer** Einheit zu und kann in dem Fall nicht raten, welcher. Im Formular gibt es dafür oben das Feld **„Zuordnen zu"** — wähle dort die Einheit aus und speichere erneut. Es betrifft alle Stellen, an denen etwas neu entsteht: Lager-Einbuchung, Hangar, Einsatz, Operation und Raffinerieauftrag.
+
+Du kannst dir die Rückfrage sparen, indem du oben in der Kopfzeile eine **aktive Staffel** auswählst. Ist eine gesetzt, wird sie automatisch verwendet und das Feld muss nicht mehr angefasst werden.
+
+Wer nur einer Einheit angehört, sieht das Feld gar nicht erst — dort ist die Zuordnung eindeutig.
+
 ### Warum bekomme ich einen 409-Konflikt-Fehler?
 
 Optimistic Locking: jemand hat dasselbe Objekt parallel geändert. Jeder Schreibvorgang trägt eine Version mit; war die Version im Backend schon neuer, zeigt die App einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade neu und versuche es erneut. Dein eigener Stand ist nicht verloren.
