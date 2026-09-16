@@ -62,17 +62,25 @@ Namensbezug.
 ### Der Haken: „Auch meinen Spielernamen in den Protokollen anonymisieren"
 
 Ein paar Stellen behalten deinen Spielernamen auch nach der Löschung, weil sie als Nachweis dienen:
-die Audit-Protokolle, die Buchungshistorie der [Kartellbank](Kartellbank), die Buchungsanträge und
-die Übergabe-Belege in der [Auftragsverwaltung](Warenauftraege).
+die beiden Audit-Protokolle, die Buchungshistorie der [Kartellbank](Kartellbank), die
+Buchungsanträge, die Halter-Registrierung, der Ansprechpartner eines Auftrags und die
+Übergabe-Belege in der [Auftragsverwaltung](Warenauftraege) — und die Benachrichtigungen, die
+andere Administratoren dazu bekommen haben.
 
-Mit dem Haken beantragst du zusätzlich, dass auch dort dein Name verschwindet.
+Mit dem Haken beantragst du zusätzlich, dass dein Name an all diesen Stellen verschwindet. Gesucht
+wird dabei nach **jeder Schreibweise**, unter der du im Tool stehst: Benutzername, Anzeigename und
+Discord-Name.
 
 > [!NOTE]
 > **Das entscheidet ein Administrator gesondert**, und es passiert nicht automatisch. Abgewogen wird
 > dein Interesse gegen das Interesse der Organisation an nachvollziehbaren Organisations- und
 > Finanzdaten. Wird der Wunsch gewährt, bleiben die **Einträge selbst bestehen** — Betrag, Datum,
 > Konto, Vorgang — und nur dein Name wird durch einen Platzhalter ersetzt. Gelöscht werden diese
-> Zeilen nicht, denn sie sind auch der Belegt der jeweiligen Gegenseite.
+> Zeilen nicht, denn sie sind auch der Beleg der jeweiligen Gegenseite.
+>
+> **Freitexte sind davon ausgenommen** — ein Name mitten in einem Satz, etwa in einer
+> Buchungsbegründung oder einer Einsatzbeschreibung, lässt sich nicht maschinell ersetzen, ohne
+> den Satz zu zerstören. Solche Stellen sucht und bearbeitet ein Administrator von Hand.
 
 ### Wenn der Antrag abgelehnt wird
 
