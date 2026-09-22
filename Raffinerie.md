@@ -41,10 +41,12 @@ Die Seite **„Neuer Raffinerieauftrag"** enthält:
 - **Materialien** — je Zeile **Eingangsmaterial**, **Eingangsmenge (Units)** und **Qualität**, dazu **Ausgangsmaterial (Optional)** mit **Ausgangsmenge (Units)**; die **Ausgangsmenge (SCU)** wird automatisch berechnet. Weitere Zeilen über **„Material hinzufügen"**.
 - Laufzeit: **Startdatum** (mit **„Jetzt"**-Knopf) + **Dauer** in Stunden/Minuten; **„Fertig am"** wird daraus berechnet
 - Auftragsfinanzen (siehe unten)
-- **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze)
+- **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze). Speichern lässt sich nur ein Einsatz, an dem der **Besitzer** des Auftrags teilnimmt (siehe unten).
 - **Status** (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen)
 
 Logistiker können Aufträge über das Feld **„Besitzer"** auch **für andere Mitglieder** anlegen.
+
+**Einsatz nur mit Teilnahme.** Ein verknüpfter Auftrag fließt in die Auszahlung der Operation ein: Sein Ergebnis landet im Topf, seine Kosten werden dem Besitzer gutgeschrieben. Deshalb lässt sich ein Auftrag nur mit einem Einsatz verknüpfen, an dem sein Besitzer als Teilnehmer eingetragen ist — das gilt auch, wenn ein Logistiker oder Einsatzleiter den Auftrag anlegt oder ändert. Andernfalls erscheint „Dieser Einsatz kann nicht verknüpft werden: Der Besitzer des Auftrags nimmt nicht an ihm teil." Trag den Besitzer zuerst beim Einsatz ein, oder lass das Feld leer. Eine bestehende Verknüpfung bleibt beim Bearbeiten erhalten, und das Feld zu leeren ist immer möglich.
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du den Hinweis „Konflikt: Jemand war schneller".
 
