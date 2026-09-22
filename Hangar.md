@@ -46,6 +46,9 @@ Sektion **„Schiffs-Import"** auf der Hangar-Seite: Du wählst eine JSON-Export
 - **Fleetyards**
 - **StarJump FleetViewer** („Hangar Link")
 
+Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der Hangar sofort mit
+einem Hinweis ab, noch bevor sie hochgeladen werden.
+
 Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer und Fleetyards dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: pro Schiffstyp werden nur die **fehlenden** Schiffe angelegt — Versicherung kommt aus dem Export (HangarXPLOR `LTI`), sonst neutral „Keine".
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Nicht erkannt** und **Duplikate übersprungen** mit aufklappbaren Listen („Nicht erkannte Schiffe", „Übersprungene Duplikate").

@@ -24,6 +24,11 @@ Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen 
 
 ### Warum bin ich plötzlich ausgeloggt?
 
+**Mit dem Update vom 22.09.2026 musst du dich einmal neu anmelden** — das ist gewollt: Das
+Basetool verwendet seitdem ein neues, sichereres Sitzungs-Cookie (siehe
+[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz#das-sitzungs-cookie)), und die alte
+Anmeldung gilt dafür nicht mehr. Danach bleibt es wie gewohnt.
+
 Deine Browser-Sitzung hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login über Keycloak. Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du die Anmeldeseite — einfach erneut anmelden.
 
 ### „This session has been expired (concurrent logins)" — was heißt das?

@@ -96,6 +96,15 @@ Du kannst danach jederzeit einen neuen Antrag stellen.
 
 ---
 
+## Das Sitzungs-Cookie
+
+Dass du angemeldet bist, merkt sich dein Browser in einem Sitzungs-Cookie. Es heißt seit dem
+Update vom 22.09.2026 **`__Host-SESSION`** (vorher `SESSION`). Das Präfix `__Host-` sorgt dafür,
+dass dein Browser es nur über HTTPS und nur für genau diese Adresse annimmt; keine andere Seite
+kann es setzen oder überschreiben. Mit der Umstellung musst du dich einmal neu anmelden.
+
+---
+
 ## Passwort, E-Mail und Zwei-Faktor
 
 Die liegen nicht im Basetool, sondern in der Anmeldeverwaltung (Keycloak). Auf der Profilseite,
