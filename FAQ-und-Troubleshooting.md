@@ -4,7 +4,7 @@
 
 ### Wie melde ich mich mit Discord an — und warum brauche ich eine Freigabe?
 
-In der Sidebar gibt es einen Discord-Login (auch direkt auf der Keycloak-Login-Seite als Social-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung landet zunächst im Status **PENDING**: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis ein Admin dich freigibt. Erst danach werden Rollen und Org-Einheiten (manuell) vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Auf der Einstiegsseite und in der Sidebar gibt es **„Mit Discord anmelden"** (auch direkt auf der Keycloak-Anmeldeseite als Discord-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung wartet zunächst auf Freigabe: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis ein Admin dich freigibt. Erst danach werden Rollen und Org-Einheiten (manuell) vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
 ### Ich warte seit Ewigkeiten auf meine Freigabe — was ist da los?
 
@@ -12,7 +12,7 @@ Prüfe zuerst, was die Seite tatsächlich sagt. Steht dort **„Registrierung ab
 
 Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung gefallen — die Freigabe läuft von Hand und kann ein bis zwei Tage dauern. Du musst dafür nichts tun und dich auch nicht neu anmelden; die Seite lässt dich von selbst hinein, sobald die Freigabe erteilt ist.
 
-> Bis August 2026 zeigte die Seite auch nach einer Ablehnung weiter die Wartemeldung — abgelehnte Registrierungen warteten deshalb auf eine Entscheidung, die längst gefallen war. Das ist behoben.
+Steht dort **„Keine Rolle vergeben"**, bist du zwar freigegeben, hast aber noch keine Rolle — auch hier hilft erneutes Anmelden nicht; eine Rolle vergibt die Administration.
 
 ### Wie verbinde ich meinen bestehenden Account mit Discord?
 
@@ -24,21 +24,21 @@ Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen 
 
 ### Warum bin ich plötzlich ausgeloggt?
 
-Deine Browser-Session hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login via Keycloak (`prompt=none`). Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du den Login-Screen — einfach erneut anmelden.
+Deine Browser-Sitzung hat ein Timeout. Läuft sie ab, versucht die App einen stillen Re-Login über Keycloak. Klappt das nicht (z. B. weil dein Keycloak-Login wirklich abgelaufen ist), siehst du die Anmeldeseite — einfach erneut anmelden.
 
 ### „This session has been expired (concurrent logins)" — was heißt das?
 
-Diese Meldung kommt nicht von einem Absturz, sondern von der Begrenzung gleichzeitiger Anmeldungen: pro Konto sind **bis zu 10** parallele Sitzungen erlaubt (verschiedene Browser/Geräte — mehrere Tabs im selben Browser zählen als **eine** Sitzung). Meldest du dich von einem weiteren Gerät an und überschreitest das Limit, wird die **älteste** Sitzung beendet und zeigt beim nächsten Aufruf diese Meldung. Du bist dabei **nicht** ausgesperrt — die neueste Anmeldung gilt, einfach neu einloggen. Das Limit lag früher bei 2 und wurde angehoben, weil es Nutzer mit mehreren Geräten unnötig oft traf.
+Diese Meldung kommt nicht von einem Absturz, sondern von der Begrenzung gleichzeitiger Anmeldungen: pro Konto sind **bis zu 10** parallele Sitzungen erlaubt (verschiedene Browser/Geräte — mehrere Tabs im selben Browser zählen als **eine** Sitzung). Meldest du dich von einem weiteren Gerät an und überschreitest das Limit, wird die **älteste** Sitzung beendet und zeigt beim nächsten Aufruf diese Meldung. Du bist dabei **nicht** ausgesperrt — die neueste Anmeldung gilt, einfach neu einloggen.
 
 ## Allgemein
 
 ### Warum sehe ich Daten X nicht?
 
-Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte im Sidebar-Switcher **„Aktiver Bereich"** um. Admins können gezielt eine Org-Einheit pinnen.
+Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte in der Sidebar unter **„Aktive Org-Einheit"** um. Admins können gezielt eine Org-Einheit pinnen.
 
 Ausnahmen von der Org-Trennung:
 
-- **Öffentliche Einsätze** (nicht-intern) sind staffelübergreifend sichtbar.
+- **Nicht als intern markierte Einsätze** sind staffelübergreifend sichtbar.
 - **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
 - **Persönliches Inventar / Baupläne** sind nur für dich (und Admins) sichtbar.
 
@@ -50,17 +50,17 @@ Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieau
 
 Du gehörst mehr als einer Org-Einheit an (z. B. zwei Staffeln, oder Staffel plus Spezialkommando). Die App legt einen neuen Eintrag immer **einer** Einheit zu und kann in dem Fall nicht raten, welcher. Im Formular gibt es dafür oben das Feld **„Zuordnen zu"** — wähle dort die Einheit aus und speichere erneut. Es betrifft alle Stellen, an denen etwas neu entsteht: Lager-Einbuchung, Hangar, Einsatz, Operation und Raffinerieauftrag.
 
-Du kannst dir die Rückfrage sparen, indem du oben in der Kopfzeile eine **aktive Staffel** auswählst. Ist eine gesetzt, wird sie automatisch verwendet und das Feld muss nicht mehr angefasst werden.
+Du kannst dir die Rückfrage sparen, indem du in der Sidebar unter **„Aktive Org-Einheit"** eine Einheit auswählst. Ist eine gesetzt, wird sie automatisch verwendet und das Feld muss nicht mehr angefasst werden.
 
 Wer nur einer Einheit angehört, sieht das Feld gar nicht erst — dort ist die Zuordnung eindeutig.
 
 ### Warum bekomme ich einen 409-Konflikt-Fehler?
 
-Optimistic Locking: jemand hat dasselbe Objekt parallel geändert. Jeder Schreibvorgang trägt eine Version mit; war die Version im Backend schon neuer, zeigt die App einen Toast „Es gab einen Konflikt — bitte Seite neu laden". Lade neu und versuche es erneut. Dein eigener Stand ist nicht verloren.
+Jemand hat denselben Eintrag gleichzeitig mit dir geändert und zuerst gespeichert. Jeder Schreibvorgang trägt eine Versionsnummer mit; ist der gespeicherte Stand schon neuer, zeigt die App den Hinweis **„Konflikt: Jemand war schneller"** mit dem Knopf **„Aktuelle Werte laden"**. Der lädt nur den betroffenen Bereich neu — Eingaben in anderen Bereichen der Seite bleiben erhalten (bei einem kompletten Neuladen der Seite gingen sie verloren). Prüfe danach deine Änderung und speichere erneut.
 
 ### Wie wechsle ich die Sprache?
 
-Sidebar → Flagge unten — DE oder EN. Die Auswahl überlebt die Session (Cookie).
+Sidebar → Flagge unten — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.
 
 ## Einsätze, Operationen & Aufträge
 
@@ -84,25 +84,25 @@ Die Auszahlung läuft auf [Operations](Operationen#auszahlung)-Ebene: Anteil aus
 
 ### Warum sind alle Zeiten in UTC?
 
-Server-seitig speichert die App alles in UTC. Im Browser werden die Werte per JavaScript in deine Lokalzeit umgerechnet (Default `Europe/Berlin`, DST-korrekt). Wenn dir UTC-Werte angezeigt werden, ist die JS-Umrechnung fehlgeschlagen — Hard-Refresh (`Strg+Umschalt+R`) hilft meist.
+Die App speichert alle Zeiten in UTC. Im Browser werden sie in deine Lokalzeit umgerechnet (Sommer-/Winterzeit inklusive). Siehst du trotzdem UTC-Werte, ist die Umrechnung im Browser fehlgeschlagen — ein Neuladen ohne Cache (`Strg+Umschalt+R`) hilft meist.
 
-### Warum ist mein Auftrag/Schiff/Item plötzlich rot oder gelb?
+### Warum ist mein Auftrag plötzlich rot oder gelb?
 
-Auftrags-Alter-Markierung. Konfiguriert in den [Systemeinstellungen](Administration#systemeinstellungen) — gelb ab X Tagen, rot ab Y Tagen.
+Das ist die Alters-Markierung für Aufträge: Ein Auftrag wird nach einer bestimmten Anzahl Tagen gelb, später rot. Die Schwellen legen Admins in den [Systemeinstellungen](Administration#systemeinstellungen) fest (**„Tage bis gelbe Markierung"**, **„Tage bis rote Markierung"**).
 
 ### Warum sehe ich „Alle Staffeln" / einen All-Modus?
 
-Du bist Admin und ohne Pin im übergreifenden Modus — der App-Titel (Kopfzeile + Browser-Tab) zeigt dann den All-Modus statt einer einzelnen Org-Einheit. Willst du nur eine Org-Einheit sehen, wähle sie im Sidebar-Switcher **„Aktiver Bereich"**.
+Du bist Admin und ohne Pin im übergreifenden Modus — der App-Titel (Kopfzeile + Browser-Tab) zeigt dann den All-Modus statt einer einzelnen Org-Einheit. Willst du nur eine Org-Einheit sehen, wähle sie in der Sidebar unter **„Aktive Org-Einheit"**.
 
 ### Die Preis-Übersicht zeigt leicht veraltete Preise?
 
-Die große Matrix wird im Browser ~10 Minuten gecacht und kann einem UEX-Sync um bis zu 10 Minuten nacheilen. Die [Material-Detailseite](Materialien#material-übersicht) ist tagesaktuell.
+Die ungefilterte Matrix wird bis zu 10 Minuten zwischengespeichert und kann einem UEX-Abgleich deshalb um bis zu 10 Minuten nacheilen. Setzt du einen Filter, werden die Werte frisch geladen; auch die [Material-Detailseite](Materialien) zeigt immer den aktuellen Stand.
 
 ## Benachrichtigungen & Bank
 
 ### Was ist die Glocke oben rechts?
 
-Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder angemeldeten Seite sitzt oben rechts eine **Glocke**; ungelesene Benachrichtigungen zeigen ein Abzeichen. Der Posteingang ist pro Nutzer isoliert (du siehst nur deine eigenen) und aktualisiert sich per Polling und Echtzeit-Push. Du kannst einzelne als gelesen markieren, alle lesen, löschen und gelesene aufräumen. Details: [Benachrichtigungen](Benachrichtigungen).
+Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder Seite sitzt oben rechts eine **Glocke**; ungelesene Benachrichtigungen zeigen ein Abzeichen. Du siehst nur deine eigenen Benachrichtigungen, und neue erscheinen ohne Neuladen der Seite. Du kannst einzelne als gelesen markieren, alle lesen, löschen und gelesene aufräumen. Details: [Benachrichtigungen](Benachrichtigungen).
 
 ### Was ist die Kartellbank / Org-Einheits-Bank?
 
@@ -124,9 +124,9 @@ Die Import-Vorschau zeigt nicht zugeordnete Zeilen separat; ordne sie manuell zu
 
 Entweder ist das Beförderungssystem für deine Staffel deaktiviert (Admin-Einstellung), oder du bist in einem **Spezialkommando** unterwegs — SKs haben kein Beförderungssystem. Siehe [Beförderungssystem](Befoerderungssystem).
 
-### Was bedeutet das orange „weak"-Badge auf meiner Bewertung?
+### Warum ist eine Stufe bei „Meine Bewertungen" orange markiert?
 
-Deine Stufe in dieser Kategorie liegt unter der Mindestanforderung deines aktuellen Rangs. Sieh dir das [Beförderungssystem](Befoerderungssystem) an und sprich mit deinem Offizier.
+Deine Stufe in diesem Themenbereich liegt unter der höchsten Mindeststufe, die eine der Rangvoraussetzungen für diesen Themenbereich verlangt — hier ist also noch Luft nach oben. Sieh dir das [Beförderungssystem](Befoerderungssystem) an und sprich mit deinem Offizier.
 
 ## Technisch
 

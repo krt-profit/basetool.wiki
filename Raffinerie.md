@@ -1,10 +1,10 @@
 # Raffinerie
 
-`/refinery-orders` — Raffinerie-Aufträge bilden Refining-Jobs (Erz → SCU) inkl. Stammdaten, Laufzeit und Material-Ergebnissen ab. Im UI heißt der Bereich **Raffinerieverwaltung**. Sie sind **org-scoped**: jede Org-Einheit sieht nur ihre eigenen Aufträge. Wer keiner Org-Einheit angehört, legt rein **persönliche** Aufträge an, die nur er selbst sieht.
+Sidebar → *Flotte & Logistik* → **Raffinerieverwaltung** — Raffinerie-Aufträge bilden Refining-Jobs (Erz → SCU) inkl. Stammdaten, Laufzeit und Material-Ergebnissen ab. Sie gehören einer **Org-Einheit**: jede Org-Einheit sieht nur ihre eigenen Aufträge. Wer keiner Org-Einheit angehört, legt rein **persönliche** Aufträge an, die nur er selbst sieht.
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-> Die aktive Org-Einheit (Staffel oder SK) steht im Anwendungstitel (Kopfzeile + Browser-Tab) und wird über den Sidebar-Umschalter **„Aktiver Bereich"** gewechselt. Sie bestimmt, in welche Org-Einheit ein neuer Auftrag gestempelt wird und welche Aufträge du in der Liste siehst.
+> Die aktive Org-Einheit (Staffel oder SK) steht im Anwendungstitel (Kopfzeile + Browser-Tab) und wird in der Sidebar unter **„Aktive Org-Einheit"** gewechselt. Sie bestimmt, welcher Org-Einheit ein neuer Auftrag zugeordnet wird und welche Aufträge du in der Liste siehst. Bist du in mehreren Einheiten und hast keine gewählt, fragt das Formular über **„Zuordnen zu"** nach.
 
 ## Lifecycle
 
@@ -17,7 +17,7 @@
 
 ## Liste
 
-`/refinery-orders` zeigt `ID`, `Besitzer`, `Status`, `Ende`, `Ort`, `Einsatz`, `Materialien` und `Aktionen`. Das Startdatum steht (zur Platzersparnis) nur noch in den Auftragsdetails. Im Admin-Modus „Alle Bereiche" gibt es zusätzlich die Spalte **Staffel**.
+Die Liste zeigt **ID**, **Besitzer**, **Status**, **Ende**, **Ort**, **Einsatz**, **Materialien** und **Aktionen**; über **„Neuer Auftrag"** legst du einen an. Das Startdatum steht (zur Platzersparnis) nur in den Auftragsdetails. Ist bei einem Admin „Alle Org-Einheiten" gewählt, gibt es zusätzlich die Spalte **Staffel**.
 
 Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Über die Seiten-Navigation blätterst du, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Die aktiven Filter (Status / „Meine Aufträge") bleiben beim Blättern erhalten.
 
@@ -34,20 +34,19 @@ Legt jemand einen Raffinerie-Auftrag an, bearbeitet, lagert ein oder bricht ihn 
 
 ## Auftrag anlegen
 
-`/refinery-orders/create`:
+Die Seite **„Neuer Raffinerieauftrag"** enthält:
 
-- Ort (Refinery / Station)
-- Raffiniermethode (siehe unten)
-- Eingabe-Material(ien) mit Menge und Qualität
-- Erwartete Ausgabe-Material(ien) mit Menge (Units → SCU wird automatisch berechnet)
-- Laufzeit (`Gestartet` + Dauer in Stunden/Minuten; „Fertig am" wird daraus berechnet)
+- **Raffinerie** (Ort / Station)
+- **Raffiniermethode** (siehe unten)
+- **Materialien** — je Zeile **Eingangsmaterial**, **Eingangsmenge (Units)** und **Qualität**, dazu **Ausgangsmaterial (Optional)** mit **Ausgangsmenge (Units)**; die **Ausgangsmenge (SCU)** wird automatisch berechnet. Weitere Zeilen über **„Material hinzufügen"**.
+- Laufzeit: **Startdatum** (mit **„Jetzt"**-Knopf) + **Dauer** in Stunden/Minuten; **„Fertig am"** wird daraus berechnet
 - Auftragsfinanzen (siehe unten)
-- Verknüpfter [Einsatz](Einsätze) (optional)
-- Status (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen)
+- **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze)
+- **Status** (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen)
 
-Logistiker können Aufträge auch **für andere Nutzer** anlegen.
+Logistiker können Aufträge über das Feld **„Besitzer"** auch **für andere Mitglieder** anlegen.
 
-Zeiten werden in UTC gespeichert und in deiner lokalen Zeit (Europe/Berlin) angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du einen 409-Konflikt-Hinweis („bitte neu laden").
+Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du den Hinweis „Konflikt: Jemand war schneller".
 
 ### Raffiniermethode und Methoden-Bewertung
 
@@ -61,7 +60,7 @@ Solange keine Methode gewählt ist, bleibt die Bewertung ausgeblendet.
 
 ### Ertrags-Bonus/Malus je Material
 
-Hat die gewählte Raffinerie für ein Eingangsmaterial einen Ertrags-Modifikator (aus UEX-Daten), zeigt das Basetool neben „Erwartete Ausgangsmenge (Units)" ein kleines **Abzeichen** mit dem Prozentwert:
+Hat die gewählte Raffinerie für ein Eingangsmaterial einen Ertrags-Modifikator (aus UEX-Daten), zeigt das Basetool neben **„Ausgangsmenge (Units)"** ein kleines **Abzeichen** mit dem Prozentwert:
 
 - **Grün** mit `+`-Zeichen → Bonus (die Raffinerie liefert mehr).
 - **Rot** mit `-`-Zeichen → Malus (die Raffinerie liefert weniger).
@@ -89,7 +88,7 @@ Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus ein
 So läuft es ab:
 
 1. Du erstellst mit dem [Desktop-Extractor](Desktop-Extractor) die JSON-Datei (Setup-Panel des Raffinerie-Bildschirms, nach „GET QUOTE").
-2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf `/refinery-orders/create` (Button zum Hochladen der JSON-Datei) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Neben dem Import-Button führt dich **„SC Extractor laden“** zum neuesten Release des Desktop-Tools, falls du es noch nicht hast.
+2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Screenshot-Extract importieren (JSON)"**) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Neben dem Import-Button führt dich **„SC Extractor laden“** zum neuesten Release des Desktop-Tools, falls du es noch nicht hast.
 3. Das Basetool gleicht **Materialien, Ort und Methode** gegen die Stammdaten ab und füllt das Formular vor. Du bekommst einen **ungespeicherten Entwurf** zur Kontrolle — nichts wird automatisch gespeichert.
 4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **Speichern**.
 
@@ -102,8 +101,9 @@ Das Speichern läuft danach über denselben normalen Anlege-Weg wie ein von Hand
 - **Nicht erkanntes Material** — der Name ließ sich nicht eindeutig zuordnen. Wenn es nahe Treffer gibt, kannst du sie per Klick-Chip ins Auswahlfeld übernehmen; sonst wählst du das Material selbst.
 - **Unsicherer Treffer** — ein Material wurde übernommen, aber mit niedriger Trefferwahrscheinlichkeit (als Prozentwert angezeigt). Bitte kurz gegenprüfen.
 - **Ort / Methode nicht erkannt** — bleibt leer und muss von dir gesetzt werden (normal, wenn der Screenshot die Kopfzeile nicht enthält).
-- **Zeile übersprungen** — z. B. weil der REFINE-Schalter aus war, die Zeile nicht „gequotet" wurde oder die Menge 0 war.
-- **Ungültige Qualität** — ein Qualitätswert außerhalb des erlaubten Bereichs; im Formular korrigierbar, aber nicht speicherbar, bis er stimmt.
+- **Zeile übersprungen** — z. B. weil der REFINE-Schalter aus war oder die Menge 0 war.
+- **Ohne Ertragswert** — die Aufnahme entstand vor „GET QUOTE"; im Spiel GET QUOTE drücken und neu aufnehmen.
+- **Ungültige Qualität** — ein Qualitätswert außerhalb von 0–1000; im Formular korrigierbar, aber nicht speicherbar, bis er stimmt.
 
 Solche Hinweise blockieren das Speichern nicht pauschal — leere Pflichtfelder (z. B. ein nicht erkanntes Material) musst du aber vor dem Speichern ausfüllen. Die Startzeit übernimmt das Basetool, wenn möglich, aus dem Aufnahmezeitpunkt der Screenshots.
 
@@ -147,15 +147,15 @@ Du musst also nicht mehr erst geteilt einlagern und den Eintrag danach im [Lager
 
 Beim Einlagern bietet dir die Auswahl **„Auftrag"** alle aktiven [Warenaufträge](Warenauftraege) an, die das eingelagerte Material in der passenden Qualität benötigen — über beide Auftragsarten hinweg (Material- wie Item-Aufträge). So fallen Item-Aufträge nicht mehr aus der Liste, und die Auswahl bleibt befüllt, statt unter Umständen leer zu sein.
 
-## Auftrag bearbeiten, abbrechen oder löschen
+## Auftrag bearbeiten oder abbrechen
 
-Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), öffnest du ihn aus der Liste und änderst die Felder direkt im Detail. **Speichern** schreibt die Änderungen; bei einem parallelen Speichern eines anderen Nutzers bekommst du den 409-Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
+Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), öffnest du ihn aus der Liste über **„Details"** und änderst die Felder direkt auf der Seite **„Raffinerieauftrag Details"**. **Speichern** schreibt die Änderungen; bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
 
-Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht zusätzlich **Auftrag abbrechen** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste sichtbar (über den Status-Filter „Abgebrochen" findest du ihn wieder).
+Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht zusätzlich **„Auftrag Abbrechen"** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste sichtbar (über den Status-Filter „Abgebrochen" findest du ihn wieder). Ein Löschen von Raffinerieaufträgen gibt es in der Oberfläche nicht.
 
 ## Rundungsverhalten (Units → SCU)
 
-Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Konvertierung rundet je nach Systemeinstellung **Auf** (`UP`), **Ab** (`DOWN`) oder **kaufmännisch** (`HALF_UP`). Konfiguration durch Admins unter [Administration → Systemeinstellungen](Administration#systemeinstellungen).
+Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Umrechnung rundet je nach Systemeinstellung **auf** („Aufrunden (Ceil)") oder **ab** („Abrunden (Floor)"). Konfiguration durch Admins unter [Administration → Systemeinstellungen](Administration#systemeinstellungen).
 
 ## Wer darf was?
 
@@ -167,4 +167,4 @@ Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Konvertierung rundet 
 | Aufträge der Org-Einheit verwalten / für andere anlegen | | x | x | x |
 | Ausbeute auf **ein anderes Mitglied** einlagern | | x | x | x |
 
-Den Screenshot-Import darf jedes angemeldete Mitglied nutzen — er erzeugt nur einen Entwurf, keine gespeicherten Daten. Bearbeiten, löschen und ins Lager buchen darf neben dem Besitzer der Auftrags-Zeile auch ein Logistiker. Die maßgebliche Rollen-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Den Screenshot-Import darf jedes angemeldete Mitglied nutzen — er erzeugt nur einen Entwurf, keine gespeicherten Daten. Bearbeiten, abbrechen und ins Lager buchen darf neben dem Besitzer des Auftrags auch ein Logistiker. Die maßgebliche Rollen-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

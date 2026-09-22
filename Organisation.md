@@ -7,28 +7,28 @@ Daten im Basetool gehören immer einer **Org-Einheit**. Über den Org-Einheiten 
 ```
 Organisationsleitung (OL)
   └── Bereich (z. B. Profit, Sub-Radar, Raumüberlegenheit)
-        ├── Staffel (SQUADRON)
-        └── Spezialkommando (SK, SPECIAL_COMMAND)
+        ├── Staffel
+        └── Spezialkommando (SK)
 ```
 
-- **Staffel** (`SQUADRON`) — die klassische Einheit, der die meisten Mitglieder angehören (z. B. IRIDIUM).
-- **Spezialkommando (SK)** (`SPECIAL_COMMAND`) — eine staffelübergreifende Arbeitsgruppe, die Aufgaben bündelt, an denen mehrere Staffeln mitarbeiten.
+- **Staffel** — die klassische Einheit, der die meisten Mitglieder angehören (z. B. IRIDIUM).
+- **Spezialkommando (SK)** — eine staffelübergreifende Arbeitsgruppe, die Aufgaben bündelt, an denen mehrere Staffeln mitarbeiten.
 - **Bereich** — fasst mehrere Staffeln und SKs zusammen (z. B. Profit). Hat eine eigene **Bereichsleitung**.
 - **Organisationsleitung (OL)** — die oberste Ebene über allen Bereichen.
 
 Die Hierarchie ist genau drei Stufen tief: OL → Bereich → (Staffel | SK). Solange noch keine Bereiche/OL gepflegt sind, verhält sich das System wie eine flache Welt aus Staffeln und SKs.
 
-## Aktiver Bereich & Mitgliedschaften
+## Aktive Org-Einheit & Mitgliedschaften
 
-Du kannst in **mehreren** Org-Einheiten gleichzeitig sein. Welche Einheit gerade aktiv ist, steht im **Anwendungstitel** — als Suffix im Logo-Text der Seitenleiste und im Browser-Tab (das Kürzel der aktiven Einheit, sonst „Profit Basetool“). Es gibt kein separates Kontext-Chip mehr.
+Du kannst in **mehreren** Org-Einheiten gleichzeitig sein. Welche Einheit gerade aktiv ist, steht im **Anwendungstitel** — als Zusatz im Markentext der Kopfzeile und im Browser-Tab (das Kürzel der aktiven Einheit, sonst „Profit Basetool“).
 
-Hast du mehr als eine Mitgliedschaft, erscheint in der Sidebar der Switcher **„Aktiver Bereich“**:
+Hast du mehr als eine Mitgliedschaft, erscheint in der Sidebar das Auswahlfeld **„Aktive Org-Einheit“**:
 
 - Wähle eine Org-Einheit, um nur deren Daten zu sehen.
-- Lässt du den Switcher auf der leeren Option, gilt für Mitglieder die **Vereinigung** aller eigenen Mitgliedschaften (Standard).
-- **Admins** sehen zusätzlich „Alle Bereiche“ (übergreifende Sicht) und können sich gezielt auf eine Staffel/ein SK „pinnen“. Ein gepinnter Admin sieht dann dieselbe restriktive Sicht wie ein Mitglied dieser Einheit.
+- Mit **„Alle meine Org-Einheiten“** (Standard) siehst du die Daten aller eigenen Mitgliedschaften zusammen.
+- **Admins** sehen stattdessen **„Alle Org-Einheiten“** (übergreifende Sicht) und können sich gezielt auf eine Staffel/ein SK „pinnen“. Ein gepinnter Admin sieht dann dieselbe restriktive Sicht wie ein Mitglied dieser Einheit.
 
-Die Auswahl wird in deiner Session gespeichert und gegen deine echten Mitgliedschaften geprüft. Ein Nicht-Admin kann nur zwischen seinen eigenen Mitgliedschaften umschalten.
+Die Auswahl bleibt für deine Sitzung gespeichert und wird gegen deine echten Mitgliedschaften geprüft. Ein Nicht-Admin kann nur zwischen seinen eigenen Mitgliedschaften umschalten.
 
 ## Staffel vs. Spezialkommando
 
@@ -36,15 +36,15 @@ Die Auswahl wird in deiner Session gespeichert und gegen deine echten Mitgliedsc
 |---|---|---|
 | **Sichtbarkeit der Daten** | privat für die Staffel (+ Admins) | hängt vom Kontext ab — die SK-**Warenauftrags**-Warteschlange ist für alle profit-berechtigten Staffeln sichtbar |
 | **Lead** | — | ein **SK-Lead** je SK ist dort automatisch Logistiker **und** Einsatz-Manager (flach + kontextuell) |
-| **Mitglieder verwalten** | nur Admin | Admin **oder** der SK-Lead dieses SK |
-| **Beförderungssystem** | unterstützt | **nie** — SKs sind dauerhaft ausgeschlossen (DB-CHECK + Trigger + ArchUnit-Regel) |
+| **Mitglieder verwalten** | nur Admin | Admin (der SK-Lead hat das Recht ebenfalls, die SK-Detailseite liegt aber in der Administration) |
+| **Beförderungssystem** | unterstützt (pro Staffel ab-/zuschaltbar) | **nie** — SKs sind dauerhaft ausgeschlossen |
 | **Profit-fähig** | per Admin-Schalter | per Admin-Schalter |
 
-**Profit-Fähigkeit:** Nur als profit-berechtigt markierte Einheiten (`is_profit_eligible`) sind Teil des Auftrags-Workflows — nur ihre Mitglieder dürfen Aufträge **sehen, bearbeiten** und **Material-Claims** setzen. Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge **nur anlegen**. Bereiche und die OL sind nie profit-fähig: Sie können Auftraggeber sein, aber niemals bearbeitende Einheit.
+**Profit-Fähigkeit:** Nur als profit-berechtigt markierte Einheiten sind Teil des Auftrags-Workflows — nur ihre Mitglieder dürfen die Auftragswarteschlange **sehen**, Aufträge **bearbeiten** und **Material-Claims** setzen. Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge anlegen und die von der eigenen Einheit gestellten Aufträge eingeschränkt einsehen und bearbeiten (siehe [Warenaufträge](Warenauftraege#eigene-aufträge-des-auftraggebers)). Bereiche und die OL sind nie profit-fähig: Sie können Auftraggeber sein, aber niemals bearbeitende Einheit.
 
 ### Der SK-Lead
 
-Der Rang **SK-Lead** (laut DB-Regel nur auf SK-Mitgliedschaften möglich) macht den Nutzer innerhalb *dieses einen SK* automatisch zu **Logistiker und Einsatz-Manager** — analog dazu, dass ein Officer beide Rollen seiner eigenen Staffel innehat. Zusätzlich darf ein Lead die **Mitglieder seines SK verwalten** (hinzufügen/entfernen, die Logistiker-/Einsatz-Manager-Rollen togglen). Den **SK-Lead-Rang selbst** vergibt die Bereichsleitung (oder ein Admin) auf der Seite **Leitung** — ein Lead kann sich nicht selbst eskalieren. Kein Carry-over auf andere SKs.
+Der Rang **SK-Lead** (SK-Leiter, nur auf SK-Mitgliedschaften möglich) macht den Nutzer innerhalb *dieses einen SK* automatisch zu **Logistiker und Einsatz-Manager** — analog dazu, dass ein Officer beide Rollen seiner eigenen Staffel innehat. Zusätzlich hat ein Lead das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Logistiker-/Einsatz-Manager-Rollen setzen); die SK-Detailseite dafür liegt allerdings in der Administration, sodass das in der Oberfläche derzeit ein Admin erledigt. Den **SK-Lead-Rang selbst** vergibt die Bereichsleitung (oder ein Admin) auf der Seite **Leitung** — ein Lead kann sich nicht selbst eskalieren. Kein Carry-over auf andere SKs.
 
 ## Spezialkommandos & Warenaufträge
 
@@ -52,7 +52,6 @@ Der wichtigste sichtbare Effekt eines SK zeigt sich bei den [Warenaufträgen](Wa
 
 - Ist ein **SK** die **bearbeitende Einheit** eines Auftrags, ist der Auftrag für **alle profit-berechtigten Staffeln sichtbar** und bildet eine gemeinsame Warteschlange. Jede Staffel kann sich per **Material-Claim** für Teilmengen melden.
 - Ist eine **Staffel** die bearbeitende Einheit, bleibt der Auftrag **privat** (nur diese Staffel + Admins).
-- **Aufträge ohne Login** gab es bis zum 28.08.2026; sie wurden automatisch einem konfigurierten **Eingangs-Spezialkommando** zugewiesen, weil sie keinen Ersteller hatten. Das öffentliche Anfrageformular ist entfallen, die Einstellung mit ihm — jeder Auftrag nennt heute die Einheit, die sein Ersteller gewählt hat.
 
 ## Bereichsleitung & Organisationsleitung
 
@@ -63,11 +62,11 @@ Der wichtigste sichtbare Effekt eines SK zeigt sich bei den [Warenaufträgen](Wa
 
 Wichtige Eigenschaften:
 
-- **Keine Adminrechte.** Die Reichweite ist eine konkrete Vereinigung von Einheiten, nie der „Alles“-Admin-Modus. Ein OL-/Bereichs-Principal ist **niemals** Admin — alle reinen Admin-Funktionen (Admin-Bereich, SK-Lifecycle, System-Settings, Stammdaten, Bank-Admin/Audit) bleiben verschlossen.
+- **Keine Adminrechte.** Die Reichweite ist eine konkrete Vereinigung von Einheiten, nie der „Alles“-Admin-Modus. Ein OL- oder Bereichsleitungs-Mitglied ist **niemals** Admin — alle reinen Admin-Funktionen (Admin-Bereich, SK-Lifecycle, System-Settings, Stammdaten, Bank-Admin/Audit) bleiben verschlossen.
 - **Strikte Trennung.** Eine Bereichsleitung sieht und bearbeitet **nur** den eigenen Bereich. Nur die OL ist bereichsübergreifend — keine Peer-Bereichs-Sicht.
-- **Eigene Daten + im Auftrag anlegen.** Bereich und OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können für untergeordnete Einheiten anlegen — z. B. einen Auftrag für eine Staffel ihres Bereichs. Gegatet wird das über die Bearbeitungs-Berechtigung an der Zieleinheit, nicht über Adminschaft.
-- **Drill-down-Picker.** In Auswahlfeldern erhalten Bereichsleitung/OL einen admin-ähnlichen Picker, aber nur in **untergeordnete** Einheiten (Bereichsleitung: Staffeln/SKs ihres Bereichs; OL: alles).
-- **Bank-Zugang.** Die **Ansicht** kaskadiert (eigenes Ebenen-Konto **und** untergeordnete Konten); Ein-/Auszahlungs**anträge** gehen aber **nur auf dem eigenen Ebenen-Konto** (Bereich → AREA-Konto, OL → Kartell-/CARTEL-Konto). Untergeordnete Konten sind nur einsehbar. Siehe [Kartellbank](Kartellbank).
+- **Eigene Daten + im Auftrag anlegen.** Bereich und OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können für untergeordnete Einheiten anlegen — z. B. einen Auftrag für eine Staffel ihres Bereichs. Maßgeblich ist das Bearbeitungsrecht an der Zieleinheit, nicht Adminrechte.
+- **Auswahlfelder.** In Auswahlfeldern können Bereichsleitung/OL wie ein Admin eine Einheit wählen, aber nur **untergeordnete** Einheiten (Bereichsleitung: Staffeln/SKs ihres Bereichs; OL: alles).
+- **Bank-Zugang.** Die **Ansicht** kaskadiert (eigenes Ebenen-Konto **und** untergeordnete Konten); Ein-/Auszahlungs**anträge** gehen aber **nur auf dem eigenen Ebenen-Konto** (Bereich → Bereichskonto, OL → KRT-/Kartell-Konto). Untergeordnete Konten sind nur einsehbar. Siehe [Kartellbank](Kartellbank).
 - **SK-Lead bleibt SK-only.** Ein SK-Leiter sitzt zwar organisatorisch in der Bereichsleitung des Bereichs seines SK (Sitz im [Organigramm](Organigramm)), aber das **erweitert seine Rechte nicht** auf den Bereich — er bleibt auf sein SK beschränkt.
 
 ### Mitgliedschaftsregeln
@@ -80,7 +79,7 @@ Wichtige Eigenschaften:
 
 ### Wer ernennt die Leitung?
 
-Führungsränge werden auf der Seite **[Leitung](Leitung)** (Organisation → Leitung) vergeben, entlang einer festen, nach unten delegierten Delegationskette — niemand kann sich selbst befördern:
+Führungsränge werden auf der Seite **[Leitung](Leitung)** (Organisation → Leitung) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:
 
 - Die **Organisationsleitung** ernennt die **Bereichsleiter**.
 - Ein **Bereichsleiter** ernennt die **Staffel-** und **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** seines Bereichs.
@@ -103,33 +102,34 @@ Innerhalb einer Staffel haben die Ränge unterhalb des Staffelleiters folgende B
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | Staffel-/aktive-OrgUnit-Liste lesen | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | SK-Liste lesen (inaktive + SK-Detail nur Admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Aktiven Bereich umschalten (Switcher) | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅ |
+| Aktive Org-Einheit umschalten | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅¹ | ✅ |
 | Eigene Bereichs-/OL-Daten + im Auftrag für untergeordnete Einheiten anlegen | ❌ | ❌ | ✅ (eigener Bereich) | ✅ (alles) | ❌ | ✅ |
-| SK-Mitglieder verwalten (add/remove/Flags) | ❌ | ✅ (eigenes SK) | ❌ | ❌ | ❌ | ✅ |
-| SK-Lead-Flag setzen | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| SK-Mitglieder verwalten (hinzufügen/entfernen/Flags) | ❌ | ✅² (eigenes SK) | ❌ | ❌ | ❌ | ✅ |
+| SK-Leiter ernennen (Seite „Leitung“) | ❌ | ❌ | ✅ (eigener Bereich) | ❌ | ❌ | ✅ |
 | Staffel-/SK-Lifecycle, Profit-Flag, Bereich/OL-Struktur | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
-¹ Nur zwischen den eigenen Mitgliedschaften; Admins zusätzlich „Alle Bereiche“ inkl. Pin.
+¹ Nur zwischen den eigenen Mitgliedschaften; Admins zusätzlich „Alle Org-Einheiten“ inkl. Pin.
+² Das Recht besteht, die zugehörige SK-Detailseite liegt aber in der Administration und ist nur für Admins erreichbar.
 
 Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). **Bei Abweichungen zählt immer der Code.**
 
-## Daten ohne Org-Einheit (ownerless)
+## Daten ohne Org-Einheit
 
 - Mitglieder **ganz ohne** Staffel/SK behalten rein **persönliche** Aggregate: ihr eigenes Schiff, Inventar oder ihr Raffinerieauftrag bleibt für sie selbst (und Admins) sichtbar und bearbeitbar — unabhängig vom Org-Stempel.
-- Leitung **ohne** Org-Einheit kann **ownerlose** Einsätze und Operationen anlegen: ein nicht-interner Einsatz ist dann für jedes Mitglied sichtbar, ein interner nur für die eigene Einheit; eine ownerlose Operation ist für Mitglieder-oder-höher sichtbar.
+- Leitung **ohne** Org-Einheit kann Einsätze und Operationen **ohne verantwortliche Einheit** anlegen: ein nicht-interner Einsatz ist dann für jedes Mitglied sichtbar, ein interner nur für die eigene Einheit; eine solche Operation ist für alle Mitglieder sichtbar.
 
 ## Wo wird das verwaltet?
 
 | Aufgabe | Ort | Wer |
 |---|---|---|
-| SK anlegen/umbenennen/(de)aktivieren, profit-fähig markieren | `/admin/special-commands` ([Administration](Administration)) | Admin |
-| SK-Mitglieder verwalten (Detailseite des SK) | `/admin/special-commands/{id}` | Admin oder SK-Lead dieses SK |
-| Bereiche/OL anlegen und Eltern-Kanten setzen (Staffel/SK → Bereich, Bereich → OL) | `/admin/org-structure` | Admin |
+| SK anlegen/umbenennen/(de)aktivieren, profit-fähig markieren | Administration → Spezialkommandos ([Administration](Administration)) | Admin |
+| SK-Mitglieder verwalten (Detailseite des SK) | Administration → Spezialkommandos → SK | Admin |
+| Bereiche/OL anlegen und Einheiten einordnen (Staffel/SK → Bereich, Bereich → OL) | Administration → Organisationsstruktur | Admin |
 | Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Organisation → Leitung) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) bzw. Admin |
 
-Die Seite **Organisationsstruktur** (`/admin/org-structure`) lädt beim Anlegen eines Bereichs oder beim Umhängen einer Einheit **nicht mehr die ganze Seite neu** — nur der betroffene Abschnitt wird neu gezeichnet. Arbeiten zwei Admins gleichzeitig, sehen beide die Änderung des anderen sofort; dasselbe erreicht auch jedes offene [Organigramm](Organigramm), weil beide Ansichten dieselbe Hierarchie zeigen. Eine halb ausgefüllte Anlegen-Maske wird dabei nicht überschrieben: Sie wird erst aktualisiert, wenn du auf den Hinweis **„Aktualisierungen verfügbar"** klickst.
+Die Seite **Organisationsstruktur** lädt beim Anlegen eines Bereichs oder beim Umhängen einer Einheit **nicht die ganze Seite neu** — nur der betroffene Abschnitt wird neu gezeichnet. Arbeiten zwei Admins gleichzeitig, sehen beide die Änderung des anderen sofort; dasselbe erreicht auch jedes offene [Organigramm](Organigramm), weil beide Ansichten dieselbe Hierarchie zeigen. Eine halb ausgefüllte Anlegen-Maske wird dabei nicht überschrieben: Sie wird erst aktualisiert, wenn du auf den Hinweis **„Aktualisierungen verfügbar"** klickst.
 
-Ein **Löschen** eines SK ist ein Soft-Delete: Es flippt nur `active=false`, behält Mitgliedschaften und bereits zugeordnete Daten und ist über die Reaktivieren-Funktion umkehrbar. Inaktive SKs erscheinen nur mit „inaktive anzeigen“.
+Ein **Löschen** eines SK deaktiviert es nur: Es behält Mitgliedschaften und bereits zugeordnete Daten und ist über die Reaktivieren-Funktion umkehrbar. Inaktive SKs erscheinen nur mit „inaktive anzeigen“.
 
 ---
 

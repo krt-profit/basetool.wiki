@@ -1,6 +1,6 @@
 # Leitung: Führungsränge vergeben
 
-Die Seite **Leitung** (Organisation → Leitung, `/organisation/leitung`) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
+Die Seite **Leitung** (Sidebar → *Organisation* → **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
 Die Seite zeigt dir immer nur die **Einheiten und Ränge, die du selbst verwalten darfst**. Verwaltest du gerade keine Einheit, erscheint stattdessen der Hinweis „Sie verwalten derzeit keine Einheiten.“
 
@@ -67,7 +67,7 @@ Kommandoleiter und ihre Stellvertreter gehören jeweils zu einer Kommandogruppe;
 
 Im Abschnitt **Spezialkommandos** trägt jede Mitgliederzeile eine Markierung (**SK-Leiter** oder **Mitglied**) und eine Schaltfläche, mit der du den **SK-Lead-Status** umschaltest — **„Zum SK-Leiter ernennen“** bzw. **„SK-Leiter entfernen“**.
 
-Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager und erlaubt ihm, die Mitglieder seines SK zu verwalten. Mehr dazu unter [Organisation](Organisation). Den SK-Lead-Rang selbst vergibt die Bereichsleitung (oder ein Admin) hier auf der Leitung-Seite — ein Lead kann sich nicht selbst eskalieren.
+Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation). Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört (oder ein Admin), hier auf der Leitung-Seite — ein Lead kann sich nicht selbst ernennen.
 
 ## Was außerdem wichtig ist
 

@@ -1,25 +1,25 @@
 # Administration
 
-Die Administration (`/admin/*`, plus `/members` und `/ship-data`) ist **nur für Admins** — Offiziere haben hier seit dem Phase-4-Lockdown keinen Zugriff mehr. Einzige Ausnahme ist das staffel-gescopte [Beförderungssystem](Befoerderungssystem), das Offiziere für die eigene Staffel pflegen.
+Die Administration (Sidebar-Gruppe **„Administration"**) ist **nur für Admins** — Offiziere haben hier keinen Zugriff. Einzige Ausnahme ist das staffelbezogene [Beförderungssystem](Befoerderungssystem), das Offiziere für die eigene Staffel pflegen; es liegt in der eigenen Sidebar-Gruppe „Beförderung".
 
-Visueller Hinweis: Sobald du eine `/admin/*`-Seite betrittst, bekommt der Header ein **ADMIN-Chip** und der Body die CSS-Klasse `.admin-mode`. Das ist ein reiner UX-Hinweis — die Berechtigung erzwingt das Backend (`hasRole('ADMIN')`).
+Visueller Hinweis: Auf den meisten Admin-Seiten trägt die Kopfzeile ein kleines **ADMIN**-Abzeichen. Das ist nur ein Hinweis — die Berechtigung prüft der Server.
 
-Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inhalte**, **Stammdaten**, **Bank** und **System & Daten**. Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inhalte** (Mitgliederverwaltung, Spezialkommandos, Organisationsstruktur, Information, Nutzungsbedingungen), **Stammdaten** (Missionsdaten, Orte, Schiffsdaten, Materialien, Material-Aliase, Blueprints, Standard-Blueprints, UEX-Daten, P4K-Import), **Bank** (Bank-Reset) und **System & Daten** (Audit-Logs, Systemeinstellungen, Benachrichtigungsregeln, Sync-Berichte, Discord-Registrierungen, Löschanträge, Personensuche, Persönliche Inventare, Pers. Blueprints (Admin)). Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Benutzer & Inhalte
 
 ### Mitgliederverwaltung
-`/members` (Liste, durchsuchbar) bzw. `/members/{id}/edit` (Edit-Form). Pflegt je Mitglied:
+Die durchsuchbare Liste **„Mitgliederverwaltung"**; über das Bearbeiten-Symbol öffnet sich **„Mitglied bearbeiten"**. Pflegt je Mitglied:
 
 - **Rang** (1–12 für Offiziere, 13–20 für KRT-Mitglieder),
 - **Anzeigename** und **Beschreibung**, Beitrittsdatum,
 - die **Staffel-Zuordnung**: ein Mitglied kann **bis zu zwei Staffeln** zugewiesen bekommen, jede mit eigenen Rollen **Logistiker** und **Einsatz-Manager**.
 
-Die Logistiker-/Einsatz-Manager-Schalter wurden aus der **Mitgliederliste** entfernt — diese Rollen werden jetzt **je Staffel** in den Mitglied-Details gesetzt; die **Staffel-Spalte** der Liste zeigt **beide** Staffeln. Speichern gleicht die Staffelmitgliedschaften in einem Schritt ab (Hinzufügen, Entfernen, Rollen). Die Rollen für ein **Spezialkommando** werden nicht hier, sondern auf der jeweiligen SK-Detailseite gesetzt; die Edit-Form verlinkt die SK-Mitgliedschaften eines Nutzers. Mehr zum Org-Modell: [Organisation](Organisation).
+Die Rollen Logistiker und Einsatz-Manager werden **je Staffel** in „Mitglied bearbeiten" gesetzt (Abschnitt „Staffeln"); die **Staffel-Spalte** der Liste zeigt **beide** Staffeln. Speichern gleicht die Staffelmitgliedschaften in einem Schritt ab (Hinzufügen, Entfernen, Rollen). Die Rollen für ein **Spezialkommando** werden nicht hier, sondern auf der jeweiligen SK-Detailseite gesetzt; die Edit-Form verlinkt die SK-Mitgliedschaften eines Nutzers. Mehr zum Org-Modell: [Organisation](Organisation).
 
 Eine **Discord-Spalte** zeigt nur, **ob** ein Konto mit Discord verknüpft ist (das Discord-Symbol bei verknüpften Konten, sonst ein gedämpfter Strich) — nie die Discord-ID. Sie leuchtet auch bei Konten auf, die ihren bestehenden Account erst nachträglich mit Discord verknüpft haben.
 
-Die **Status-Spalte** zeigt, ob das Konto noch in Keycloak existiert: **„In Keycloak"** (grün) für aktive Login-Konten, **„Nicht in Keycloak"** (rot) für Mitglieder, deren Login bereits entfernt wurde (z. B. nach dem Ausscheiden aus der Organisation).
+Die Spalte **Status** zeigt, ob das Konto noch in Keycloak existiert: **„In Keycloak"** (grün) für aktive Login-Konten, **„Nicht in Keycloak"** (rot) für Mitglieder, deren Login bereits entfernt wurde (z. B. nach dem Ausscheiden aus der Organisation).
 
 #### Mitgliederdaten synchronisieren
 
@@ -33,7 +33,7 @@ Arbeiten mehrere Admins gleichzeitig, aktualisiert sich die Mitgliederliste **oh
 
 #### Mitglied endgültig löschen
 
-Ausgeschiedene Mitglieder lassen sich aus der Liste **endgültig löschen** (Papierkorb-Symbol in der Aktion-Spalte). Diese Aktion erscheint **nur** für Konten, deren Login bereits aus Keycloak entfernt wurde (Status „Nicht in Keycloak“) — ein aktives Login lässt sich hier nicht löschen. Vor dem Löschen fragt das Tool zusätzlich **direkt bei Keycloak nach**, ob das Konto dort wirklich weg ist: Ein Anzeigestand, der wegen eines fehlgeschlagenen Abgleichs veraltet ist, genügt also nicht mehr, um ein noch aktives Mitglied zu löschen. Ist Keycloak in dem Moment nicht erreichbar, wird das Löschen abgelehnt statt auf Verdacht ausgeführt. Das Löschen ist endgültig und entfernt den Datensatz vollständig; es ist etwas anderes als das reine **Deaktivieren** einer Org-Einheit (Soft-Delete), bei dem die Daten erhalten bleiben.
+Ausgeschiedene Mitglieder lassen sich aus der Liste **endgültig löschen** (Papierkorb-Symbol **„Löschen"** in der Aktion-Spalte). Diese Aktion erscheint **nur** für Konten, deren Login bereits aus Keycloak entfernt wurde (Status „Nicht in Keycloak“) — ein aktives Login lässt sich hier nicht löschen. Vor dem Löschen fragt das Tool zusätzlich **direkt bei Keycloak nach**, ob das Konto dort wirklich weg ist: Ein Anzeigestand, der wegen eines fehlgeschlagenen Abgleichs veraltet ist, genügt also nicht mehr, um ein noch aktives Mitglied zu löschen. Ist Keycloak in dem Moment nicht erreichbar, wird das Löschen abgelehnt statt auf Verdacht ausgeführt. Das Löschen ist endgültig und entfernt den Datensatz vollständig; es ist etwas anderes als das reine **Deaktivieren** einer Org-Einheit (Soft-Delete), bei dem die Daten erhalten bleiben.
 
 Beim Löschen wird zwischen **persönlichen Daten** und **gemeinsamen Aufzeichnungen** unterschieden:
 
@@ -49,7 +49,7 @@ Manchmal hat ein Mitglied zwei Konten — typischerweise, weil es sich zusätzli
 
 > **Am billigsten ist es vor der Freigabe.** Steht die Registrierung noch in der Warteschlange, erledigt dort die Aktion **„Verknüpfen“** alles mit einem Klick: die Discord-Anmeldung wandert auf das bestehende Konto, das neue wird verworfen. Schau also in die Warteschlange, bevor du „Freigeben“ drückst.
 
-Ist die Freigabe bereits erfolgt, verschwindet die Zeile aus der Warteschlange und damit auch diese Aktion. Dafür gibt es in der Mitgliederverwaltung das **Zusammenführen** (Symbol mit zwei Personen in der Aktion-Spalte). Es steht bei **jeder** Zeile zur Verfügung — anders als der Papierkorb, der nur bei bereits entfernten Logins erscheint.
+Ist die Freigabe bereits erfolgt, verschwindet die Zeile aus der Warteschlange und damit auch diese Aktion. Dafür gibt es in der Mitgliederverwaltung **„Konten zusammenführen"** (Symbol mit zwei Personen in der Aktion-Spalte). Es steht bei **jeder** Zeile zur Verfügung — anders als der Papierkorb, der nur bei bereits entfernten Logins erscheint.
 
 Du öffnest es auf der Zeile des **doppelten** Kontos und wählst im Dialog das Konto aus, das **bleiben** soll. Dann passiert Folgendes:
 
@@ -63,20 +63,23 @@ Das Tool weigert sich, statt zu raten: ein Konto lässt sich nicht mit sich selb
 Das Zusammenführen wird im Aktivitätsprotokoll festgehalten.
 
 ### Spezialkommandos
-`/admin/special-commands` — Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren; auf der Detailseite die Mitglieder verwalten. Ausführlich: [Organisation](Organisation).
+Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren; auf der Detailseite die Mitglieder verwalten. Ausführlich: [Organisation](Organisation).
 
 ### Organisationsstruktur
-`/admin/org-structure` — die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anlegen und Einheiten einordnen. Hier ordnest du Staffeln/Spezialkommandos einem Bereich zu und Bereiche der OL (Spalte „Übergeordnete Einheit"). Die **Besetzung der Leitungsrollen** (Bereichsleitung, Staffelleiter usw.) erfolgt nicht hier, sondern auf der In-App-Seite **[Leitung](Leitung)** (Organisation → Leitung); das [Organigramm](Organigramm) spiegelt diese kontogebundenen Sitze nur lesend.
+Die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anlegen und Einheiten einordnen. Hier ordnest du Staffeln/Spezialkommandos einem Bereich zu und Bereiche der OL (Spalte „Übergeordnete Einheit"). Die **Besetzung der Leitungsrollen** (Bereichsleitung, Staffelleiter usw.) erfolgt nicht hier, sondern auf der In-App-Seite **[Leitung](Leitung)** (Organisation → Leitung); das [Organigramm](Organigramm) spiegelt diese kontogebundenen Sitze nur lesend.
 
-### Informationen
-`/admin/announcement` — eine Ankündigung pflegen (anlegen/ändern/löschen). Eine aktive Ankündigung wird angemeldeten Nutzern eingeblendet.
+### Information
+Eine Ankündigung pflegen (anlegen/ändern/löschen). Sie erscheint allen Mitgliedern als Karte **„Information"** auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login); jedes Mitglied kann sie dort als gelesen markieren.
+
+### Nutzungsbedingungen
+Die Übersicht **„Zustimmung zu den Nutzungsbedingungen"**: wer der aktuell geltenden Fassung zugestimmt hat (**„Zugestimmt am"**) und wer noch nicht. Über **„Anzeigen"** filterst du nach **Alle**, **Zugestimmt** oder **Noch offen**; über der Liste steht, wie viele Zustimmungen noch fehlen. Konten ohne Keycloak-Login werden nicht gelistet, da sie sich nicht anmelden und damit auch nicht zustimmen können. Wie die Zustimmung für Mitglieder abläuft: [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
 
 ## Datenschutz
 
-Zwei Seiten unter *Benutzer & Inhalte* bzw. *System & Daten*, beide **nur für Admins**. Was
+Zwei Seiten unter *System & Daten*, beide **nur für Admins**. Was
 Mitglieder davon sehen, steht in [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
 
-### Löschanträge (`/admin/deletion-requests`)
+### Löschanträge
 
 Die Warteschlange der Anträge von Mitgliedern auf Löschung ihres Kontos, **ältester zuerst**.
 
@@ -84,17 +87,18 @@ Die Warteschlange der Anträge von Mitgliedern auf Löschung ihres Kontos, **äl
 > Ein Antrag ist **innerhalb eines Monats** zu beantworten. Die Überwachung meldet einen Antrag, der
 > länger als 14 Tage offen ist.
 
-- **Ablehnen** verlangt eine **Begründung**. Sie wird gespeichert und dem Mitglied mitgeteilt — das
+- **„Ablehnen"** verlangt eine **Begründung**. Sie wird gespeichert und dem Mitglied mitgeteilt — das
   ist bei einer Ablehnung vorgeschrieben. Ohne Begründung lässt sich der Antrag nicht ablehnen.
-- **Konto löschen** entfernt das Konto **und** den Keycloak-Zugang in einem Schritt. Das lässt sich
-  nicht zurücknehmen. Der Dialog nennt das betroffene Mitglied und zählt auf, was entfernt wird.
+- **„Konto löschen"** entfernt das Konto **und** den Keycloak-Zugang in einem Schritt („Endgültig
+  löschen"). Das lässt sich nicht zurücknehmen. Der Dialog nennt das betroffene Mitglied und zählt
+  auf, was entfernt wird.
 - Die Spalte **Protokolle** zeigt, ob das Mitglied zusätzlich beantragt hat, seinen Spielernamen in
   den Protokollen und der Buchungshistorie zu anonymisieren. **Der Haken im Ausführen-Dialog ist
   nicht vorausgewählt**, auch wenn das Mitglied ihn gesetzt hat: das ist eine eigene Abwägung gegen
   das Interesse an nachvollziehbaren Organisations- und Finanzdaten, keine Formsache. Gewährt man
   ihn, bleiben die Einträge bestehen und nur der Name wird ersetzt.
 
-### Personensuche (`/admin/person-search`)
+### Personensuche
 
 Findet jede Stelle, an der ein Name vorkommt — auch dort, wo kein Konto verknüpft ist: externe
 Einsatzteilnehmer, Übergabe-Empfänger in [Warenaufträgen](Warenauftraege), Organigramm-Platzhalter,
@@ -110,8 +114,8 @@ Mitgliedern: eine Korrektur, die eines von vier Vorkommen ändert, ist keine Kor
 
 ### Datenauskunft für ein Mitglied
 
-Auf der Mitglieder-Bearbeitungsseite, für eine Anfrage von jemandem, der sich nicht selbst anmelden
-kann. Inhalt und Anonymisierung sind identisch mit dem Selbstexport — Namen anderer Mitglieder sind
+Auf der Seite „Mitglied bearbeiten" (Abschnitt **„Datenauskunft"**, „Als PDF" / „Als JSON"), für
+eine Anfrage von jemandem, der sich nicht selbst anmelden kann. Inhalt und Anonymisierung sind identisch mit dem Selbstexport — Namen anderer Mitglieder sind
 entfernt. **Freitexte vor der Herausgabe lesen**: automatisch entfernt werden nur Namen von
 Mitgliedern mit Konto.
 
@@ -120,7 +124,7 @@ Mitgliedern mit Konto.
 ## Stammdaten
 
 ### Missionsdaten
-`/admin/mission-data` — Stammdaten für Einsätze in drei Abschnitten: **Staffeln**, **Aufgaben (Job-Typen)** und **Frequenztypen**. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus. Jeder Abschnitt klappt sich auf/zu und hat einen eigenen **„Neuer …"**-Knopf sowie ein Bearbeiten- und ein Löschen-Symbol je Zeile.
+Stammdaten für Einsätze in drei Abschnitten: **Staffeln**, **Aufgaben (Job-Typen)** und **Frequenztypen**. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus. Jeder Abschnitt klappt sich auf/zu und hat einen eigenen **„Neuer …"**-Knopf sowie ein Bearbeiten- und ein Löschen-Symbol je Zeile.
 
 Je Eintrag erfasst du:
 
@@ -131,18 +135,17 @@ Je Eintrag erfasst du:
 **Aktiv/Inaktiv statt echtem Löschen:** Das Löschen eines Eintrags **deaktiviert** ihn (Soft-Delete) — er verschwindet aus den Dropdowns, bleibt aber als Stammdatum bestehen und behält seine Verknüpfungen zu alten Einsätzen. Über die Option **„Inaktive anzeigen"** je Abschnitt werden deaktivierte Einträge (abgeblendet, mit Badge **„Inaktiv"**) wieder eingeblendet und lassen sich per **„Aktivieren"** reaktivieren; die Auswahl wird pro Browser gemerkt (ebenso der entsprechende Schalter auf der Spezialkommando-Seite).
 
 ### Orte (Locations)
-`/admin/locations` — Stammdaten der Orte: Städte, Stationen, Refineries, Trading Posts (inkl. ausgeblendeter). Wird vom [Persönlichen Inventar](Persoenliches-Inventar), den [Raffinerie-Aufträgen](Raffinerie) und der [Preis-Übersicht](Materialien) genutzt.
+Stammdaten der Orte: Städte, Stationen, Refineries, Trading Posts (inkl. ausgeblendeter). Wird vom [Persönlichen Inventar](Persoenliches-Inventar), den [Raffinerie-Aufträgen](Raffinerie) und der [Preis-Übersicht](Materialien) genutzt.
 
 ### Schiffsdaten
-`/ship-data` — Stammdaten Schiffe: **Hersteller** und **Schiffstypen** (inkl. ausgeblendeter). Hier liegt auch die Aktion **„Alle unfitted"**, die mit Bestätigung alle Schiffe auf „nicht einsatzbereit" zurücksetzt. Wird vom [Hangar](Hangar) genutzt.
+Stammdaten Schiffe: **Hersteller** und **Schiffstypen** (inkl. ausgeblendeter). Hier liegt auch die Aktion **„Alle unfitted"**, die mit Bestätigung alle Schiffe auf „nicht einsatzbereit" zurücksetzt. Wird vom [Hangar](Hangar) genutzt.
 
 ### Materialien
-`/admin/materials` — Stammdaten Materialien: Name, Kategorie, Standard-Preise, Sichtbarkeit. Über „versteckte anzeigen" sieht man auch nur aus dem SC-Wiki stammende, noch nicht freigegebene Einträge und kann sie sichtbar schalten. Speist die [Material-Übersicht](Materialien), das [Lager](Lager) und die Profitberechnung.
+Stammdaten Materialien: Name, Kategorie, Standard-Preise, Sichtbarkeit. Über „versteckte anzeigen" sieht man auch nur aus dem SC-Wiki stammende, noch nicht freigegebene Einträge und kann sie sichtbar schalten. Speist die [Material-Übersicht](Materialien), das [Lager](Lager) und die Profitberechnung.
 
 ### Material-Aliase
 
-> **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
-`/admin/material-aliases` — Zuordnungstabelle, die externe Namen/Codes auf interne Materialien abbildet. Sorgt dafür, dass der Sync und die Anzeige dieselbe Ware erkennen, auch wenn sie unterschiedlich heißt.
+Zuordnungstabelle, die externe Namen/Codes auf interne Materialien abbildet. Sorgt dafür, dass der Sync und die Anzeige dieselbe Ware erkennen, auch wenn sie unterschiedlich heißt. Die Materialauswahl ist ein Suchfeld: Beim Tippen werden die ersten 25 Treffer angezeigt; weitertippen grenzt ein.
 
 Je Alias pflegst du:
 
@@ -155,13 +158,13 @@ Je Alias pflegst du:
 Die Liste der bestehenden Aliase zeigt zusätzlich, **wer** den Eintrag angelegt hat (Spalte „Erstellt von"; automatisch angelegte Aliase erscheinen als `system`).
 
 ### Blueprints
-`/admin/blueprints` — die gesyncten Crafting-Baupläne als Tabelle je Bau-Slot: welche Zutat über ihre Qualität welchen Stat-Beitrag liefert. Je Stat gibt es einen Schieberegler von min. bis max. Zutat-Qualität, der den finalen Stat-Wert live berechnet. Filterbar nach Output-Item oder Wiki-Schlüssel. (Reine Datenbank — getrennt von den persönlichen Bauplänen der Mitglieder, siehe [Persönliches Inventar](Persoenliches-Inventar).)
+Die gesyncten Crafting-Baupläne als Tabelle je Bau-Slot: welche Zutat über ihre Qualität welchen Stat-Beitrag liefert. Je Stat gibt es einen Schieberegler von min. bis max. Zutat-Qualität, der den finalen Stat-Wert live berechnet. Filterbar nach Output-Item oder Wiki-Schlüssel. (Reine Datenbank — getrennt von den persönlichen Bauplänen der Mitglieder, siehe [Persönliches Inventar](Persoenliches-Inventar).)
 
 ### Standard-Blueprints
-`/admin/default-blueprints` — Baupläne, die **jedem Account automatisch gutgeschrieben** werden. Per Produktsuche aufnehmen und wieder entfernen; bestehende Zuweisungen bleiben beim Entfernen erhalten.
+Baupläne, die **jedem Account automatisch gutgeschrieben** werden. Per Produktsuche aufnehmen und wieder entfernen; bestehende Zuweisungen bleiben beim Entfernen erhalten. Die Liste aktualisiert sich dabei ohne Neuladen der Seite. Lässt sich beim Aufnehmen ein Teil der Auswahl nicht übernehmen, bleiben genau diese Einträge in der Auswahl stehen und können erneut abgeschickt werden.
 
 ### UEX-Daten
-`/admin/uex-data` — konsolidierte Sicht der UEX-Integration: Städte, Raumstationen, Outposts und POIs nach Sternensystem gruppiert, mit den Terminals unter dem jeweiligen Ort. Eingang für die Preis-Übersicht und die Profitberechnung (siehe [Materialien](Materialien)). Über das Suchfeld lässt sich nach System-, Orts- oder Terminalnamen filtern.
+Konsolidierte Sicht der UEX-Integration: Städte, Raumstationen, Outposts und POIs nach Sternensystem gruppiert, mit den Terminals unter dem jeweiligen Ort. Eingang für die Preis-Übersicht und die Profitberechnung (siehe [Handel](Materialien)). Über das Suchfeld lässt sich nach System-, Orts- oder Terminalnamen filtern.
 
 Oben auf der Seite stehen der **letzte UEX-Sync** (Zeitpunkt des jüngsten automatischen Abgleichs, in deiner lokalen Zeit; „noch nicht gesynct", solange kein Lauf erfolgt ist) und eine Reihe **Zusammenfassungs-Zähler** — Anzahl der Sternsysteme, Städte, Raumstationen, Außenposten, POIs und Terminals. Jeder Ort führt zusätzlich seine eigene Anzahl Orte und Terminals mit.
 
@@ -179,67 +182,68 @@ Der aktive Schalter ist hervorgehoben. Unter dem Terminal-Schalter steht ein kle
 Je Terminal gibt es außerdem einen **Anzeigen/Ausblenden**-Schalter. Ausgeblendete Terminals tauchen in den nutzerseitigen Auswahlen (z. B. Preis-Übersicht, Profitberechnung) nicht mehr auf, bleiben hier aber für eine spätere Wiederanzeige erreichbar. Änderungen an Schaltern und Sichtbarkeit werden direkt gespeichert, ohne die Seite neu zu laden.
 
 ### P4K-Import
-`/admin/p4k-import` — einen aus dem Spiel extrahierten JSON-Katalog (Hersteller, Items, Schiffe, Commodities, Blueprints) hochladen. Der Import läuft im Hintergrund: jeder Upload erzeugt zunächst eine **Vorschau (Trockenlauf)**, die du prüfst und dann **anwendest** — erst das Anwenden schreibt in die Datenbank. Neue, bisher unbekannte Spiel-Datensätze werden nur angelegt, wenn du das Seeding aktivierst.
+Einen aus dem Spiel extrahierten JSON-Katalog (Hersteller, Items, Schiffe, Commodities, Blueprints) hochladen. Der Import läuft im Hintergrund: jeder Upload erzeugt zunächst eine **Vorschau (Trockenlauf)**, die du prüfst und dann **anwendest** — erst das Anwenden schreibt in die Datenbank. Neue, bisher unbekannte Spiel-Datensätze werden nur angelegt, wenn du das Seeding aktivierst.
 
 ## Bank
 
-### Bank-Administration
-`/admin/bank` — gefährliche Wartungsaktionen der [Kartellbank](Kartellbank). Hier liegt der **Wipe-Reset**: setzt nach einem Star-Citizen-Wipe alle Kontosalden und Halter-Bestände der gesamten Bank auf 0. Die Aktion ist nicht umkehrbar und durch ein Tippen-zum-Bestätigen-Modal (`WIPE` eingeben) abgesichert; das Hauptbuch behält die historischen Buchungen und ergänzt je Bestand eine WIPE_RESET-Gegenbuchung.
+### Bank-Reset
+Sidebar-Eintrag **„Bank-Reset"**, Seite **„Bank-Administration"** — gefährliche Wartungsaktionen der [Kartellbank](Kartellbank). Hier liegt der **Wipe-Reset** („Wipe-Reset ausführen"): setzt nach einem Star-Citizen-Wipe alle Kontosalden und Halter-Bestände der gesamten Bank auf 0. Die Aktion ist nicht umkehrbar und durch einen Bestätigungsdialog abgesichert, in den du `WIPE` eintippen musst; das Hauptbuch behält die historischen Buchungen und ergänzt je Bestand eine Wipe-Reset-Gegenbuchung.
 
-### Bank-Audit-Log
-Die Bank-Mutationen stehen jetzt zusammen mit allen anderen Bereichen im einheitlichen **Audit-Log** unter System & Daten (siehe unten). Die alte Adresse `/admin/bank-audit` leitet dorthin weiter. Mehr zur Bank: [Kartellbank](Kartellbank).
+Die Bank-Änderungen stehen zusammen mit allen anderen Bereichen im einheitlichen **Audit-Log** unter *System & Daten* (Bereich „Bank", siehe unten).
 
 ## System & Daten
 
 ### Systemeinstellungen
-`/admin/settings` — globale Konfiguration (alles in einem Formular):
+Globale Konfiguration (alles in einem Formular):
 
-- **Auftrags-Alter-Markierung** — ab wie vielen Tagen ein Warenauftrag gelb bzw. rot gefärbt wird.
-- **Raffinerie-Rundung** — wie Units → SCU gerundet werden (Aufrunden / Abrunden).
-- **Überweisungsgebühr** (%) — wird vom Auszahlungsbetrag jedes Teilnehmers abgezogen; nutzt die [Operations-Auszahlung](Operationen).
+- **Auftragsverwaltung** — **„Tage bis gelbe Markierung"** und **„Tage bis rote Markierung"**: ab wie vielen Tagen ein Warenauftrag gelb bzw. rot gefärbt wird.
+- **Raffinerie** — **„Rundungsmodus (Units -> SCU)"**: Aufrunden (Ceil) oder Abrunden (Floor).
+- **Operationen** — **„Überweisungsgebühr (%)"**: die In-Game-Überweisungsgebühr; sie wird vom Auszahlungsbetrag jedes Teilnehmers einer [Operation](Operationen) abgezogen und gilt ebenso für die Buchungen der [Kartellbank](Kartellbank).
 - **Beförderungssystem pro Staffel** — schaltet das gesamte [Beförderungssystem](Befoerderungssystem) je Staffel an/aus (Daten bleiben beim Deaktivieren erhalten).
 - **Auftragsbearbeitung pro Staffel** — legt fest, welche Staffeln als **verantwortliche (bearbeitende) Einheit** eines [Warenauftrags](Warenauftraege) wählbar sind.
 - **Auftragsbearbeitung pro Spezialkommando** — legt fest, welche SKs Aufträge abarbeiten dürfen (SKs anderer Bereiche können Aufträge aufgeben, aber nicht bearbeiten).
 
 ### Benachrichtigungsregeln
-`/admin/notification-rules` — der datengetriebene Regel-Editor für die [Benachrichtigungen](Benachrichtigungen). Pro Regel legst du fest, welches Ereignis sie auslöst und über Selektoren (z. B. eine Rolle, eine OrgUnit-relative Rolle oder ein konkreter Nutzer), wer benachrichtigt wird. Regeln lassen sich zur Laufzeit anlegen, bearbeiten, an-/abschalten und löschen — ein neuer Auslöser braucht keine Schemaänderung.
+Der Regel-Editor für die [Benachrichtigungen](Benachrichtigungen). Pro Regel legst du fest, welches Ereignis sie auslöst und über Selektoren (z. B. eine Rolle, eine auf die Einheit bezogene Rolle oder ein konkreter Nutzer), wer benachrichtigt wird. Regeln lassen sich im laufenden Betrieb anlegen, bearbeiten, an-/abschalten und löschen. Ausführlich: [Benachrichtigungen → Regeln verwalten](Benachrichtigungen#regeln-verwalten-admins).
 
 ### Audit-Logs
-`/admin/audit-log` — das einheitliche Aktivitätsprotokoll **aller** mutierenden Aktionen, gebündelt auf einer Seite mit einem Reiter-Umschalter je Bereich. Es deckt **zehn** Bereiche ab: **Bank**, **Lager**, **Aufträge**, **Raffinerie**, **Mein Inventar**, **Missionen**, **Operationen**, **Rollen & Mitglieder**, **Beförderung** und **[Materialbörse](Materialboerse)**. Jeder Eintrag ist lückenlos und unveränderlich; gefiltert wird nach **Zeitraum**, **Akteur**, **Ereignistyp** (je Bereich eigene Ereignistypen) und **Client**; der gewählte Ereignistyp wird je Bereich pro Browser gemerkt, Zeitraum, Akteur und Client starten bewusst frisch. Die Spalte **Client** sagt, über welches Programm eine Änderung kam — Web-Oberfläche oder Android-App; „Ohne Client (System)“ steht bei automatischen Läufen, „Unbekannter Client“ bei einem Programm, das die Installation nicht kennt. Einträge aus der Zeit vor dieser Erweiterung zeigen hier einen Strich — der Wert wurde damals nicht gespeichert und wird nicht nachgetragen. Beim **Bank**-Reiter ist dieser Strich besonders wörtlich zu nehmen: Er bedeutet „nicht erfasst“ und **nicht** „aus der Web-Oberfläche“, denn die Bank-Rollen liegen seit jeher auch beim App-Client. Für einen gewählten Zeitraum lässt sich jedes Log als **PDF** im KRT-Design oder als **JSON** exportieren. Über die **Aufbewahrungs-Bereinigung** löschen Admins je Log alle Einträge, die älter als ein gewähltes Datum sind (vorher empfiehlt sich ein PDF-/JSON-Export; das Löschen ist unwiderruflich und wird selbst protokolliert). Die Seite ist **bewusst Admin-only** — selbst die Bankleitung sieht das Bank-Log nicht. Die alte Adresse `/admin/bank-audit` leitet hierher.
+Das einheitliche Aktivitätsprotokoll **aller** mutierenden Aktionen, gebündelt auf einer Seite mit einem Reiter-Umschalter je Bereich. Es deckt **zehn** Bereiche ab: **Bank**, **Lager**, **Aufträge**, **Raffinerie**, **Mein Inventar**, **Missionen**, **Operationen**, **Rollen & Mitglieder**, **Beförderung** und **[Materialbörse](Materialboerse)**. Jeder Eintrag ist lückenlos und unveränderlich; gefiltert wird nach **Zeitraum**, **Akteur**, **Ereignistyp** (je Bereich eigene Ereignistypen) und **Client**; der gewählte Ereignistyp wird je Bereich pro Browser gemerkt, Zeitraum, Akteur und Client starten bewusst frisch. Die Spalte **Client** sagt, über welches Programm eine Änderung kam — Web-Oberfläche oder Android-App; „Ohne Client (System)“ steht bei automatischen Läufen, „Unbekannter Client“ bei einem Programm, das die Installation nicht kennt. Einträge aus der Zeit vor dieser Erweiterung zeigen hier einen Strich — der Wert wurde damals nicht gespeichert und wird nicht nachgetragen. Beim **Bank**-Reiter ist dieser Strich besonders wörtlich zu nehmen: Er bedeutet „nicht erfasst“ und **nicht** „aus der Web-Oberfläche“, denn die Bank-Rollen liegen seit jeher auch beim App-Client. Für einen gewählten Zeitraum lässt sich jedes Log als **PDF** im KRT-Design oder als **JSON** exportieren. Über die **Aufbewahrungs-Bereinigung** löschen Admins je Log alle Einträge, die älter als ein gewähltes Datum sind (vorher empfiehlt sich ein PDF-/JSON-Export; das Löschen ist unwiderruflich und wird selbst protokolliert). Die Seite ist **bewusst nur für Admins** — selbst die Bankleitung sieht das Bank-Log nicht. Audit- und Bank-Protokolle werden außerdem nach **24 Monaten** automatisch gelöscht (siehe [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)).
 
 ### Sync-Berichte
-`/admin/sync-reports` — Audit-Protokoll der automatischen Synchronisationen (UEX und SC-Wiki), mit Tabs für alle Quellen, nur SC-Wiki oder nur UEX. Berichte lassen sich nach **Alter aufräumen** (alle älter als X Tage löschen, je nach Tab gescopt).
+Protokoll der automatischen Synchronisationen (UEX und SC-Wiki), mit Tabs für alle Quellen, nur SC-Wiki oder nur UEX. Berichte lassen sich nach **Alter aufräumen** (alle älter als X Tage löschen, je nach Tab gescopt).
 
 ### Discord-Registrierungen
-`/admin/discord-registrations` — offene [Discord-Anmeldungen](Discord-Anmeldung) **freigeben oder ablehnen**. Eine neue Discord-Registrierung landet ohne Freigabe in `PENDING` und hat bis dahin keinen Zugriff; nach der Freigabe wird der Account `ACTIVE`, Rollen und Einheiten werden danach manuell vergeben. Die Liste zeigt zusätzlich den **Discord-Server-Nickname** (den „Nick" im Kartell-Server), damit sich eine neue Anmeldung der Person leichter zuordnen lässt; ist keiner gesetzt, erscheint ein gedämpfter Strich.
+Offene Neuanmeldungen — über [Discord](Discord-Anmeldung) wie per Benutzername/Passwort — **„Freigeben"** oder **„Ablehnen"**. Eine neue Registrierung wartet ohne Freigabe und hat bis dahin keinen Zugriff; nach der Freigabe ist der Account aktiv, Rollen und Einheiten werden danach manuell vergeben. Die Liste zeigt zusätzlich den **Server-Nickname** (den „Nick" im Kartell-Server), damit sich eine neue Anmeldung der Person leichter zuordnen lässt; ist keiner gesetzt, erscheint ein gedämpfter Strich.
 
-Beim **Ablehnen** öffnet sich ein Dialog, in dem du eine **Begründung** angeben kannst (optional). Die freigegebene oder abgelehnte Anmeldung verschwindet danach direkt aus der Liste.
+Gehört die Anmeldung zu einem **bestehenden** Konto (typisch: Discord-Name weicht vom Basetool-Namen ab), verbindest du sie über **„Verknüpfen"** mit diesem Konto (Dialog „Mit bestehendem Account verbinden", Suche nach Name oder Anzeigename); die neue Registrierung wird dabei verworfen.
 
-Steht neben einem Namen die Markierung **„Callsign doppelt“**, trägt bereits ein anderes Konto denselben Benutzernamen. Das ist kein Fehler der Anmeldung, sondern genau der Fall, den sie dir zeigen soll: Bis dahin übernahm eine Anmeldung ohne bekanntes Konto stillschweigend das gleichnamige — seit dieser Version entsteht stattdessen eine ganz neue Registrierung, und **nichts wird geerbt**. Gibst du sie einfach frei, hat dieses Mitglied danach **zwei** Konten. Kläre also zuerst, ob es sich wirklich um dieselbe Person handelt — dann gehören die beiden Konten zusammengeführt und nicht nebeneinander freigegeben.
+Beim **Ablehnen** öffnet sich der Dialog „Registrierung ablehnen", in dem du eine **Begründung (optional)** angeben kannst. Die freigegebene oder abgelehnte Anmeldung verschwindet danach direkt aus der Liste.
 
-Für genau diesen Fall gibt es **Zusammenführen**. Du wählst das ältere Konto aus, und alles, was ihm *gehört*, wandert auf die Registrierung: Lager, Hangar, persönliches Inventar und Blueprints, Mitgliedschaften und Positionen, Einsatz-Anmeldungen und Auftragszuweisungen, Bankrechte, Benachrichtigungen und Bewertungen. **Nicht** mitwandert, was festhält, *wer etwas getan hat* — Buchungen, Freigaben, Übergaben, das Prüfprotokoll. Das ist Historie und keine Habe: sie umzuschreiben würde kein Konto reparieren, sondern die Vergangenheit fälschen.
+Steht neben einem Namen die Markierung **„Callsign doppelt“**, trägt bereits ein anderes Konto denselben Benutzernamen. Die neue Registrierung erbt davon **nichts**. Gibst du sie einfach frei, hat dieses Mitglied danach **zwei** Konten. Kläre also zuerst, ob es sich wirklich um dieselbe Person handelt — dann gehören die beiden Konten zusammengeführt und nicht nebeneinander freigegeben.
+
+Für genau diesen Fall gibt es **„Zusammenführen"**. Du wählst unter „Älteres Konto" das ältere Konto aus, und alles, was ihm *gehört*, wandert auf die Registrierung: Lager, Hangar, persönliches Inventar und Blueprints, Mitgliedschaften und Positionen, Einsatz-Anmeldungen und Auftragszuweisungen, Bankrechte, Benachrichtigungen und Bewertungen. **Nicht** mitwandert, was festhält, *wer etwas getan hat* — Buchungen, Freigaben, Übergaben, das Prüfprotokoll. Das ist Historie und keine Habe: sie umzuschreiben würde kein Konto reparieren, sondern die Vergangenheit fälschen.
 
 Zwei Dinge dazu: Das Zusammenführen **gibt nicht frei** — das bleibt ein eigener Schritt, damit du die Daten reparieren kannst, ohne dich damit schon für die Aufnahme zu entscheiden. Und halten *beide* Konten ein Bank-Konto, bricht die Aktion ab. Zwei Kassenbücher zusammenzulegen ist eine Entscheidung über Geld, keine doppelte Zeile, die man wegwerfen kann; kläre das erst mit der Bankleitung.
 
-Darunter steht eine zweite Tabelle mit den **abgelehnten Registrierungen** — samt Zeitpunkt der Ablehnung. Hast du jemanden versehentlich abgelehnt, holst du ihn dort mit **Wiederöffnen** zurück: Ein Bestätigungsdialog erlaubt eine optionale Notiz, danach wandert die Registrierung wieder nach oben in die Warteschlange und du gibst sie wie jede andere frei. Das Wiederöffnen allein schaltet also **noch nichts** frei — es macht nur die Ablehnung rückgängig.
+Darunter steht eine zweite Tabelle **„Abgelehnte Registrierungen"** — samt Zeitpunkt der Ablehnung. Hast du jemanden versehentlich abgelehnt, holst du ihn dort mit **„Wiederöffnen"** zurück: Ein Bestätigungsdialog erlaubt eine optionale Notiz, danach wandert die Registrierung wieder nach oben in die Warteschlange und du gibst sie wie jede andere frei. Das Wiederöffnen allein schaltet also **noch nichts** frei — es macht nur die Ablehnung rückgängig.
 
 Beide Schritte landen im Freigabe-Protokoll, die Ablehnung und die Wiederöffnung getrennt voneinander. Bereits **freigegebene** Accounts lassen sich nicht wiederöffnen — sie würden dabei ihren Zugang verlieren.
 
-### Pers. Inventar (Admin)
-`/admin/personal-inventory` — Verwaltung **fremder** Inventare. Mitglied wählen, dessen Items ansehen/pflegen — z. B. wenn jemand offline ist und Items umgebucht werden müssen. Das zuletzt gewählte Mitglied wird pro Browser gemerkt und beim nächsten Öffnen vorausgewählt (gilt ebenso für die Blueprint-Adminseite). Siehe [Persönliches Inventar](Persoenliches-Inventar).
+### Persönliche Inventare
+Seite „Persönliche Inventare (Admin)" — Verwaltung **fremder** Inventare. Mitglied wählen, dessen Items ansehen/pflegen — z. B. wenn jemand offline ist und Items umgebucht werden müssen. Das zuletzt gewählte Mitglied wird pro Browser gemerkt und beim nächsten Öffnen vorausgewählt (gilt ebenso für die Blueprint-Adminseite). Siehe [Persönliches Inventar](Persoenliches-Inventar).
 
 ### Pers. Blueprints (Admin)
-`/admin/personal-blueprints` — dasselbe für die freigeschalteten Baupläne eines Mitglieds (Mehrfach-Hinzufügen und SCMDB-Import wie auf der Nutzerseite).
+Seite „Admin: Blueprints" — dasselbe für die freigeschalteten Baupläne eines Mitglieds (Mehrfach-Hinzufügen und JSON-Import wie auf der Nutzerseite).
 
 ---
 
-## Aktiven Bereich umschalten
+## Aktive Org-Einheit umschalten
 
-Der aktive Bereich (die aktive Org-Einheit) steht im **Anwendungstitel** — im Markentext des Headers und im Browser-Titel. Umgeschaltet wird er über den Switcher **„Aktiver Bereich"** in der Sidebar, unterhalb der Navi-Links. Admins können:
+Die aktive Org-Einheit steht im **Anwendungstitel** — im Markentext des Headers und im Browser-Titel. Umgeschaltet wird sie über das Auswahlfeld **„Aktive Org-Einheit"** in der Sidebar, unterhalb der Navigation. Admins können:
 
 - eine konkrete Staffel / ein SK auswählen (pinnen) — alle Listen werden darauf gefiltert,
-- „Alle Bereiche" wählen — übergreifende Sicht mit zusätzlichen Spalten (Org-Einheit-Kürzel).
+- **„Alle Org-Einheiten"** wählen — übergreifende Sicht mit zusätzlichen Spalten (Org-Einheit-Kürzel); der Titel zeigt dann „Alle Staffeln".
 
-Die Auswahl wird in der Session (Redis) persistiert und überlebt Reloads/Neustarts. Nicht-Admins schalten nur zwischen ihren eigenen Mitgliedschaften. Details: [Organisation](Organisation).
+Die Auswahl bleibt für die Sitzung gespeichert. Nicht-Admins schalten nur zwischen ihren eigenen Mitgliedschaften. Details: [Organisation](Organisation).
 
-> Wie überall im Tool gilt: Bearbeitungen tragen eine Version mit. Ändert jemand denselben Datensatz parallel, bekommst du einen Konflikt (409) als Toast — dann bitte neu laden.
+> Wie überall im Tool gilt: Bearbeitungen tragen eine Version mit. Ändert jemand denselben Datensatz parallel, erscheint der Hinweis „Konflikt: Jemand war schneller" — über „Aktuelle Werte laden" holst du den aktuellen Stand.

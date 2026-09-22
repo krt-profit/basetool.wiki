@@ -38,7 +38,8 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 öffnen"**. Das Basetool läuft dann in einem eigenen Fenster ohne Adressleiste.
 
 > **Es erscheint kein Installationshinweis von selbst.** Der Browser fragt nicht nach — du musst den
-> Eintrag im Menü selbst wählen. Das ist Absicht und hat einen Grund, siehe unten.
+> Eintrag im Menü selbst wählen. Chrome und Edge zeigen ihren Hinweis nur Apps an, die auch offline
+> arbeiten können — und das tut das Basetool mit Absicht nicht (siehe „Ohne Netz geht nichts" unten).
 
 ---
 
@@ -58,9 +59,8 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
   derselben Adresse wie das Basetool selbst. Vorher lag sie auf einer eigenen Adresse, und iOS
   behandelt einen Wechsel der Adresse als Verlassen der App — die Anmeldung konnte dann in einem
   Browserfenster landen statt in der App. Das kann jetzt nicht mehr passieren.
-- **Sprache.** Die App übernimmt die Sprache, die du im Basetool eingestellt hast — auch für den
-  Namen unter dem Symbol. Wenn du die Sprache später wechselst, ändert sich der Name beim nächsten
-  Mal, nicht sofort.
+- **Sprache.** Die App zeigt das Basetool in der Sprache, die du dort eingestellt hast. Der Name
+  unter dem Symbol ist in beiden Sprachen derselbe: „Basetool".
 - **Aktualisierungen bekommst du automatisch.** Es gibt nichts nachzuinstallieren: die App lädt
   dieselbe Anwendung wie der Browser, also immer den aktuellen Stand.
 - **Entfernen** wie jede App: Symbol gedrückt halten, entfernen. Deine Daten liegen auf dem Server
@@ -73,7 +73,6 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 | „Zum Home-Bildschirm" fehlt im Teilen-Menü             | Du bist nicht in Safari, oder die Seite ist noch nicht fertig geladen. Seite neu laden und erneut versuchen.                             |
 | Das Symbol ist ein Bild der Seite statt des Zeichens   | Der Eintrag wurde aus einem Browser angelegt, der das App-Symbol nicht liest. In Safari wiederholen.                                    |
 | Die App öffnet sich mit Adressleiste                   | Sie wurde als Lesezeichen statt über „Zum Home-Bildschirm" angelegt. Eintrag löschen und den Weg oben noch einmal gehen.                 |
-| Name unter dem Symbol ist in der falschen Sprache      | Sprache im Basetool umstellen, Eintrag entfernen und neu anlegen.                                                                       |
 | Nach dem Start kommt die Anmeldeseite                  | Normal beim ersten Start (eigene Sitzung, siehe oben). Anmelden; danach bleibt sie erhalten.                                            |
 
 ## Was du als Nächstes lesen solltest

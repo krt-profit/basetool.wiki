@@ -1,6 +1,6 @@
 # Materialbörse
 
-`/materialboerse` — ein zentraler, für **alle Mitglieder** sichtbarer Marktplatz für Materialien, die jemand zum Tausch freigibt. Die Börse zeigt nur, **wer welches Material in welcher Qualität und Menge** anbietet. Verhandlung und Übergabe laufen anschließend **direkt zwischen den Spielern** — die Börse bringt nur Angebot und Interesse zusammen.
+Sidebar → *Flotte & Logistik* → **Materialbörse** — ein zentraler, für **alle Mitglieder** sichtbarer Marktplatz für Materialien, die jemand zum Tausch freigibt. Die Börse zeigt nur, **wer welches Material in welcher Qualität und Menge** anbietet. Verhandlung und Übergabe laufen anschließend **direkt zwischen den Spielern** — die Börse bringt nur Angebot und Interesse zusammen.
 
 Anders als das [Lager](Lager) ist die Börse **organisationsweit**: du siehst Angebote und Gesuche aus allen Staffeln und Spezialkommandos, nicht nur aus deiner eigenen Org-Einheit.
 
@@ -17,25 +17,25 @@ Beide leben auf **derselben Seite**: über die Tabs wechselst du zwischen Angebo
 
 Ein Angebot entsteht aus einem deiner eigenen **Lager**-Posten:
 
-1. Öffne **[Mein Lager](Lager)** (`/inventory/my`) und klappe den Stapel des Materials auf.
+1. Öffne **[Mein Lager](Lager)** und klappe den Stapel des Materials auf.
 2. In der Zeile eines Eintrags setzt du den Haken **„Für Börse freigeben"**.
-3. Es öffnet sich der **Bemerkung-Dialog**: eine kleine Fakten-Leiste (Material · Qualität · Menge) und ein Textfeld für deine **Bemerkung** — beschreibe hier in **Markdown**, was du im Gegenzug suchst (max. 20.000 Zeichen; ein Zähler zeigt die verbleibende Länge). Nach dem Freigeben erscheint der Posten **sofort** in der Börse.
+3. Es öffnet sich der Dialog **„Material für die Börse freigeben"**: eine kleine Fakten-Leiste (Material · Qualität · Menge), das Feld **„Menge anbieten"** (vorbelegt mit dem ganzen Bestand, „max. … verfügbar"; über **„Alles"** springst du zurück auf den vollen Bestand) und ein Textfeld für deine **Bemerkung** — beschreibe hier in **Markdown**, was du im Gegenzug suchst (max. 20.000 Zeichen; ein Zähler zeigt die Länge). Nach **„Freigeben"** erscheint der Posten **sofort** in der Börse.
 4. Entfernst du den Haken wieder, wird der Posten von der Börse genommen (nach einer kurzen Rückfrage). Der Eintrag im Lager bleibt unverändert.
 
 Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfläche **„Material anbieten"**. Dort legst du zuerst mit dem Umschalter **Material / Item** fest, welche Art von Posten du anbieten willst (Standard: Material) — die Auswahlliste zeigt dann nur deine freigebbaren **Material**- bzw. **Item**-Lagerposten — und suchst darin den passenden Posten heraus. Die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst; ein Wechsel der Art setzt eine bereits getroffene Auswahl zurück.
 
-Material, Qualität und Menge werden **live aus dem Lager-Posten** gelesen — das Angebot zeigt also immer den aktuellen Stand. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
+Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Menge darf den Lagerbestand nie übersteigen: Sinkt der Bestand (Ausbuchen, Umbuchen, Übergabe), schrumpft das Angebot automatisch mit. Material und Qualität kommen immer aus dem Lager-Posten. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
 
 ## Items anbieten
 
 Neben Materialien lassen sich auch **Items** (herstellbare Gegenstände, für die ein Bauplan existiert) anbieten — in zwei Varianten:
 
 - **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile — über den Haken „Für Börse freigeben" im Lager oder im Dialog **„Material anbieten"** mit dem Umschalter auf **Item**. Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
-- **Frei angeboten** (auf Zuruf herstellbar): Über **„Item anbieten"** wählst du ein herstellbares Item aus dem Katalog und gibst eine **Stückzahl** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
+- **Frei angeboten** (auf Zuruf herstellbar): Über **„Item anbieten"** (Dialog „Item für die Börse freigeben") wählst du ein herstellbares Item aus dem Katalog und gibst eine **Menge (Stück)** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
 
 Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-weit sichtbar und verschieben keinen Bestand.
 
-## Die Börse (`/materialboerse`)
+## Die Börse
 
 Die Börse ist eine **Master-Detail**-Ansicht: links eine schlanke, scanbare Liste der Angebote, rechts das vollständige Angebot mit Bemerkung und Interessenten. Auf schmalen Bildschirmen zeigt sie erst die Liste; ein Tippen öffnet das Detail mit einem **„Liste"**-Zurück-Knopf.
 
@@ -50,9 +50,9 @@ Die Zahl neben dem Tab-Namen ist die jeweilige Gesamtanzahl (unabhängig von den
 
 ### Suche, Filter & Sortierung
 
-- **Suche** — nach Material **oder** Spieler.
-- **Mindestqualität** (0–1000) und **Mindestmenge** (SCU).
-- **Sortierung** — Qualität ↓ · Menge ↓ · Material A–Z · Neueste zuerst.
+- **Suche** — nach Material **oder** Spieler (bei Gesuchen auch nach Item).
+- **Min. Qualität** (0–1000) und **Min. Menge**.
+- **Sortieren** — Qualität ↓ · Menge ↓ · Name A–Z · Neueste zuerst.
 
 Der aktive Tab sowie Mindestqualität, Mindestmenge und Sortierung (je Board getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
 
@@ -63,7 +63,7 @@ Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {
 ### Das Detail
 
 - **Titel** = Material, darunter **„von {Spieler}"** mit Staffel-Badge; bei einem eigenen Angebot der Marker **„Dein Angebot"**.
-- **Fakten** — Qualität (reine Zahl), Menge (SCU) und wann freigegeben wurde. (Kein Standort, keine Kategorie.)
+- **Fakten** — Qualität (reine Zahl), Menge und **Freigegeben** (wann). Kein Standort — darauf weist ein Hinweis im Detail ausdrücklich hin.
 - **Bemerkung** — die vollständige Bemerkung des Anbieters, als formatierter Markdown-Text.
 - **Interessenten** — für den Anbieter die Namensliste, für alle anderen nur die Anzahl.
 
@@ -77,8 +77,8 @@ Sobald du Interesse anmeldest, erhält der Anbieter automatisch eine **[Benachri
 
 Bei deinem eigenen Angebot hast du zwei Aktionen:
 
-- **Bemerkung bearbeiten** — öffnet denselben Dialog und aktualisiert deinen Tausch-Text.
-- **Angebot deaktivieren** — nimmt das Angebot von der Börse (der zugehörige Lager-Haken „Für Börse freigeben" wird ebenfalls entfernt). Das Angebot ist danach nicht mehr öffentlich sichtbar.
+- **Angebot bearbeiten** — öffnet denselben Dialog; du änderst die angebotene Menge und deinen Tausch-Text.
+- **Angebot deaktivieren** — nimmt das Angebot nach einer Rückfrage von der Börse (der zugehörige Lager-Haken „Für Börse freigeben" wird ebenfalls entfernt). Das Angebot ist danach nicht mehr öffentlich sichtbar.
 
 ## Gesuche — was du suchst
 
@@ -88,7 +88,7 @@ Ein **Gesuch** ist das Gegenstück zum Angebot: statt eigenen Bestand freizugebe
 
 1. Öffne einen der Gesuche-Tabs (**„Alle Gesuche"** oder **„Meine Gesuche"**). Die Schaltflächen oben heißen jetzt **„Material suchen"** und **„Item suchen"**.
 2. Klick auf **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein herstellbares Item). Es öffnet sich der Gesuch-Dialog.
-3. Wähle mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten wählst du hier aus dem **gesamten Katalog** — nicht aus deinem Lager.
+3. Wähle unter **„Was suchst du?"** mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten wählst du hier aus dem **gesamten Katalog** — nicht aus deinem Lager.
 4. Gib die gewünschte **Menge** an — in **SCU** bzw. **Stück**, je nach Material- bzw. Item-Typ.
 5. Optional: eine **Mindestqualität** (0–1000). Diese kannst du sowohl bei Material- als auch bei Item-Gesuchen angeben — bei Items ist sie ein reiner Wunsch, da Items selbst keine Qualität tragen.
 6. Schreibe eine **Beschreibung** in **Markdown** (max. 20.000 Zeichen) — z. B. was du im Gegenzug bietest.
@@ -98,7 +98,7 @@ Du kannst dasselbe Material oder Item auch mehrfach als Gesuch einstellen.
 
 ### Die Gesuch-Liste & das Detail
 
-Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item, den **Suchenden** (mit Staffel-Kürzel), die gewünschte Menge, — falls gesetzt — die Mindestqualität („Q≥ …") und wie lange das Gesuch schon läuft. Im Detail stehen die Fakten (Mindestqualität, Menge, gesucht vor …), die formatierte Beschreibung und die **Lieferanten**.
+Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item, den **Suchenden** (mit Staffel-Kürzel), die gewünschte Menge, — falls gesetzt — die Mindestqualität („Q≥ …") und wie lange das Gesuch schon läuft. Im Detail stehen **„gesucht von {Spieler}"**, die Fakten (Mindestqualität, Menge, seit wann), die formatierte Beschreibung und die **Lieferanten**.
 
 ### „Ich kann liefern"
 
@@ -111,7 +111,7 @@ Sobald du dich einträgst, erhält der Suchende automatisch eine **[Benachrichti
 Bei deinem eigenen Gesuch hast du zwei Aktionen:
 
 - **Gesuch bearbeiten** — passt Menge, Mindestqualität und Beschreibung an (das gesuchte Material/Item selbst bleibt fest).
-- **Gesuch zurückziehen** — nimmt das Gesuch von der Börse; es ist danach nicht mehr öffentlich sichtbar.
+- **Gesuch zurückziehen** — nimmt das Gesuch nach einer Rückfrage von der Börse; es ist danach nicht mehr öffentlich sichtbar.
 
 ## Anonymität & Datenschutz
 
@@ -126,17 +126,17 @@ Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, Filter, Auswahl eines Ei
 
 | Aktion | Mitglied | Logistiker | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|
-| Börse ansehen (`/materialboerse`) | x | x | x | x |
-| Eigenen Lager-Posten freigeben / Bemerkung bearbeiten / Angebot deaktivieren | x¹ | x¹ | x¹ | x¹ |
+| Börse ansehen | x | x | x | x |
+| Eigenen Lager-Posten freigeben / Angebot bearbeiten / Angebot deaktivieren | x¹ | x¹ | x¹ | x¹ |
 | Interesse an fremdem Angebot an-/abmelden | x | x | x | x |
 | Eigenes Gesuch einstellen / bearbeiten / zurückziehen | x¹ | x¹ | x¹ | x¹ |
 | „Ich kann liefern" bei fremdem Gesuch an-/abmelden | x | x | x | x |
 | Interessenten- bzw. Lieferanten-Namen sehen | nur Ersteller | nur Ersteller | nur Ersteller | nur Ersteller |
 
-¹ Nur für **eigene** Angebote/Gesuche bzw. eigene Lager-Posten. Gäste (angemeldet, aber ohne Mitgliedsrolle) sehen die Börse nicht. Die maßgebliche Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+¹ Nur für **eigene** Angebote/Gesuche bzw. eigene Lager-Posten. Die maßgebliche Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Gut zu wissen
 
-- Alle Änderungen — Angebote (Freigeben, Deaktivieren, Bemerkung bearbeiten, Interesse an-/abmelden) **und** Gesuche (Einstellen, Bearbeiten, Zurückziehen, „Ich kann liefern" an-/abmelden) — werden im **[Administration](Administration)**-Audit-Log protokolliert (gemeinsamer „Materialbörse"-Tab). Es werden nur sachliche Angaben gespeichert — nie der Bemerkungs-/Beschreibungstext, kein Name und kein Standort.
-- Zeiten werden in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
-- Bearbeitest du dieselbe Bemerkung parallel zu jemand anderem, erscheint ein Konflikt-Hinweis mit der Bitte, neu zu laden.
+- Alle Änderungen — Angebote (Freigeben, Deaktivieren, Bearbeiten, Interesse an-/abmelden) **und** Gesuche (Einstellen, Bearbeiten, Zurückziehen, „Ich kann liefern" an-/abmelden) — werden im Audit-Log der [Administration](Administration) protokolliert (Bereich „Materialbörse"). Es werden nur sachliche Angaben gespeichert — nie der Bemerkungs-/Beschreibungstext, kein Name und kein Standort.
+- Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
+- Bearbeitest du dasselbe Angebot parallel zu jemand anderem, erscheint der Hinweis „Konflikt: Jemand war schneller" — über „Aktuelle Werte laden" holst du den aktuellen Stand.

@@ -1,19 +1,19 @@
 # Warenaufträge (Aufträge)
 
-`/orders` — Warenaufträge bilden die Material- und Item-Beschaffung ab. Im UI heißt die Liste **Auftragsverwaltung**. Es gibt zwei Auftragsarten:
+Sidebar → *Flotte & Logistik* → **Auftragsverwaltung** — Warenaufträge bilden die Material- und Item-Beschaffung ab. Es gibt zwei Auftragsarten:
 
 - **Material-Auftrag** — konkrete Materialien mit Menge und Mindestqualität.
 - **Item-Auftrag** — fertige Items (Waffen, Fahrzeug-Items, Rüstung u. a.); das System leitet aus deren Bauplänen automatisch die benötigten Materialien ab.
 
 ## Wer am Auftrags-Workflow teilnimmt (Profit-Berechtigung)
 
-Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. Nur wer Mitglied einer profit-berechtigten Staffel oder eines profit-berechtigten SK ist (`is_profit_eligible`), darf Aufträge **sehen**, **bearbeiten** und sich für Material-Teilmengen **eintragen**.
+Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. Nur wer Mitglied einer profit-berechtigten Staffel oder eines profit-berechtigten SK ist (festgelegt in den [Systemeinstellungen](Administration#systemeinstellungen) unter „Auftragsbearbeitung pro Staffel/Spezialkommando"), darf Aufträge **sehen**, **bearbeiten** und sich für Material-Teilmengen **eintragen**.
 
 Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, sieht die allgemeine Auftrags-Warteschlange **nicht** — darf aber die **eigenen** (von der eigenen Einheit gestellten) Aufträge einsehen und eingeschränkt bearbeiten (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)). Für Aufträge **fremder** Einheiten und die bearbeitende Seite gilt weiterhin:
 
-- In der Sidebar steht statt „Aufträge" der Punkt **„Meine Aufträge"** (bzw. **„Auftrag anlegen"**, wenn die Einheit noch keine Aufträge gestellt hat).
-- Ein direkter Aufruf von `/orders` zeigt die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags liefert `403`.
-- Das Backend liefert für solche Nutzer auf der **allgemeinen** Warteschlange sowie auf den Bearbeitungs-/Eintragungs-Endpunkten der bearbeitenden Seite weiterhin eine **leere Liste** bzw. `403`.
+- In der Sidebar steht statt „Auftragsverwaltung" der Punkt **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Punkt „Materialbedarf" gibt es für sie nicht.
+- Die Auftragsliste zeigt dann nur die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags wird abgewiesen.
+- Bearbeiten, Eintragen und die übrigen Aktionen der bearbeitenden Seite stehen ihnen nicht offen.
 
 Admins haben immer Zugriff.
 
@@ -33,7 +33,7 @@ Daraus folgt die Sichtbarkeitsregel:
 
 > Die bearbeitende Einheit wird beim Anlegen gewählt und ist danach **nicht** über das normale Bearbeiten-Formular änderbar, sondern nur über das gezielte **Umschreiben**: Admins frei, ein Staffel-Logistiker nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK (Staffel → SK).
 
-> **Aufträge anlegen setzt eine Anmeldung voraus** (seit 28.08.2026). Bis dahin ging es auch ohne Login; solche Aufträge hatten keinen Ersteller und wurden deshalb automatisch einem konfigurierten **Eingangs-Spezialkommando** zugewiesen. Dieses Formular und die zugehörige Einstellung gibt es nicht mehr — wer der Organisation einen Auftrag geben will, braucht ein Konto.
+> **Aufträge anlegen setzt ein Konto voraus.** Ein öffentliches Auftragsformular ohne Anmeldung gibt es seit dem 28.08.2026 nicht mehr.
 
 ### Eigene Aufträge des Auftraggebers
 
@@ -44,22 +44,22 @@ Auch wenn der Auftraggeber grundsätzlich **keine** Sichtbarkeit auf die allgeme
 - Der Auftraggeber kann **nicht** die bearbeitende oder auftraggebende Einheit, den Status, die Priorität oder das Handle ändern — das bleibt der bearbeitenden Seite vorbehalten.
 - Ändert der Auftraggeber einen Auftrag, werden die **Offiziere und Leads der bearbeitenden Einheit** benachrichtigt (siehe [Benachrichtigungen](Benachrichtigungen)).
 
-> Hinweis: In dieser Version ist im UI nur die **Material**-Bearbeitung durch den Auftraggeber enthalten; **Item-Aufträge** sind für den Auftraggeber ansehbar, aber noch nicht über die Oberfläche editierbar.
+> Hinweis: Derzeit kann der Auftraggeber in der Oberfläche nur **Material**-Aufträge bearbeiten; **Item-Aufträge** kann er ansehen, aber nicht ändern.
 
 ## Lifecycle
 
 | Status | Bedeutung |
 |---|---|
-| **Offen** (OPEN) | Frisch angelegt, noch nicht in Bearbeitung. |
-| **In Bearbeitung** (IN_PROGRESS) | Material/Items werden beschafft und übergeben. |
-| **Abgelehnt** (REJECTED) | Wurde abgelehnt (z. B. nicht beschaffbar). |
-| **Abgeschlossen** (COMPLETED) | Erledigt — alles übergeben. |
+| **Offen** | Frisch angelegt, noch nicht in Bearbeitung. |
+| **In Bearbeitung** | Material/Items werden beschafft und übergeben. |
+| **Abgelehnt** | Wurde abgelehnt (z. B. nicht beschaffbar). |
+| **Abgeschlossen** | Erledigt — alles übergeben. |
 
 Ein Statuswechsel auf *Abgeschlossen* oder *Abgelehnt* trennt alle verknüpften Lagereinträge vom Auftrag und friert die Eintragungen ein (Bestätigungsdialog).
 
 ## Liste
 
-`/orders` zeigt eine verdichtete Tabelle:
+Die Liste zeigt eine verdichtete Tabelle:
 
 | Spalte | Inhalt |
 |---|---|
@@ -76,21 +76,21 @@ Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benö
 ### Filter
 
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
-- **Staffeln** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
+- **Staffel** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 
 Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter je Zeile, **standardmäßig eingeklappt**); ob eine Zeile auf- oder zugeklappt ist, wird ebenfalls **lokal im Browser** (pro Browser) gemerkt und bleibt über Filterwechsel und Neuladen erhalten.
 
 ### Seiten-Navigation
 
-Die Liste lädt **seitenweise** vom Server — nicht mehr alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Staffel**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
+Die Liste lädt **seitenweise** — nicht alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Staffel**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
 
 ### Drag-Reorder für Logistiker
 
-Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das schreibt die Priorität. Der Bulk-Update nutzt Pessimistic Locking, damit gleichzeitige Reorder-Aktionen sich nicht ins Gehege kommen.
+Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das schreibt die Priorität. Sortieren zwei Logistiker gleichzeitig um, kommen sie sich dabei nicht ins Gehege.
 
 ## Auftrag anlegen
 
-`/orders/create` — erfordert eine Anmeldung (Sidebar → „Auftrag anlegen"). Oben wählst du die **Auftragsart**.
+Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"** in der Auftragsliste (bzw. über **„Neuen Auftrag anlegen"** in der Sidebar, falls du die Liste nicht sehen darfst). Oben wählst du die **Auftragsart**.
 
 **Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
@@ -102,16 +102,14 @@ Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das sch
 
 ## Auftrag bearbeiten / Detail
 
-Die Detailseite (`/orders/{id}`) ist in **Reiter** gegliedert: Der Kopf-/Übersichtsbereich bleibt oben, darunter steht ein **Kennzahlen-Band**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**, sodass man nicht mehr durch alle Bereiche scrollen muss.
+Die Detailseite ist in **Reiter** gegliedert: Der Kopf-/Übersichtsbereich bleibt oben, darunter steht ein **Kennzahlen-Band**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
 
-- **Kennzahlen-Band** — direkt unter dem Kopf; vier Kacheln mit den wichtigsten Zahlen. Bei **Material-Aufträgen**: erfüllte Materialien (mit Fortschrittsbalken), offene Menge, Eingetragen (Claims, nur bei SK-Aufträgen) und Übergaben. Bei **Item-Aufträgen**: gelieferte Items, offene Materialmenge, Eingetragen (Claims) und Übergaben.
-- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Übergaben*. Die **Herstellung** ist kein eigener Reiter mehr, sondern in **Bestellte Items** integriert (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter lässt sich per Link (`?tab=`) und mit den **Pfeiltasten** wechseln.
+- **Kennzahlen-Band** — direkt unter dem Kopf; vier Kacheln mit den wichtigsten Zahlen. Bei **Material-Aufträgen**: **Materialien erfüllt** (mit Fortschrittsbalken), **Offene Menge**, **Eingetragen (Claims)** (nur bei SK-Aufträgen) und **Übergaben**. Bei **Item-Aufträgen**: **Items geliefert**, **Offene Materialmenge**, **Eingetragen (Claims)** und **Übergaben**.
+- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Übergaben*. Die **Herstellung** steckt im Reiter **Bestellte Items** (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter steht in der Adresse und lässt sich mit den **Pfeiltasten** wechseln.
 
-Der Inhalt der Abschnitte ist unverändert — sie sind nur auf Reiter verteilt.
-
-- **Kopfbereich** — eine **Titelzeile** (Auftrags-Nr. + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
+- **Kopfbereich** — eine **Titelzeile** (Auftragsnummer + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
 - **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
-- **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet sich ein Modal (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
+- **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet **„Bearbeiten"** ein Fenster (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
   - **Bereits erfasste Herstellungen bleiben erhalten.** Eine bestehende Item-Zeile wird beim Speichern aktualisiert und nicht neu angelegt — die Spalte **Hergestellt** behält ihren Wert. Ist auf einer Zeile schon etwas hergestellt, gilt für sie: das **Item** lässt sich nicht mehr wechseln, die **Anzahl** nicht unter die bereits hergestellte Menge senken, und die Zeile lässt sich nicht mehr **entfernen** (der Entfernen-Knopf entfällt; stattdessen steht die hergestellte Menge unter der Zeile). Der **Bauplan** bleibt änderbar — genau darüber wird eine Zeile mit veraltetem Rezept repariert (siehe [Bestellte Items](#bestellte-items-nur-item-auftrag)).
 - **Auftraggeber-Bearbeitung** (Mitglied der auftraggebenden Einheit, auch ohne Logistiker-Flag) — dasselbe Material-Modal in reduzierter Form (nur Materialzeilen, Mindestqualität und Kommentar), solange der Auftrag **noch keine Übergabe** hat; siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
 - **Löschen** — nur Admin.
@@ -149,7 +147,7 @@ Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern ei
 - Das Panel ist einklappbar (Überschrift = Umschalter, startet aufgeklappt).
 - Über den Schalter **„Varianten mitzählen"** legen Bearbeiter (Logistiker+) fest, ob die Abdeckung kosmetische Varianten der bestellten Items mitzählt (Standard) oder **nur exakt die bestellte Variante** — hilfreich, wenn genau eine Variante gefordert ist und Mitglieder mit anderen Varianten die Zahl sonst verfälschen. Die Wahl wird **am Auftrag gespeichert**, gilt für **alle Betrachter** und das Panel aktualisiert sich ohne Neuladen. Nur Bearbeiter sehen den Schalter.
 
-> **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Die namentliche Abdeckung sehen **nur Mitglieder der bearbeitenden Einheit** (und Admins). Ein SK-Auftrag ist zwar für alle profit-berechtigten Mitglieder lesbar — wer ihn aber nur über die öffentliche SK-Warteschlange sieht, bekommt für die Abdeckung `403`, und das Frontend blendet den Abschnitt einfach aus. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
+> **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Die namentliche Abdeckung sehen **nur Mitglieder der bearbeitenden Einheit** (und Admins). Ein SK-Auftrag ist zwar für alle profit-berechtigten Mitglieder lesbar — wer ihn aber nur über die gemeinsame SK-Warteschlange sieht, bekommt den Abschnitt gar nicht angezeigt. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
 
 Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inventar) gepflegt; diese Ansicht ist nur lesend.
 
@@ -178,7 +176,9 @@ Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe
 
 ### Materialsammelübersicht
 
-Über die Übergaben verlinkt: `/orders/{id}/material-collection`. Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
+Über die Übergaben verlinkt (Knopf **„Materialsammelübersicht"**). Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
+
+Das Gegenstück für die Items eines Item-Auftrags ist die **„Itemsammelübersicht"** (Knopf bei den Item-Übergaben, für Logistiker+): alle dem Auftrag zugeordneten Item-Bestände mit **Item**, **Besitzer**, **Standort**, **Menge** (samt „von … im Bestand") und dem Haken **Geliefert**. Besitzer, Standort und Lieferstatus änderst du direkt in der Zeile, ohne Neuladen; **„Zurück zum Auftrag"** führt zurück.
 
 ### Lagerbestand zuordnen — nur an passende Aufträge
 
@@ -187,7 +187,7 @@ Lagerbestand lässt sich nur einem Auftrag zuordnen, der das Material **wirklich
 ## Materialbedarf (auftragsübergreifend)
 
 Die Auftrags-Detailseite beantwortet „was braucht **dieser** Auftrag". Die Seite **Materialbedarf**
-(`/orders/material-demand`, in der Navigation unter *Flotte & Logistik*) beantwortet die Frage davor:
+(Sidebar → *Flotte & Logistik* → **Materialbedarf**, nur für Mitglieder, die auch die Auftragsverwaltung sehen) beantwortet die Frage davor:
 **was muss meine Einheit über alle laufenden Aufträge hinweg insgesamt noch beschaffen?**
 
 Berücksichtigt werden alle Aufträge, die du sehen darfst und die **offen** oder **in Bearbeitung**
@@ -294,12 +294,12 @@ Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigunge
 
 ## Optimistic Locking
 
-Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag parallel, scheitert das Speichern mit einem Konflikt-Hinweis (409) — dann bitte neu laden und erneut versuchen. Notiz-Änderungen am Bearbeiter haben ihre eigene Version und kollidieren nicht mit Auftrags-Änderungen.
+Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag parallel, scheitert das Speichern mit dem Hinweis „Konflikt: Jemand war schneller" — dann über „Aktuelle Werte laden" den aktuellen Stand holen und erneut versuchen. Notiz-Änderungen am Bearbeiter haben ihre eigene Version und kollidieren nicht mit Auftrags-Änderungen.
 
 ## Verwandte Seiten
 
 - [Organisation](Organisation) — Staffeln, Spezialkommandos und Profit-Berechtigung.
 - [Lager](Lager) — die Lagereinträge, die einem Auftrag zugeordnet und übergeben werden.
-- [Materialien](Materialien) — der Material-Katalog hinter den Auftragszeilen.
+- [Handel](Materialien) — der Material-Katalog hinter den Auftragszeilen.
 - [Persönliches Inventar](Persoenliches-Inventar) — Bauplan-Besitzstände hinter der Blaupausen-Abdeckung.
 - [Administration](Administration) — Systemeinstellungen (Alters-Schwellen, Profit-Berechtigung).

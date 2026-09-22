@@ -1,10 +1,10 @@
 # Lager
 
-`/inventory` — die Lagerverwaltung deiner Org-Einheit. **Org-scoped**: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
+Sidebar → *Flotte & Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im App-Titel (Kopfzeile und Browser-Tab) und wird über den Switcher **„Aktiver Bereich"** in der Seitenleiste umgeschaltet.
+Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie in der Sidebar unter **„Aktive Org-Einheit"**.
 
 ## Drei Sichten
 
@@ -14,7 +14,9 @@ Welche Org-Einheit gerade gilt, steht im **aktiven Bereich** — er erscheint im
 | **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
 | **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne die beiden Bestandsart-Filter. |
 
-Im Admin-Modus „Alle Bereiche" wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist im Seitenkopf darauf hin.
+Ist bei einem Admin **„Alle Org-Einheiten"** gewählt, wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist über der Tabelle darauf hin.
+
+**Globales Lager leeren** (nur Admins): Im globalen Lager löscht der Knopf **„Globales Lager leeren"** nach einer Sicherheitsabfrage alle geteilten Lagereinträge. Persönliche Lagereinträge bleiben erhalten. Das lässt sich nicht rückgängig machen.
 
 ## Materialien & Items: zwei Ansichten
 
@@ -23,12 +25,12 @@ Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in S
 Für Items gilt:
 
 - **Keine Qualität** — Items haben keine Qualitätsdimension; gezählt wird immer in **ganzen Stück**.
-- **Einbuchen** über denselben Dialog (`/inventory/input`): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan). Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
+- **Einbuchen** über dieselbe Seite („Lagereintrag einbuchen"): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan). Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge. **Auch hier steht an jedem Auftrag, wie viele Stück er noch braucht** — gezählt wird, was noch nicht übergeben wurde und wofür dem Auftrag auch noch nichts zugeordnet ist. Übergibst du bereits zugeordnete Stücke, ändert sich die Zahl deshalb nicht: Die Stücke wechseln nur von „zugeordnet“ zu „übergeben“. Eine Qualitätsangabe gibt es hier nicht, weil Item-Bestände keine Qualität tragen.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
 - **Für Börse freigeben**: Wie Materialzeilen tragen Item-Bestandszeilen in „Mein Lager" den Haken **„Für Börse freigeben"** — er stellt den Eintrag als **bestandsgedecktes Item-Angebot** auf die [Materialbörse](Materialboerse) (Stückzahl an den Bestand gekoppelt, ohne Qualität, ohne Standort). Details unter [Items anbieten](Materialboerse#items-anbieten).
 - **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
-- **Item-Detail** (`/inventory/game-item/{id}`): Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
+- **Item-Detail**: Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
 
 Der Item-Filter der Items-Ansicht listet nur Items, die aktuell Bestand in deinem Sichtbereich haben — nicht den ganzen Katalog.
 
@@ -42,7 +44,7 @@ In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Ma
 
 ## „Mein Lager": Filter „Nur persönliche" / „Nur nicht-persönliche Einträge"
 
-Neben den Filtern Material / Mindest-Qualität / Auftrag / Einsatz hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
+Neben den Filtern **Material**, **Standort**, **Qualität ≥**, **Auftrag** und **Einsatz** hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
 
 ## Filter „Standort"
 
@@ -56,7 +58,7 @@ Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item
 
 Die Filterzeile lässt sich außerdem **einklappen** — in „Mein Lager" wie im globalen Lager, jeweils über die Schaltfläche **„Filter"** über der Liste. Beim ersten Öffnen ist sie zugeklappt, solange nichts gefiltert ist; ist ein Filter aktiv, startet sie ausgeklappt. Danach gilt deine Wahl, ebenfalls pro Browser gemerkt — und zwar getrennt für beide Seiten. Solange ein Filter aktiv ist, zeigt die Schaltfläche deren Anzahl an — eine zugeklappte Filterzeile verbirgt also nie, warum die Liste kürzer ist als erwartet.
 
-## Material-Detail (`/inventory/material/{id}`)
+## Material-Detail
 
 Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?".
 
@@ -66,19 +68,19 @@ Die Liste **blättert serverseitig**: Über die Seitensteuerung am unteren Rand 
 
 ## Einträge anlegen / ein- & ausbuchen
 
-- **Einbuchen** — über „Lagereintrag einbuchen" (`/inventory/input`): Material, Qualität, Menge, Ort, Notiz und — wie bei der Bearbeitung — eine bereits beim Einbuchen **auf mehrere Aufträge und Einsätze aufteilbare Zuordnung** mit Mengen (Chips; die Summe je Dimension darf die eingebuchte Menge nicht überschreiten, ein unverteilter Rest bleibt frei). **Bei genau einer Zuordnung kannst du das Mengenfeld leer lassen** — dann wird die gesamte eingebuchte Menge diesem Auftrag bzw. Einsatz zugeordnet; Aufträge und Einsätze gelten dabei getrennt. Erst ab zwei Zuordnungen je Dimension musst du die Mengen selbst eintragen. **An jedem angebotenen Auftrag steht, wie viel er von dem gewählten Material noch braucht** (z. B. „#1042 · noch 250,000 SCU“) — du musst also nicht mehr in die Aufträge wechseln, um die Fuhre sinnvoll aufzuteilen. Gezählt wird die offene Restmenge abzüglich des Bestands, der dem Auftrag bereits zugeordnet ist; bloße **Zusagen** verringern sie nicht. Herstellungs-Aufträge sind dabei mitgezählt, auch wenn sie das Material nur über ihren Bauplan verbrauchen. Ist ein Auftrag vollständig gedeckt, steht dort „gedeckt“. Verlangt ein Auftrag eine Mindest-Qualität, die deine eingegebene Qualität nicht erreicht, steht zusätzlich „benötigt 650+“ dabei: Die Zuordnung ist erlaubt, dieser Bestand zählt für den Auftrag aber nicht mit. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
+- **Einbuchen** — über den Knopf **„Einbuchen"** öffnet sich die Seite **„Lagereintrag einbuchen"**: Material, Qualität, Menge, Ort, Notiz und — wie bei der Bearbeitung — eine bereits beim Einbuchen **auf mehrere Aufträge und Einsätze aufteilbare Zuordnung** mit Mengen (Chips; die Summe je Dimension darf die eingebuchte Menge nicht überschreiten, ein unverteilter Rest bleibt frei). **Bei genau einer Zuordnung kannst du das Mengenfeld leer lassen** — dann wird die gesamte eingebuchte Menge diesem Auftrag bzw. Einsatz zugeordnet; Aufträge und Einsätze gelten dabei getrennt. Erst ab zwei Zuordnungen je Dimension musst du die Mengen selbst eintragen. **An jedem angebotenen Auftrag steht, wie viel er von dem gewählten Material noch braucht** (z. B. „#1042 · noch 250,000 SCU“) — du musst also nicht mehr in die Aufträge wechseln, um die Fuhre sinnvoll aufzuteilen. Gezählt wird die offene Restmenge abzüglich des Bestands, der dem Auftrag bereits zugeordnet ist; bloße **Zusagen** verringern sie nicht. Herstellungs-Aufträge sind dabei mitgezählt, auch wenn sie das Material nur über ihren Bauplan verbrauchen. Ist ein Auftrag vollständig gedeckt, steht dort „gedeckt“. Verlangt ein Auftrag eine Mindest-Qualität, die deine eingegebene Qualität nicht erreicht, steht zusätzlich „benötigt 650+“ dabei: Die Zuordnung ist erlaubt, dieser Bestand zählt für den Auftrag aber nicht mit. Neue Einträge entstehen außerdem automatisch beim Abschluss von [Raffinerie-Aufträgen](Raffinerie) und über [Warenauftrag](Warenauftraege)-Übergaben.
 - **Ausbuchen** — pro Eintrag in der Aktionen-Spalte (Verbrauch / Verkauf, siehe [Der Ausbuchen-Dialog](#der-ausbuchen-dialog)). „Ausbuchen" nimmt Bestand aus dem Lager.
 - **Umbuchen** — pro Eintrag in der Aktionen-Spalte (Doppelpfeil-Symbol, siehe [Der Umbuchen-Dialog](#der-umbuchen-dialog)): verschiebt Bestand, *ohne* ihn aus dem Lager zu nehmen — an einen anderen Ort/Nutzer oder zwischen deinem **persönlichen** Bestand und dem **gemeinsamen Lager**. Ein Teil-Transfer verringert die Quelle und legt einen neuen Eintrag an.
 - **Bearbeiten** — Besitzer/Standort transferieren, Notiz und Verknüpfungen pflegen, „geliefert"-Status setzen (siehe [Bearbeiten je Eintrag](#bearbeiten-je-eintrag)).
 
-Schreibende Aktionen sind für **Logistiker+** bzw. den Besitzer im Owner-Scope freigegeben; reine Ansicht steht allen Mitgliedern offen.
+Eigene Einträge bearbeitet ihr Besitzer selbst; fremde Einträge der Org-Einheit bearbeiten Logistiker (und darüber). Ansehen dürfen alle Mitglieder.
 
 ### Beim Einbuchen: Nutzer zuordnen & persönlich markieren
 
 Je nach Weg ins Einbuchen-Formular hast du eine von zwei Zusatzoptionen:
 
 - **Nutzer zuordnen** — buchst du in das **globale Lager** ein, kannst du den Eintrag über das Feld „Nutzer zuordnen" gleich einem anderen Mitglied als Besitzer geben. Lässt du es auf **„Eigener Eintrag"**, gehört der Eintrag dir. Praktisch, wenn du für jemand anderen einlagerst.
-- **Als persönlicher Eintrag markieren** — buchst du über **„Mein Lager"** ein, kannst du den Eintrag als persönlich kennzeichnen. Ein persönlicher Eintrag ist nur für dich sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken wird der Eintrag als geteilter Beitrag ins Staffellager geführt.
+- **Persönlicher Eintrag** — buchst du über **„Mein Lager"** ein, kannst du den Eintrag über diesen Haken als persönlich kennzeichnen. Ein persönlicher Eintrag ist nur für dich sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken wird der Eintrag als geteilter Beitrag ins Staffellager geführt.
 
 Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint genau die, die zum gewählten Weg passt.
 
@@ -89,24 +91,24 @@ Den Haken **„persönlich"** gibt es außerdem beim Einlagern aus einem [Raffin
 Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
 
 - **Zielbestand** und **Menge** — du gibst entweder an, **wie viel übrig bleiben** soll (Zielbestand), oder **wie viel du entnimmst** (Menge); die beiden Felder rechnen sich gegenseitig aus. Der Zielbestand darf 0 sein („alles entnehmen").
-- **Ausbuchungsart** — zwei Möglichkeiten:
+- **Ausbuchungsart** — zwei Möglichkeiten (Dialog **„Eintrag ausbuchen"**, Knöpfe **„Ausbuchen"** bzw. **„Verkaufen"**):
   - **Einfache Ausbuchung** (Verbrauch): Die Menge verschwindet aus dem Lager.
   - **Verkauf**: Du wählst das **Terminal**, an dem verkauft wurde, und trägst den **Verkaufsbetrag** ein. Der Erlös ist an die **Herkunft** der verkauften Menge gekoppelt (siehe unten): Jeder Einsatz, von dessen Marke du etwas abziehst, erhält einen entsprechenden Anteil des Ertrags (`Verkaufsbetrag × verkaufte SCU des Einsatzes ÷ verkaufte Gesamtmenge`); der Rest — also die vom nicht zugewiesenen Rest verkaufte Menge sowie Einsätze, an denen du nicht teilnimmst — wird dir persönlich gutgeschrieben. Weist du keinem Einsatz etwas zu, geht der gesamte Ertrag persönlich an dich. Ist für den Eintrag kein Verkauf möglich, wird die Option mit einem Hinweis gesperrt.
 - **Herkunft der Menge** — ist der Eintrag Aufträgen und/oder Einsätzen zugeordnet, erscheint je Marke ein Mengenfeld. Damit legst du fest, wie viel der ausgebuchten Menge aus welcher Auftrags- bzw. Einsatz-Marke stammt; alles, was du nicht zuweist, wird vom **noch nicht zugewiesenen Rest** abgezogen (Voreinstellung: alle Felder auf 0, also alles aus dem Rest). Übersteigt die ausgebuchte Menge den Rest einer Dimension, nennt der Dialog die Mindestmenge, die auf Marken verteilt werden muss, und sperrt das Absenden, bis die Aufteilung stimmt. Hat der Eintrag keine Zuordnungen, entfällt der Abschnitt.
   - **Gibt es nichts zu entscheiden, füllt der Dialog das Feld selbst aus.** Ist der Eintrag genau **einem** Einsatz bzw. genau **einem** Auftrag zugeordnet und bleibt dabei **kein Rest** übrig, kann die Menge nur von dieser einen Marke kommen. Das Feld ist dann mit der ausgebuchten Menge vorbefüllt, gesperrt und als automatisch gefüllt gekennzeichnet — du kannst sofort absenden, und änderst du die Menge noch einmal, zieht das Feld mit. Sobald es mehrere Marken oder einen freien Rest gibt, hast du wie gewohnt die Wahl.
 
-> Das frühere **„Umbuchung"** (Verschieben an einen anderen Ort/Nutzer) ist aus dem Ausbuchen-Dialog in den eigenen [Umbuchen-Dialog](#der-umbuchen-dialog) gewandert. „Ausbuchen" nimmt Bestand also nur noch aus dem Lager (Verbrauch oder Verkauf).
+
 
 ### Der Umbuchen-Dialog
 
 Beim Umbuchen eines Eintrags öffnet sich ein Dialog, der Bestand **innerhalb** des Lagers verschiebt (nichts wird verbraucht). Über **Zielbestand**/**Menge** legst du wie beim Ausbuchen fest, wie viel umgebucht wird; die **Umbuchungsart** bestimmt die Richtung:
 
-- **Ort / Nutzer** — die Menge wandert an einen anderen **Ort** und/oder zu einem anderen **Nutzer** (die frühere „Umbuchung"). Über das Feld **Ziel-Org-Einheit** wählst du, in welche Einheit des Ziel-Nutzers gebucht wird — zur Auswahl stehen alle seine Einheiten über alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung). Das Feld ist auf die aktuelle Einheit der Zeile vorbelegt, sodass die Menge ohne Änderung in ihrer bisherigen Einheit bleibt; es entfällt nur, wenn der Ziel-Nutzer keiner Einheit angehört.
+- **Ort / Nutzer** — die Menge wandert an einen anderen **Ort** und/oder zu einem anderen **Nutzer**. Über das Feld **Ziel-Org-Einheit** wählst du, in welche Einheit des Ziel-Nutzers gebucht wird — zur Auswahl stehen alle seine Einheiten über alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung). Das Feld ist auf die aktuelle Einheit der Zeile vorbelegt, sodass die Menge ohne Änderung in ihrer bisherigen Einheit bleibt; es entfällt nur, wenn der Ziel-Nutzer keiner Einheit angehört.
 - **Persönlich ↔ Lager** — schaltet die Markierung „persönlich" um (nur in „Mein Lager"). Die Richtung ergibt sich aus dem Eintrag:
   - Ein **persönlicher** Eintrag wird **ins gemeinsame Lager** umgebucht — die persönliche Markierung entfällt, die umgebuchte Menge gehört fortan zum gemeinsamen Bestand der gewählten Einheit. Über die **Ziel-Org-Einheit** wählst du diese aus allen deinen Einheiten über alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung); das Feld ist auf die aktuelle Einheit vorbelegt. Nur wenn du keiner Einheit angehörst, entfällt es und der Eintrag bleibt ohne Einheit.
   - Ein **geteilter** Eintrag wird **als persönlich** umgebucht — die Menge ist danach nur für dich sichtbar. Einträge, die einem [Warenauftrag](Warenauftraege) oder [Einsatz](Einsätze) zugeordnet sind, lassen sich nicht als persönlich umbuchen.
 
-Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **globalen Lager** (`/inventory/all`) bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
+Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **globalen Lager** bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
 
 Auch beim Umbuchen an einen anderen **Ort / Nutzer** erscheint der **Herkunft**-Abschnitt (wie beim Ausbuchen): Du wählst, von welchen Auftrags- und Einsatz-Marken die verschobene Menge abgezogen wird — und die verschobene Menge **nimmt diese Marken mit**, d. h. der neue Eintrag bleibt für die abgezogene Menge denselben Aufträgen/Einsätzen zugeordnet. Weist du nichts zu, wird alles vom nicht zugewiesenen Rest verschoben (der neue Eintrag trägt dann keine Marken). Auch hier gilt die Vorbefüllung: Hängt der Eintrag an genau einem Einsatz bzw. genau einem Auftrag und bleibt kein Rest, steht die umzubuchende Menge bereits im Feld und du kannst direkt umbuchen.
 
@@ -117,7 +119,7 @@ In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen,
 1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material- bzw. Item-Zeile markierst du alle **aktuell geladenen** Einträge dieser Gruppe auf einmal.
 2. Willst du die **gesamte Ansicht** ausbuchen, nutze die Schaltfläche **„Alle markieren"** über der Liste (direkt vor „Markierte ausbuchen", in der Material- wie in der Items-Ansicht). Sie markiert **jeden** Eintrag der aktuellen (gefilterten) Ansicht — auch in noch zugeklappten Stapeln und über die Seitenblätterung hinweg —, sodass du nicht erst jeden Stapel aufklappen und jeden Eintrag einzeln anhaken musst. Ein erneuter Klick (**„Auswahl aufheben"**) hebt die Auswahl wieder auf; änderst du danach einen Filter, wird die Auswahl zurückgesetzt.
 3. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
-4. Nach einem Klick erscheint eine Rückfrage („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
+4. Nach einem Klick erscheint die Rückfrage **„Massenausbuchung bestätigen"** („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
 
 ### Markierte umbuchen (Sammel-Umbuchung)
 
@@ -166,7 +168,7 @@ Mitglieder sehen **nie** Bestände fremder Org-Einheiten. Einzige Ausnahme: Mate
 
 ## Eigentümer-Schutz (Owner-Escape)
 
-Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bearbeiten — unabhängig davon, auf welche Org-Einheit der Eintrag gebucht ist, auch nach einem Wechsel des aktiven Bereichs oder ganz ohne Mitgliedschaft. Ein **Nicht**-Besitzer bleibt strikt an den Org-Scope gebunden.
+Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bearbeiten — unabhängig davon, auf welche Org-Einheit der Eintrag gebucht ist, auch nach einem Wechsel der aktiven Org-Einheit oder ganz ohne Mitgliedschaft. Ein **Nicht**-Besitzer bleibt strikt an den Org-Scope gebunden.
 
 ## Wer darf was?
 
@@ -175,6 +177,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Lager ansehen | x | x | x | x |
 | Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x | x |
 | Bestände der Org-Einheit verwalten | | x | x | x |
+| Globales Lager leeren | | | | x |
 
 Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch, Admins org-übergreifend. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
@@ -182,5 +185,5 @@ Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfülle
 
 - Wird durch eine Aktivität in einem [Warenauftrag](Warenauftraege) — etwa eine **Herstellung** (Item-Auftrag) oder eine Materialübergabe — zugeordneter Bestand aus dem Lager entnommen, verschwindet **nur die dem Auftrag zugeordnete Menge**: Der Eintrag bleibt mit seiner restlichen Menge und seinen übrigen Zuordnungen erhalten, statt ganz gelöscht zu werden.
 - Sinkt die Menge eines Eintrags (Ausbuchen, Umbuchen, Ändern) unter die Summe seiner zugeordneten Mengen, wird die Aktion abgelehnt — reduziere dann zuerst die betroffenen Zuordnungen.
-- Zeiten werden in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
-- Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint ein Konflikt-Hinweis (409) mit der Bitte, die Seite **neu zu laden**.
+- Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
+- Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint der Hinweis „Konflikt: Jemand war schneller" — über **„Aktuelle Werte laden"** holst du den aktuellen Stand.

@@ -21,12 +21,12 @@ Du dokumentierst Raffinerie-Aufträge ohnehin per Screenshot? Daraus macht der E
 1. Im Spiel den **SETUP**-Bildschirm der Raffinerie aufnehmen (mit gezogenem **GET QUOTE**, damit die Mengen feststehen).
 2. Den/die Screenshot(s) im Extractor verarbeiten — er erzeugt eine `RefineryExtract`-JSON-Datei.
 3. Diese JSON ins Basetool bringen (per Datei-Upload oder per Direkt-Übertragung, siehe unten).
-4. Das Basetool gleicht die ausgelesenen Namen gegen die Stammdaten ab und öffnet die Seite **Raffinerie-Auftrag anlegen** mit vorausgefüllten Feldern.
+4. Das Basetool gleicht die ausgelesenen Namen gegen die Stammdaten ab und öffnet die Seite **„Neuer Raffinerieauftrag"** mit vorausgefüllten Feldern.
 5. Du prüfst den Entwurf, korrigierst Hinweise und **speicherst selbst** — gespeichert wird ausschließlich über den normalen Anlegen-Weg.
 
 ### Datei-Upload
 
-Auf der Seite **Raffinerie-Auftrag anlegen** gibt es einen Import-Button: Du wählst die vom Extractor erzeugte JSON-Datei aus, und das Formular wird direkt im Seitenkontext mit dem Entwurf gefüllt (kein Neuladen nötig). Was du vorher schon ins Formular getippt hattest, wird dabei **verworfen** — der Import ersetzt den Formularinhalt komplett.
+Auf der Seite **„Neuer Raffinerieauftrag"** gibt es den Knopf **„Aus Screenshot-Extract importieren (JSON)"**: Du wählst die vom Extractor erzeugte JSON-Datei aus, und das Formular wird direkt im Seitenkontext mit dem Entwurf gefüllt (kein Neuladen nötig). Was du vorher schon ins Formular getippt hattest, wird dabei **verworfen** — der Import ersetzt den Formularinhalt komplett.
 
 Direkt daneben steht der Knopf **„SC Extractor laden“**, der dich zum neuesten Release des Desktop-Tools auf GitHub führt — falls du es noch nicht hast. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Knopf gibt es auf [Meine Blueprints](Persoenliches-Inventar).
 
@@ -39,12 +39,17 @@ Der Import liest „best effort" — er zeigt dir also auch, was er **nicht** si
 - **Unbestätigte Zeile / Auftrag** — es wurde kein **GET QUOTE** gezogen, also fehlen Mengen. Hier hilft nur: im Spiel neu aufnehmen, nachdem du eine Quote gezogen hast.
 - **Ort / Methode nicht aufgelöst** — kommt vor, wenn der Panel-Ausschnitt die Kopfzeile nicht enthält; trage Ort und Methode dann von Hand nach.
 - **Summen-Abweichung** — die Zeilensummen passen nicht exakt zum Kopf-Total. Das ist ein **Warnhinweis**, kein Fehler: prüfe die Zeilen, und wenn du den Auftrag nach dem Quote noch geändert hast, nimm neu auf.
+- **Qualität außerhalb von 0–1000** — vermutlich ein Lesefehler; korrigiere den Wert.
+- **Übersprungene Zeilen** — Zeilen, bei denen REFINE ausgeschaltet war (z. B. inerte Materialien) oder deren Menge bzw. Ertrag 0 war, werden nicht übernommen.
+- **Mehrere Aufträge in einer Datei** — nur der erste wird übernommen.
+
+Oben im Formular fasst ein Hinweis zusammen, wie viele Zeilen zugeordnet und wie viele übersprungen wurden.
 
 Pflichtfelder ohne Treffer (z. B. ein leeres Material-Feld) musst du vor dem Speichern füllen. Alles, was nur als Hinweis markiert ist, kannst du übernehmen oder korrigieren.
 
 ### Startzeit aus dem Screenshot
 
-Wenn der Extractor in den Bilddateien einen Aufnahme-Zeitstempel findet (aus dem Dateinamen oder dem Änderungsdatum), trägt das Basetool diesen als **Startzeitpunkt** des Auftrags vor. Zeiten werden intern in UTC gehalten und dir in lokaler Zeit (Europe/Berlin) angezeigt. Findet sich kein Zeitstempel, bleibt das Feld leer und der Startzeitpunkt wird beim Speichern auf „jetzt" gesetzt.
+Wenn der Extractor in den Bilddateien einen Aufnahme-Zeitstempel findet (aus dem Dateinamen oder dem Änderungsdatum), trägt das Basetool diesen als **Startzeitpunkt** des Auftrags vor. Zeiten werden intern in UTC gehalten und dir in deiner lokalen Zeit angezeigt. Findet sich kein Zeitstempel, bleibt das Feld leer und der Startzeitpunkt wird beim Speichern auf „jetzt" gesetzt.
 
 Mehr zu Raffinerie-Aufträgen selbst: [Raffinerie](Raffinerie).
 
@@ -64,15 +69,21 @@ So läuft der Import dort:
 
 ## Direkt-Übertragung (Ein-Klick „an Basetool senden")
 
-Statt die JSON-Datei zu speichern und von Hand hochzuladen, kann der Extractor das Ergebnis am Ende mit **einem Klick** direkt ans Basetool übertragen. Du landest dann automatisch auf der passenden Seite — Raffinerie-Anlegen bzw. Blueprint-Import — mit den Daten schon vorausgefüllt.
+Statt die JSON-Datei zu speichern und von Hand hochzuladen, kann der Extractor das Ergebnis am Ende mit **einem Klick** auf **„An Basetool senden"** direkt ans Basetool übertragen. Über **„Im Basetool öffnen"** landest du dann auf der passenden Seite — Raffinerie-Anlegen bzw. Blueprint-Import — mit den Daten schon vorausgefüllt.
+
+> **Mindestens Version 2.9.1.** Seit dem 14.09.2026 liegt die Anmeldung des Basetools unter einer
+> neuen Adresse. Ältere Versionen des Extractors suchen sie noch unter der alten und können deshalb
+> nicht mehr senden (Meldung mit `unrecognized_name`). Aktualisieren hilft — siehe
+> [Updates im Extractor-Handbuch](https://github.com/krt-profit/basetool-sc-extractor/wiki/Updates).
+> Der Datei-Upload im Browser funktioniert mit jeder Version.
 
 ### Anmelden des Desktop-Tools
 
 Damit der Extractor in deinem Namen senden darf, meldet er sich einmalig per Keycloak an:
 
-- Die Anmeldung läuft über den **Geräte-Flow** (Device-Login): Der Extractor zeigt dir einen Code bzw. öffnet einen Anmelde-Link, du bestätigst die Anmeldung im Browser mit deinem üblichen Profit-Login.
-- Mit **„Angemeldet bleiben"** merkt sich der Extractor die Anmeldung sicher im Windows-Anmeldeinformations-Speicher, sodass spätere Übertragungen ohne erneute Bestätigung gehen. Ohne diese Option fragt jede Übertragung erneut nach.
-- Mit der Aktion **„Vom Basetool trennen"** im Extractor meldest du das Tool wieder ab und löschst die gespeicherte Anmeldung.
+- Beim ersten Senden öffnet der Extractor deinen Browser und zeigt dir einen **Code** („Im Browser bestätigen"). Du meldest dich dort mit deinem üblichen Basetool-Login an und bestätigst den Code.
+- Danach merkt sich der Extractor die Anmeldung sicher in der Windows-Anmeldeinformationsverwaltung, sodass spätere Übertragungen ohne erneute Bestätigung gehen.
+- Mit **„Vom Basetool trennen"** im Extractor ziehst du die gespeicherte Anmeldung zurück und löschst sie vom Rechner; beim nächsten Senden wird die Freigabe erneut abgefragt.
 
 Es braucht **keine besondere Rolle** — jedes angemeldete Mitglied darf seine eigenen Extrakte senden. Die Daten gehören immer dir; der Extractor handelt nie für jemand anderen.
 
@@ -100,9 +111,7 @@ Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://
 
 Der **Datei-Upload im Browser bleibt davon völlig unberührt** — er steht jedem Mitglied jederzeit offen, egal womit du dein JSON erzeugt hast.
 
-### Verfügbarkeit
 
-Die Direkt-Übertragung setzt eine serverseitige Freischaltung durch die Betreiber voraus (eigenes Ingest-Gateway und Keycloak-Konfiguration). Ist diese in eurer Umgebung noch nicht aktiv, nutzt den **Datei-Upload** — er funktioniert immer und liefert exakt dasselbe Ergebnis.
 
 ## Wer darf was?
 
@@ -119,11 +128,11 @@ Importe selbst brauchen keine erhöhte Rolle. Beim **Speichern** des geprüften 
 
 - **„Unbestätigter Auftrag":** Du hast vor dem Screenshot kein **GET QUOTE** gezogen — ohne Quote fehlen die Mengen. Im Spiel Quote ziehen und neu aufnehmen.
 - **Falsch zugeordnete Materialien:** Nutze die Vorschläge, die das Basetool an der Zeile anbietet, oder korrigiere das Material-Feld von Hand. Wiederkehrende Namensvarianten kann die Administration über Material-Aliasse pflegen (siehe [Administration](Administration)).
-- **Direkt-Übertragung tut nichts:** Prüfe, ob der Extractor angemeldet ist (ggf. neu anmelden) und ob die Funktion in eurer Umgebung freigeschaltet ist — sonst den Datei-Upload verwenden.
-- **„Dieses Programm ist für den Import nicht freigegeben":** Du sendest mit einem Programm, das nicht der offizielle Extractor ist — oder mit einer Version, die der Betrieb nicht kennt. Hol dir den Extractor aus der offiziellen Quelle bzw. aktualisiere ihn (siehe [Nur der offizielle Extractor darf senden](#nur-der-offizielle-extractor-darf-senden)). Erneutes Senden hilft hier nicht; der Datei-Upload im Browser funktioniert weiterhin.
-- **„Der Import konnte keinem gültigen Mitglied zugeordnet werden":** Das Basetool ordnet jeden Versand aus dem Extractor der Person zu, die sendet — und dafür muss dein Konto dort aktiv sein. Die Meldung kommt, wenn dein Konto deaktiviert oder entfernt wurde. Melde dich in der Administration; ein erneutes Senden hilft nicht. Wenn du das Basetool nicht mehr nutzt, deinstalliere den Extractor — er sendet sonst weiter im Hintergrund.
-- **„Nutzungsbedingungen nicht bestätigt":** Der Versand aus dem Extractor unterliegt derselben Zustimmungspflicht wie die Weboberfläche. Melde dich einmal im Browser am Basetool an, stimme zu, und sende danach erneut (siehe [Rollen und Berechtigungen](Rollen-und-Berechtigungen)).
+- **Direkt-Übertragung tut nichts:** Prüfe, ob der Extractor verbunden ist (ggf. über „Vom Basetool trennen" abmelden und beim nächsten Senden neu bestätigen). Der Datei-Upload funktioniert in jedem Fall und liefert exakt dasselbe Ergebnis.
+- **„Versand abgelehnt: Das Basetool nimmt Daten nur von freigegebenen Programmen an …":** Du sendest mit einem Programm, das nicht der offizielle Extractor ist — oder mit einer Version, die der Betrieb nicht kennt. Hol dir den Extractor aus der offiziellen Quelle bzw. aktualisiere ihn (siehe [Nur der offizielle Extractor darf senden](#nur-der-offizielle-extractor-darf-senden)). Erneutes Senden hilft hier nicht; der Datei-Upload im Browser funktioniert weiterhin.
+- **Versand wird abgelehnt, weil dein Konto nicht aktiv ist:** Das Basetool ordnet jeden Versand aus dem Extractor der Person zu, die sendet — und dafür muss dein Konto dort aktiv sein. Wurde dein Konto deaktiviert oder entfernt, hilft erneutes Senden nicht; wende dich an die Administration.
+- **„Nutzungsbedingungen nicht bestätigt":** Der Versand aus dem Extractor unterliegt derselben Zustimmungspflicht wie die Weboberfläche. Melde dich einmal im Browser am Basetool an, stimme zu, und sende danach erneut (siehe [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen)).
 - **Extrakt ohne Zeilen oder ohne Quell-Screenshot wird abgelehnt:** Ein Raffinerie-Auftrag muss mindestens eine Material-Zeile und mindestens ein Quellbild mitbringen — sonst gibt es nichts zu importieren. Tritt das bei einer echten Aufnahme auf, war die Erkennung unvollständig: Panel neu und vollständig aufnehmen (Spaltenbereich mit QTY nicht abschneiden) und erneut auswerten.
-- **Parallele Bearbeitung:** Speicherst du einen Entwurf, während jemand anderes denselben Datensatz ändert, kann es einen Konflikt geben (Hinweis „bitte neu laden"). Seite neu laden und erneut speichern.
+- **Parallele Bearbeitung:** Speicherst du einen Entwurf, während jemand anderes denselben Datensatz ändert, kann es einen Konflikt geben (Hinweis „Konflikt: Jemand war schneller"). Aktuelle Werte laden und erneut speichern.
 
 Weitere Hilfe: [FAQ und Troubleshooting](FAQ-und-Troubleshooting) · Fehler melden unter <https://github.com/krt-profit/basetool/issues>.

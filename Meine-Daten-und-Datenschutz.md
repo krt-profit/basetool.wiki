@@ -4,7 +4,7 @@ Was das Basetool über dich speichert, wie du eine Kopie davon bekommst und wie 
 deines Kontos beantragst. Alles davon findest du in **Sidebar → *Persönlich* → Profil**.
 
 > [!NOTE]
-> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite. Diese Seite
+> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite und über Sidebar → *Rechtliches* → **Datenschutz**. Diese Seite
 > erklärt nur, wo die Schaltflächen sind und was passiert, wenn du sie benutzt.
 
 ---
@@ -34,7 +34,7 @@ Jeder Abschnitt ist außerdem markiert, ob er nur unter das Auskunftsrecht fäll
 
 ## Löschung meines Kontos beantragen
 
-Auf der Profilseite, Karte **„Konto löschen"**.
+Auf der Profilseite, Karte **„Konto löschen"** → **„Löschung beantragen"**. Im Dialog bestätigst du mit **„Antrag absenden"**; dort steht auch noch einmal, was bei einer Löschung entfernt wird.
 
 > [!IMPORTANT]
 > **Mit dem Absenden wird nichts gelöscht.** Der Antrag geht an die Administration; ein Administrator

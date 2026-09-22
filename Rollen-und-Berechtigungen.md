@@ -6,8 +6,8 @@ Das Basetool trennt Zugriffe sehr genau. Dieses Dokument erklärt das **Rollen- 
 
 Jeder Zugriff wird auf **zwei** unabhängigen Ebenen geprüft und ist nur erlaubt, wenn er **beide** passiert:
 
-1. **URL-Ebene** — legt pro Pfad fest, ob er ohne Anmeldung, angemeldet oder nur mit einer Rolle erreichbar ist. Ohne Anmeldung erreichbar sind nur die Startseite, die Rechtsseiten und ein paar technische Pfade.
-2. **Methoden-Ebene** (`@PreAuthorize`) — verfeinert pro Aktion, oft zusätzlich **gescopt auf deine Org-Einheit** (du darfst z. B. nur Daten *deiner* Staffel bearbeiten).
+1. **Seiten-Ebene** — legt pro Seite fest, ob sie ohne Anmeldung, angemeldet oder nur mit einer Rolle erreichbar ist. Ohne Anmeldung erreichbar sind nur die Einstiegsseite, die Rechtsseiten und ein paar technische Adressen.
+2. **Aktions-Ebene** — verfeinert pro Aktion, oft zusätzlich **bezogen auf deine Org-Einheit** (du darfst z. B. nur Daten *deiner* Staffel bearbeiten).
 
 Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Schaltfläche, die du nicht sehen darfst, ist nur die halbe Miete — das Backend erzwingt die Berechtigung in jedem Fall.
 
@@ -16,7 +16,7 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
 |---|---|---|---|
 | **Admin** | `ADMIN` | IT / Leitung | Alles. Stammdaten, Mitglieder, Systemeinstellungen, Spezialkommandos, Organisationsstruktur, Bank-Administration. |
-| **Offizier** | `OFFICER` | Führungsebene der Staffel | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen, Hangar-Reset; Beförderungssystem der eigenen Staffel. Erbt Logistiker + Einsatz-Manager. |
+| **Offizier** | `OFFICER` | Führungsebene der Staffel | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen; Beförderungssystem der eigenen Staffel; Seite **Leitung**. Erbt Logistiker + Einsatz-Manager. |
 | **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Flag pro Mitgliedschaft**, nicht global. |
 | **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Flag pro Mitgliedschaft**. |
 | **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
@@ -25,15 +25,13 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 
 Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
 
-> **Jedes Konto ist mindestens Mitglied.** Die Rolle *Gast* gibt es seit dem 06.09.2026 nicht mehr. Ein angemeldeter Account, dem keine Rolle zugeordnet werden kann, wird abgewiesen und sieht einen eigenen Hinweis — „Keine Rolle vergeben" — bis die Administration eine Rolle vergibt. Er bekommt also **nicht** mehr stillschweigend eine eingeschränkte Ansicht.
+> **Jedes Konto ist mindestens Mitglied.** Eine Gast-Rolle gibt es nicht (mehr, seit dem 06.09.2026). Ein angemeldeter Account, dem keine Rolle zugeordnet werden kann, wird abgewiesen und sieht einen eigenen Hinweis — „Keine Rolle vergeben" — bis die Administration eine Rolle vergibt.
 >
-> *Anonym* heißt gar nicht angemeldet. Ohne Anmeldung erreichst du nur die Startseite und die Rechtsseiten (siehe [Erste Schritte](Erste-Schritte#ohne-anmeldung)).
+> Ohne Anmeldung erreichst du nur die Einstiegsseite und die Rechtsseiten (siehe [Erste Schritte](Erste-Schritte#ohne-anmeldung)).
 
 ### Eine Redaktionsstufe beim Einsatz-Detail
 
-Ein **Mitglied unterhalb Logistiker** bekommt das Detail gefiltert: interne Eigentümer-/Verwalter-Bezüge sowie interne Lager-/Raffinerie-Verweise verschwinden, und bei den Teilnehmern werden **E-Mail und Klarname** ausgeblendet. Die Teilnehmerliste selbst, die Beschreibung, die Auszahlungsart und die Kommentare bleiben sichtbar — ein Mitglied ist Teil der Organisation.
-
-> Bis zum 06.09.2026 gab es eine zweite, strengere Stufe für „Outsider" (anonym oder ohne Rolle), die zusätzlich Beschreibung, Auszahlungsart und Kommentar entfernt hat. Diese Stufe ist weggefallen, weil es die Leser dafür nicht mehr gibt.
+Ein **Mitglied unterhalb Logistiker** bekommt das Detail gefiltert: Besitzer und Co-Manager verschwinden (außer du darfst den Einsatz selbst verwalten), und von Teilnehmern und Schiffsbesitzern bleibt nur das Callsign (Benutzername, Anzeigename, Rang) — E-Mail, Beschreibung, Rollen und Mitgliedschaften werden ausgeblendet. Die Teilnehmerliste selbst, die Beschreibung, die Auszahlungsart und die Kommentare bleiben sichtbar — ein Mitglied ist Teil der Organisation. Details: [Einsätze](Einsätze#was-mitglieder-voneinander-sehen).
 
 Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und braucht zusätzlich das Recht, den Einsatz zu sehen. Namen, E-Mails und Zugangsdaten landen **nie** in einer redigierten Antwort.
 
@@ -57,11 +55,11 @@ Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags p
 - Trägt **irgendeine** deiner Mitgliedschaften ein Flag, passierst du grundsätzlich alle zugehörigen Gates.
 - Bei **schreibenden** Aktionen wird zusätzlich geprüft, ob das Flag für **genau die Org-Einheit** gilt, deren Daten du änderst. So bleibt ein Logistiker auf seine Org-Einheit(en) beschränkt.
 - Ein Mitglied kann **bis zu zwei Staffeln** angehören (plus beliebig vielen SKs), und **jede** dieser Mitgliedschaften trägt ihre **eigenen** Logistiker-/Einsatz-Manager-Flags. Du kannst also in der einen Staffel Logistiker sein und in der anderen nicht — die Flags gelten je Staffel getrennt.
-- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) — je Staffel in den Mitglied-Details; für ein SK kann das auch der **SK-Lead** auf der [SK-Detailseite](Organisation).
+- Die Flags vergibt ein **Admin** über die [Mitgliederverwaltung](Administration#mitgliederverwaltung) — je Staffel in den Mitglied-Details, für ein SK auf dessen Detailseite (siehe [Organisation](Organisation)).
 
 ## SK-Lead (Sonderfall)
 
-Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead darf außerdem die **Mitglieder seines SK verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen). Das **Lead-Flag selbst** kann nur ein **Admin** setzen (kein Selbst-Eskalieren), und es wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
+Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — die SK-Detailseite dafür liegt allerdings in der Administration und ist nur für Admins erreichbar. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs (oder ein Admin) auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
 
 ## Bereichsleitung & Organisationsleitung (kaskadierend)
 
@@ -109,17 +107,17 @@ Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** 
 
 ## Profit-Fähigkeit steuert den Auftrags-Workflow
 
-Am [Warenauftrags](Warenauftraege)-Workflow nehmen für die **allgemeine Warteschlange** **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen die Warteschlange sehen, fremde Aufträge **bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge anlegen **und** die von der eigenen Einheit **gestellten** Aufträge einsehen und — solange noch nichts geliefert wurde — eingeschränkt bearbeiten (reduzierte Ansicht ohne Bearbeiter/Materialübersicht; siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)), aber die allgemeine Warteschlange nicht durchsuchen. Im Frontend zeigt die Sidebar dann „Meine Aufträge" (bzw. „Auftrag anlegen", wenn noch keine eigenen Aufträge existieren).
+Am [Warenauftrags](Warenauftraege)-Workflow nehmen für die **allgemeine Warteschlange** **nur Mitglieder einer profit-fähigen Org-Einheit** teil (Admin-Schalter je Staffel/SK). Nur sie dürfen die Warteschlange sehen, fremde Aufträge **bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge anlegen **und** die von der eigenen Einheit **gestellten** Aufträge einsehen und — solange noch nichts geliefert wurde — eingeschränkt bearbeiten (reduzierte Ansicht ohne Bearbeiter/Materialübersicht; siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)), aber die allgemeine Warteschlange nicht durchsuchen. Die Sidebar zeigt dann „Meine Aufträge" (bzw. „Neuen Auftrag anlegen").
 
-## Discord-Wartezustand (noch weniger als ein Konto ohne Rolle)
+## Wartezustand für neue Accounts
 
-Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Account) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen und ohne Org-Einheit. Auch das Kennzeichen für „angemeldet, aber ohne Rolle“ bekommt der Account nicht — die Reihenfolge zählt: wer auf die Freigabe wartet, soll das lesen und nicht „dir fehlt eine Rolle“. Erst die Freigabe durch einen Admin macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-Rechte) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen und ohne Org-Einheit. Wer auf die Freigabe wartet, sieht genau das und nicht „Keine Rolle vergeben". Erst die Freigabe durch einen Admin macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
 ## Matrix: Wer sieht/macht was?
 
 | Funktion | Mitglied | Logistiker | Einsatz-Mgr | Offizier | Admin |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Organisationsweite (nicht-interne) Einsätze ansehen / beitreten | x | x | x | x |
+| Organisationsweite (nicht-interne) Einsätze ansehen / beitreten | x | x | x | x | x |
 | Finanz-Eintrag eines Einsatzes anlegen | x⁸ | x⁸ | x⁹ | x⁹ | x |
 | Eigenen Einsatz anlegen & verwalten | x | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x | x |
@@ -150,13 +148,13 @@ Eine **brandneue** Discord-Anmeldung (und seit v0.7.0 jeder neue Nicht-Admin-Acc
 | SK-Mitglieder verwalten | | | | x⁵ | x |
 | Organisationsstruktur pflegen (Bereiche/OL) | | | | | x |
 | Mitglied endgültig löschen ⁷ | | | | | x |
-| Aktiven Bereich umschalten | x | x | x | x | x |
+| Aktive Org-Einheit umschalten (bei mehreren Mitgliedschaften) | x | x | x | x | x |
 
 ¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶). Admins immer.
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
-⁵ **SK-Mitgliederverwaltung** ist **Admin oder der Lead dieses SK** — *nicht* an die globale Offiziers-Rolle gebunden. (Offiziere stehen hier nur stellvertretend für „Lead".)
+⁵ **SK-Mitgliederverwaltung** steht **Admin oder dem Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; die zugehörige Seite ist derzeit nur für Admins erreichbar.)
 
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 ⁷ **Mitglied endgültig löschen** ist **Admin-only** und **unwiderruflich**. Es greift nur bei Konten, deren Keycloak-Login bereits entfernt ist — das prüft das Tool direkt bei Keycloak nach, nicht nur am angezeigten Stand. Was dabei gelöscht wird, was erhalten bleibt und wo der Betroffene als „Gelöschter Nutzer“ erscheint: [Administration](Administration#mitglied-endgültig-löschen).
@@ -179,7 +177,7 @@ Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den
 | Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x | x |
 | Bank-**Audit-Log** lesen, Wipe-Reset | | | | x |
 
-Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Offiziere/Leads sehen über **Org-Einheits-Bank** nur den **Kontostand** ihrer Ebene und können **Anträge** stellen.
+Die **Bankleitung sieht das Audit-Log bewusst nicht** — das bleibt Admin-only. Ohne Bankrolle sieht jedes Mitglied über die **Org-Einheits-Bank** (Sidebar → *Organisation*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
 
 **Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Org-Einheits-Bank kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Das **KRT-/Kartell-Konto** hat dabei eine Sonderregel: Auszahlungen/Transfers werden je nach Betrag freigegeben — bis zur ersten Schwelle durch einen **Bankmitarbeiter**, darüber durch die **Bankleitung**, über der zweiten Schwelle durch die **Organisationsleitung**; die Schwellen pflegt allein die Bankleitung. Bucht ein Bankmitarbeiter direkt über seiner Stufe, wird die Buchung automatisch als Freigabeantrag angelegt statt abgewiesen. Die **Organisationsleitung** ist als Kontoverantwortliche des KRT-Kontos von dieser Staffel **ausgenommen** und braucht für eigene Anträge keine Freigabe. Allgemein gilt: **wer für ein Konto verantwortlich ist** (Staffelleiter, SK-Leiter, Bereichsleiter, OL beim KRT-Konto), **unterliegt auf diesem Konto keinem Genehmigungslimit** — gebucht wird der Antrag aber weiterhin durch einen Bankmitarbeiter. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 
@@ -211,7 +209,7 @@ selbst. Mehr: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz) und
 
 ## Default-Rolle
 
-Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Bis zum 06.09.2026 bekam ein Konto ohne passende Rolle stattdessen **Gast** (keine Rechte); heute wird es abgewiesen, bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.
+Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passende Rolle wird abgewiesen („Keine Rolle vergeben"), bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.
 
 ## Ränge (Ranks)
 

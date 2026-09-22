@@ -3,35 +3,40 @@
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
-- [Organisation](Organisation)
-- [Leitung](Leitung)
-- [Organigramm](Organigramm)
 - [Discord-Anmeldung](Discord-Anmeldung)
+- [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)
 
-**Operatives**
+**Einsatzplanung**
 - [Einsätze](Einsätze)
 - [Operationen](Operationen)
-- [Warenaufträge](Warenauftraege)
-- [Raffinerie](Raffinerie)
 
-**Material & Bestand**
+**Flotte & Logistik**
+- [Hangar](Hangar)
 - [Lager](Lager)
 - [Materialbörse](Materialboerse)
-- [Handel](Materialien)
-- [Hangar](Hangar)
-- [Persönliches Inventar](Persoenliches-Inventar)
+- [Raffinerie](Raffinerie)
+- [Warenaufträge](Warenauftraege)
 - [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
+
+**Handel & Persönlich**
+- [Handel](Materialien)
+- [Persönliches Inventar](Persoenliches-Inventar)
+
+**Organisation**
+- [Organisation](Organisation)
+- [Organigramm](Organigramm)
+- [Leitung](Leitung)
+- [Beförderungssystem](Befoerderungssystem)
 
 **Bank & Benachrichtigungen**
 - [Kartellbank](Kartellbank)
 - [Benachrichtigungen](Benachrichtigungen)
 
 **Mehr**
-- [Beförderungssystem](Befoerderungssystem)
+- [Administration](Administration)
 - [Desktop-Extractor](Desktop-Extractor)
 - [Web-App installieren](Web-App-installieren)
 - [Android-App](Android-App)
-- [Administration](Administration)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)
 
 ---

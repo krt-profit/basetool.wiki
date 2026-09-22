@@ -1,8 +1,8 @@
 # Organigramm
 
-Das Organigramm unter `/org-chart` zeigt die echte Struktur unserer Organisation: oben die **Organisationsleitung (OL)**, darunter die **Bereiche** (jeweils in ihrer Bereichsfarbe) und in jedem Bereich seine **Staffeln und Spezialkommandos** mit ihren Funktionsrängen.
+Das Organigramm (Sidebar → *Organisation* → **Organigramm**) zeigt die echte Struktur unserer Organisation: oben die **Organisationsleitung (OL)**, darunter die **Bereiche** (jeweils in ihrer Bereichsfarbe) und in jedem Bereich seine **Staffeln und Spezialkommandos** mit ihren Funktionsrängen.
 
-Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsrang trägt — es vergibt **keine Rechte**. Berechtigungen kommen ausschließlich aus dem Rollenmodell und den Mitgliedschaften (siehe [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen)). Genau deshalb ist die Ansicht nicht an einen aktiven Bereich gebunden, sondern für jedes angemeldete Mitglied vollständig lesbar.
+Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsrang trägt — es vergibt **keine Rechte**. Berechtigungen kommen ausschließlich aus dem Rollenmodell und den Mitgliedschaften (siehe [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen)). Genau deshalb ist die Ansicht nicht an die aktive Org-Einheit gebunden, sondern für jedes Mitglied vollständig lesbar.
 
 ## Was du siehst
 
@@ -46,7 +46,7 @@ Ganz oben in der Organisationsleitung — direkt unter der OL-Kachel und über d
 
 ## Kontogebundene Sitze kommen aus der Leitung
 
-Kontogebundene Sitze — also Positionen, die mit einem echten Basetool-Account besetzt sind — werden **nicht mehr von Hand im Organigramm gesetzt**. Sie entstehen ausschließlich über die Seite [Leitung](Leitung) (Organisation → Leitung), wo Bereichsleiter, Staffelleiter, die Organisationsleitung und Admins ihre Führungsränge vergeben. Wird dort ein Bereichs-, Staffel-, Kommando- oder SK-Führungsrang vergeben, geändert oder entzogen, **spiegelt sich das in derselben Aktion automatisch ins Organigramm** — so kann es keine Abweichung zwischen Rang und Diagramm geben.
+Kontogebundene Sitze — also Positionen, die mit einem echten Basetool-Account besetzt sind — werden **nicht mehr von Hand im Organigramm gesetzt**. Sie entstehen ausschließlich über die Seite [Leitung](Leitung) (Sidebar → *Organisation* → *Leitung*), wo Bereichsleiter, Staffelleiter, die Organisationsleitung und Admins ihre Führungsränge vergeben. Wird dort ein Bereichs-, Staffel-, Kommando- oder SK-Führungsrang vergeben, geändert oder entzogen, **spiegelt sich das in derselben Aktion automatisch ins Organigramm** — so kann es keine Abweichung zwischen Rang und Diagramm geben.
 
 Im Organigramm erscheinen solche Sitze deshalb **nur lesend** (im Bearbeiten-Modus fehlen ihnen die Bearbeiten-Schaltflächen). Sie lassen sich hier nicht besetzen, umbenennen oder leeren — das geht alles über die Seite Leitung. Auch eine über die Seite Leitung angelegte **Kommandogruppe** ist im Organigramm komplett schreibgeschützt: kein Umbenennen, Entfernen, Leiter-Zuweisen oder Hinzufügen von Stellvertreter/Ensign; ihre Mitglieder werden ausschließlich dort verwaltet.
 
@@ -54,7 +54,7 @@ Im Organigramm erscheinen solche Sitze deshalb **nur lesend** (im Bearbeiten-Mod
 
 ## Bearbeiten im Organigramm
 
-Im Organigramm bleiben nur die **Freitext-Namen für Mitglieder ohne Account** pflegbar (siehe nächster Abschnitt) sowie frei — also ohne Leitungs-Kommandogruppe — angelegte Kommandos. Mit dem Schalter **Bearbeiten** (er sitzt jetzt rechts in der Titelbox und erscheint nur für Nutzer mit Bearbeitungsrecht, also Admins) blendest du die zugehörigen Bearbeiten-Affordanzen ein.
+Im Organigramm bleiben nur die **Freitext-Namen für Mitglieder ohne Account** pflegbar (siehe nächster Abschnitt) sowie frei — also ohne Leitungs-Kommandogruppe — angelegte Kommandos. Mit dem Schalter **„Bearbeiten"** (rechts in der Titelbox, nur für Admins sichtbar) blendest du die zugehörigen Schaltflächen ein; **„Bearbeitung beenden"** blendet sie wieder aus.
 
 ### Freitext-Namen je Sitzart hinzufügen
 
@@ -83,8 +83,8 @@ An einer Staffel kannst du im Bearbeiten-Modus über **Kommandogruppe hinzufüge
 
 | Aktion | Wer |
 | --- | --- |
-| Organigramm ansehen | jedes angemeldete Mitglied |
-| Bereich auf-/zuklappen | jedes angemeldete Mitglied |
+| Organigramm ansehen | jedes Mitglied |
+| Bereich auf-/zuklappen | jedes Mitglied |
 | Kontogebundene Sitze vergeben | über die Seite Leitung (Bereichs-/Staffelleiter, OL, Admin) |
 | Freitext-Namen ohne Account und frei angelegte Kommandos pflegen | nur Admin |
 
@@ -96,9 +96,8 @@ Bekommt die Person später einen Account, vergibt man den entsprechenden Führun
 
 ## Hinweise
 
-- **Zeiten** werden intern in UTC gespeichert und in lokaler Zeit (Europe/Berlin) angezeigt.
-- **Paralleles Bearbeiten:** Speichert jemand anders die gleiche Position zwischendurch, erscheint ein Konflikt-Hinweis ("bitte neu laden") — der Dialog schließt sich und das Organigramm wird frisch geladen, damit du den nächsten Versuch gegen den aktuellen Stand machst.
-- **Live-Aktualisierung:** Ändert jemand anderes eine Position — oder hängt ein Admin unter [Organisationsstruktur](Organisation) eine Einheit um —, aktualisiert sich dein offenes Organigramm **ohne Neuladen**. Das gilt für alle Betrachter, nicht nur für Admins. Hast du gerade den Bearbeiten-Dialog offen, wird die Aktualisierung aufgeschoben statt aufgedrängt: Der Baum wird dir nicht unter der Hand weggezogen, und dein nächstes Speichern läuft nicht in einen unnötigen Konflikt.
+- **Paralleles Bearbeiten:** Speichert jemand anders die gleiche Position zwischendurch, erscheint ein Konflikt-Hinweis — der Dialog schließt sich und das Organigramm wird frisch geladen, damit du den nächsten Versuch gegen den aktuellen Stand machst.
+- **Live-Aktualisierung:** Ändert jemand anderes eine Position — oder hängt ein Admin unter [Organisationsstruktur](Administration#organisationsstruktur) eine Einheit um —, aktualisiert sich dein offenes Organigramm **ohne Neuladen**. Das gilt für alle Betrachter, nicht nur für Admins. Hast du gerade den Bearbeiten-Dialog offen, wird die Aktualisierung aufgeschoben statt aufgedrängt: Der Baum wird dir nicht unter der Hand weggezogen, und dein nächstes Speichern läuft nicht in einen unnötigen Konflikt.
 
 ## Verwandte Seiten
 
