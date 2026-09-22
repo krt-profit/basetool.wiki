@@ -30,6 +30,10 @@ Recht auf Auskunft umfasst deine Daten, nicht die von anderen.
 Jeder Abschnitt ist außerdem markiert, ob er nur unter das Auskunftsrecht fällt oder zusätzlich
 **übertragbar** ist (also Daten, die du selbst angegeben hast).
 
+**Höchstens zehn Abrufe pro Minute.** Exporte, Kontoauszüge, Berichte und Übergabeprotokolle sind
+pro Person auf zehn Abrufe pro Minute begrenzt. Darüber erscheint **„Zu viele Anfragen"**; nach
+kurzer Wartezeit geht es wieder.
+
 ---
 
 ## Löschung meines Kontos beantragen

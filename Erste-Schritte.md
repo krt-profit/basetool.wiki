@@ -6,6 +6,7 @@ Die App hat kein eigenes Passwort-Login. Klick auf der Einstiegsseite oder in de
 
 - **Erste Anmeldung?** Falls dein Account noch nicht in Keycloak liegt, wende dich an einen Admin.
 - **Freigabe nötig:** Neu angelegte Accounts ohne Admin-Rechte durchlaufen eine einmalige **Admin-Freigabe** und sehen bis dahin die Seite „Freigabe ausstehend". Das betrifft auch [Discord-Anmeldungen](Discord-Anmeldung); bestehende Accounts bleiben aktiv.
+- **„Angemeldet bleiben" ist nicht vorausgewählt:** Wer länger angemeldet bleiben möchte, setzt den Haken auf der Anmeldeseite selbst — auf gemeinsam genutzten Rechnern besser nicht. Dein **Passwortmanager** erkennt die Anmeldeseite und kann Benutzername und Passwort ausfüllen und speichern.
 - **Session abgelaufen?** Die App versucht einen stillen Re-Login (`prompt=none`). Wenn das fehlschlägt, siehst du wieder den Login-Screen — einfach erneut anmelden.
 - **Höchstens zehn Sitzungen gleichzeitig:** Pro Account darfst du auf bis zu zehn Geräten bzw. Browsern parallel angemeldet sein (z. B. Desktop, Handy und Tablet). Meldest du dich ein elftes Mal an, wird deine **älteste** Sitzung verdrängt — die neue Anmeldung wird also nie abgewiesen.
 - **Verdächtige URLs (z. B. `/wp-admin/`)** beantwortet die App direkt mit 404 — das ist Bot-Schutz und kein Defekt.

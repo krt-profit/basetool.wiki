@@ -126,6 +126,8 @@ Auf derselben Seite liegt der **Kontostand-Aufteilungsrechner** (Abschnitt „Ko
 
 Beide PDFs folgen dem DAS-KARTELL-Design (Lato, KRT-Orange) und werden mit deutschen Beschriftungen erzeugt. Jeder Export wird auditiert.
 
+> **Höchstens zehn Abrufe pro Minute.** Exporte, Kontoauszüge, Berichte und Übergabeprotokolle sind pro Person auf **zehn Abrufe pro Minute** begrenzt. Darüber erscheint **„Zu viele Anfragen"**; nach kurzer Wartezeit geht es wieder. Deine normalen Buchungen und Anträge sind davon nicht betroffen.
+
 ## Wipe-Reset (Admin)
 
 Ein Star-Citizen-Wipe löscht die In-Game-Währung. Die Admin-Seite **Bank-Reset** (Administration → *Bank*) hat **einen Knopf**, der **beide** Dimensionen auf null zurücksetzt: jeden Kontostand **und** jeden bankweiten Halterbestand. Historie, Auszüge und Audit-Trail bleiben vollständig **erhalten** — nichts wird gelöscht. Die Aktion ist Admins vorbehalten, verlangt eine Bestätigung, bei der man ein Bestätigungswort eintippt, und richtet auf einer bereits leeren Bank keinen Schaden an.
