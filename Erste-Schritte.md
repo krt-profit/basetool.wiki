@@ -29,7 +29,7 @@ Auf der Seite steht der vollständige Text in einem scrollbaren Feld, darunter z
 - **„Ich stimme zu"** — du landest direkt auf der Startseite und wirst nicht wieder gefragt.
 - **„Ablehnen und abmelden"** — du wirst abgemeldet. Es passiert sonst nichts: du kannst dich jederzeit erneut anmelden und dann zustimmen.
 
-Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung und das Impressum. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann.
+Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung, das Impressum und die Open-Source-Lizenzen. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann.
 
 **Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden.
 
@@ -42,7 +42,7 @@ Bist du angemeldet, landest du auf der **Startseite** (`/`). Sie begrüßt dich 
 
 ## Ohne Anmeldung
 
-Ohne Anmeldung siehst du nur die **Startseite** und die **Rechtsseiten** ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen). Jeder Link in eine Ansicht führt zur Anmeldung und danach zurück auf die Seite, die du aufrufen wolltest.
+Ohne Anmeldung siehst du nur die **Startseite** und die **Rechtsseiten** ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen, [Open-Source-Lizenzen](https://profit-base.online/licenses)). Jeder Link in eine Ansicht führt zur Anmeldung und danach zurück auf die Seite, die du aufrufen wolltest.
 
 Das Basetool ist ab dem 06.09.2026 ein reines Mitglieder-Werkzeug. Vorher waren Einsätze, Operationen, die Auftragswarteschlange und die Spieldaten-Kataloge ohne Login lesbar, und man konnte sich als Gast selbst zu einem Einsatz anmelden. Beides gibt es nicht mehr.
 
@@ -56,7 +56,8 @@ Unten in der Sidebar siehst du einen **DE/EN-Umschalter**. Klicke die gewünscht
 
 - **Benachrichtigungs-Glocke** — oben rechts im Header (auf jeder Seite, sobald du angemeldet bist) sitzt ein **Glocken-Symbol**. Ein kleines Zähl-Abzeichen zeigt deine ungelesenen Benachrichtigungen an; ein Klick öffnet eine Liste mit „Alle als gelesen markieren" und einem Link zur vollständigen Übersicht. Mehr dazu: [Benachrichtigungen](Benachrichtigungen).
 - **Abmelden** — ganz unten in der Sidebar findest du den **„Abmelden"**-Knopf, der deine Sitzung beendet.
-- **Rechtsseiten** — der untere Bereich der Sidebar verlinkt **Impressum**, **Datenschutz** und **Nutzungsbedingungen**. Sie enthalten die rechtlichen Pflichtangaben (Anbieterkennzeichnung, Datenschutzerklärung mit Cookie-Hinweisen sowie die Nutzungsbedingungen) und sind **auch ohne Anmeldung** lesbar.
+- **Rechtsseiten** — der untere Bereich der Sidebar und die Fußleiste verlinken **Impressum**, **Datenschutz**, **Nutzungsbedingungen** und **Open-Source-Lizenzen**. Sie enthalten die rechtlichen Pflichtangaben (Anbieterkennzeichnung, Datenschutzerklärung mit Cookie-Hinweisen sowie die Nutzungsbedingungen) und sind **auch ohne Anmeldung** lesbar.
+- **Open-Source-Lizenzen** — das Basetool steht selbst unter der GNU GPL v3.0 und enthält Bausteine anderer Open-Source-Projekte. Die Seite [Open-Source-Lizenzen](https://profit-base.online/licenses) nennt jeden davon mit Version und Lizenz, nach Lizenz gruppiert — ein Klick auf eine Lizenz klappt ihre Liste auf, „Lizenztext“ öffnet den vollständigen Text. Die Liste entsteht bei jeder neuen Version automatisch und passt deshalb immer genau zur laufenden Version. Bietet ein Baustein mehrere Lizenzen zur Wahl an, steht er unter jeder davon.
 
 ## Bereich / aktiver Kontext
 
