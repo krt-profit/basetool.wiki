@@ -2,7 +2,7 @@
 
 Die Seite **Leitung** (Sidebar → *Organisation* → **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
-Die Seite zeigt dir immer nur die **Einheiten und Ränge, die du selbst verwalten darfst**. Verwaltest du gerade keine Einheit, erscheint stattdessen der Hinweis „Sie verwalten derzeit keine Einheiten.“
+Die Seite zeigt dir immer nur die **Einheiten und Ränge, die du selbst verwalten darfst**. Verwaltest du gerade keine Einheit, erscheint stattdessen der Hinweis „Du verwaltest derzeit keine Einheiten.“
 
 **Wer hat Zugriff?** Die Leitung-Seite ist **Offizieren und Admins** vorbehalten. Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — tragen die Offizier-Rolle und kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (in der Seitenleiste taucht der Punkt „Leitung“ für sie gar nicht auf).
 
@@ -24,7 +24,7 @@ Die Seite ist nach **Ebenen** gegliedert. Sichtbar sind nur die Abschnitte, in d
 - **Organisationsleitung** — die OL-Einheiten mit ihren OL-Mitgliedern und dem **Grand Admiral**.
 - **Bereiche** — deine Bereiche mit Bereichsleitern, -koordinatoren und -operatoren.
 - **Staffeln** — deine Staffeln mit Rang-Auswahl je Mitglied und der Kommandogruppen-Verwaltung.
-- **Spezialkommandos** — deine SKs mit dem SK-Lead-Schalter je Mitglied.
+- **Spezialkommandos** — die SKs, deren SK-Leiter du ernennst (mit dem SK-Lead-Schalter je Mitglied), und die SKs, die du selbst leitest (mit dem Knopf **„Mitglieder verwalten“**).
 
 Jede Einheit ist eine eigene Box mit ihrem Namen, einer Mitgliederliste und — je nach Ebene — den passenden Aktionen.
 
@@ -63,11 +63,14 @@ Oberhalb der Mitgliederliste einer Staffel liegt die **Kommandogruppen-Verwaltun
 
 Kommandoleiter und ihre Stellvertreter gehören jeweils zu einer Kommandogruppe; Ensigns können einer Gruppe zugeordnet werden oder allgemein der Staffelleitung unterstehen.
 
-## SK-Lead-Schalter
+## Spezialkommandos: SK-Lead-Schalter und Mitglieder verwalten
 
-Im Abschnitt **Spezialkommandos** trägt jede Mitgliederzeile eine Markierung (**SK-Leiter** oder **Mitglied**) und eine Schaltfläche, mit der du den **SK-Lead-Status** umschaltest — **„Zum SK-Leiter ernennen“** bzw. **„SK-Leiter entfernen“**.
+Im Abschnitt **Spezialkommandos** trägt jede Mitgliederzeile eine Markierung (**SK-Leiter** oder **Mitglied**). Was du dort tun kannst, hängt davon ab, welche Rolle du für das SK hast:
 
-Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation). Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört (oder ein Admin), hier auf der Leitung-Seite — ein Lead kann sich nicht selbst ernennen.
+- **Als Bereichsleiter** (oder Admin) hat jede Zeile eine Schaltfläche, mit der du den **SK-Lead-Status** umschaltest — **„Zum SK-Leiter ernennen“** bzw. **„SK-Leiter entfernen“**. Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört.
+- **Als SK-Leiter** siehst du dein eigenes SK mit dem Knopf **„Mitglieder verwalten“** im Kopf der Box. Er öffnet die Mitgliederseite deines SK: Dort fügst du Mitglieder hinzu, entfernst sie und setzt ihre Rollen Logistiker und Einsatz-Manager. Jede Änderung erscheint sofort, ohne dass die Seite neu lädt. Den SK-Lead-Schalter hast du für dein eigenes SK nicht — ein Lead kann sich nicht selbst ernennen oder absetzen.
+
+Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation).
 
 ## Was außerdem wichtig ist
 

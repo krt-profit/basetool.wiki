@@ -68,35 +68,37 @@ Oben auf der Seite siehst du zuerst eine Tabelle **„Vorhandene Regeln"** mit a
 
 | Spalte | Inhalt |
 |:--|:--|
-| **Ereignis** | Der Auslöser, auf den die Regel reagiert. |
-| **Benachrichtigungstyp** | Welche Art Benachrichtigung beim Auslösen erzeugt wird. |
+| **Ereignis** | Der Auslöser, auf den die Regel reagiert, im Klartext (z. B. „Buchungsantrag gestellt"). |
+| **Benachrichtigungstyp** | Welche Art Benachrichtigung beim Auslösen erzeugt wird, ebenfalls im Klartext. |
 | **Aktiv** | Häkchen, wenn die Regel aktiv ist, sonst ein Strich. |
 | **Empfänger-Selektoren** | Wie viele Selektoren die Regel hat (reine Anzahl). |
 | **Beschreibung** | Der frei vergebene Text zur Regel. |
 | **Aktion** | Buttons zum Bearbeiten und Löschen. |
 
-Ein Klick auf **Bearbeiten** füllt das Formular darunter mit allen Werten der Regel vor — Ereignis, Typ, Beschreibung, die Schalter und sämtliche Selektoren —, sodass du sie direkt anpassen kannst. **Löschen** entfernt die Regel nach einer Rückfrage. Ist noch keine Regel angelegt, steht stattdessen ein Hinweis in der Tabelle.
+Ein Klick auf **Bearbeiten** füllt das Formular darunter mit allen Werten der Regel vor — Ereignis, Typ, Beschreibung, die Schalter und sämtliche Selektoren —, sodass du sie direkt anpassen kannst. Das gilt für **jede** Regel, auch für die vorkonfigurierten (Bank, Materialbörse, Kontolöschung): Du kannst sie ändern oder einfach nur deaktivieren. **Löschen** entfernt die Regel nach einer Rückfrage. Nach dem Speichern oder Löschen aktualisiert sich die Tabelle sofort, ohne dass die Seite neu lädt. Nach dem Speichern steht das Formular wieder auf „Regel anlegen"; löschst du eine andere Regel als die, die du gerade bearbeitest, bleiben deine Eingaben stehen. Ist noch keine Regel angelegt, steht stattdessen ein Hinweis in der Tabelle.
 
 ### Der Regel-Editor
 
 Unter der Liste sitzt das Formular **„Regel anlegen"** (beim Bearbeiten vorbefüllt). Es hat diese Felder:
 
-- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört (z. B. neuer Warenauftrag oder ein Bank-Antrag).
-- **Benachrichtigungstyp** — Auswahlliste, welche Benachrichtigung beim Auslösen erstellt wird.
+- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört. Sie enthält alle zwölf Ereignisse des Tools: Aufträge, Buchungsanträge der Bank, Discord-Registrierung, Materialbörse und Kontolöschung.
+- **Benachrichtigungstyp** — Auswahlliste, welche Benachrichtigung beim Auslösen erstellt wird. Bei den Buchungsanträgen gibt es je eine Fassung für die antragstellende Person und eine für die Kontoverantwortlichen.
 - **Beschreibung** — kurzer Freitext, der die Regel in der Liste erklärt.
 - **Aktiv** — Schalter, der die Regel scharfschaltet oder pausiert, ohne sie zu löschen.
 - **Ersteller ausnehmen** — Schalter, der die auslösende Person aus den Empfängern herausnimmt (du benachrichtigst dich nicht selbst). Standardmäßig an.
 
-Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen"** legst du eine neue Zeile an, **„Entfernen"** löscht eine. Alle Selektoren einer Regel werden zusammengeführt — wer von mindestens einem getroffen wird, erhält die Benachrichtigung (Doppelte werden entfernt). Pro Selektor wählst du zunächst eine **Art** (die Auswahlliste zeigt die technischen Namen in Klammern); je nach Art erscheinen die passenden Folgefelder:
+Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen"** legst du eine neue Zeile an, **„Entfernen"** löscht eine. Alle Selektoren einer Regel werden zusammengeführt — wer von mindestens einem getroffen wird, erhält die Benachrichtigung (Doppelte werden entfernt). Pro Selektor wählst du zunächst eine **Art**; je nach Art erscheinen die passenden Folgefelder. Alle Auswahllisten zeigen Klartext, keine technischen Namen:
 
 | Art des Selektors | Wen sie adressiert |
 |:--|:--|
-| **Org-relative Rolle** (`ORG_RELATIVE_ROLE`) | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: Offizier (`OFFICER`), Lead (`LEAD`), Logistiker (`LOGISTICIAN`) oder Einsatz-Manager (`MISSION_MANAGER`). Zusätzlich wählst du die **Kontext-Einheit** — die verantwortliche (`RESPONSIBLE`) oder die anfragende (`REQUESTING`) Einheit des Vorgangs. |
-| **Feste Rolle** (`ROLE`) | Alle Träger einer globalen Rolle, unabhängig von der Einheit (z. B. Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung). Die Auswahl kennt nur Rollen, die es wirklich gibt — eine Regel auf eine gelöschte Rolle erreicht für immer niemanden und sagt es nicht. |
-| **Bestimmter Nutzer** (`SPECIFIC_USER`) | Genau eine Person, ausgewählt über die Nutzersuche im Feld „Benutzer". |
-| **Kontoberechtigte** (`ACCOUNT_GRANT`) | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. Welches Konto gemeint ist, ergibt sich aus dem Ereignis — du musst hier nichts weiter angeben. |
-| **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter bzw. OL-Mitglieder — je nach Kontoart). Auch das Konto kommt aus dem Ereignis. Diese Art steckt in den vorkonfigurierten Bank-Regeln; im Editor lässt sie sich nicht neu auswählen. |
-| **Ereignis-Adressat** (`EVENT_RECIPIENT`) | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde, oder der Anbieter, an dessen Materialbörse-Angebot jemand Interesse angemeldet hat). Auch das kommt aus dem Ereignis selbst. |
+| **Org-relative Rolle** | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: Offizier, Lead (SK-Leiter), Logistiker oder Einsatz-Manager. Zusätzlich wählst du die **Kontext-Einheit** — die verantwortliche oder die anfragende Einheit des Vorgangs. |
+| **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung). Die Auswahl kennt nur Rollen, die es wirklich gibt — eine Regel auf eine gelöschte Rolle erreicht für immer niemanden und sagt es nicht. |
+| **Bestimmter Nutzer** | Genau eine Person, ausgewählt über die Nutzersuche im Feld „Benutzer". |
+| **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. |
+| **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter bzw. OL-Mitglieder — je nach Kontoart). |
+| **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde, oder der Anbieter, an dessen Materialbörse-Angebot jemand Interesse angemeldet hat). |
+
+Die letzten drei Arten brauchen keine weiteren Angaben — wer gemeint ist, ergibt sich aus dem Ereignis, und die Zeile sagt das auch. Sie wirken deshalb nur bei Ereignissen, die ein Bankkonto bzw. eine angesprochene Person mitbringen (Buchungsanträge, Materialbörse, Kontolöschung); an einer Auftrags-Regel treffen sie niemanden.
 
 Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.
 

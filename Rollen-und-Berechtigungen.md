@@ -59,7 +59,7 @@ Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags p
 
 ## SK-Lead (Sonderfall)
 
-Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — die SK-Detailseite dafür liegt allerdings in der Administration und ist nur für Admins erreichbar. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs (oder ein Admin) auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
+Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — auf der Mitgliederseite seines SK, die er über [Leitung](Leitung) → „Mitglieder verwalten“ erreicht. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs (oder ein Admin) auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
 
 ## Bereichsleitung & Organisationsleitung (kaskadierend)
 
@@ -154,7 +154,7 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-R
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
-⁵ **SK-Mitgliederverwaltung** steht **Admin oder dem Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; die zugehörige Seite ist derzeit nur für Admins erreichbar.)
+⁵ **SK-Mitgliederverwaltung** steht **Admin oder dem Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; die Seite erreicht der Lead über [Leitung](Leitung) → „Mitglieder verwalten“.)
 
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 ⁷ **Mitglied endgültig löschen** ist **Admin-only** und **unwiderruflich**. Es greift nur bei Konten, deren Keycloak-Login bereits entfernt ist — das prüft das Tool direkt bei Keycloak nach, nicht nur am angezeigten Stand. Was dabei gelöscht wird, was erhalten bleibt und wo der Betroffene als „Gelöschter Nutzer“ erscheint: [Administration](Administration#mitglied-endgültig-löschen).
