@@ -128,3 +128,5 @@ Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-S
 Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 Mehr zu Rollen und Berechtigungen: [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen).
+
+> **Android-App:** Die alten Schnittstellen, über die ältere App-Versionen (vor dem 07.09.2026) Einsätze bearbeitet haben, wurden am 22.09.2026 entfernt — solche Versionen müssen aktualisiert werden. Einsatzleitungen können in der App wieder Mitglieder zu einem Einsatz hinzufügen; dafür braucht es die nächste App-Version nach 0.3.0.
