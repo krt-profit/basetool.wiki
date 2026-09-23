@@ -56,6 +56,10 @@ Der Filter lässt sich mit allen anderen kombinieren, ist über die URL teilbar 
 
 Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
+Bei den **Mehrfachfiltern** steht im Feld **„Alle"**, wenn keine oder alle Einträge angehakt sind,
+bei genau einem Eintrag dessen Name, sonst **„N ausgewählt"** — in „Mein Lager" und im globalen
+Lager gleich.
+
 Die Filterzeile lässt sich außerdem **einklappen** — in „Mein Lager" wie im globalen Lager, jeweils über die Schaltfläche **„Filter"** über der Liste. Beim ersten Öffnen ist sie zugeklappt, solange nichts gefiltert ist; ist ein Filter aktiv, startet sie ausgeklappt. Danach gilt deine Wahl, ebenfalls pro Browser gemerkt — und zwar getrennt für beide Seiten. Solange ein Filter aktiv ist, zeigt die Schaltfläche deren Anzahl an — eine zugeklappte Filterzeile verbirgt also nie, warum die Liste kürzer ist als erwartet.
 
 ## Material-Detail

@@ -41,6 +41,10 @@ Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manage
 
 Klick auf einen Einsatz → Detailansicht. Sie ist mehrspaltig mit vier **Tabs** aufgebaut: **Übersicht**, **Teilnehmer & Einheiten**, **Finanzen & Auszahlung** und **Verwaltung**. Der aktive Tab steht in der Adresse — Links auf einen bestimmten Tab und der Zurück-Button des Browsers funktionieren also direkt. Hast du in einem Tab ungespeicherte Eingaben, fragt die App vor dem Wechsel nach. Oben sitzt eine Kopfzeile (Titel, Org-Einheit-Badge, Status, „Anmelden") und eine Faktenleiste mit fünf Icon-Angaben (TS-Treffen, Server-Join, Ende, Einsatzleiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht. Die Finanz-Gesamtsumme steht im Finanzen-Tab, nicht in der Faktenleiste.
 
+Unter **„Leiter"** steht der **Einsatzleiter**, also der Teilnehmer mit der als Einsatzleiter
+markierten Rolle. Ist keiner eingetragen, steht dort der Besitzer des Einsatzes. (Bis zum Update
+vom 23.09.2026 stand dort wegen eines Fehlers immer der Besitzer.)
+
 ### Übersicht
 Schreibgeschützter Einstiegs-Tab, in kompakte Karten aufgeteilt: links **Ziele**, **Ablauf**, **Teilnehmer-Fortschritt** und **Kalender**, rechts **Mission auf einen Blick**, **Weitere Leads** und **Funk** — dazu das Briefing (die Beschreibung, formatiert) und dein persönlicher Teilnahme-Status. Die **Detaillierte Beschreibung** ist **standardmäßig aufgeklappt**, sodass das Briefing ohne Klick sichtbar ist.
 
@@ -52,6 +56,9 @@ Schreibgeschützter Einstiegs-Tab, in kompakte Karten aufgeteilt: links **Ziele*
 ### Teilnehmer & Einheiten
 Das **Crew-Board**: Mitglieder melden sich hier an und werden Einheiten zugeordnet. Personen ohne Konto kann jedes Mitglied, das den Einsatz sieht, als **externen Teilnehmer** eintragen; eine Selbstanmeldung ohne Konto gibt es nicht.
 
+- **Mitgliedersuche:** Beim Eintragen eines Mitglieds als Teilnehmer und beim Partyleiter zeigt die
+  Suche höchstens **50 Treffer**. Gibt es mehr, erscheint **„Weiter tippen, um die Liste
+  einzugrenzen…"** — dann den Suchbegriff verfeinern.
 - **Anmeldung:** Für Mitglieder werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet — die Auswahl entfällt. Wer einen **externen Teilnehmer** einträgt (freier Name, kein Konto), wählt dessen Org-Einheit(en) selbst; die Zeile eines anderen ändern oder entfernen darf danach nur, wer den Einsatz verwaltet. Im Bearbeiten-Dialog erscheint die Org-Einheiten-**Auswahl deshalb nur bei externen Zeilen**; bei Mitgliedern werden **alle** ihre Einheiten aus dem Account **schreibgeschützt angezeigt**.
 - Je Teilnehmer: **Aufgabenwunsch** und vom Manager **zugewiesener Job**, **zugeordnete Einheit** (Schiff), **Check-In/Check-Out** (nur während der Einsatz läuft), errechneter **Teilnahme-Anteil (%)** und die **Auszahlungsart** (`Auszahlen` oder `Spenden`).
 - **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Sie ist für jedes Mitglied sichtbar, das den Einsatz sehen darf.
