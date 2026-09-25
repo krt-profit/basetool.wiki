@@ -10,7 +10,12 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 ---
 
-> **Wichtig, 13.09.2026: Update erforderlich.** Die Anmeldung des Basetools ist auf eine neue
+> **Wichtig, 25.09.2026: Update auf 0.3.1 erforderlich.** Ältere Versionen zeigen jetzt „Update
+> erforderlich“. Mit 0.3.1 können Einsatzleitungen wieder Mitglieder zu einem Einsatz hinzufügen,
+> und ein Speichern wird bei einem Verbindungsabbruch nicht mehr heimlich doppelt gesendet.
+> Obtainium bietet das Update von selbst an; sonst die APK von der Release-Seite installieren.
+
+> **13.09.2026: Update erforderlich.** Die Anmeldung des Basetools ist auf eine neue
 > Adresse umgezogen (`profit-base.online/auth` statt eines eigenen Hostnamens). Eine ältere
 > Installation der App zeigt noch auf die alte Adresse, die es nicht mehr gibt, und kann sich
 > deshalb **gar nicht mehr anmelden**. Einen Übergangsweg gibt es bewusst nicht: installiere die

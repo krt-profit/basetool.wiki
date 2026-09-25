@@ -136,4 +136,4 @@ Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; 
 
 Mehr zu Rollen und Berechtigungen: [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen).
 
-> **Android-App:** Die alten Schnittstellen, über die ältere App-Versionen (vor dem 07.09.2026) Einsätze bearbeitet haben, wurden am 25.09.2026 entfernt — solche Versionen müssen aktualisiert werden. Einsatzleitungen können in der App wieder Mitglieder zu einem Einsatz hinzufügen; dafür braucht es die nächste App-Version nach 0.3.0.
+> **Android-App:** Die alten Schnittstellen, über die ältere App-Versionen (vor dem 07.09.2026) Einsätze bearbeitet haben, wurden am 25.09.2026 entfernt — solche Versionen müssen aktualisiert werden. Einsatzleitungen können in der App wieder Mitglieder zu einem Einsatz hinzufügen; dafür braucht es App-Version **0.3.1** (seit 25.09.2026 auch die Mindestversion).
