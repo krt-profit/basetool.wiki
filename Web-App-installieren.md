@@ -55,10 +55,15 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
   sie beim Abmelden wieder entfernt. Deshalb speichert das Basetool auf dem Gerät nichts davon.
 - **Einmal neu anmelden.** Die installierte App bringt ihre eigene Sitzung mit. Beim ersten Start
   meldest du dich also noch einmal an; danach bleibt die Anmeldung wie im Browser bestehen.
-- **Die Anmeldung bleibt im App-Fenster.** Seit dem 13.09.2026 liegt die Anmeldeseite unter
+- **Die Anmeldeseite bleibt im App-Fenster.** Seit dem 13.09.2026 liegt die Anmeldeseite unter
   derselben Adresse wie das Basetool selbst. Vorher lag sie auf einer eigenen Adresse, und iOS
-  behandelt einen Wechsel der Adresse als Verlassen der App — die Anmeldung konnte dann in einem
-  Browserfenster landen statt in der App. Das kann jetzt nicht mehr passieren.
+  behandelt einen Wechsel der Adresse als Verlassen der App — die Anmeldung landete dann in einem
+  Browserfenster statt in der App.
+- **Die Anmeldung mit Discord kann die App trotzdem verlassen.** Der Schritt zu Discord führt auf
+  Discords eigene Adresse, und dort kann iOS die Bestätigung in Safari oder in der Discord-App
+  öffnen. Kommt sie nicht in die App zurück, siehst du die Meldung, dass der Browser den begonnenen
+  Anmeldevorgang nicht kennt. Dann das Basetool neu öffnen und die Anmeldung vollständig an einem
+  Ort durchführen — siehe [FAQ](FAQ-und-Troubleshooting#die-anmeldung-konnte-nicht-abgeschlossen-werden-weil-dieser-browser-den-begonnenen-anmeldevorgang-nicht-kennt--was-tun).
 - **Sprache.** Die App zeigt das Basetool in der Sprache, die du dort eingestellt hast. Der Name
   unter dem Symbol ist in beiden Sprachen derselbe: „Basetool".
 - **Aktualisierungen bekommst du automatisch.** Es gibt nichts nachzuinstallieren: die App lädt

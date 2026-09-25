@@ -22,9 +22,15 @@ Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Date
 
 Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen Benutzername, Anzeigename oder E-Mail zu deinem Discord-Benutzernamen, deinem Server-Nickname oder deiner Discord-E-Mail passt. Damit kein zweites, doppeltes Konto entsteht, weist das Tool die **Discord-Erstanmeldung** in diesem Fall ab. Lösung: Melde dich mit deinem bestehenden Konto an und **verknüpfe** Discord über die Kontoverwaltung (siehe oben) — danach führt „Mit Discord anmelden" auf genau dieses Konto. Hast du gar kein Konto und der Name kollidiert nur zufällig, wende dich an einen Admin. Details: [Discord-Anmeldung](Discord-Anmeldung#schon-ein-konto-doppelte-registrierung-wird-abgewiesen).
 
+### „Die Anmeldung konnte nicht abgeschlossen werden, weil dieser Browser den begonnenen Anmeldevorgang nicht kennt" — was tun?
+
+Die Anmeldung wurde in einem anderen Browser oder einer anderen App beendet, als in dem sie begonnen hat. Das passiert meist bei „Mit Discord anmelden": Discord öffnet die Bestätigung in der **Discord-App** oder einem anderen Browser, und der kommt danach ohne den angefangenen Anmeldevorgang zurück. Seltener war es eine alte, erneut geöffnete Anmeldeseite oder blockierte Cookies. Dein Konto ist dabei in Ordnung.
+
+**Lösung:** Öffne das Basetool neu (über den Link „Zurück zur Applikation" auf der Fehlerseite oder einfach über die Adresse des Basetools) und melde dich noch einmal an — und zwar **komplett im selben Browser**. Fragt Discord, ob die Anmeldung in der Discord-App geöffnet werden soll, bleib im Browser. Blockiert dein Browser Cookies für das Basetool, lass sie dafür zu.
+
 ### Warum bin ich plötzlich ausgeloggt?
 
-**Mit dem Update vom 22.09.2026 musst du dich einmal neu anmelden** — das ist gewollt: Das
+**Mit dem Update vom 25.09.2026 musst du dich einmal neu anmelden** — das ist gewollt: Das
 Basetool verwendet seitdem ein neues, sichereres Sitzungs-Cookie (siehe
 [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz#das-sitzungs-cookie)), und die alte
 Anmeldung gilt dafür nicht mehr. Danach bleibt es wie gewohnt.
