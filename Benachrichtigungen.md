@@ -9,6 +9,7 @@ Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — nie
 Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene Benachrichtigungen hast, zeigt die Glocke einen Zähler (ab 100 als „99+").
 
 - **Zähler bleibt aktuell:** Trifft eine neue Benachrichtigung ein, aktualisiert sich die Glocke sofort, ohne dass du die Seite neu lädst. Bricht die Live-Verbindung einmal ab, holt die Glocke den Stand regelmäßig selbst nach (spätestens nach einer Minute) — der Zähler kann also nicht dauerhaft veralten. Du musst dafür nichts tun.
+- **Abgelaufene Anmeldung:** Ist deine Anmeldung abgelaufen, versucht ein offener Tab nicht mehr fortlaufend, die Live-Verbindung neu aufzubauen. Er prüft einmal, ob du noch angemeldet bist, und führt dich dann zur Anmeldung.
 - **Aufklappliste:** Ein Klick auf die Glocke öffnet eine Liste mit deinen jüngsten Benachrichtigungen; einzelne kannst du dort als gelesen markieren oder löschen.
 - **Alle als gelesen markieren:** Im Kopf der Liste markierst du alle ungelesenen Benachrichtigungen auf einen Schlag als gelesen — der Zähler verschwindet.
 - **Alle anzeigen:** führt zur Übersichtsseite.
