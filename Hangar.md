@@ -98,6 +98,10 @@ Als normales Mitglied siehst und bearbeitest du **nur deine eigenen** Schiffe. *
 
 Du siehst **nie** den Hangar einer fremden Org-Einheit. Als Eigentümer siehst und bearbeitest du deine eigenen Schiffe aber immer — auch nach einem Wechsel der Org-Einheit oder ganz ohne Mitgliedschaft.
 
+## Protokoll
+
+Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
+
 ## Konflikte beim Speichern
 
 Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt („Konflikt: Jemand war schneller"). Lade über „Aktuelle Werte laden" den aktuellen Stand und speichere erneut.
