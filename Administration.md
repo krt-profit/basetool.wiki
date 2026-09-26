@@ -13,6 +13,7 @@ Die durchsuchbare Liste **„Mitgliederverwaltung"**; über das Bearbeiten-Symbo
 
 - **Rang** (1–12 für Offiziere, 13–20 für KRT-Mitglieder),
 - **Anzeigename** und **Beschreibung**, Beitrittsdatum,
+- das **RSI-Handle** des Mitglieds — hier nur lesbar, pflegen kann es nur das Mitglied selbst in seinem Profil; hilfreich, wenn eine verbundene Anwendung ein fremdes Konto meldet,
 - die **Staffel-Zuordnung**: ein Mitglied kann **bis zu zwei Staffeln** zugewiesen bekommen, jede mit eigenen Rollen **Logistiker** und **Einsatz-Manager**.
 
 Die Rollen Logistiker und Einsatz-Manager werden **je Staffel** in „Mitglied bearbeiten" gesetzt (Abschnitt „Staffeln"); die **Staffel-Spalte** der Liste zeigt **beide** Staffeln. Speichern gleicht die Staffelmitgliedschaften in einem Schritt ab (Hinzufügen, Entfernen, Rollen). Die Rollen für ein **Spezialkommando** werden nicht hier, sondern auf der jeweiligen SK-Detailseite gesetzt; die Edit-Form verlinkt die SK-Mitgliedschaften eines Nutzers. Mehr zum Org-Modell: [Organisation](Organisation).
@@ -55,6 +56,7 @@ Du öffnest es auf der Zeile des **doppelten** Kontos und wählst im Dialog das 
 
 - **Es wandert mit**, was dem doppelten Konto *gehört*: Bestand im [Lager](Lager), Schiffe im [Hangar](Hangar), [persönliches Inventar](Persoenliches-Inventar) und Baupläne, Einheiten-Mitgliedschaften und Positionen im [Organigramm](Organigramm), Anmeldungen zu [Einsätzen](Einsätze), Zuweisungen in [Warenaufträgen](Warenauftraege), Angebote und Interessen der [Materialbörse](Materialboerse), Bank-Berechtigungen, [Benachrichtigungen](Benachrichtigungen) und Bewertungsstufen.
 - **Es bleibt stehen**, was festhält, *wer etwas getan hat*: das Aktivitätsprotokoll, wer gewährt, beantragt, entschieden oder ausgezahlt hat, und die Zustimmung zu den Nutzungsbedingungen. Diese Einträge umzuhängen würde keine Identität reparieren, sondern die Geschichte fälschen.
+- **Das RSI-Handle** wandert mit, wenn das bleibende Konto keins hat. Haben beide eins, gilt das des bleibenden Kontos, das andere entfällt.
 - **Die Discord-Anmeldung wechselt** auf das bleibende Konto — auch in Keycloak. Danach landet das Mitglied mit seinem Discord-Login wieder auf seinem ursprünglichen Konto.
 - **Das doppelte Konto wird entfernt**, in der Mitgliederliste und in Keycloak.
 
@@ -102,7 +104,8 @@ Die Warteschlange der Anträge von Mitgliedern auf Löschung ihres Kontos, **äl
 
 Findet jede Stelle, an der ein Name vorkommt — auch dort, wo kein Konto verknüpft ist: externe
 Einsatzteilnehmer, Übergabe-Empfänger in [Warenaufträgen](Warenauftraege), Organigramm-Platzhalter,
-Notizen, Buchungsgründe, Ablehnungsbegründungen.
+Notizen, Buchungsgründe, Ablehnungsbegründungen. Bei Mitgliedern durchsucht sie Benutzername,
+Anzeigename, Discord-Serverspitzname und RSI-Handle.
 
 **Vor jeder Auskunfts-, Berichtigungs- oder Löschanfrage ausführen**, auch bei Anfragen von
 Mitgliedern: eine Korrektur, die eines von vier Vorkommen ändert, ist keine Korrektur.
