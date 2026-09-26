@@ -74,6 +74,10 @@ Ein kleiner Satz Crafting-Baupläne ist auf jedem Star-Citizen-Account von Anfan
 
 > Die zentrale, gesyncte Bauplan-Datenbank (welche Zutat welchen Stat liefert) pflegt der Admin unter [Administration](Administration) — das ist getrennt von deiner persönlichen Liste „freigeschalteter“ Baupläne hier.
 
+### Protokoll
+
+Jede Änderung an Bauplänen wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: hinzufügen (auch mehrere auf einmal), Erwerbsdatum oder Notiz ändern, entfernen, alle entfernen, Import, die globale Freigabe und die Standard-Baupläne samt ihrer Vergabe — egal ob über die Web-Oberfläche, die App oder durch einen Admin. Der Text einer Notiz wird dabei nie mitgeschrieben, nur dass sie sich geändert hat.
+
 ## Meine Blaupausen allen zur Verfügung stellen
 
 Standardmäßig zählen deine Baupläne in den Verfügbarkeitsansichten ([Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit) und Abdeckung bei [Item-Aufträgen](Warenauftraege)) **nur für die Org-Einheiten, in denen du Mitglied bist**.
