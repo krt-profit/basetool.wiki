@@ -28,6 +28,9 @@
 - [Leitung](Leitung)
 - [Beförderungssystem](Befoerderungssystem)
 
+**Ressourcen**
+- [Star-Citizen-Links](Star-Citizen-Links)
+
 **Bank & Benachrichtigungen**
 - [Kartellbank](Kartellbank)
 - [Benachrichtigungen](Benachrichtigungen)
