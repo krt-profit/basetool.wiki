@@ -23,6 +23,15 @@ Für jede verbundene Anwendung:
 - **Die Anwendung darf** – die Berechtigungen, die sie hat.
 - **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC).
 
+## Was eine Anwendung an deinen Daten ändern darf
+
+Eine Anwendung mit der Berechtigung „Blueprints ändern" kann Blueprints zu deiner Liste hinzufügen und daraus entfernen. Dabei gelten feste Regeln:
+
+- **Standard-Blueprints** kann keine Anwendung entfernen.
+- **Was du im Web oder auf einem anderen Gerät entfernt hast**, trägt eine Anwendung nicht einfach wieder ein. Sie muss dich vorher fragen; erst mit deiner Zustimmung darf sie den Eintrag zurückholen.
+- **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser. (Die Bestätigungsseite folgt.)
+- **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
+
 ## Trennen
 
 Beides fragt vorher nach und wirkt sofort:
