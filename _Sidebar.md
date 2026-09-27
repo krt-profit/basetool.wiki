@@ -21,6 +21,7 @@
 **Handel & Persönlich**
 - [Handel](Materialien)
 - [Persönliches Inventar](Persoenliches-Inventar)
+- [Verbundene Anwendungen](Verbundene-Anwendungen)
 
 **Organisation**
 - [Organisation](Organisation)
