@@ -21,7 +21,8 @@ Jeder Rechner und jedes Gerät, auf dem die Anwendung läuft, ist eine eigene **
 Für jede verbundene Anwendung:
 
 - **Die Anwendung darf** – die Berechtigungen, die sie hat.
-- **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC).
+- **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC). Eine neu verbundene Installation ist beim ersten Aufruf mit **„Neu"** hervorgehoben.
+- **Letzte Änderungen** – die zehn letzten Änderungen der Anwendung an deinen Blueprints, deinem Lager und deinem Hangar, mit Zeit und Eintrag; zurückgenommene sind markiert.
 
 ## Was eine Anwendung an deinen Daten ändern darf
 
@@ -29,7 +30,7 @@ Eine Anwendung mit der Berechtigung „Blueprints ändern" kann Blueprints zu de
 
 - **Standard-Blueprints** kann keine Anwendung entfernen.
 - **Was du im Web oder auf einem anderen Gerät entfernt hast**, trägt eine Anwendung nicht einfach wieder ein. Sie muss dich vorher fragen; erst mit deiner Zustimmung darf sie den Eintrag zurückholen.
-- **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser. (Die Bestätigungsseite folgt.)
+- **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)).
 - **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
 
 Eine Anwendung mit der Berechtigung „Lager ändern" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
@@ -47,6 +48,15 @@ Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen**
 - **Was du im Web gelöscht hast**, legt sie nur nach Rückfrage bei dir wieder an.
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
+
+## Große Änderungen bestätigen
+
+Will eine Anwendung auf einmal viele Einträge entfernen, zeigt sie dir einen Link. Er öffnet die Seite **„Große Änderung bestätigen"**:
+
+- Du siehst, welche Anwendung was ändern will und wie viele Einträge betroffen wären. Bis dahin ist nichts geändert.
+- **„Bestätigen"** wendet die Änderung an; sie steht danach wie jede andere unter „Letzte Änderungen" und lässt sich zurücknehmen.
+- **„Verwerfen"** lässt alles, wie es ist.
+- Der Link gilt 30 Minuten und nur einmal. Hast du die Anwendung inzwischen getrennt, lässt sich die Änderung nicht mehr bestätigen.
 
 ## Änderungen zurücknehmen
 
