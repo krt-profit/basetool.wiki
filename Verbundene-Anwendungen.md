@@ -80,6 +80,8 @@ Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
 - Das Zurücknehmen steht im Audit-Protokoll.
 
+Nach einer fehlerhaften oder bösartigen Version einer Anwendung kann auch die **Administration** deren Änderungen bei allen Mitgliedern auf einmal zurücknehmen, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
+
 ## Trennen
 
 Beides fragt vorher nach und wirkt sofort:

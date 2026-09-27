@@ -51,6 +51,7 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | **Löschantrag** gestellt | Alle **Admins** — mit dem Namen des Mitglieds, damit sie den Antrag bearbeiten können. Siehe [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz). |
 | **Löschantrag abgelehnt** | Das **Mitglied**, das ihn gestellt hat — mit dem Hinweis, wo es die Begründung findet. |
 | **Neue Anwendung verbunden** | Das **Mitglied**, mit dessen Konto sich eine neue Installation einer Anwendung (z. B. VerseKit) verbunden hat — mit dem Namen der Anwendung, damit dir eine Verbindung auffällt, die du nicht selbst hergestellt hast. Unter [Verbundene Anwendungen](Verbundene-Anwendungen) ist die neue Installation markiert, bis du die Seite öffnest. |
+| **Änderungen einer Anwendung zurückgenommen** | Jedes **Mitglied**, bei dem die Administration die Änderungen einer Anwendung zurückgenommen hat — einmal je Lauf, mit dem Namen der Anwendung und der Zahl der zurückgesetzten Einträge. Siehe [Verbundene Anwendungen](Verbundene-Anwendungen#änderungen-zurücknehmen). |
 
 Welche Auslöser konkret aktiv sind, hängt von den vorkonfigurierten und von Admins gepflegten Regeln ab.
 
@@ -83,7 +84,7 @@ Ein Klick auf **Bearbeiten** füllt das Formular darunter mit allen Werten der R
 
 Unter der Liste sitzt das Formular **„Regel anlegen"** (beim Bearbeiten vorbefüllt). Es hat diese Felder:
 
-- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört. Sie enthält alle dreizehn Ereignisse des Tools: Aufträge, Buchungsanträge der Bank, Discord-Registrierung, Materialbörse, Kontolöschung und neue verbundene Anwendungen.
+- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört. Sie enthält alle vierzehn Ereignisse des Tools: Aufträge, Buchungsanträge der Bank, Discord-Registrierung, Materialbörse, Kontolöschung, neue verbundene Anwendungen und von der Administration zurückgenommene Änderungen einer Anwendung.
 - **Benachrichtigungstyp** — Auswahlliste, welche Benachrichtigung beim Auslösen erstellt wird. Bei den Buchungsanträgen gibt es je eine Fassung für die antragstellende Person und eine für die Kontoverantwortlichen.
 - **Beschreibung** — kurzer Freitext, der die Regel in der Liste erklärt.
 - **Aktiv** — Schalter, der die Regel scharfschaltet oder pausiert, ohne sie zu löschen.
@@ -100,7 +101,7 @@ Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen
 | **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter bzw. OL-Mitglieder — je nach Kontoart). |
 | **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde, oder der Anbieter, an dessen Materialbörse-Angebot jemand Interesse angemeldet hat). |
 
-Die letzten drei Arten brauchen keine weiteren Angaben — wer gemeint ist, ergibt sich aus dem Ereignis, und die Zeile sagt das auch. Sie wirken deshalb nur bei Ereignissen, die ein Bankkonto bzw. eine angesprochene Person mitbringen (Buchungsanträge, Materialbörse, Kontolöschung, neue verbundene Anwendungen); an einer Auftrags-Regel treffen sie niemanden.
+Die letzten drei Arten brauchen keine weiteren Angaben — wer gemeint ist, ergibt sich aus dem Ereignis, und die Zeile sagt das auch. Sie wirken deshalb nur bei Ereignissen, die ein Bankkonto bzw. eine angesprochene Person mitbringen (Buchungsanträge, Materialbörse, Kontolöschung, verbundene Anwendungen); an einer Auftrags-Regel treffen sie niemanden.
 
 Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.
 
