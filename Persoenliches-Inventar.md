@@ -49,7 +49,7 @@ Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe b
 
 ### Detailbereich
 
-Der Detailbereich zeigt Produktname, **„Erhalten am"** (in deiner Lokalzeit), eine Notiz (**„Notiz bearbeiten"**) und **„Entfernen"** sowie unter **„Zutaten & Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert).
+Der Detailbereich zeigt Produktname, **„Erhalten am"** (in deiner Lokalzeit), die **Herkunft** (von Hand hinzugefügt, Datei-Import, Standard-Blueprint oder aus dem Spiel-Log einer verbundenen Anwendung — dann mit deren Namen, etwa „Herkunft: Spiel-Log über versekit"; Einträge von vor September 2026 haben keine), eine Notiz (**„Notiz bearbeiten"**) und **„Entfernen"** sowie unter **„Zutaten & Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert).
 
 ### Alle Baupläne entfernen
 
