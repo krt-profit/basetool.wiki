@@ -48,6 +48,16 @@ Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen**
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
 
+## Änderungen zurücknehmen
+
+Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung in einem gewählten Zeitraum geändert hat – von der letzten Stunde bis zu 90 Tagen:
+
+- Blueprints, Lagerposten und Schiffe bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum.
+- **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf.
+- **Materialbörse-Angebote**, die durch eine Ausbuchung gekürzt oder entfernt wurden, kommen nicht zurück.
+- Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
+- Das Zurücknehmen steht im Audit-Protokoll.
+
 ## Trennen
 
 Beides fragt vorher nach und wirkt sofort:
