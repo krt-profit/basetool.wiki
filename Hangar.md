@@ -53,6 +53,10 @@ Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Nicht erkannt** und **Duplikate übersprungen** mit aufklappbaren Listen („Nicht erkannte Schiffe", „Übersprungene Duplikate").
 
+### Verbundene Anwendungen
+
+Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie.
+
 ## Hangar leeren
 
 Sektion **„Hangar leeren"** — der Knopf **„Alle Schiffe löschen"** entfernt alle deine eigenen Schiffe (nicht die fremder Mitglieder). Erfordert eine Bestätigung im Dialog („Ja, alle löschen") und lässt sich nicht rückgängig machen.
@@ -100,7 +104,7 @@ Du siehst **nie** den Hangar einer fremden Org-Einheit. Als Eigentümer siehst u
 
 ## Protokoll
 
-Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
+Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App, eine verbundene Anwendung oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
 
 ## Konflikte beim Speichern
 

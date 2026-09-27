@@ -40,6 +40,14 @@ Eine Anwendung mit der Berechtigung „Lager ändern" kann die Menge deiner **pe
 - **Reservierte Mengen** für einen Auftrag oder eine Mission nimmt keine Anwendung weg.
 - **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren.
 
+Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen** Schiffe ab:
+
+- Beim ersten Abgleich **ordnet sie ihre Schiffe deinen vorhandenen zu**, bevor sie neue anlegt. Jede Installation macht das für sich, damit sich zwei Geräte nicht in die Quere kommen.
+- Ändern oder löschen darf sie ein Schiff nur mit dem Stand, den sie **zuletzt gesehen** hat. Hast du es inzwischen im Web geändert, muss sie neu abgleichen.
+- **Was du im Web gelöscht hast**, legt sie nur nach Rückfrage bei dir wieder an.
+- Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
+- **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
+
 ## Trennen
 
 Beides fragt vorher nach und wirkt sofort:
