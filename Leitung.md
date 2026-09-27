@@ -2,7 +2,15 @@
 
 Die Seite **Leitung** (Sidebar → *Organisation* → **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
-Die Seite zeigt dir immer nur die **Einheiten und Ränge, die du selbst verwalten darfst**. Verwaltest du gerade keine Einheit, erscheint stattdessen der Hinweis „Du verwaltest derzeit keine Einheiten.“
+Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darunter liegt**:
+
+- Als **Staffelleiter** (oder Kommandoleiter, Stellvertreter, Ensign) siehst du **nur deine eigene Staffel**.
+- Als **SK-Leiter** siehst du **nur dein eigenes SK**.
+- Als **Bereichsleiter**, **-koordinator** oder **-operator** siehst du **deinen Bereich** mit allen seinen **Staffeln und SKs**.
+- Als **OL-Mitglied** siehst du **alles** — die Organisationsleitung, alle Bereiche, Staffeln und SKs.
+- **Admins** sehen ebenfalls alles.
+
+Sehen heißt nicht ändern: Was du bearbeiten darfst, richtet sich weiter nach der Delegationskette unten. Ränge, die du nicht vergeben darfst, werden nur als Markierung angezeigt (z. B. „Staffelleiter“), ohne Auswahlfeld. Leitest du gerade keine Einheit, erscheint stattdessen der Hinweis „Du verwaltest derzeit keine Einheiten.“
 
 **Wer hat Zugriff?** Die Leitung-Seite ist **Offizieren und Admins** vorbehalten. Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — tragen die Offizier-Rolle und kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (in der Seitenleiste taucht der Punkt „Leitung“ für sie gar nicht auf).
 
@@ -15,11 +23,11 @@ Die Delegationskette ist fest und wird serverseitig erzwungen — um einen Rang 
 - Ein **Staffelleiter** verwaltet die **Kommandoleiter**, **Stellvertreter** und **Ensigns** seiner Staffel und legt deren **Kommandogruppen** an (höchstens vier je Staffel).
 - **Admins** dürfen alles vergeben.
 
-Dadurch sieht ein Bereichsleiter nur die Staffeln und SKs seines Bereichs, ein Staffelleiter nur seine eigene Staffel, und ein Admin die gesamte Organisation.
+**Den eigenen Rang ändern darf nur ein Admin.** Niemand sonst kann sich selbst zum Staffelleiter (oder zu irgendeinem anderen Rang) machen, sich selbst herabstufen oder sich aus einer Leitung entfernen — auch nicht, wenn er den Rang für andere vergeben dürfte. Deine eigene Zeile erscheint deshalb immer nur mit ihrer Rang-Markierung, ohne Auswahl und ohne Entfernen-Knopf.
 
 ## Aufbau der Seite
 
-Die Seite ist nach **Ebenen** gegliedert. Sichtbar sind nur die Abschnitte, in denen du selbst etwas verwalten darfst:
+Die Seite ist nach **Ebenen** gegliedert. Sichtbar sind nur die Abschnitte mit Einheiten, die du leitest oder die unter deiner Leitung liegen:
 
 - **Organisationsleitung** — die OL-Einheiten mit ihren OL-Mitgliedern und dem **Grand Admiral**.
 - **Bereiche** — deine Bereiche mit Bereichsleitern, -koordinatoren und -operatoren.
@@ -53,6 +61,8 @@ In einer Staffel hat jede Zeile der Mitgliederliste eine direkte **Rang-Auswahl*
 
 So kannst du je Mitglied den Rang setzen oder zurück auf „Mitglied“ entfernen und zugleich die Gruppenzuordnung pflegen.
 
+Zeilen, deren Rang du nicht ändern darfst, zeigen statt der Klappmenüs nur den **aktuellen Rang** und die Kommandogruppe: deine eigene Zeile, alle Zeilen einer Staffel, die du nur siehst (etwa als OL-Mitglied), und als Bereichsleiter die Kommandoleiter, Stellvertreter und Ensigns (die verwaltet der Staffelleiter).
+
 ## Kommandogruppen verwalten
 
 Oberhalb der Mitgliederliste einer Staffel liegt die **Kommandogruppen-Verwaltung**. Jede Staffel kann **höchstens vier** Kommandogruppen haben:
@@ -74,7 +84,7 @@ Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistik
 
 ## Was außerdem wichtig ist
 
-- **Keine Selbstbeförderung.** Auf keiner Ebene kannst du dir den Rang geben, den du selbst hältst oder einen höheren — die Vergabe greift immer nur eine Stufe nach unten.
+- **Keine Selbstbeförderung.** Auf keiner Ebene kannst du deinen eigenen Rang setzen, ändern oder entfernen — die Vergabe greift immer nur eine Stufe nach unten und immer nur für andere. Den eigenen Rang ändert ausschließlich ein Admin.
 - **Alles wird protokolliert.** Jede Vergabe, Änderung oder Entfernung eines Rangs landet im Audit-Bereich **Rollen & Mitglieder** (siehe [Administration](Administration)).
 - **Automatische Spiegelung ins Organigramm.** Kontogebundene Sitze, die hier vergeben werden, erscheinen automatisch im [Organigramm](Organigramm) — dort werden sie nur noch **lesend** gespiegelt; frei eingetragene Halter ohne Account bleiben im Organigramm weiterhin pflegbar.
 - **Freitext-Einträge werden übernommen, nicht dupliziert.** Wird ein Posten hier mit einem Account besetzt und existiert dort bereits ein **gleichnamiger Freitext-Eintrag** (ein Platzhalter für dieselbe Person, bevor sie einen Account hatte), wird dieser automatisch in den kontogebundenen Sitz umgewandelt — es bleibt keine Dublette stehen, die man von Hand löschen müsste.
