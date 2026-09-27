@@ -10,7 +10,7 @@ Das Verbinden startest du in der Anwendung selbst:
 
 1. Die Anwendung zeigt dir einen kurzen Code und die Adresse der Code-Seite im Basetool.
 2. Du öffnest die Seite, meldest dich wie gewohnt an und **tippst den Code selbst ein**.
-3. Du siehst, was die Anwendung darf – jede Berechtigung einzeln, z. B. „Blueprints lesen" oder „Lagerbestände ein- und ausbuchen" – und stimmst zu.
+3. Du siehst, was die Anwendung darf – jede Berechtigung einzeln, z. B. „Blueprints lesen" oder „Lagerbestände ein- und ausbuchen" – und stimmst zu. Über der Liste steht noch einmal eine Warnung mit dem **Code dieser Anmeldung**: Er muss genau der Code sein, den die Anwendung auf deinem PC gerade zeigt. Stimmt er nicht oder hast du die Anmeldung gar nicht selbst gestartet, klicke auf **„Ablehnen"**.
 
 > **Achtung:** Gib nur einen Code ein, den du gerade selbst in der Anwendung auf deinem PC gestartet hast. Schickt dir jemand einen Link, in dem der Code schon steckt, oder bittet dich, einen Code einzugeben, verbindest du damit **seine** Anwendung mit **deinem** Konto – öffne so einen Link nicht und stimme nicht zu.
 
