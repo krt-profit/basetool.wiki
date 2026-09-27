@@ -4,7 +4,7 @@ Die Administration (Sidebar-Gruppe **„Administration"**) ist **nur für Admins
 
 Visueller Hinweis: Auf den meisten Admin-Seiten trägt die Kopfzeile ein kleines **ADMIN**-Abzeichen. Das ist nur ein Hinweis — die Berechtigung prüft der Server.
 
-Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inhalte** (Mitgliederverwaltung, Spezialkommandos, Organisationsstruktur, Information, Nutzungsbedingungen), **Stammdaten** (Missionsdaten, Orte, Schiffsdaten, Materialien, Material-Aliase, Blueprints, Standard-Blueprints, UEX-Daten, P4K-Import), **Bank** (Bank-Reset) und **System & Daten** (Audit-Logs, Systemeinstellungen, Benachrichtigungsregeln, Sync-Berichte, Discord-Registrierungen, Löschanträge, Personensuche, Persönliche Inventare, Pers. Blueprints (Admin)). Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inhalte** (Mitgliederverwaltung, Spezialkommandos, Organisationsstruktur, Information, Nutzungsbedingungen), **Stammdaten** (Missionsdaten, Orte, Schiffsdaten, Materialien, Material-Aliase, Blueprints, Standard-Blueprints, UEX-Daten, P4K-Import), **Bank** (Bank-Reset) und **System & Daten** (Audit-Logs, Systemeinstellungen, Verbundene Anwendungen, Benachrichtigungsregeln, Sync-Berichte, Discord-Registrierungen, Löschanträge, Personensuche, Persönliche Inventare, Pers. Blueprints (Admin)). Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Benutzer & Inhalte
 
@@ -205,6 +205,16 @@ Globale Konfiguration (alles in einem Formular):
 - **Beförderungssystem pro Staffel** — schaltet das gesamte [Beförderungssystem](Befoerderungssystem) je Staffel an/aus (Daten bleiben beim Deaktivieren erhalten).
 - **Auftragsbearbeitung pro Staffel** — legt fest, welche Staffeln als **verantwortliche (bearbeitende) Einheit** eines [Warenauftrags](Warenauftraege) wählbar sind.
 - **Auftragsbearbeitung pro Spezialkommando** — legt fest, welche SKs Aufträge abarbeiten dürfen (SKs anderer Bereiche können Aufträge aufgeben, aber nicht bearbeiten).
+
+### Verbundene Anwendungen
+Hier legst du fest, welche Anwendungen außerhalb des Basetools — etwa VerseKit oder der SC Extractor — Daten mit dem Basetool austauschen dürfen. Mitglieder verbinden eine solche Anwendung selbst und bestätigen dabei jede Berechtigung einzeln; ohne Eintrag hier lehnt das Basetool jede Anfrage der Anwendung ab.
+
+- **Datenaustausch ein/aus** — der globale Schalter oben auf der Seite. Ausgeschaltet lehnt das Basetool jede Anfrage jeder Anwendung ab, für alle Mitglieder. Beide Richtungen fragen vorher nach.
+- **Anwendung registrieren** — Client-ID (so, wie die Anwendung in Keycloak heißt; danach nicht mehr änderbar), Name, Berechtigungen, optional eine **Mindestversion** (ältere Versionen werden abgelehnt), ein Link zu **Datenschutz und Sicherheitskontakt** und eigene **Limits** (Anfragen pro Minute, Schreibzugriffe pro Tag, jeweils je Mitglied). Leer bleiben die Standardwerte: 120 Anfragen pro Minute, 500 Schreibzugriffe pro Tag.
+- **Bearbeiten** — zusätzliche Berechtigungen fragen vorher nach. Eine Anwendung kann neue Berechtigungen erst nutzen, wenn ein Mitglied sie beim nächsten Verbinden bestätigt.
+- **Sperren / Freigeben** — Sperren fragt vorher nach und wirkt sofort für alle Mitglieder; Freigeben stellt den Zugang wieder her. Löschen lässt sich eine Anwendung nicht.
+
+Jede Änderung landet im [Audit-Log](#audit-logs) unter „Verbundene Anwendungen".
 
 ### Benachrichtigungsregeln
 Der Regel-Editor für die [Benachrichtigungen](Benachrichtigungen). Pro Regel legst du fest, welches Ereignis sie auslöst und über Selektoren (z. B. eine Rolle, eine auf die Einheit bezogene Rolle oder ein konkreter Nutzer), wer benachrichtigt wird. Regeln lassen sich im laufenden Betrieb anlegen, bearbeiten, an-/abschalten und löschen — auch die vorkonfigurierten. Alle Auswahllisten zeigen Klartext statt technischer Namen. Ausführlich: [Benachrichtigungen → Regeln verwalten](Benachrichtigungen#regeln-verwalten-admins).
