@@ -24,7 +24,7 @@ Ein Angebot entsteht aus einem deiner eigenen **Lager**-Posten:
 
 Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfläche **„Material anbieten"**. Dort legst du zuerst mit dem Umschalter **Material / Item** fest, welche Art von Posten du anbieten willst (Standard: Material) — die Auswahlliste zeigt dann nur deine freigebbaren **Material**- bzw. **Item**-Lagerposten — und suchst darin den passenden Posten heraus. Die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst; ein Wechsel der Art setzt eine bereits getroffene Auswahl zurück.
 
-Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Menge darf den Lagerbestand nie übersteigen: Sinkt der Bestand (Ausbuchen, Umbuchen, Übergabe), schrumpft das Angebot automatisch mit. Material und Qualität kommen immer aus dem Lager-Posten. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
+Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Menge darf den Lagerbestand nie übersteigen: Sinkt der Bestand (Ausbuchen, Umbuchen, Übergabe, Produktion), schrumpft das Angebot automatisch mit. Verschwindet der Lager-Posten ganz — weil du alles ausbuchst oder umbuchst, das Lager geleert oder ein Konto gelöscht wird —, verschwindet auch das Angebot. Steigt der Bestand später wieder, wächst das Angebot **nicht** von selbst mit. Material und Qualität kommen immer aus dem Lager-Posten. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
 
 ## Items anbieten
 
@@ -138,6 +138,6 @@ Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, Filter, Auswahl eines Ei
 
 ## Gut zu wissen
 
-- Alle Änderungen — Angebote (Freigeben, Deaktivieren, Bearbeiten, Interesse an-/abmelden) **und** Gesuche (Einstellen, Bearbeiten, Zurückziehen, „Ich kann liefern" an-/abmelden) — werden im Audit-Log der [Administration](Administration) protokolliert (Bereich „Materialbörse"). Es werden nur sachliche Angaben gespeichert — nie der Bemerkungs-/Beschreibungstext, kein Name und kein Standort.
+- Alle Änderungen — Angebote (Freigeben, Deaktivieren, Bearbeiten, Interesse an-/abmelden) **und** Gesuche (Einstellen, Bearbeiten, Zurückziehen, „Ich kann liefern" an-/abmelden) — werden im Audit-Log der [Administration](Administration) protokolliert (Bereich „Materialbörse"). Das gilt auch, wenn eine Lagerbewegung ein Angebot kürzt („Angebot durch Bestandsänderung gekürzt") oder mitnimmt („Angebot durch Bestandsänderung entfernt"); der Eintrag nennt den Anlass, etwa Ausbuchung, Übergabe oder Produktion. Es werden nur sachliche Angaben gespeichert — nie der Bemerkungs-/Beschreibungstext, kein Name und kein Standort.
 - Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 - Bearbeitest du dasselbe Angebot parallel zu jemand anderem, erscheint der Hinweis „Konflikt: Jemand war schneller" — über „Aktuelle Werte laden" holst du den aktuellen Stand.
