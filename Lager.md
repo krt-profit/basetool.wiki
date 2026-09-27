@@ -143,6 +143,27 @@ Abgebrochen wird dagegen **komplett** (es wird dann gar nichts umgebucht), wenn 
 
 Die Option **„Mit vorhandenem Bestand zusammenführen"** gilt wie beim einzelnen Umbuchen für diese eine Buchung und wird auf jeden verschobenen Eintrag angewendet.
 
+### Einheit eines persönlichen Eintrags ändern
+
+Einen **eigenen persönlichen** Eintrag kannst du nachträglich einer anderen Einheit zuordnen — oder
+gar keiner. Das geht in „Mein Lager" über **„Einheit ändern"** in der Zeile des Eintrags oder für
+mehrere auf einmal über **„Markierte: Einheit ändern"**. Zur Auswahl stehen alle Einheiten, denen du
+direkt angehörst (Staffel, Spezialkommando, Bereich, Organisationsleitung), und **„Keine Einheit"**;
+vorbelegt ist die aktuelle Einheit des Eintrags.
+
+Die Einheit entscheidet, wer den Eintrag außer dir sieht: Mitglieder mit Bearbeitungsrecht in dieser
+Einheit können ihn dann sehen und ändern, **ohne Einheit siehst nur du ihn**. Der Dialog weist vor dem
+Bestätigen darauf hin.
+
+- Geteilte Einträge wechseln ihre Einheit weiterhin nur durchs [Umbuchen](#der-umbuchen-dialog).
+  Steckt in einer Auswahl ein geteilter oder fremder Eintrag, wird **gar nichts** geändert.
+- Einträge, die schon die gewählte Einheit tragen, werden übersprungen; die Rückmeldung nennt beide
+  Zahlen.
+- Wie beim Umbuchen kann der Eintrag mit passendem Bestand der neuen Einheit zusammengeführt werden
+  (bei Stück-Einträgen automatisch, bei SCU nur auf Wunsch). Einträge, die auf der
+  [Materialbörse](Materialboerse) stehen, werden nie zusammengeführt.
+- Jede Änderung steht im Audit-Log des Lagers.
+
 ### Bearbeiten je Eintrag
 
 Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeile bearbeiten — ohne Umweg über ein eigenes Formular:
@@ -151,6 +172,7 @@ Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeil
 - **Notiz** — über das Stift-Symbol legst du eine Notiz an oder bearbeitest sie; eine vorhandene Notiz wird unter dem Eintrag angezeigt.
 - **Ausbuchen** — das Ausbuchen-Symbol öffnet den oben beschriebenen [Ausbuchen-Dialog](#der-ausbuchen-dialog) für genau diesen Eintrag.
 - **Umbuchen** — das Doppelpfeil-Symbol öffnet den [Umbuchen-Dialog](#der-umbuchen-dialog) für genau diesen Eintrag (Ort/Nutzer oder Persönlich ↔ Lager).
+- **Einheit ändern** — nur bei deinen eigenen persönlichen Einträgen in „Mein Lager"; siehe [Einheit eines persönlichen Eintrags ändern](#einheit-eines-persönlichen-eintrags-ändern).
 - **Für Börse freigeben** — der Haken „Für Börse" stellt den Eintrag auf die [Materialbörse](Materialboerse) (öffnet den Bemerkung-Dialog); der Status daneben zeigt „Auf Börse" oder „privat". Der Haken sitzt an **Material- und Item-Einträgen**: bei einem Item entsteht ein bestandsgedecktes Item-Angebot (ohne Qualität), sonst ein Material-Angebot. Der **Standort** wird dabei nie an die Börse übertragen.
 
 Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
@@ -180,6 +202,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 |---|:-:|:-:|:-:|:-:|
 | Lager ansehen | x | x | x | x |
 | Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x | x |
+| Einheit eigener persönlicher Einträge ändern | x | x | x | x |
 | Bestände der Org-Einheit verwalten | | x | x | x |
 | Globales Lager leeren | | | | x |
 
