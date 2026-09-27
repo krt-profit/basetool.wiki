@@ -32,6 +32,14 @@ Eine Anwendung mit der Berechtigung „Blueprints ändern" kann Blueprints zu de
 - **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser. (Die Bestätigungsseite folgt.)
 - **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
 
+Eine Anwendung mit der Berechtigung „Lager ändern" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
+
+- Sie nennt dabei die Menge, die sie **zuletzt gesehen** hat. Hat sich der Posten inzwischen im Web oder auf einem anderen Gerät geändert, wird nichts gebucht und die Anwendung muss neu abgleichen.
+- **Mehr Bestand** wird als neuer persönlicher Posten eingebucht, noch ohne Staffel – die Staffel kannst du danach im Lager zuordnen.
+- **Weniger Bestand** wird so ausgebucht wie im Lager. Liegt auf dem Posten ein Angebot in der Materialbörse, wird es gekürzt oder entfernt; das steht im Audit-Protokoll der Materialbörse.
+- **Reservierte Mengen** für einen Auftrag oder eine Mission nimmt keine Anwendung weg.
+- **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren.
+
 ## Trennen
 
 Beides fragt vorher nach und wirkt sofort:
