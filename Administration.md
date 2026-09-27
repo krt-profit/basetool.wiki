@@ -213,6 +213,8 @@ Hier legst du fest, welche Anwendungen außerhalb des Basetools — etwa VerseKi
 - **Anwendung registrieren** — Client-ID (so, wie die Anwendung in Keycloak heißt; danach nicht mehr änderbar), Name, Berechtigungen, optional eine **Mindestversion** (ältere Versionen werden abgelehnt), ein Link zu **Datenschutz und Sicherheitskontakt** und eigene **Limits** (Anfragen pro Minute, Schreibzugriffe pro Tag, jeweils je Mitglied). Leer bleiben die Standardwerte: 120 Anfragen pro Minute, 500 Schreibzugriffe pro Tag.
 - **Bearbeiten** — zusätzliche Berechtigungen fragen vorher nach. Eine Anwendung kann neue Berechtigungen erst nutzen, wenn ein Mitglied sie beim nächsten Verbinden bestätigt.
 - **Sperren / Freigeben** — Sperren fragt vorher nach und wirkt sofort für alle Mitglieder; Freigeben stellt den Zugang wieder her. Löschen lässt sich eine Anwendung nicht.
+- **Verbundene Mitglieder / Zuletzt aktiv** — wie viele Mitglieder die Anwendung gerade verbunden haben und wann sie zuletzt genutzt wurde. Getrennte Installationen zählen nicht mit.
+- **Fehlerrate** — wie oft eine Anwendung abgelehnt wird oder scheitert, zeigt das Grafana-Dashboard „Basetool operations"; der Link steht unter der Tabelle.
 
 Jede Änderung landet im [Audit-Log](#audit-logs) unter „Verbundene Anwendungen".
 
