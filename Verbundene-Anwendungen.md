@@ -8,9 +8,11 @@ Du findest die Seite in der Sidebar unter **Persönlich → Verbundene Anwendung
 
 Das Verbinden startest du in der Anwendung selbst:
 
-1. Die Anwendung zeigt dir einen kurzen Code und einen Link zum Basetool.
-2. Du meldest dich wie gewohnt an und bestätigst den Code.
+1. Die Anwendung zeigt dir einen kurzen Code und die Adresse der Code-Seite im Basetool.
+2. Du öffnest die Seite, meldest dich wie gewohnt an und **tippst den Code selbst ein**.
 3. Du siehst, was die Anwendung darf – jede Berechtigung einzeln, z. B. „Blueprints lesen" oder „Lagerbestände ein- und ausbuchen" – und stimmst zu.
+
+> **Achtung:** Gib nur einen Code ein, den du gerade selbst in der Anwendung auf deinem PC gestartet hast. Schickt dir jemand einen Link, in dem der Code schon steckt, oder bittet dich, einen Code einzugeben, verbindest du damit **seine** Anwendung mit **deinem** Konto – öffne so einen Link nicht und stimme nicht zu.
 
 Jeder Rechner und jedes Gerät, auf dem die Anwendung läuft, ist eine eigene **Installation**. Die Anwendung darf ihr einen Namen geben (etwa „Gaming-PC").
 
