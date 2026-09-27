@@ -124,6 +124,7 @@ Die wichtigsten Fristen, damit du nicht die ganze Datenschutzerklärung lesen mu
 | Ungelesene Benachrichtigungen | 180 Tage ab dem Eingang |
 | Audit- und Bank-Protokolle | 24 Monate ab der protokollierten Aktivität |
 | Abgelehnte Registrierung | 90 Tage ab der Ablehnung, dann vollständig gelöscht |
+| Änderungsprotokoll und Schreibjournal des Datenaustauschs (was sich an deinen Blueprints, deinem Lager und deinem Hangar geändert hat, und was eine verbundene Anwendung dort geschrieben hat) | 90 Tage ab der Änderung |
 | Betriebsprotokolle | 31 Tage |
 | Sicherungskopien | bis zu etwa sechs Monate |
 
