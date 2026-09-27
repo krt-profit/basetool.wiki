@@ -50,6 +50,13 @@ Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen**
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
 
+Eine Anwendung mit der Berechtigung „Offenen Bedarf lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
+
+- Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
+- Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen.
+- Einheiten, die du nur leitest oder als Admin siehst, ohne Mitglied zu sein, gehören nicht dazu.
+- Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
+
 Blueprints und Raffinerieaufträge kann eine Anwendung dir auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor. Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Große Änderungen bestätigen

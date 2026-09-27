@@ -230,6 +230,16 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 
 Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch, Admins org-übergreifend. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
+## Verbundene Anwendungen
+
+Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu ändern, gleicht sie nur deine **persönlichen** Einträge ab – Bestand deiner Staffel oder deines Sonderkommandos fasst sie nicht an.
+
+- **Mehr Bestand** wird als neuer persönlicher Eintrag **ohne Einheit** eingebucht; die Einheit kannst du danach über „Einheit ändern" zuordnen. Stückware landet auf dem schon vorhandenen Eintrag.
+- **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus Einträgen ohne Einheit, dann aus den ältesten. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.
+- **Handelswaren** (Commodities) stehen immer mit **Qualität 0** im Lager, egal was die Anwendung schickt.
+- Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht.
+- Jede dieser Änderungen steht im Audit-Protokoll des Lagers mit dem Namen der Anwendung und lässt sich unter „Verbundene Anwendungen" zurücknehmen.
+
 ## Gut zu wissen
 
 - Wird durch eine Aktivität in einem [Warenauftrag](Warenauftraege) — etwa eine **Herstellung** (Item-Auftrag) oder eine Materialübergabe — zugeordneter Bestand aus dem Lager entnommen, verschwindet **nur die dem Auftrag zugeordnete Menge**: Der Eintrag bleibt mit seiner restlichen Menge und seinen übrigen Zuordnungen erhalten, statt ganz gelöscht zu werden.
