@@ -21,7 +21,7 @@ Jeder Rechner und jedes Gerät, auf dem die Anwendung läuft, ist eine eigene **
 Für jede verbundene Anwendung:
 
 - **Die Anwendung darf** – die Berechtigungen, die sie hat.
-- **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC). Eine neu verbundene Installation ist beim ersten Aufruf mit **„Neu"** hervorgehoben.
+- **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC). Eine neu verbundene Installation ist mit **„Neu"** hervorgehoben, und darüber steht ein Warnhinweis. Die Markierung bleibt, bis du in der Zeile der Installation auf **„Gesehen"** klickst (oder die zugehörige Benachrichtigung liest) – das Öffnen der Seite allein reicht nicht. Klicke nur dann auf „Gesehen", wenn du die Verbindung gerade selbst in der Anwendung gestartet hast; sonst **trenne** die Installation sofort.
 - **Letzte Änderungen** – die zehn letzten Änderungen der Anwendung an deinen Blueprints, deinem Lager und deinem Hangar, mit Zeit und Eintrag; zurückgenommene sind markiert.
 
 ## Was eine Anwendung an deinen Daten ändern darf
