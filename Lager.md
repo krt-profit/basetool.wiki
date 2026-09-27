@@ -42,6 +42,27 @@ In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Ma
 
 **Zusammenführen (Merge):** Beim Einbuchen, Ändern und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort und Besitzer **und** in ihren **Auftrags- und Einsatz-Zuordnungen** exakt übereinstimmen — ihre Gesamtmenge und ihre Mengen je Zuordnung werden summiert, ihre Notizen vereint. Einträge mit abweichenden Zuordnungen bleiben eigene Einträge (der „Rest"). Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Merge-Option aktivierst. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie automatisch zusammengeführt — sein Angebot soll unverändert bleiben.
 
+### Markierung „gestohlen"
+
+Gestohlene Ware lässt sich an normalen Terminals nicht verkaufen, deshalb kann jeder Lager-Eintrag die
+Markierung **„gestohlen"** tragen. Sie gehört zur Identität des Bestands: Gestohlene und reguläre Ware
+desselben Materials, Orts und derselben Qualität bilden **zwei getrennte Stapel** und werden nie
+zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierung.
+
+- **Anzeige** — ein roter Chip „Gestohlen" steht an Stapeln und Einträgen in beiden Lager-Sichten, in
+  den Zuordnungs-Auswahlen, an den zugeordneten Beständen von Aufträgen und Einsätzen und auf der
+  [Materialbörse](Materialboerse). Zuordnen und Anbieten sind erlaubt — die Ware ist nur sichtbar
+  gekennzeichnet.
+- **Filter** — beide Lager-Sichten bieten „Alle · Ohne gestohlene · Nur gestohlene".
+- **Summen** — Übersicht, Herstellbarkeit und Auftragsdeckung zählen gestohlene Ware wie jede andere.
+- **Markieren** — beim Einbuchen über den Haken „Gestohlen", nachträglich über die Zeilen-Aktion für
+  einen ganzen Eintrag oder einen Teil davon (der Teil wird als eigener Eintrag abgespalten), und in
+  „Mein Lager" für mehrere markierte eigene Einträge auf einmal. Markieren und Aufheben darf, wer den
+  Eintrag bearbeiten darf.
+
+> **Noch nicht freigeschaltet:** Markieren und Aufheben sind serverseitig abgeschaltet, bis die
+> Android-App die Markierung anzeigen kann. Chip und Filter funktionieren schon jetzt.
+
 ## „Mein Lager": Filter „Nur persönliche" / „Nur nicht-persönliche Einträge"
 
 Neben den Filtern **Material**, **Standort**, **Qualität ≥**, **Auftrag** und **Einsatz** hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
@@ -203,6 +224,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Lager ansehen | x | x | x | x |
 | Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x | x |
 | Einheit eigener persönlicher Einträge ändern | x | x | x | x |
+| Einträge als „gestohlen" markieren oder die Markierung aufheben (sobald freigeschaltet) | eigene | x | x | x |
 | Bestände der Org-Einheit verwalten | | x | x | x |
 | Globales Lager leeren | | | | x |
 

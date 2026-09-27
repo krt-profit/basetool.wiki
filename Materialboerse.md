@@ -52,13 +52,14 @@ Die Zahl neben dem Tab-Namen ist die jeweilige Gesamtanzahl (unabhängig von den
 
 - **Suche** — nach Material **oder** Spieler (bei Gesuchen auch nach Item).
 - **Min. Qualität** (0–1000) und **Min. Menge**.
+- **Ohne gestohlene** — blendet Angebote aus, deren Bestand als [„gestohlen"](Lager#markierung-gestohlen) markiert ist.
 - **Sortieren** — Qualität ↓ · Menge ↓ · Name A–Z · Neueste zuerst.
 
 Der aktive Tab sowie Mindestqualität, Mindestmenge und Sortierung (je Board getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
 
 ### Die Angebotsliste
 
-Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {Menge} SCU · vor …" und einen kleinen Interessenten-Zähler. Deine eigenen Angebote sind markiert.
+Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {Menge} SCU · vor …" und einen kleinen Interessenten-Zähler. Deine eigenen Angebote sind markiert, gestohlene Ware trägt den roten Chip „Gestohlen" — auch im Detail und in der Freigabe-Auswahl.
 
 ### Das Detail
 
