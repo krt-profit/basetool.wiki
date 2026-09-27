@@ -36,10 +36,11 @@ Eine Anwendung mit der Berechtigung „Blueprints ändern" kann Blueprints zu de
 Eine Anwendung mit der Berechtigung „Lager ändern" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
 
 - Sie nennt dabei die Menge, die sie **zuletzt gesehen** hat. Hat sich der Posten inzwischen im Web oder auf einem anderen Gerät geändert, wird nichts gebucht und die Anwendung muss neu abgleichen.
-- **Mehr Bestand** wird als neuer persönlicher Posten eingebucht, noch ohne Staffel – die Staffel kannst du danach im Lager zuordnen.
+- **Mehr Bestand** wird als neuer persönlicher Posten eingebucht, noch ohne Staffel – die Staffel kannst du danach im Lager zuordnen. Stückware landet dabei wie im Lager auf dem schon vorhandenen Posten.
 - **Weniger Bestand** wird so ausgebucht wie im Lager. Liegt auf dem Posten ein Angebot in der Materialbörse, wird es gekürzt oder entfernt; das steht im Audit-Protokoll der Materialbörse.
 - **Reservierte Mengen** für einen Auftrag oder eine Mission nimmt keine Anwendung weg.
-- **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren.
+- **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt.
+- **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren – aber nur, soweit die Menge am neuen Ort den Abgang vollständig deckt.
 
 Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen** Schiffe ab:
 
@@ -48,6 +49,8 @@ Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen**
 - **Was du im Web gelöscht hast**, legt sie nur nach Rückfrage bei dir wieder an.
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
+
+Blueprints und Raffinerieaufträge kann eine Anwendung dir auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor. Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Große Änderungen bestätigen
 

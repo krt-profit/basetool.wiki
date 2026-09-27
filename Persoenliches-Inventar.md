@@ -20,11 +20,12 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
 ### Baupläne hinzufügen
 
 - **Tippsuche mit Mehrfachauswahl** — rund 1600 Produkte, daher kein einfaches Dropdown. Über **„Blueprints suchen"** gefundene Baupläne sammelst du als Chips unter **„Auswahl"** und fügst sie gebündelt über **„Hinzufügen"** hinzu (der Button bleibt deaktiviert, bis etwas vorgemerkt ist). Bereits vorhandene Baupläne sind in der Suche als **„Bereits vorhanden"** markiert.
-- **„JSON importieren"** — du kannst einen JSON-Export importieren. Es werden vier Quellen akzeptiert:
+- **„JSON importieren"** — du kannst einen JSON-Export importieren. Es werden fünf Quellen akzeptiert:
   - der **SCMDB-Log-Watcher**,
   - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
-  - ein blankes JSON-Array von Einträgen.
+  - ein blankes JSON-Array von Einträgen,
+  - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem der SC Extractor und VerseKit ihre Dateien speichern.
 
   Der SCMDB-Log-Watcher und der Basetool SC Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
 
