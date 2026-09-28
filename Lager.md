@@ -237,7 +237,7 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 - **Mehr Bestand** wird als neuer persönlicher Eintrag **ohne Einheit** eingebucht; die Einheit kannst du danach über „Einheit ändern" zuordnen. Stückware landet auf dem schon vorhandenen Eintrag.
 - **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus Einträgen ohne Einheit, dann aus den ältesten. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.
 - **Handelswaren** (Commodities) stehen immer mit **Qualität 0** im Lager, egal was die Anwendung schickt.
-- Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht.
+- Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht. Solange die Markierung noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
 - Jede dieser Änderungen steht im Audit-Protokoll des Lagers mit dem Namen der Anwendung und lässt sich unter „Verbundene Anwendungen" zurücknehmen.
 
 ## Gut zu wissen

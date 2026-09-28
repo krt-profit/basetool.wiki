@@ -25,7 +25,7 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
   - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
   - ein blankes JSON-Array von Einträgen,
-  - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem der SC Extractor und VerseKit ihre Dateien speichern. Gelesen wird die Formatversion 1.x; eine Datei einer neueren Hauptversion (etwa 2.0) lehnt der Import mit einer Fehlermeldung ab.
+  - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem VerseKit und der SC Extractor mit Version 2.10.0 ihre Dateien speichern. Gelesen wird die Formatversion 1.x; eine Datei einer neueren Hauptversion (etwa 2.0) lehnt der Import mit einer Fehlermeldung ab.
 
   Der SCMDB-Log-Watcher und der Basetool SC Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
 
@@ -51,7 +51,7 @@ Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe b
 
 ### Detailbereich
 
-Der Detailbereich zeigt Produktname, **„Erhalten am"** (in deiner Lokalzeit), die **Herkunft** (von Hand hinzugefügt, Datei-Import, Standard-Blueprint oder aus dem Spiel-Log einer verbundenen Anwendung — dann mit deren Namen, etwa „Herkunft: Spiel-Log über versekit"; Einträge von vor September 2026 haben keine), eine Notiz (**„Notiz bearbeiten"**) und **„Entfernen"** sowie unter **„Zutaten & Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert).
+Der Detailbereich zeigt Produktname, **„Erhalten am"** (in deiner Lokalzeit), die **Herkunft** (von Hand hinzugefügt, Datei-Import, Standard-Blueprint, aus dem Spiel-Log einer verbundenen Anwendung oder „Andere Quelle", wenn eine Anwendung keinen oder einen unbekannten Weg nennt — bei einer Anwendung mit deren Client-ID, etwa „Herkunft: Spiel-Log über versekit"; Einträge von vor September 2026 haben keine), eine Notiz (**„Notiz bearbeiten"**) und **„Entfernen"** sowie unter **„Zutaten & Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert).
 
 ### Alle Baupläne entfernen
 
