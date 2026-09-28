@@ -2,7 +2,7 @@
 
 Daten ins Basetool bekommst du nicht nur über die Web-Oberfläche. Zwei Wege füttern das Basetool aus dem Spiel heraus: der **Refinery-Screenshot-Import** (aus deinen Raffinerie-Screenshots wird ein vorausgefüllter [Raffinerie](Raffinerie)-Auftrag) und der **Blueprint-Import** (deine freigeschalteten Baupläne landen im [Persönlichen Inventar](Persoenliches-Inventar)). Beides erzeugt ein Desktop-Tool auf deinem eigenen Rechner — der **Basetool SC Extractor**.
 
-Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.** Egal über welchen Weg die Daten ins Basetool kommen — du landest immer auf einem vorausgefüllten Formular und musst die Daten prüfen und selbst speichern. Es gibt keinen Weg, der unter Umgehung der Prüfung etwas anlegt.
+Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.** Egal über welchen Weg die Daten ins Basetool kommen — du landest immer auf einem vorausgefüllten Formular und musst die Daten prüfen und selbst speichern. Es gibt keinen Weg, der unter Umgehung der Prüfung etwas anlegt. Die einzige Ausnahme ist der direkte Blueprint-Abgleich, der mit Version 2.10.0 kommt und den du selbst einschaltest (siehe [Der Extractor als verbundene Anwendung](#der-extractor-als-verbundene-anwendung)).
 
 ## Das Desktop-Tool
 
@@ -105,9 +105,15 @@ Was das für dich heißt:
 
 - Nutze den Extractor aus der offiziellen Quelle: <https://github.com/krt-profit/basetool-sc-extractor>. Dann merkst du von dieser Regel nichts.
 - Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
-- Möchtest du etwas Eigenes an die Schnittstelle anbinden, **frag vorher bei @greluc**. Eine Freigabe ist möglich, aber sie wird vergeben und nicht vorausgesetzt.
+- Andere Programme kommen nur über eine **öffentliche Zulassung** ans Basetool: Der Hersteller beantragt sie im Basetool-Repository, und nach der Zulassung verbindest du das Programm über [Verbundene Anwendungen](Verbundene-Anwendungen) mit deinem Konto – nur mit den Berechtigungen, denen du selbst zustimmst. Welche Programme zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md); wie der Antrag abläuft, beschreibt die [Entwickler-Dokumentation](https://krt-profit.github.io/basetool/onboarding) (auf Englisch).
 
 Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
+
+### Der Extractor als verbundene Anwendung
+
+Mit Version 2.10.0 wird der SC Extractor selbst zu einer [verbundenen Anwendung](Verbundene-Anwendungen). Er verbindet sich dann wie jede andere: Er zeigt dir einen Code, du tippst ihn im Basetool selbst ein und stimmst seinen Berechtigungen zu. Danach steht er mit seinen Installationen unter **Persönlich → Verbundene Anwendungen**, und du kannst ihn dort jederzeit trennen.
+
+Raffinerieaufträge und Blueprint-Importe legt er dir weiterhin nur zur Prüfung vor. Neu ist der **direkte Blueprint-Abgleich**: Schaltest du ihn im Extractor ein und hast der Berechtigung „Blueprints hinzufügen und entfernen" zugestimmt, gleicht er deine Blueprint-Liste ohne den Umweg über die Import-Vorschau ab. Dafür gelten die Regeln unter [Verbundene Anwendungen](Verbundene-Anwendungen#was-eine-anwendung-an-deinen-daten-ändern-darf), und dort kannst du seine Änderungen auch zurücknehmen.
 
 Der **Datei-Upload im Browser bleibt davon völlig unberührt** — er steht jedem Mitglied jederzeit offen, egal womit du dein JSON erzeugt hast.
 
