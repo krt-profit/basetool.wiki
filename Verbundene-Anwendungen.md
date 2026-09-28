@@ -22,6 +22,8 @@ Jeder Rechner und jedes Gerät, auf dem die Anwendung läuft, ist eine eigene **
 
 ## Was du auf der Seite siehst
 
+Oben auf der Seite führt ein Link zur [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md) auf GitHub; sie öffnet sich in einem neuen Tab.
+
 Für jede verbundene Anwendung:
 
 - **Die Anwendung darf** – die Berechtigungen, die sie hat.
