@@ -107,7 +107,7 @@ Was das für dich heißt:
 - Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
 - Andere Programme kommen nur über eine **öffentliche Zulassung** ans Basetool: Der Hersteller beantragt sie im Basetool-Repository, und nach der Zulassung verbindest du das Programm über [Verbundene Anwendungen](Verbundene-Anwendungen) mit deinem Konto – nur mit den Berechtigungen, denen du selbst zustimmst. Welche Programme zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md); wie der Antrag abläuft, beschreibt die [Entwickler-Dokumentation](https://krt-profit.github.io/basetool/onboarding) (auf Englisch).
 
-Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4), seit dem 29.09.2026 mit Verweis auf die öffentliche Liste; was sich dabei geändert hat, steht unter [Nutzungsbedingungen](Nutzungsbedingungen). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
+Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4), seit dem 28.09.2026 mit Verweis auf die öffentliche Liste; was sich dabei geändert hat, steht unter [Nutzungsbedingungen](Nutzungsbedingungen). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
 
 ### Der Extractor als verbundene Anwendung
 

@@ -4,7 +4,7 @@ Die [Nutzungsbedingungen](https://profit-base.online/terms) regeln, wofür du da
 
 > Maßgeblich ist immer der Text unter <https://profit-base.online/terms>. Diese Seite erklärt ihn nur.
 
-## Was sich am 29.09.2026 geändert hat
+## Was sich am 28.09.2026 geändert hat
 
 Mit dem Start der [Verbundenen Anwendungen](Verbundene-Anwendungen) ändern sich die Nutzungsbedingungen einmal – in der **Einleitung**, in **Abschnitt 4** („Pflichten der Nutzer") und in **Abschnitt 12** („Änderungen der Nutzungsbedingungen"):
 
