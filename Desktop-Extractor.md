@@ -71,9 +71,10 @@ So läuft der Import dort:
 
 Statt die JSON-Datei zu speichern und von Hand hochzuladen, kann der Extractor das Ergebnis am Ende mit **einem Klick** auf **„An Basetool senden"** direkt ans Basetool übertragen. Über **„Im Basetool öffnen"** landest du dann auf der passenden Seite — Raffinerie-Anlegen bzw. Blueprint-Import — mit den Daten schon vorausgefüllt.
 
-> **Mindestens Version 2.9.1.** Seit dem 14.09.2026 liegt die Anmeldung des Basetools unter einer
-> neuen Adresse. Ältere Versionen des Extractors suchen sie noch unter der alten und können deshalb
-> nicht mehr senden (Meldung mit `unrecognized_name`). Aktualisieren hilft — siehe
+> **Mindestens Version 2.10.0.** Seit dem 28.09.2026 nimmt das Basetool Übertragungen nur noch vom
+> SC Extractor ab Version 2.10.0 an. Ältere Versionen nutzen einen Übertragungsweg, den es nicht mehr
+> gibt: Sie können nicht mehr senden und zeigen dabei nur „Versand fehlgeschlagen", ohne Hinweis auf
+> ein Update. Aktualisieren hilft — siehe
 > [Updates im Extractor-Handbuch](https://github.com/krt-profit/basetool-sc-extractor/wiki/Updates).
 > Der Datei-Upload im Browser funktioniert mit jeder Version.
 
@@ -111,7 +112,7 @@ Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://
 
 ### Der Extractor als verbundene Anwendung
 
-Mit Version 2.10.0 wird der SC Extractor selbst zu einer [verbundenen Anwendung](Verbundene-Anwendungen). Er verbindet sich dann wie jede andere: Er zeigt dir einen Code, du tippst ihn im Basetool selbst ein und stimmst seinen Berechtigungen zu. Danach steht er mit seinen Installationen unter **Persönlich → Verbundene Anwendungen**, und du kannst ihn dort jederzeit trennen.
+Seit Version 2.10.0 ist der SC Extractor selbst eine [verbundene Anwendung](Verbundene-Anwendungen). Er verbindet sich wie jede andere: Er zeigt dir einen Code, du tippst ihn im Basetool selbst ein und stimmst seinen Berechtigungen zu. Danach steht er mit seinen Installationen unter **Persönlich → Verbundene Anwendungen**, und du kannst ihn dort jederzeit trennen.
 
 Raffinerieaufträge und Blueprint-Importe legt er dir weiterhin nur zur Prüfung vor. Neu ist der **direkte Blueprint-Abgleich**: Schaltest du ihn im Extractor ein und hast der Berechtigung „Blueprints hinzufügen und entfernen" zugestimmt, gleicht er deine Blueprint-Liste ohne den Umweg über die Import-Vorschau ab. Dafür gelten die Regeln unter [Verbundene Anwendungen](Verbundene-Anwendungen#was-eine-anwendung-an-deinen-daten-ändern-darf), und dort kannst du seine Änderungen auch zurücknehmen.
 
@@ -135,6 +136,7 @@ Importe selbst brauchen keine erhöhte Rolle. Beim **Speichern** des geprüften 
 - **„Unbestätigter Auftrag":** Du hast vor dem Screenshot kein **GET QUOTE** gezogen — ohne Quote fehlen die Mengen. Im Spiel Quote ziehen und neu aufnehmen.
 - **Falsch zugeordnete Materialien:** Nutze die Vorschläge, die das Basetool an der Zeile anbietet, oder korrigiere das Material-Feld von Hand. Wiederkehrende Namensvarianten kann die Administration über Material-Aliasse pflegen (siehe [Administration](Administration)).
 - **Direkt-Übertragung tut nichts:** Prüfe, ob der Extractor verbunden ist (ggf. über „Vom Basetool trennen" abmelden und beim nächsten Senden neu bestätigen). Der Datei-Upload funktioniert in jedem Fall und liefert exakt dasselbe Ergebnis.
+- **„Versand fehlgeschlagen" mit einer Version vor 2.10.0:** Den Übertragungsweg dieser Versionen gibt es seit dem 28.09.2026 nicht mehr. Aktualisiere den Extractor auf die neueste Version (siehe [Mindestens Version 2.10.0](#direkt-übertragung-ein-klick-an-basetool-senden)); erneutes Senden hilft nicht. Der Datei-Upload im Browser funktioniert weiterhin.
 - **„Versand abgelehnt: Das Basetool nimmt Daten nur von freigegebenen Programmen an …":** Du sendest mit einem Programm, das nicht der offizielle Extractor ist — oder mit einer Version, die der Betrieb nicht kennt. Hol dir den Extractor aus der offiziellen Quelle bzw. aktualisiere ihn (siehe [Nur der offizielle Extractor darf senden](#nur-der-offizielle-extractor-darf-senden)). Erneutes Senden hilft hier nicht; der Datei-Upload im Browser funktioniert weiterhin.
 - **Versand wird abgelehnt, weil dein Konto nicht aktiv ist:** Das Basetool ordnet jeden Versand aus dem Extractor der Person zu, die sendet — und dafür muss dein Konto dort aktiv sein. Wurde dein Konto deaktiviert oder entfernt, hilft erneutes Senden nicht; wende dich an die Administration.
 - **Serverfehler (502) beim Senden:** Meldet der Extractor beim Senden einen Serverfehler mit dem Hinweis, das Basetool-Gateway könne sich nicht beim Import-Backend anmelden, liegt das **nicht an deiner Anmeldung** — neu anmelden oder „Vom Basetool trennen" hilft nicht. Warte kurz und sende erneut; bleibt der Fehler, melde ihn (Link unten). Der Datei-Upload im Browser funktioniert weiterhin.
