@@ -25,7 +25,7 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
   - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
   - ein blankes JSON-Array von Einträgen,
-  - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem der SC Extractor und VerseKit ihre Dateien speichern.
+  - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem der SC Extractor und VerseKit ihre Dateien speichern. Gelesen wird die Formatversion 1.x; eine Datei einer neueren Hauptversion (etwa 2.0) lehnt der Import mit einer Fehlermeldung ab.
 
   Der SCMDB-Log-Watcher und der Basetool SC Extractor lesen die ingame-Meldung „Received Blueprint: <Name>“ aus und schreiben sie in den Export; der Import gleicht die Namen gegen die Bauplan-Datenbank ab.
 
