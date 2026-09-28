@@ -55,7 +55,7 @@ Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importier
 
 ### Verbundene Anwendungen
 
-Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie.
+Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe im Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie.
 
 ## Hangar leeren
 

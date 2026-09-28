@@ -1,8 +1,10 @@
 # Verbundene Anwendungen
 
-Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die die Administration zugelassen hat, und nur mit den Berechtigungen, denen du selbst zugestimmt hast.
+Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen sind und die die Administration freigeschaltet hat, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
 
-Du findest die Seite in der Sidebar unter **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar; die [Android-App](Android-App) verlinkt dorthin.
+Du findest die Seite in der Sidebar unter **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar, nicht in der [Android-App](Android-App).
+
+Eine verbundene Anwendung arbeitet nur, solange du das Basetool auch selbst nutzen kannst: Hast du den aktuellen [Nutzungsbedingungen](Erste-Schritte#nutzungsbedingungen-bestätigen) noch nicht zugestimmt, wartet dein Konto noch auf die Freigabe oder hast du keine Rolle, lehnt das Basetool jede Anfrage der Anwendung ab.
 
 ## Eine Anwendung verbinden
 
@@ -28,23 +30,23 @@ Für jede verbundene Anwendung:
 
 ## Was eine Anwendung an deinen Daten ändern darf
 
-Eine Anwendung mit der Berechtigung „Blueprints ändern" kann Blueprints zu deiner Liste hinzufügen und daraus entfernen. Dabei gelten feste Regeln:
+Eine Anwendung mit der Berechtigung „Blueprints hinzufügen und entfernen" kann Blueprints zu deiner Liste hinzufügen und daraus entfernen. Dabei gelten feste Regeln:
 
 - **Standard-Blueprints** kann keine Anwendung entfernen.
 - **Was du im Web oder auf einem anderen Gerät entfernt hast**, trägt eine Anwendung nicht einfach wieder ein. Sie muss dich vorher fragen; erst mit deiner Zustimmung darf sie den Eintrag zurückholen.
 - **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)).
 - **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
 
-Eine Anwendung mit der Berechtigung „Lager ändern" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
+Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
 
 - Sie nennt dabei die Menge, die sie **zuletzt gesehen** hat. Hat sich der Posten inzwischen im Web oder auf einem anderen Gerät geändert, wird nichts gebucht und die Anwendung muss neu abgleichen.
 - **Mehr Bestand** wird als neuer persönlicher Posten eingebucht, noch ohne Staffel – die Staffel kannst du danach im Lager zuordnen. Stückware landet dabei wie im Lager auf dem schon vorhandenen Posten.
 - **Weniger Bestand** wird so ausgebucht wie im Lager. Liegt auf dem Posten ein Angebot in der Materialbörse, wird es gekürzt oder entfernt; das steht im Audit-Protokoll der Materialbörse.
 - **Reservierte Mengen** für einen Auftrag oder eine Mission nimmt keine Anwendung weg.
-- **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt.
+- **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt. Solange die [Markierung „gestohlen"](Lager#markierung-gestohlen) noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
 - **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren – aber nur, soweit die Menge am neuen Ort den Abgang vollständig deckt.
 
-Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen** Schiffe ab:
+Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine **eigenen** Schiffe ab:
 
 - Beim ersten Abgleich **ordnet sie ihre Schiffe deinen vorhandenen zu**, bevor sie neue anlegt. Jede Installation macht das für sich, damit sich zwei Geräte nicht in die Quere kommen.
 - Ändern oder löschen darf sie ein Schiff nur mit dem Stand, den sie **zuletzt gesehen** hat. Hast du es inzwischen im Web geändert, muss sie neu abgleichen.
@@ -52,14 +54,14 @@ Eine Anwendung mit der Berechtigung „Hangar ändern" gleicht deine **eigenen**
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
 
-Eine Anwendung mit der Berechtigung „Offenen Bedarf lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
+Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organisation lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
 
 - Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
 - Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen.
 - Einheiten, die du nur leitest oder als Admin siehst, ohne Mitglied zu sein, gehören nicht dazu.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
 
-Blueprints und Raffinerieaufträge kann eine Anwendung dir auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor. Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
+Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Große Änderungen bestätigen
 
@@ -75,7 +77,7 @@ Will eine Anwendung auf einmal viele Einträge entfernen, zeigt sie dir einen Li
 Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung in einem gewählten Zeitraum geändert hat – von der letzten Stunde bis zu 90 Tagen:
 
 - Blueprints, Lagerposten und Schiffe bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum.
-- **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf.
+- **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf, inzwischen verschwundene als „nicht mehr vorhanden".
 - **Materialbörse-Angebote**, die durch eine Ausbuchung gekürzt oder entfernt wurden, kommen nicht zurück.
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
 - Das Zurücknehmen steht im Audit-Protokoll.
