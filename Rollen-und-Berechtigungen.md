@@ -149,6 +149,10 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-R
 | Organisationsstruktur pflegen (Bereiche/OL) | | | | | x |
 | Mitglied endgültig löschen ⁷ | | | | | x |
 | Aktive Org-Einheit umschalten (bei mehreren Mitgliedschaften) | x | x | x | x | x |
+| Eigene [verbundene Anwendungen](Verbundene-Anwendungen) ansehen, trennen und ihre Änderungen zurücknehmen ¹⁰ | x | x | x | x | x |
+| Große Änderung einer eigenen Anwendung bestätigen oder verwerfen (Seite „Große Änderung bestätigen") ¹⁰ | x | x | x | x | x |
+| [Verbundene Anwendungen verwalten](Administration#verbundene-anwendungen): registrieren, bearbeiten, sperren/freigeben, Datenaustausch ein-/ausschalten | | | | | x |
+| Änderungen einer Anwendung bei allen Mitgliedern zurücknehmen | | | | | x |
 
 ¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶). Admins immer.
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
@@ -162,6 +166,8 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-R
 ⁸ Nur ein Eintrag auf den **eigenen** Namen, und nur solange man am Einsatz angemeldet ist.
 
 ⁹ Für **jeden** Beteiligten, aber nur an Einsätzen der eigenen Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur *sehen* zu dürfen, genügt zum Buchen nicht — Buchen ist eine Verwaltungshandlung am Einsatz, kein Leserecht.
+
+¹⁰ Nur im Browser mit deiner eigenen Anmeldung (**Persönlich → Verbundene Anwendungen**) — nicht über die Android-App und nicht über die verbundene Anwendung selbst.
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles), ohne Admin-Rechte. Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs, kann aber keinen Admin-Bereich öffnen.
 
