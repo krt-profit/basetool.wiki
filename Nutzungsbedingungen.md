@@ -6,7 +6,7 @@ Die [Nutzungsbedingungen](https://profit-base.online/terms) regeln, wofür du da
 
 ## Was sich am 29.09.2026 geändert hat
 
-Mit dem Start der [Verbundenen Anwendungen](Verbundene-Anwendungen) ändern sich die Nutzungsbedingungen einmal – in **Abschnitt 4** („Pflichten der Nutzer") und in **Abschnitt 12** („Änderungen der Nutzungsbedingungen"):
+Mit dem Start der [Verbundenen Anwendungen](Verbundene-Anwendungen) ändern sich die Nutzungsbedingungen einmal – in der **Einleitung**, in **Abschnitt 4** („Pflichten der Nutzer") und in **Abschnitt 12** („Änderungen der Nutzungsbedingungen"):
 
 - **Was ein zugelassenes Programm ist, steht jetzt drin.** Schon bisher durftest du auf die Schnittstellen des Basetool nur mit Programmen zugreifen, die der Betreiber freigegeben hat. Neu: Die Weboberfläche und die Android-App gehören zum Basetool selbst und brauchen keine Freigabe. Jedes andere Programm ist freigegeben, wenn es mit seinen Berechtigungen in der öffentlichen [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md) steht. Der erste Eintrag dort ist der SC Extractor ab Version 2.10.0 – er ist ein eigenes Programm, auch wenn er vom Basetool selbst kommt. Für dich ändert sich dadurch nichts.
 - **Ein Satz fällt weg.** Bisher hieß es, der Betreiber könne fremde Software nicht beurteilen und unterstütze ihren Einsatz nicht. Das passt nicht mehr, seit Programme anderer Anbieter zugelassen werden können.
@@ -16,6 +16,7 @@ Mit dem Start der [Verbundenen Anwendungen](Verbundene-Anwendungen) ändern sich
   - du kannst sie jederzeit unter **Verbundene Anwendungen** trennen, ganz oder für ein einzelnes Gerät; das wirkt ab ihrer nächsten Anfrage;
   - ihre Änderungen werden 90 Tage lang aufgezeichnet, und du kannst sie in dieser Zeit zurücknehmen – außer Materialbörse-Angeboten, die durch eine Ausbuchung gekürzt oder entfernt wurden, und der Zuordnung gelöschter Schiffe zu Einsatz-Einheiten; große Löschungen wirken erst, wenn du sie im Browser bestätigst;
   - für das Programm selbst und für das, was es auf deinem Gerät mit den Daten macht, ist sein Anbieter verantwortlich; dort gilt seine Datenschutzerklärung. Die Zulassung ist keine Garantie, dass das Programm fehlerfrei oder sicher ist, und zu Programmen anderer Anbieter bekommst du Hilfe beim Anbieter, nicht beim Basetool.
+- **Einleitung: Die Bedingungen gelten, wenn du zugestimmt hast.** Bisher hieß es, wer das Basetool aufruft, erkenne die Bedingungen damit an. Jetzt steht drin, was ohnehin so funktioniert: Sie gelten für jeden, der ihnen zugestimmt hat, und ohne Zustimmung lässt sich das Basetool nicht nutzen.
 - **Abschnitt 12: Änderungen gelten erst nach deiner Zustimmung.** Bisher hieß es, wer das Basetool nach einer Änderung weiter nutzt, stimme ihr damit zu. Jetzt steht drin, was ohnehin so funktioniert: Geänderte Bedingungen gelten für dich erst, wenn du ihnen zugestimmt hast – bis dahin kannst du das Basetool nicht nutzen.
 
 **Unverändert bleibt:** Programme, die nicht zugelassen sind, darfst du gegen das Basetool weder einsetzen noch entwickeln oder weitergeben – auch nicht mit deinen eigenen Zugangsdaten.
