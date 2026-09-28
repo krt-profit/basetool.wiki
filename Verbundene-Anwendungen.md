@@ -59,6 +59,7 @@ Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organis
 - Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
 - Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen.
 - Einheiten, die du nur leitest oder als Admin siehst, ohne Mitglied zu sein, gehören nicht dazu.
+- Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also zu mindestens einer profit-berechtigten Einheit gehörst. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verliert deine Einheit die Profit-Berechtigung, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
 
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
