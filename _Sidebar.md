@@ -5,6 +5,7 @@
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
 - [Discord-Anmeldung](Discord-Anmeldung)
 - [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)
+- [Nutzungsbedingungen](Nutzungsbedingungen)
 
 **Einsatzplanung**
 - [Einsätze](Einsätze)

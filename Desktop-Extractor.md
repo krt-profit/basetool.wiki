@@ -97,9 +97,9 @@ Bist du im Browser noch nicht angemeldet, führt dich das Basetool zuerst durch 
 
 ### Nur der offizielle Extractor darf senden
 
-Die Übertragungs-Schnittstelle ist **ausschließlich für den offiziellen Basetool-SC-Extractor freigegeben**. Andere Programme werden abgewiesen, auch wenn du dich damit gültig anmelden könntest.
+An das Basetool kommen nur **zugelassene Programme**: der offizielle Basetool-SC-Extractor und Programme anderer Anbieter, die öffentlich zugelassen sind. Beide stehen mit ihren Berechtigungen in der öffentlichen Liste der zugelassenen Anwendungen; nur die Weboberfläche und die Android-App gehören zum Basetool selbst. Andere Programme werden abgewiesen, auch wenn du dich damit gültig anmelden könntest.
 
-Das ist Absicht und hat zwei Gründe: für fremde Tools kann niemand zusichern, wie sorgsam sie mit deinem Zugang umgehen — bei der Anmeldung bekommt das Programm ein Token, das in deinem Namen handeln darf —, und der Betrieb kann keine Software unterstützen, die er nicht kennt.
+Das ist Absicht: Bei der Anmeldung bekommt ein Programm ein Token, das in deinem Namen handeln darf. Deshalb kommt nur Software ans Basetool, deren Umgang mit deinem Zugang vor der Zulassung geprüft wurde und deren Anbieter bekannt ist.
 
 Was das für dich heißt:
 
@@ -107,7 +107,7 @@ Was das für dich heißt:
 - Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
 - Andere Programme kommen nur über eine **öffentliche Zulassung** ans Basetool: Der Hersteller beantragt sie im Basetool-Repository, und nach der Zulassung verbindest du das Programm über [Verbundene Anwendungen](Verbundene-Anwendungen) mit deinem Konto – nur mit den Berechtigungen, denen du selbst zustimmst. Welche Programme zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md); wie der Antrag abläuft, beschreibt die [Entwickler-Dokumentation](https://krt-profit.github.io/basetool/onboarding) (auf Englisch).
 
-Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
+Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4), seit dem 29.09.2026 mit Verweis auf die öffentliche Liste; was sich dabei geändert hat, steht unter [Nutzungsbedingungen](Nutzungsbedingungen). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
 
 ### Der Extractor als verbundene Anwendung
 

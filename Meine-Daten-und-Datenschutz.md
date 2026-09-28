@@ -125,6 +125,7 @@ Die wichtigsten Fristen, damit du nicht die ganze Datenschutzerklärung lesen mu
 | Audit- und Bank-Protokolle | 24 Monate ab der protokollierten Aktivität |
 | Abgelehnte Registrierung | 90 Tage ab der Ablehnung, dann vollständig gelöscht |
 | Änderungsprotokoll und Schreibjournal des Datenaustauschs (was sich an deinen Blueprints, deinem Lager und deinem Hangar geändert hat, und was eine verbundene Anwendung dort geschrieben hat) | 90 Tage ab der Änderung |
+| Getrennte Installation einer [verbundenen Anwendung](Verbundene-Anwendungen) samt ihrem Namen, und der Zeitpunkt, zu dem du eine ganze Anwendung getrennt hast | 90 Tage ab der Trennung |
 | Betriebsprotokolle | 31 Tage |
 | Sicherungskopien | bis zu etwa sechs Monate |
 

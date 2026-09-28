@@ -36,6 +36,8 @@ Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutz
 
 **Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden.
 
+Was sich zuletzt geändert hat und was das für dich heißt, steht unter [Nutzungsbedingungen](Nutzungsbedingungen).
+
 ## Die Startseite nach dem Login
 
 Bist du angemeldet, landest du auf der **Startseite**. Sie begrüßt dich oben namentlich mit deinem Anzeigenamen. Darunter findest du:
