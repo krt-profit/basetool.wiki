@@ -74,7 +74,7 @@ Die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anleg
 Eine Ankündigung pflegen (anlegen/ändern/löschen). Sie erscheint allen Mitgliedern als Karte **„Information"** auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login); jedes Mitglied kann sie dort als gelesen markieren.
 
 ### Nutzungsbedingungen
-Die Übersicht **„Zustimmung zu den Nutzungsbedingungen"**: wer der aktuell geltenden Fassung zugestimmt hat (**„Zugestimmt am"**) und wer noch nicht. Über **„Anzeigen"** filterst du nach **Alle**, **Zugestimmt** oder **Noch offen**; über der Liste steht, wie viele Zustimmungen noch fehlen. Konten ohne Keycloak-Login werden nicht gelistet, da sie sich nicht anmelden und damit auch nicht zustimmen können. Wie die Zustimmung für Mitglieder abläuft: [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
+Die Übersicht **„Zustimmung zu den Nutzungsbedingungen"**: wer der aktuell geltenden Fassung zugestimmt hat (**„Zugestimmt am"**) und wer noch nicht. Über **„Anzeigen"** filterst du nach **Alle**, **Zugestimmt** oder **Noch offen** — die Liste wechselt sofort, ein Knopf zum Anwenden ist nicht nötig; über der Liste steht, wie viele Zustimmungen noch fehlen. Konten ohne Keycloak-Login werden nicht gelistet, da sie sich nicht anmelden und damit auch nicht zustimmen können. Wie die Zustimmung für Mitglieder abläuft: [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
 
 ## Datenschutz
 
