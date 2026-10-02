@@ -19,7 +19,7 @@ Du erreichst die Org-Einheitsübersicht über den Button **„Org-Einheitsübers
 - **Versicherung** (Pflichtfeld) — Keine / LTI / 1 Monat bis 120 Monate.
 - **Ort** (optional) — eine Location aus den Stammdaten.
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
-- **Zuordnen zu** (besitzende Org-Einheit) — erscheint nur, wenn du in mehreren Org-Einheiten bist. Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
+- **Zuordnen zu** (besitzende Org-Einheit) — erscheint nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
 
 Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage.
 
