@@ -39,11 +39,14 @@ Eine Anwendung mit der Berechtigung „Blueprints hinzufügen und entfernen" kan
 - **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)).
 - **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
 
-Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann die Menge deiner **persönlichen** Lagerposten setzen – Posten deiner Staffel oder deines Sonderkommandos fasst sie nicht an:
+Eine Anwendung mit der Berechtigung „Lagerbestände lesen" sieht **alles, was du im Lager hältst** – deine persönlichen Posten und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, also genau das, was dir „Mein Lager" zeigt. Bestand anderer Mitglieder sieht sie nie. Je Material, Ort, Qualität und „gestohlen" fasst sie alles zu einem Posten zusammen; ob ein Teil davon persönlich oder geteilt ist, ändert daran nichts.
+
+Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann die Menge dieser Posten setzen:
 
 - Sie nennt dabei die Menge, die sie **zuletzt gesehen** hat. Hat sich der Posten inzwischen im Web oder auf einem anderen Gerät geändert, wird nichts gebucht und die Anwendung muss neu abgleichen.
+- **Jedes Material behält seine Qualität.** Schickt die Anwendung drei Posten Feynmaline mit 561, 682 und 371, liegen danach drei Posten im Lager. Kennt die Anwendung die Qualität nicht, bucht sie mit Qualität 0.
 - **Mehr Bestand** wird als neuer persönlicher Posten eingebucht, noch ohne Staffel – die Staffel kannst du danach im Lager zuordnen. Stückware landet dabei wie im Lager auf dem schon vorhandenen Posten.
-- **Weniger Bestand** wird so ausgebucht wie im Lager. Liegt auf dem Posten ein Angebot in der Materialbörse, wird es gekürzt oder entfernt; das steht im Audit-Protokoll der Materialbörse.
+- **Weniger Bestand** wird so ausgebucht wie im Lager, zuerst von deinen persönlichen Posten, dann von den geteilten. Liegt auf dem Posten ein Angebot in der Materialbörse, wird es gekürzt oder entfernt; das steht im Audit-Protokoll der Materialbörse.
 - **Reservierte Mengen** für einen Auftrag oder eine Mission nimmt keine Anwendung weg.
 - **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt. Solange die [Markierung „gestohlen"](Lager#markierung-gestohlen) noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
 - **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren – aber nur, soweit die Menge am neuen Ort den Abgang vollständig deckt.

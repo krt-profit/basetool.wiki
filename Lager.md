@@ -232,11 +232,11 @@ Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfülle
 
 ## Verbundene Anwendungen
 
-Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu ändern, gleicht sie nur deine **persönlichen** Einträge ab – Bestand deiner Staffel oder deines Sonderkommandos fasst sie nicht an.
+Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu lesen oder zu ändern, gleicht sie **alles ab, was du hältst** – deine persönlichen Einträge und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, so wie „Mein Lager" sie zeigt. Bestand anderer Mitglieder fasst sie nicht an.
 
 - **Mehr Bestand** wird als neuer persönlicher Eintrag **ohne Einheit** eingebucht; die Einheit kannst du danach über „Einheit ändern" zuordnen. Stückware landet auf dem schon vorhandenen Eintrag.
-- **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus Einträgen ohne Einheit, dann aus den ältesten. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.
-- **Handelswaren** (Commodities) stehen immer mit **Qualität 0** im Lager, egal was die Anwendung schickt.
+- **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus deinen persönlichen Einträgen, dann aus Einträgen ohne Einheit, dann aus den ältesten. Was für einen Auftrag oder eine Mission reserviert ist, bleibt liegen. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.
+- **Jedes Material behält die Qualität**, die die Anwendung schickt – auch Erze, Edelsteine und Metalle. Einträge, die eine Anwendung vor dem 2. Oktober 2026 gebucht hat, stehen noch mit Qualität 0 im Lager; buche sie bei Bedarf aus und mit der richtigen Qualität neu ein, oder lass die Anwendung sie neu abgleichen.
 - Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht. Solange die Markierung noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
 - Jede dieser Änderungen steht im Audit-Protokoll des Lagers mit dem Namen der Anwendung und lässt sich unter „Verbundene Anwendungen" zurücknehmen.
 
