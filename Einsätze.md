@@ -14,9 +14,11 @@ Einsätze gibt es nur nach der Anmeldung zu sehen (seit 06.09.2026). Was für Mi
 
 ### Filtern
 
-- **Einsatz suchen** — Freitext über den Einsatznamen.
-- **Von / Bis** — Datumsbereich über den geplanten Start.
-- **Vergangene anzeigen** — per Default werden nur geplante/aktive Einsätze gelistet; Haken setzen für abgeschlossene/abgebrochene. Der Haken wird **pro Browser gemerkt**; Suche und Datumsbereich starten bewusst frisch.
+- **Suche** — Freitext über den Einsatznamen, immer sichtbar über der Liste.
+- **Kommend · Vergangen · Alle** — der Schalter neben der Suche: „Kommend" (Standard) zeigt geplante und aktive Einsätze, „Vergangen" abgeschlossene und abgebrochene, „Alle" beide. Die Auswahl wird **pro Browser gemerkt**.
+- **Von / Bis** — Datumsbereich über den geplanten Start, hinter dem Knopf **„Filter"** (die Zahl daran zeigt, wie viele dieser Filter aktiv sind). Suche und Datumsbereich starten bewusst frisch.
+
+Aktive Filter stehen als Chips unter der Werkzeugleiste; ein Klick auf einen Chip entfernt diesen Filter, **„Alle zurücksetzen"** entfernt alle. Jede Zeile ist ein Link zum Einsatz und zeigt Name, Treffpunkt, Status, geplanten Start mit „in 5 Tagen"/„heute"/„läuft" und die Zahl der Anmeldungen; auf dem Smartphone wird jede Zeile zu einem zweizeiligen Eintrag. Unter der Liste steht „1–20 von 54" mit der Seiten-Navigation, die Zahl im Seitenkopf zeigt alle Treffer.
 
 Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Ist bei einem Admin **„Alle Org-Einheiten"** gewählt, gibt es zusätzlich die Spalte **Staffel** mit dem Kürzel der verantwortlichen Org-Einheit. Die aktive Org-Einheit schaltest du in der Sidebar unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 

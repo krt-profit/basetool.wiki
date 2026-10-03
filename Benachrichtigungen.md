@@ -16,14 +16,19 @@ Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene 
 
 ## Die Übersichtsseite „Benachrichtigungen"
 
-Über **„Alle anzeigen"** in der Glocke oder den Sidebar-Eintrag **„Benachrichtigungen"** erreichst du die vollständige Liste **deiner** Benachrichtigungen. Hier kannst du:
+Über **„Alle anzeigen"** in der Glocke oder den Sidebar-Eintrag **„Benachrichtigungen"** erreichst du die vollständige Liste **deiner** Benachrichtigungen.
+
+- **Ungelesen · Alle** — der Schalter über der Liste. Standard ist **„Ungelesen"**: gelesene Benachrichtigungen sind ausgeblendet. Deine Wahl merkt sich der Browser. Sind alle bisher geladenen gelesen, steht das dort — mit „Weitere laden" kannst du ältere nachholen.
+- **Direkt zur Sache:** Benachrichtigungen zu einem Auftrag, zur Materialbörse, zu verbundenen Anwendungen, zu deinem Löschantrag sowie (für Admins) zu Löschanträgen und Discord-Anmeldungen sind ein **Link** auf die passende Seite. Bank-Benachrichtigungen haben keinen Link. Das Öffnen markiert die Benachrichtigung nicht als gelesen.
+
+Außerdem kannst du:
 
 | Aktion | Wirkung |
 |:--|:--|
 | **Als gelesen markieren** | Setzt genau diese Benachrichtigung auf gelesen. |
 | **Alle als gelesen markieren** | Markiert alle ungelesenen auf einmal. |
 | **Löschen** | Entfernt eine Benachrichtigung sofort und dauerhaft — egal ob gelesen oder ungelesen. Ohne Rückfrage. |
-| **Gelesene löschen** | Löscht alle bereits gelesenen Benachrichtigungen in einem Schritt (mit Sicherheitsabfrage). |
+| **Gelesene löschen** | Löscht alle bereits gelesenen Benachrichtigungen in einem Schritt (mit Sicherheitsabfrage). Steht im Menü **„⋯"** oben rechts. |
 
 Löschen ist jederzeit möglich und unabhängig vom automatischen Aufräumen (siehe unten). Da der Posteingang an dein Konto gebunden ist, kannst du nur deine eigenen Benachrichtigungen lesen, markieren oder löschen. Das Löschen einer **einzelnen** Benachrichtigung erfolgt ohne Bestätigungsabfrage; nur das Sammel-Aufräumen der gelesenen Benachrichtigungen fragt vorher nach.
 

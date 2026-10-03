@@ -10,9 +10,9 @@ Die Liste zeigt eine Tabelle mit **Name**, **Status**, **Beschreibung** (auf Sma
 
 ### Filtern
 
-- **Operation suchen** — Freitext über den Operationsnamen.
+- **Suche** — Freitext über den Operationsnamen, immer sichtbar.
 - **Von / Bis** — Datumsbereich; gerechnet wird über die **verknüpften Einsätze** (Operationen selbst haben keine eigene Startzeit): „Von" begrenzt den geplanten Start des frühesten, „Bis" das geplante Ende des spätesten verknüpften Einsatzes.
-- **Vergangene Operationen anzeigen** — Umschalter für abgeschlossene/abgebrochene. Der Umschalter wird **pro Browser gemerkt**; Suche und Datumsbereich starten bewusst frisch.
+- **Kommend · Vergangen · Alle** — „Kommend" (Standard) zeigt geplante und aktive, „Vergangen" abgeschlossene und abgebrochene Operationen. Die Auswahl wird **pro Browser gemerkt**; Suche und Datumsbereich (hinter dem Knopf **„Filter"**) starten bewusst frisch.
 
 Die Liste aktualisiert sich ohne Neuladen der Seite.
 

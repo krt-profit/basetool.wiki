@@ -75,6 +75,8 @@ Der Sammelfortschritt einer Materialzeile ist `angerechneter Lagerbestand / ben�
 
 ### Filter
 
+- **Meine · Alle** — wer sowohl die Warteschlange als auch die eigenen Aufträge sehen darf, wechselt mit diesem Schalter zwischen **allen** Aufträgen und den von der eigenen Einheit **gestellten** (reduzierte Ansicht wie unter „Meine Aufträge", ohne Staffel-Filter). Die Wahl merkt sich der Browser.
+- Status und Staffel liegen hinter dem Knopf **„Filter"**; die Zahl daran zeigt, wie viele gesetzt sind, aktive Filter stehen zusätzlich als Chips unter der Werkzeugleiste. Einen „Filtern"-Knopf gibt es nicht mehr — die Liste aktualisiert sich sofort.
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 - **Staffel** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 
@@ -246,9 +248,11 @@ lokal und bleibt über Neuladen und Live-Aktualisierungen erhalten.
 
 ### Filtern und sortieren
 
-Über dem ersten Block sitzt ein **Filter**-Knopf. Er klappt die Filterzeile auf und zu — genauso wie
-im [Lager](Lager) — und zeigt, wie viele Filter gerade aktiv sind, damit eine verkürzte Tabelle nie
-unerklärt bleibt. Gefiltert werden kann nach:
+Oben sitzt ein **Filter**-Knopf. Er öffnet die Filter als kleines Fenster (auf dem Smartphone als
+Blatt von unten), das beim Laden der Seite immer geschlossen ist, und zeigt, wie viele Filter gerade
+aktiv sind, damit eine verkürzte Tabelle nie unerklärt bleibt. Die Spalte **Deckung** zeigt als
+Balken, wie viel des Bedarfs schon durch Bestand (grün) und Eintragungen (gelb) gedeckt ist.
+Gefiltert werden kann nach:
 
 - **Material** — Mehrfachauswahl aller Materialien, die auf der Seite vorkommen, mit Suchfeld für
   lange Listen. Die Suche blendet nur Einträge im Auswahlfeld aus, sie ändert die Tabelle nicht.
