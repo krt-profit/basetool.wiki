@@ -160,6 +160,23 @@ Je Alias pflegst du:
 
 Die Liste der bestehenden Aliase zeigt zusätzlich, **wer** den Eintrag angelegt hat (Spalte „Erstellt von"; automatisch angelegte Aliase erscheinen als `system`).
 
+### Qualitätsstufen
+
+Die Stufen, in denen ein Auftrag die Qualität eines Materials fordert (siehe
+[Warenaufträge](Warenauftraege#qualitätsstufen)). Je Stufe pflegst du:
+
+- **Code** — kurze Kennung in Großbuchstaben (z. B. `GOOD`), eindeutig.
+- **Mindestqualität** — 0 bis 1000, eindeutig. Bestand ab diesem Wert erfüllt die Stufe.
+- **Bezeichnung (DE)** und **Bezeichnung (EN)** — so erscheint die Stufe in Auswahlfeldern und Listen.
+- **Sortierung** und **aktiv**.
+
+Die Stufe mit Mindestqualität 0 („Keine") gibt es immer; sie lässt sich weder deaktivieren noch
+löschen. Sobald ein Auftrag oder eine Eintragung eine Stufe nutzt, lässt sich ihre **Mindestqualität
+nicht mehr ändern** und sie lässt sich nicht mehr löschen — stattdessen **deaktivierst** du sie: Sie
+verschwindet aus den Auswahlfeldern, bestehende Aufträge behalten sie. Alte Aufträge mit früher
+freien Mindestqualitäten (z. B. 800) tragen eine solche deaktivierte Stufe „Mindestens 800".
+Jede Änderung steht im Audit-Log der Aufträge.
+
 ### Blueprints
 Die gesyncten Crafting-Baupläne als Tabelle je Bau-Slot: welche Zutat über ihre Qualität welchen Stat-Beitrag liefert. Je Stat gibt es einen Schieberegler von min. bis max. Zutat-Qualität, der den finalen Stat-Wert live berechnet. Filterbar nach Output-Item oder Wiki-Schlüssel. (Reine Datenbank — getrennt von den persönlichen Bauplänen der Mitglieder, siehe [Persönliches Inventar](Persoenliches-Inventar).)
 

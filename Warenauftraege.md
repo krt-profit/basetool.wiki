@@ -40,7 +40,7 @@ Daraus folgt die Sichtbarkeitsregel:
 Auch wenn der Auftraggeber grundsätzlich **keine** Sichtbarkeit auf die allgemeine Warteschlange gewährt, darf ein **Mitglied der auftraggebenden Einheit** die von seiner Einheit **gestellten** Aufträge einsehen und — solange **noch nichts geliefert** wurde — eingeschränkt bearbeiten (auch dann, wenn die Einheit **nicht** profit-berechtigt ist). Das gilt für **jedes** Mitglied der anfordernden Einheit (auf Einheiten-Ebene, nicht pro Person).
 
 - **Ansehen** — unter **„Meine Aufträge"** und auf der Detailseite, in einer **reduzierten** Ansicht: **ohne** den Bearbeiter-Bereich, **ohne** die interne Materialübersicht/den Sammelfortschritt und ohne die Blaupausen-Abdeckung. Sichtbar bleiben die eigenen bestellten Positionen, der Kommentar und der Status.
-- **Bearbeiten** (nur solange **keine** Übergabe protokolliert ist) — Mengen ändern, **noch nicht gelieferte** Materialien/Items hinzufügen oder entfernen, die **Mindestqualität** anpassen (Keine / 650) und den **Kommentar** bearbeiten. Wird ein Material/Item entfernt, werden die zugeordneten **Lagerbestände** automatisch gelöst. Ab der **ersten Übergabe** ist der Auftrag für den Auftraggeber komplett **eingefroren**.
+- **Bearbeiten** (nur solange **keine** Übergabe protokolliert ist) — Mengen ändern, **noch nicht gelieferte** Materialien/Items hinzufügen oder entfernen, die **Mindestqualität** anpassen (eine der [Qualitätsstufen](#qualitätsstufen)) und den **Kommentar** bearbeiten. Wird ein Material/Item entfernt, werden die zugeordneten **Lagerbestände** automatisch gelöst. Ab der **ersten Übergabe** ist der Auftrag für den Auftraggeber komplett **eingefroren**.
 - Der Auftraggeber kann **nicht** die bearbeitende oder auftraggebende Einheit, den Status, die Priorität oder das Handle ändern — das bleibt der bearbeitenden Seite vorbehalten.
 - Ändert der Auftraggeber einen Auftrag, werden die **Offiziere und Leads der bearbeitenden Einheit** benachrichtigt (siehe [Benachrichtigungen](Benachrichtigungen)).
 
@@ -71,7 +71,7 @@ Die Liste zeigt eine verdichtete Tabelle:
 
 Alte Aufträge werden nach Alter eingefärbt (gelb/rot ab konfigurierbaren Schwellen, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
 
-Der Sammelfortschritt einer Materialzeile ist `verknüpfter Lagerbestand / benötigte Menge` (auf 100 % begrenzt); gezählt wird der dem Auftrag **zugeordnete** Lagerbestand des Materials ab der Qualitäts-Schwelle des jeweiligen Eimers (**Gut** → ab Qualität 650, **Keine** → ohne Schwelle).
+Der Sammelfortschritt einer Materialzeile ist `angerechneter Lagerbestand / benötigte Menge` (auf 100 % begrenzt); angerechnet wird der dem Auftrag **zugeordnete** Lagerbestand des Materials, und zwar jeder Eintrag **nur einer** Qualitätsstufe — siehe [Wie Bestand angerechnet wird](#wie-bestand-angerechnet-wird).
 
 ### Filter
 
@@ -95,10 +95,35 @@ Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"
 **Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
 - **Auftraggeber:** Der Auftraggeber kann eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein.
-- **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** (`650` oder `Keine`, wenn keine bestimmte Qualität gefordert ist — Voreinstellung `650`). Über die Klappspalte **scmdb.net-Import** lassen sich Materialien aus einem externen Export einlesen.
-- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualität (*Gut* / *Keine*) und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
+- **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** — eine der [Qualitätsstufen](#qualitätsstufen), z. B. „Gut (650+)" oder „Keine", wenn keine bestimmte Qualität gefordert ist (Voreinstellung „Gut (650+)"). Dasselbe Material zweimal mit derselben Stufe wird beim Speichern zu einer Zeile zusammengefasst. Über die Klappspalte **scmdb.net-Import** lassen sich Materialien aus einem externen Export einlesen.
+- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualitätsstufe und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
 
-> Bestand ab Qualität **650** zählt als **„Gut"** für Deckung und Sammelfortschritt.
+> Bestand ab Qualität **650** erfüllt **„Gut (650+)"**; Bestand jeder Qualität erfüllt **„Keine"**.
+
+### Qualitätsstufen
+
+Welche Qualität ein Material haben muss, gibst du als **Qualitätsstufe** an. Jede Stufe hat eine
+**Mindestqualität** (0 bis 1000): „Keine" (ab 0) nimmt jeden Bestand, „Gut (650+)" nur Bestand ab
+Qualität 650. Die Stufen pflegt ein Admin unter [Qualitätsstufen](Administration#qualitätsstufen);
+neue Stufen erscheinen ohne Update in allen Auswahlfeldern. Eine Stufe, die nicht mehr angeboten
+wird, bleibt an bestehenden Aufträgen erhalten.
+
+### Wie Bestand angerechnet wird
+
+Lagerbestand wird einem Auftrag und einem Material zugeordnet, nicht einer Qualitätsstufe. Braucht ein
+Auftrag dasselbe Material in **mehreren** Stufen (z. B. 0,1 SCU „Gut" und 2,64 SCU „Keine"), verteilt
+das Tool den zugeordneten Bestand so, dass **jeder Eintrag nur einmal** zählt:
+
+1. Zuerst wird die Stufe mit der **höchsten** Mindestqualität bedient, dann die nächste.
+2. Jede Stufe nimmt dabei zuerst den Bestand mit der **niedrigsten** Qualität, die gerade noch reicht.
+3. Was übrig bleibt, zählt bei der **höchsten** Stufe, die der Bestand erfüllt.
+4. Bestand unter jeder geforderten Mindestqualität zählt nirgends und ist in der Liste als
+   **„Unter Mindestqualität"** markiert.
+
+Beispiel: 2,64 SCU Stileron mit Qualität 681 sind zugeordnet, gebraucht werden 0,1 SCU „Gut" und
+2,64 SCU „Keine". Dann zählen 0,1 SCU für „Gut" und 2,54 SCU für „Keine" — es fehlen also noch
+0,1 SCU. Klappst du eine Materialzeile auf, siehst du unter jeder Stufe nur die Einträge, die ihr
+angerechnet werden, und bei geteilten Einträgen den Anteil („0,100 SCU von 2,640 SCU angerechnet").
 
 ## Auftrag bearbeiten / Detail
 
@@ -203,7 +228,7 @@ einer Einheit steht eine Zeile je Material und Qualitätsstufe mit vier Werten:
 | Spalte | Bedeutung |
 |---|---|
 | **Bedarf** | Was über alle Aufträge dieser Einheit zusammen noch gebraucht wird. Bereits übergebene bzw. hergestellte Anteile sind schon abgezogen. |
-| **Bestand** | Wie viel Lagerbestand diesen Aufträgen bereits **zugeordnet** ist (ab der geforderten Qualität) — dieselbe Zahl wie im jeweiligen Auftrag. |
+| **Bestand** | Wie viel zugeordneter Lagerbestand dieser Qualitätsstufe **angerechnet** wird (siehe [Wie Bestand angerechnet wird](#wie-bestand-angerechnet-wird)) — dieselbe Zahl wie im jeweiligen Auftrag. |
 | **Eintragungen** | Wie viel Staffeln auf Spezialkommando-Aufträgen **zugesagt** haben. |
 | **Offen** | `Bedarf − Bestand` — was tatsächlich noch zu sammeln ist. |
 
@@ -224,7 +249,7 @@ unerklärt bleibt. Gefiltert werden kann nach:
 
 - **Material** — Mehrfachauswahl aller Materialien, die auf der Seite vorkommen, mit Suchfeld für
   lange Listen. Die Suche blendet nur Einträge im Auswahlfeld aus, sie ändert die Tabelle nicht.
-- **Qualität** — „Gut (650+)" und/oder „Keine".
+- **Qualität** — je Qualitätsstufe ein Haken, z. B. „Gut (650+)" und/oder „Keine".
 - **Gedeckte ausblenden** — versteckt alle Materialien, deren Spalte **Offen** auf 0 steht, deren
   Bedarf also bereits durch zugeordneten Bestand gedeckt ist.
 
