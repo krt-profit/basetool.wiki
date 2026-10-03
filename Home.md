@@ -61,7 +61,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 
 ## Sprache wechseln
 
-Unten in der Sidebar findest du den **DE/EN-Switcher**. Die App ist komplett zweisprachig (Deutsch ist Default). Die Auswahl wird in einem Cookie gemerkt.
+Unten im Menü, in deiner Nutzerzeile, findest du den **DE/EN-Switcher**. Die App ist komplett zweisprachig (Deutsch ist Default). Die Auswahl wird in einem Cookie gemerkt.
 
 ---
 

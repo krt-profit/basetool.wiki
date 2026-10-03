@@ -2,7 +2,7 @@
 
 Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen sind und die die Administration freigeschaltet hat, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
 
-Du findest die Seite in der Sidebar unter **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar, nicht in der [Android-App](Android-App).
+Du findest die Seite im Menü über deine Nutzerzeile unten: **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar, nicht in der [Android-App](Android-App).
 
 Eine verbundene Anwendung arbeitet nur, solange du das Basetool auch selbst nutzen kannst: Hast du den aktuellen [Nutzungsbedingungen](Erste-Schritte#nutzungsbedingungen-bestätigen) noch nicht zugestimmt, wartet dein Konto noch auf die Freigabe oder hast du keine Rolle, lehnt das Basetool jede Anfrage der Anwendung ab.
 

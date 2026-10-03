@@ -55,14 +55,18 @@ Das Basetool ist seit dem 06.09.2026 ein reines Mitglieder-Werkzeug: Einsätze, 
 
 ## Sprache wechseln
 
-Unten in der Sidebar siehst du einen **DE/EN-Umschalter**. Öffne ihn und klicke die gewünschte Flagge — die aktuelle Seite lädt mit dem neuen `?lang=` neu. Die Auswahl bleibt über ein Cookie bestehen.
+Unten im Menü, in deiner Nutzerzeile, sitzt der **DE/EN-Umschalter**. Öffne ihn und wähle die gewünschte Sprache — die aktuelle Seite lädt mit dem neuen `?lang=` neu. Die Auswahl bleibt über ein Cookie bestehen.
 
 ## Orientierung im Fenster
 
-- **Benachrichtigungs-Glocke** — oben rechts im Header (auf jeder Seite, sobald du angemeldet bist) sitzt ein **Glocken-Symbol**. Ein kleines Zähl-Abzeichen zeigt deine ungelesenen Benachrichtigungen an; ein Klick öffnet eine Liste mit „Alle als gelesen markieren" und einem Link zur vollständigen Übersicht. Mehr dazu: [Benachrichtigungen](Benachrichtigungen).
+- **Menü (Sidebar)** — der Knopf mit den drei Strichen oben links öffnet das Menü. Ganz oben stehen das Auswahlfeld **„Aktive Org-Einheit"** (nur wenn du mehreren angehörst) und ein **Menüfilter**: Tipp ein paar Buchstaben, und das Menü zeigt nur noch passende Einträge. Darunter folgen **Startseite**, **Benachrichtigungen** und die Gruppen *Einsatzplanung*, *Flotte & Logistik*, *Handel*, *Organisation*, *Beförderung*, *Kartellbank* und *Ressourcen* — je nach deinen Rechten. Gruppen klappst du per Klick auf die Überschrift zu und auf; der Zustand bleibt im Browser gespeichert, die Gruppe mit der aktuellen Seite ist immer offen. **Escape** oder ein Klick daneben schließt das Menü.
+- **Deine Nutzerzeile** — unten im Menü stehen dein Name, deine aktive Org-Einheit und deine Rolle. Ein Klick darauf öffnet **„Persönlich"** mit *Mein Inventar*, *Meine Blueprints*, *Profil* und *Verbundene Anwendungen*. Daneben sitzen die **Sprache** und **Abmelden**. Admins finden darüber den Eintrag **„Administration"** (siehe [Administration](Administration)).
+- **Schnellzugriff** — das Suchfeld **„Seite oder Aktion suchen …"** oben rechts, oder **Strg + K** (am Mac **⌘ + K**) auf jeder Seite, auch mitten in einem Eingabefeld. Er findet jede Seite, die du sehen darfst, dazu die Aktionen **„Neuen Auftrag anlegen"**, **„Org-Einheit wechseln"** und **„Abmelden"**. Ohne Eingabe zeigt er die bis zu vier **zuletzt besuchten** Seiten. Mit **↑/↓** wählst du, **Enter** öffnet, **Escape** schließt. Findet der Menüfilter nichts, reicht **„Im Schnellzugriff suchen"** deine Eingabe direkt weiter.
+- **Auf dem Smartphone** — unten sitzt eine feste **Tab-Leiste** mit **Einsätze**, **Lager**, **Aufträge**, **Meldungen** (mit Zähler) und **Menü**. „Menü" öffnet dasselbe Menü als Blatt von unten; die Gruppen klappen dort einzeln auf, und am Ende stehen die Rechtsseiten, das Handbuch und die Version. Die Lupe oben rechts öffnet den Schnellzugriff als Vollbild.
+- **Benachrichtigungs-Glocke** — oben rechts im Header (auf jeder Seite, sobald du angemeldet bist) sitzt ein **Glocken-Symbol**; auf dem Smartphone ist es der Tab **„Meldungen"**. Ein kleines Zähl-Abzeichen zeigt deine ungelesenen Benachrichtigungen an; ein Klick öffnet eine Liste mit „Alle als gelesen markieren" und einem Link zur vollständigen Übersicht. Mehr dazu: [Benachrichtigungen](Benachrichtigungen).
 - **Dialoge** sehen überall gleich aus und verhalten sich gleich: Jeder hat denselben Kopf mit Titel und Schließen-Kreuz (✕). Das ✕ und **Escape** schließen den obersten Dialog — außer bei Rückfragen, die du ausdrücklich beantworten musst. Das gilt auch für die Dialoge im Auftrag (Eintragung, Notiz, Übergabe, Item-Übergabe, Produktion), bei denen ✕ und Escape bis zum 23.09.2026 nichts taten. Beim Öffnen steht der Cursor im ersten Eingabefeld, beim Schließen springt der Fokus auf den Knopf zurück, der den Dialog geöffnet hat. Solange ein Dialog offen ist, lässt sich die Seite dahinter nicht bedienen. Farbige Beschriftungen (etwa das „Item“-Kennzeichen in der Auftragsliste, negative Preise in der Materialübersicht, rote Löschen-Knöpfe, Fehlermeldungen und Hinweise) sind seit dem 25.09.2026 besser lesbar.
-- **Abmelden** — am Ende der Navigation in der Sidebar findest du den **„Abmelden"**-Knopf, der deine Sitzung beendet.
-- **Rechtsseiten** — der untere Bereich der Sidebar und die Fußleiste verlinken **Impressum**, **Datenschutz**, **Nutzungsbedingungen** und **Open-Source-Lizenzen**. Sie enthalten die rechtlichen Pflichtangaben (Anbieterkennzeichnung, Datenschutzerklärung mit Cookie-Hinweisen sowie die Nutzungsbedingungen) und sind **auch ohne Anmeldung** lesbar.
+- **Abmelden** — der Knopf mit dem Pfeil-Symbol unten im Menü, ganz rechts in deiner Nutzerzeile, beendet deine Sitzung. Im Schnellzugriff gibt es dafür auch die Aktion **„Abmelden"**.
+- **Rechtsseiten** — die Fußleiste (auf dem Smartphone das Ende des Menüs) verlinkt **Impressum**, **Datenschutz**, **Nutzungsbedingungen** und **Open-Source-Lizenzen**. Sie enthalten die rechtlichen Pflichtangaben (Anbieterkennzeichnung, Datenschutzerklärung mit Cookie-Hinweisen sowie die Nutzungsbedingungen) und sind **auch ohne Anmeldung** lesbar.
 - **Open-Source-Lizenzen** — das Basetool steht selbst unter der GNU GPL v3.0 und enthält Bausteine anderer Open-Source-Projekte. Die Seite [Open-Source-Lizenzen](https://profit-base.online/licenses) nennt jeden davon mit Version und Lizenz, nach Lizenz gruppiert — ein Klick auf eine Lizenz klappt ihre Liste auf, „Lizenztext“ öffnet den vollständigen Text. Die Liste entsteht bei jeder neuen Version automatisch und passt deshalb immer genau zur laufenden Version. Bietet ein Baustein mehrere Lizenzen zur Wahl an, steht er unter jeder davon.
 
 ## Bereich / aktiver Kontext
@@ -73,7 +77,7 @@ Welcher Bereich gerade **aktiv** ist, zeigt dir der **App-Titel** (die Marke obe
 
 | Wer | Was kann man umschalten? |
 |---|---|
-| **KRT-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos), erscheint in der Sidebar das Auswahlfeld **„Aktive Org-Einheit"**, mit dem du zwischen ihnen wechselst. Mit **„Alle meine Org-Einheiten"** siehst du alle eigenen Mitgliedschaften zusammen. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
+| **KRT-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos), erscheint oben im Menü das Auswahlfeld **„Aktive Org-Einheit"**, mit dem du zwischen ihnen wechselst. Mit **„Alle meine Org-Einheiten"** siehst du alle eigenen Mitgliedschaften zusammen. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
 | **Admin** | Du siehst standardmäßig **alle Org-Einheiten** und kannst per Switcher gezielt eine Staffel/ein SK „pinnen" oder **„Alle Org-Einheiten"** wählen. Mit Pin siehst du dieselbe (eingeschränkte) Sicht wie ein Mitglied dieses Bereichs. |
 
 **Über die eigene Org-Einheit hinaus sichtbar** sind außerdem:
@@ -85,7 +89,7 @@ Die Auswahl bleibt für deine Sitzung gespeichert und übersteht auch ein Neulad
 
 ## Dein Profil
 
-Sidebar → *Persönlich* → **Profil** (Seitentitel **„Benutzerprofil"**). Oben stehen deine schreibgeschützten Identitätsdaten — Anzeigename, Rang und deine Staffel(n) (bis zu zwei) sowie **E-Mail**, **Beitrittsdatum** und **Monate bei der Staffel**. Darunter findest du die Einstellungen, je eine eigene Karte mit genau einer Aktion:
+Menü → deine Nutzerzeile → *Persönlich* → **Profil** (Seitentitel **„Benutzerprofil"**). Oben stehen deine schreibgeschützten Identitätsdaten — Anzeigename, Rang und deine Staffel(n) (bis zu zwei) sowie **E-Mail**, **Beitrittsdatum** und **Monate bei der Staffel**. Darunter findest du die Einstellungen, je eine eigene Karte mit genau einer Aktion:
 
 - **Benutzerdefinierte Daten** — **Anzeigename** und **Beschreibung** bearbeiten,
 - **Standard-Auszahlungsart** — **Auszahlen** oder **Spenden** wählen; sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,

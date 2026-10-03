@@ -71,7 +71,7 @@ Jemand hat denselben Eintrag gleichzeitig mit dir geändert und zuerst gespeiche
 
 ### Wie wechsle ich die Sprache?
 
-Sidebar → Flagge unten — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.
+Menü → Flagge unten in deiner Nutzerzeile — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.
 
 ## Einsätze, Operationen & Aufträge
 
@@ -113,7 +113,7 @@ Die ungefilterte Matrix wird bis zu 10 Minuten zwischengespeichert und kann eine
 
 ### Was ist die Glocke oben rechts?
 
-Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder Seite sitzt oben rechts eine **Glocke**; ungelesene Benachrichtigungen zeigen ein Abzeichen. Du siehst nur deine eigenen Benachrichtigungen, und neue erscheinen ohne Neuladen der Seite. Du kannst einzelne als gelesen markieren, alle lesen, löschen und gelesene aufräumen. Details: [Benachrichtigungen](Benachrichtigungen).
+Das ist dein persönlicher Benachrichtigungs-Posteingang. Auf jeder Seite sitzt oben rechts eine **Glocke** (auf dem Smartphone der Tab **„Meldungen"** unten); ungelesene Benachrichtigungen zeigen ein Abzeichen. Du siehst nur deine eigenen Benachrichtigungen, und neue erscheinen ohne Neuladen der Seite. Du kannst einzelne als gelesen markieren, alle lesen, löschen und gelesene aufräumen. Details: [Benachrichtigungen](Benachrichtigungen).
 
 ### Was ist die Kartellbank / Org-Einheits-Bank?
 

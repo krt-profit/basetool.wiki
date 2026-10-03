@@ -1,10 +1,10 @@
 # Meine Daten & Datenschutz
 
 Was das Basetool über dich speichert, wie du eine Kopie davon bekommst und wie du die Löschung
-deines Kontos beantragst. Alles davon findest du in **Sidebar → *Persönlich* → Profil**.
+deines Kontos beantragst. Alles davon findest du in **Menü → deine Nutzerzeile → *Persönlich* → Profil**.
 
 > [!NOTE]
-> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite und über Sidebar → *Rechtliches* → **Datenschutz**. Diese Seite
+> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite (auf dem Smartphone über das Ende des Menüs) → **Datenschutz**. Diese Seite
 > erklärt nur, wo die Schaltflächen sind und was passiert, wenn du sie benutzt.
 
 ---

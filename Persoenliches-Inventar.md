@@ -1,6 +1,6 @@
 # Persönliches Inventar
 
-Sidebar → *Persönlich* → **Mein Inventar** — deine **private** Ablage. Anders als das [Lager](Lager) (das den Bestand einer Org-Einheit verwaltet) ist das persönliche Inventar nur für dich sichtbar. Die Seite **„Persönliches Inventar"** hat zwei Tabs: **Items** und **Blueprints**.
+Menü → deine Nutzerzeile → *Persönlich* → **Mein Inventar** — deine **private** Ablage. Anders als das [Lager](Lager) (das den Bestand einer Org-Einheit verwaltet) ist das persönliche Inventar nur für dich sichtbar. Die Seite **„Persönliches Inventar"** hat zwei Tabs: **Items** und **Blueprints**.
 
 ## Items
 
@@ -13,7 +13,7 @@ Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
 ## Blueprints
 
-Hier führst du deine **ingame freigeschalteten Crafting-Baupläne**: Tab **Blueprints** bzw. Sidebar → *Persönlich* → **Meine Blueprints**.
+Hier führst du deine **ingame freigeschalteten Crafting-Baupläne**: Tab **Blueprints** bzw. Menü → deine Nutzerzeile → *Persönlich* → **Meine Blueprints**.
 
 Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner Baupläne (das Suchfeld filtert sofort), rechts ein Detailbereich. Die Liste ist **nicht** begrenzt — es werden alle deine Baupläne geladen, sodass die Anzahl stimmt und die Suche den vollständigen Bestand durchsucht. Der ausgewählte Bauplan steht in der Adresse, du kannst den Link also teilen oder als Lesezeichen ablegen; mit ↑/↓/Pos1/Ende wechselst du die Auswahl. Auf schmalen Geräten klappt die Ansicht auf Liste → Detail mit Zurück-Button um.
 

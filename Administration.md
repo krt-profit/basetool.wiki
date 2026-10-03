@@ -1,10 +1,10 @@
 # Administration
 
-Die Administration (Sidebar-Gruppe **„Administration"**) ist **nur für Admins** — Offiziere haben hier keinen Zugriff. Einzige Ausnahme ist das staffelbezogene [Beförderungssystem](Befoerderungssystem), das Offiziere für die eigene Staffel pflegen; es liegt in der eigenen Sidebar-Gruppe „Beförderung".
+Die Administration (im Menü der Eintrag **„Administration"** über deiner Nutzerzeile) ist **nur für Admins** — Offiziere haben hier keinen Zugriff. Einzige Ausnahme ist das staffelbezogene [Beförderungssystem](Befoerderungssystem), das Offiziere für die eigene Staffel pflegen; es liegt in der eigenen Sidebar-Gruppe „Beförderung".
 
 Visueller Hinweis: Auf den meisten Admin-Seiten trägt die Kopfzeile ein kleines **ADMIN**-Abzeichen. Das ist nur ein Hinweis — die Berechtigung prüft der Server.
 
-Das Admin-Menü in der Sidebar ist in vier Gruppen unterteilt: **Benutzer & Inhalte** (Mitgliederverwaltung, Spezialkommandos, Organisationsstruktur, Information, Nutzungsbedingungen), **Stammdaten** (Einsatzdaten, Orte, Schiffsdaten, Materialien, Material-Aliase, Blueprints, Standard-Blueprints, UEX-Daten, P4K-Import), **Kartellbank** (Bank-Reset) und **System & Daten** (Audit-Logs, Systemeinstellungen, Verbundene Anwendungen, Benachrichtigungsregeln, Sync-Berichte, Discord-Registrierungen, Löschanträge, Personensuche, Persönliche Inventare, Pers. Blueprints (Admin)). Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Die Administration ist ein eigener **Modus des Menüs**: **„Administration"** unten im Menü ersetzt die normalen Gruppen durch die Admin-Gruppen (erkennbar am Chip **„ADMIN"**), **„← Hauptmenü"** führt zurück, und auf einer Admin-Seite öffnet das Menü direkt in diesem Modus. Der Menüfilter und der Schnellzugriff (Strg + K) finden die Admin-Seiten auch aus dem Hauptmenü. Der Modus ist in vier Gruppen unterteilt: **Benutzer & Inhalte** (Mitgliederverwaltung, Spezialkommandos, Organisationsstruktur, Information, Nutzungsbedingungen), **Stammdaten** (Einsatzdaten, Orte, Schiffsdaten, Materialien, Material-Aliase, Blueprints, Standard-Blueprints, UEX-Daten, P4K-Import), **Kartellbank** (Bank-Reset) und **System & Daten** (Audit-Logs, Systemeinstellungen, Verbundene Anwendungen, Benachrichtigungsregeln, Sync-Berichte, Discord-Registrierungen, Löschanträge, Personensuche, Persönliche Inventare, Pers. Blueprints (Admin)). Die wichtigsten Rechte findest du knapp unten; die maßgebliche Rechte-Matrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Benutzer & Inhalte
 
@@ -190,7 +190,7 @@ Einen aus dem Spiel extrahierten JSON-Katalog (Hersteller, Items, Schiffe, Commo
 ## Kartellbank
 
 ### Bank-Reset
-Sidebar-Eintrag **„Bank-Reset"**, Seite **„Bank-Administration"** — gefährliche Wartungsaktionen der [Kartellbank](Kartellbank). Hier liegt der **Wipe-Reset** („Wipe-Reset ausführen"): setzt nach einem Star-Citizen-Wipe alle Kontosalden und Halter-Bestände der gesamten Bank auf 0. Die Aktion ist nicht umkehrbar und durch einen Bestätigungsdialog abgesichert, in den du `WIPE` eintippen musst; das Hauptbuch behält die historischen Buchungen und ergänzt je Bestand eine Wipe-Reset-Gegenbuchung.
+Menü-Eintrag **„Bank-Reset"** (Administration → *Kartellbank*), Seite **„Bank-Administration"** — gefährliche Wartungsaktionen der [Kartellbank](Kartellbank). Hier liegt der **Wipe-Reset** („Wipe-Reset ausführen"): setzt nach einem Star-Citizen-Wipe alle Kontosalden und Halter-Bestände der gesamten Bank auf 0. Die Aktion ist nicht umkehrbar und durch einen Bestätigungsdialog abgesichert, in den du `WIPE` eintippen musst; das Hauptbuch behält die historischen Buchungen und ergänzt je Bestand eine Wipe-Reset-Gegenbuchung.
 
 Die Bank-Änderungen stehen zusammen mit allen anderen Bereichen im einheitlichen **Audit-Log** unter *System & Daten* (Bereich „Bank", siehe unten).
 
@@ -256,7 +256,7 @@ Seite „Admin: Blueprints" — dasselbe für die freigeschalteten Baupläne ein
 
 ## Aktive Org-Einheit umschalten
 
-Die aktive Org-Einheit steht im **Anwendungstitel** — im Markentext des Headers und im Browser-Titel. Umgeschaltet wird sie über das Auswahlfeld **„Aktive Org-Einheit"** in der Sidebar, unterhalb der Navigation. Admins können:
+Die aktive Org-Einheit steht im **Anwendungstitel** — im Markentext des Headers und im Browser-Titel. Umgeschaltet wird sie über das Auswahlfeld **„Aktive Org-Einheit"** oben im Menü, über dem Menüfilter — oder im Schnellzugriff (Strg + K) mit der Aktion **„Org-Einheit wechseln"**. Admins können:
 
 - eine konkrete Staffel / ein SK auswählen (pinnen) — alle Listen werden darauf gefiltert,
 - **„Alle Org-Einheiten"** wählen — übergreifende Sicht mit zusätzlichen Spalten (Org-Einheit-Kürzel); der Titel zeigt dann „Alle Staffeln".
