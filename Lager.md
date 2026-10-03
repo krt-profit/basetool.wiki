@@ -11,12 +11,14 @@ Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); 
 | Sicht | URL | Was sie zeigt |
 |---|---|---|
 | **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
-| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie „nur persönliche" bzw. „nur nicht-persönliche Einträge" (siehe unten). |
-| **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne die beiden Bestandsart-Filter. |
+| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
+| **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
 
 Ist bei einem Admin **„Alle Org-Einheiten"** gewählt, wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist über der Tabelle darauf hin.
 
-**Globales Lager leeren** (nur Admins): Im globalen Lager löscht der Knopf **„Globales Lager leeren"** nach einer Sicherheitsabfrage alle geteilten Lagereinträge. Persönliche Lagereinträge bleiben erhalten. Das lässt sich nicht rückgängig machen.
+**So sind „Mein Lager" und „Globales Lager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im globalen Lager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
+
+**Globales Lager leeren** (nur Admins): Im globalen Lager löscht der Eintrag **„Globales Lager leeren"** im **„⋯"**-Menü oben rechts nach einer Sicherheitsabfrage alle geteilten Lagereinträge. Persönliche Lagereinträge bleiben erhalten. Das lässt sich nicht rückgängig machen.
 
 ## Materialien & Items: zwei Ansichten
 
@@ -29,7 +31,7 @@ Für Items gilt:
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge. **Auch hier steht an jedem Auftrag, wie viele Stück er noch braucht** — gezählt wird, was noch nicht übergeben wurde und wofür dem Auftrag auch noch nichts zugeordnet ist. Übergibst du bereits zugeordnete Stücke, ändert sich die Zahl deshalb nicht: Die Stücke wechseln nur von „zugeordnet“ zu „übergeben“. Eine Qualitätsangabe gibt es hier nicht, weil Item-Bestände keine Qualität tragen.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
 - **Für Börse freigeben**: Wie Materialzeilen tragen Item-Bestandszeilen in „Mein Lager" den Haken **„Für Börse freigeben"** — er stellt den Eintrag als **bestandsgedecktes Item-Angebot** auf die [Materialbörse](Materialboerse) (Stückzahl an den Bestand gekoppelt, ohne Qualität, ohne Standort). Details unter [Items anbieten](Materialboerse#items-anbieten).
-- **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
+- **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-erfassen-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
 - **Item-Detail**: Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
 
 Der Item-Filter der Items-Ansicht listet nur Items, die aktuell Bestand in deinem Sichtbereich haben — nicht den ganzen Katalog.
@@ -53,7 +55,7 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
   den Zuordnungs-Auswahlen, an den zugeordneten Beständen von Aufträgen und Einsätzen und auf der
   [Materialbörse](Materialboerse). Zuordnen und Anbieten sind erlaubt — die Ware ist nur sichtbar
   gekennzeichnet.
-- **Filter** — beide Lager-Sichten bieten „Alle · Ohne gestohlene · Nur gestohlene".
+- **Filter** — beide Lager-Sichten bieten unter **„Filter"** die Auswahl „Gestohlen:" mit „Alle · Ohne gestohlene · Nur gestohlene".
 - **Summen** — Übersicht, Herstellbarkeit und Auftragsdeckung zählen gestohlene Ware wie jede andere.
 - **Markieren** — beim Einbuchen über den Haken „Gestohlen", nachträglich über die Zeilen-Aktion für
   einen ganzen Eintrag oder einen Teil davon (der Teil wird als eigener Eintrag abgespalten), und in
@@ -63,11 +65,18 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
 > **Noch nicht freigeschaltet:** Markieren und Aufheben sind serverseitig abgeschaltet, bis die
 > Android-App die Markierung anzeigen kann. Chip und Filter funktionieren schon jetzt.
 
-## „Mein Lager": Filter „Nur persönliche" / „Nur nicht-persönliche Einträge"
+## Filter
 
-Neben den Filtern **Material**, **Standort**, **Qualität ≥**, **Auftrag** und **Einsatz** hat „Mein Lager" zwei einander ausschließende Bestandsart-Filter: **„Nur persönliche Einträge"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Nur nicht-persönliche Einträge"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet). Du kannst immer höchstens einen der beiden aktivieren — hakst du den einen an, wird der andere automatisch abgewählt. Ohne einen der beiden siehst du wie bisher beides (geteilt + persönlich). Die Filter sind über die URL steuerbar und damit teilbar, lassen sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Es sind reine **Einschränkungs**-Filter (sie weiten die Sichtbarkeit nie) und existieren nur in „Mein Lager", nicht in der staffelweiten Sicht.
+Gefiltert wird in der Werkzeugleiste über dem Baum, ohne Neuladen und ohne „Filtern"-Knopf:
 
-## Filter „Standort"
+- Der Knopf **„Filter"** öffnet ein kleines Fenster mit **Material** (in der Items-Ansicht **Item**), **Standort**, **Qualität ≥**, **Auftrag**, **Einsatz** und **„Gestohlen:"**. Es schließt mit Escape oder einem Klick daneben und ist beim Öffnen der Seite immer zu. Auf dem Smartphone öffnet es sich als Blatt vom unteren Rand.
+- Solange Filter aktiv sind, zeigt der Knopf **„Filter"** ihre Anzahl, und jeder aktive Filter steht als **Chip** unter der Werkzeugleiste. Ein Klick auf das ✕ eines Chips entfernt diesen Filter, **„Alle zurücksetzen"** entfernt alle — eine gefilterte Liste ist also nie unerklärt kürzer als erwartet.
+
+### „Mein Lager": Alle · Persönlich · Gemeinsam
+
+In „Mein Lager" steht direkt in der Werkzeugleiste der Umschalter **„Alle · Persönlich · Gemeinsam"**: **„Persönlich"** zeigt nur deine privaten Bestände (deine geteilten Beiträge ans Staffellager werden ausgeblendet), **„Gemeinsam"** umgekehrt nur deine geteilten Bestände (deine privaten werden ausgeblendet), **„Alle"** zeigt wie bisher beides. Die Auswahl ist über die URL steuerbar und damit teilbar, lässt sich mit den anderen Filtern kombinieren, und die Material-Summen passen sich immer an genau die sichtbaren Stapel an. Sie schränkt nur ein (sie weitet die Sichtbarkeit nie), zählt nicht in die Zahl am „Filter"-Knopf, weil sie ja sichtbar ist, und existiert nur in „Mein Lager", nicht in der staffelweiten Sicht.
+
+### Filter „Standort"
 
 Beide Lager-Seiten — „Mein Lager" und das globale Lager — lassen sich in **beiden** Ansichten (Material und Items) auf einzelne **Standorte** einschränken. Damit beantwortest du die Frage „was liegt eigentlich noch auf dieser Station, und lohnt der Weg?", ohne jede Material-Gruppe aufklappen zu müssen.
 
@@ -75,17 +84,17 @@ Zur Auswahl stehen **nur Standorte, an denen aktuell Bestand liegt** — in „M
 
 Der Filter lässt sich mit allen anderen kombinieren, ist über die URL teilbar — und **„Alle markieren" erfasst genau den gefilterten Bestand**, also nur Einträge an den gewählten Standorten.
 
-Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item sowie die beiden Bestandsart-Filter) werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
+### Was gemerkt wird
+
+Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item, „Gestohlen" sowie „Alle · Persönlich · Gemeinsam") werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
 Bei den **Mehrfachfiltern** steht im Feld **„Alle"**, wenn keine oder alle Einträge angehakt sind,
 bei genau einem Eintrag dessen Name, sonst **„N ausgewählt"** — in „Mein Lager" und im globalen
 Lager gleich.
 
-Die Filterzeile lässt sich außerdem **einklappen** — in „Mein Lager" wie im globalen Lager, jeweils über die Schaltfläche **„Filter"** über der Liste. Beim ersten Öffnen ist sie zugeklappt, solange nichts gefiltert ist; ist ein Filter aktiv, startet sie ausgeklappt. Danach gilt deine Wahl, ebenfalls pro Browser gemerkt — und zwar getrennt für beide Seiten. Solange ein Filter aktiv ist, zeigt die Schaltfläche deren Anzahl an — eine zugeklappte Filterzeile verbirgt also nie, warum die Liste kürzer ist als erwartet.
-
 ## Material-Detail
 
-Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?".
+Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem Sichtbereich — je Besitzer, Ort und Qualität — auf einen Blick. Praktisch für „wer hat 200 SCU Quantum?". Die Seite trägt den Namen des Materials und die Zahl der Einträge als Überschrift; über **„Anderes Material"** springst du direkt zum nächsten Material. Die Tabelle zeigt **Nutzer · Standort · Qualität · Menge**, unten „1–50 von 120". Liegt von dem Material nichts im Lager, steht dort „Sobald jemand davon etwas einlagert, erscheint es hier." Die Item-Detailseite ist genauso aufgebaut (ohne Qualität und ohne Auswahl eines anderen Items).
 
 Die Liste **blättert serverseitig**: Über die Seitensteuerung am unteren Rand wechselst du die Seite und stellst die Seitengröße ein (50 / 100 / 200 Zeilen). So bleibt auch ein Material mit sehr vielen Einträgen vollständig durchblätterbar — keine Zeile wird stillschweigend abgeschnitten. Ändert jemand parallel den Bestand, aktualisiert sich die angezeigte Seite automatisch.
 
@@ -146,18 +155,29 @@ Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, son
 
 Auch beim Umbuchen an einen anderen **Ort / Nutzer** erscheint der **Herkunft**-Abschnitt (wie beim Ausbuchen): Du wählst, von welchen Auftrags- und Einsatz-Marken die verschobene Menge abgezogen wird — und die verschobene Menge **nimmt diese Marken mit**, d. h. der neue Eintrag bleibt für die abgezogene Menge denselben Aufträgen/Einsätzen zugeordnet. Weist du nichts zu, wird alles vom nicht zugewiesenen Rest verschoben (der neue Eintrag trägt dann keine Marken). Auch hier gilt die Vorbefüllung: Hängt der Eintrag an genau einem Einsatz bzw. genau einem Auftrag und bleibt kein Rest, steht die umzubuchende Menge bereits im Feld und du kannst direkt umbuchen.
 
-### Markierte ausbuchen (Sammel-Ausbuchung)
+### Die Auswahlleiste
 
-In „Mein Lager" kannst du mehrere Einträge auf einmal vollständig ausbuchen, statt jeden einzeln abzuarbeiten:
+In „Mein Lager" kannst du mehrere Einträge auf einmal bearbeiten, statt jeden einzeln abzuarbeiten. Sobald du mindestens einen Eintrag markierst, erscheint am unteren Bildschirmrand die **Auswahlleiste**; sie bleibt beim Scrollen stehen und verschwindet wieder, wenn nichts mehr markiert ist. Sie zeigt:
+
+- **„N ausgewählt"** — wie viele Einträge markiert sind,
+- **„Auswahl aufheben"** — hebt alle Markierungen auf,
+- das **„⋯"**-Menü mit **„Einheit ändern"** (siehe [Einheit eines persönlichen Eintrags ändern](#einheit-eines-persönlichen-eintrags-ändern)) und — sobald das Markieren freigeschaltet ist — **„Als gestohlen markieren"** / **„Markierung entfernen"**,
+- **„Umbuchen"** (siehe [Sammel-Umbuchung](#sammel-umbuchung)) und **„Ausbuchen"** (siehe unten).
+
+So markierst du:
 
 1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material- bzw. Item-Zeile markierst du alle **aktuell geladenen** Einträge dieser Gruppe auf einmal.
-2. Willst du die **gesamte Ansicht** ausbuchen, nutze die Schaltfläche **„Alle markieren"** über der Liste (direkt vor „Markierte ausbuchen", in der Material- wie in der Items-Ansicht). Sie markiert **jeden** Eintrag der aktuellen (gefilterten) Ansicht — auch in noch zugeklappten Stapeln und über die Seitenblätterung hinweg —, sodass du nicht erst jeden Stapel aufklappen und jeden Eintrag einzeln anhaken musst. Ein erneuter Klick (**„Auswahl aufheben"**) hebt die Auswahl wieder auf; änderst du danach einen Filter, wird die Auswahl zurückgesetzt.
-3. Über der Liste zählt die Schaltfläche **„Markierte ausbuchen"** die markierten Einträge mit; sie ist nur aktiv, wenn mindestens einer markiert ist.
-4. Nach einem Klick erscheint die Rückfrage **„Massenausbuchung bestätigen"** („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
+2. Willst du die **gesamte Ansicht** erfassen, nutze **„Alle markieren"** in der Werkzeugleiste (in der Material- wie in der Items-Ansicht). Es markiert **jeden** Eintrag der aktuellen (gefilterten) Ansicht — auch in noch zugeklappten Stapeln und über die Seitenblätterung hinweg —, sodass du nicht erst jeden Stapel aufklappen und jeden Eintrag einzeln anhaken musst. Ein erneuter Klick (**„Auswahl aufheben"**) hebt die Auswahl wieder auf; änderst du danach einen Filter, wird die Auswahl zurückgesetzt.
 
-### Markierte umbuchen (Sammel-Umbuchung)
+### Sammel-Ausbuchung
 
-Dieselbe Markierung lässt sich statt auszubuchen auch **umbuchen** — der Bestand bleibt also im Lager und wechselt nur den Ort, den Nutzer oder die persönliche Markierung. Die Schaltfläche **„Markierte umbuchen"** steht direkt neben „Markierte ausbuchen" und ist ebenfalls nur aktiv, wenn mindestens ein Eintrag markiert ist.
+1. Markiere die Einträge wie oben beschrieben.
+2. Klicke in der Auswahlleiste auf **„Ausbuchen"**.
+3. Es erscheint die Rückfrage **„Massenausbuchung bestätigen"** („Sollen die N markierten Einträge vollständig ausgebucht werden?"). Bestätigst du, werden alle markierten Einträge **komplett** ausgebucht (kein Teil-Transfer, kein Verkauf — reine Vollausbuchung).
+
+### Sammel-Umbuchung
+
+Dieselbe Markierung lässt sich statt auszubuchen auch **umbuchen** — der Bestand bleibt also im Lager und wechselt nur den Ort, den Nutzer oder die persönliche Markierung. Dafür klickst du in der Auswahlleiste auf **„Umbuchen"** (direkt neben „Ausbuchen").
 
 Im Dialog wählst du **eine** von drei Richtungen:
 
@@ -177,7 +197,7 @@ Die Option **„Mit vorhandenem Bestand zusammenführen"** gilt wie beim einzeln
 
 Einen **eigenen persönlichen** Eintrag kannst du nachträglich einer anderen Einheit zuordnen — oder
 gar keiner. Das geht in „Mein Lager" über **„Einheit ändern"** in der Zeile des Eintrags oder für
-mehrere auf einmal über **„Markierte: Einheit ändern"**. Zur Auswahl stehen alle Einheiten, denen du
+mehrere auf einmal über **„Einheit ändern"** im **„⋯"**-Menü der [Auswahlleiste](#die-auswahlleiste). Zur Auswahl stehen alle Einheiten, denen du
 direkt angehörst (Staffel, Spezialkommando, Bereich, Organisationsleitung), und **„Keine Einheit"**;
 vorbelegt ist die aktuelle Einheit des Eintrags.
 

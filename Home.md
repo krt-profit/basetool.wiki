@@ -43,7 +43,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Handel](Materialien)** — Material-Übersicht, Preis-Übersicht und Profitberechnung über UEX-Daten.
 - **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** — für Leitungsrollen: wer in den eigenen Einheiten welchen Bauplan besitzt.
 - **[Materialbörse](Materialboerse)** — org-weiter Marktplatz: Überschüsse aus dem Lager zum Tausch freigeben, Angebote anderer entdecken und Interesse anmelden. Standort bleibt privat, Interessenten-Namen sieht nur der Anbieter.
-- **[Hangar](Hangar)** — eigene Flotte (serverseitig durchsuch- und seitenweise ladbar) + eine **Org-Einheitsübersicht** über alle sichtbaren Org-Einheiten; Import aus den gängigen Flotten-Exporten.
+- **[Hangar](Hangar)** — eine Seite mit den Tabs **„Meine Schiffe"** (eigene Flotte, serverseitig durchsuch- und seitenweise ladbar, Filter nach Einsatzbereitschaft) und **„Org-Einheit"** (die Flotte aller sichtbaren Org-Einheiten); Import aus den gängigen Flotten-Exporten.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
 - **[Verbundene Anwendungen](Verbundene-Anwendungen)** — Anwendungen wie VerseKit oder der SC Extractor, die du mit deinem Konto verbunden hast: was sie dürfen, ihre Installationen, und jederzeit trennen.
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).

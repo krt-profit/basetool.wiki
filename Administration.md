@@ -65,7 +65,7 @@ Das Tool weigert sich, statt zu raten: ein Konto lässt sich nicht mit sich selb
 Das Zusammenführen wird im Aktivitätsprotokoll festgehalten.
 
 ### Spezialkommandos
-Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren. Der Knopf „Mitglieder verwalten" in der Liste öffnet die Mitgliederseite des SK: Mitglieder hinzufügen und entfernen, Logistiker/Einsatz-Manager setzen und — nur als Admin — den SK-Leiter umschalten. Diese Seite liegt **nicht** im Admin-Bereich, denn auch der SK-Leiter selbst verwaltet dort die Mitglieder seines SK (er erreicht sie über [Leitung](Leitung) → „Mitglieder verwalten"). Ausführlich: [Organisation](Organisation).
+Spezialkommandos (cross-Staffel-Arbeitsgruppen) anlegen, umbenennen, (de)aktivieren und als profit-fähig (auftragsbearbeitend) markieren. Ein Klick auf die Zeile eines SK öffnet seine Mitgliederseite: Mitglieder hinzufügen und entfernen, Logistiker/Einsatz-Manager setzen und — nur als Admin — den SK-Leiter umschalten. Diese Seite liegt **nicht** im Admin-Bereich, denn auch der SK-Leiter selbst verwaltet dort die Mitglieder seines SK (er pflegt sie direkt auf [Leitung](Leitung) im Tab „Mitglieder" seines SK). Ausführlich: [Organisation](Organisation).
 
 ### Organisationsstruktur
 Die Hierarchie pflegen: **Bereiche** und die **Organisationsleitung (OL)** anlegen und Einheiten einordnen. Hier ordnest du Staffeln/Spezialkommandos einem Bereich zu und Bereiche der OL (Spalte „Übergeordnete Einheit"). Die **Besetzung der Leitungsrollen** (Bereichsleitung, Staffelleiter usw.) erfolgt nicht hier, sondern auf der In-App-Seite **[Leitung](Leitung)** (Organisation → Leitung); das [Organigramm](Organigramm) spiegelt diese kontogebundenen Sitze nur lesend.
@@ -127,7 +127,7 @@ Mitgliedern mit Konto.
 ## Stammdaten
 
 ### Einsatzdaten
-Stammdaten für Einsätze in drei Abschnitten: **Staffeln**, **Aufgaben (Job-Typen)** und **Frequenztypen**. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus. Jeder Abschnitt klappt sich auf/zu und hat einen eigenen **„Neuer …"**-Knopf sowie ein Bearbeiten- und ein Löschen-Symbol je Zeile.
+Die Seite **„Einsatzdaten verwalten"** pflegt die Stammdaten für Einsätze in drei Datenarten: **Staffeln**, **Aufgaben (Job-Typen)** und **Frequenztypen**. Links stehen die drei Datenarten mit der Zahl ihrer Einträge, rechts die Liste der ausgewählten Datenart — ein Klick (oder die Pfeiltasten) wechselt sie; die Auswahl steht in der Adresse, ein Link führt also direkt zur gewünschten Liste. Pflege hier wirkt sich direkt auf die Dropdowns in der [Einsatz-Erstellung](Einsätze) aus. Jede Liste hat einen eigenen **„Neuer …"**-Knopf sowie ein Bearbeiten- und ein Löschen-Symbol je Zeile.
 
 Je Eintrag erfasst du:
 
@@ -141,7 +141,7 @@ Je Eintrag erfasst du:
 Stammdaten der Orte: Städte, Stationen, Refineries, Trading Posts (inkl. ausgeblendeter). Wird vom [Persönlichen Inventar](Persoenliches-Inventar), den [Raffinerie-Aufträgen](Raffinerie) und der [Preis-Übersicht](Materialien) genutzt.
 
 ### Schiffsdaten
-Stammdaten Schiffe: **Hersteller** und **Schiffstypen** (inkl. ausgeblendeter). Hier liegt auch die Aktion **„Alle unfitted"**, die mit Bestätigung alle Schiffe auf „nicht einsatzbereit" zurücksetzt. Wird vom [Hangar](Hangar) genutzt.
+Stammdaten Schiffe: **Hersteller** und **Schiffstypen** (inkl. ausgeblendeter). Hier liegt auch die Aktion **„Alle unfitted"** (im Menü **„⋯"** oben rechts), die mit Bestätigung alle Schiffe auf „nicht einsatzbereit" zurücksetzt. Wird vom [Hangar](Hangar) genutzt.
 
 ### Materialien
 Stammdaten Materialien: Name, Kategorie, Standard-Preise, Sichtbarkeit. Über „versteckte anzeigen" sieht man auch nur aus dem SC-Wiki stammende, noch nicht freigegebene Einträge und kann sie sichtbar schalten. Speist die [Material-Übersicht](Materialien), das [Lager](Lager) und die Profitberechnung.

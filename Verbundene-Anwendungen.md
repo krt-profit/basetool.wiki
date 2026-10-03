@@ -22,11 +22,11 @@ Jeder Rechner und jedes Gerät, auf dem die Anwendung läuft, ist eine eigene **
 
 ## Was du auf der Seite siehst
 
-Oben auf der Seite führt ein Link zur [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md) auf GitHub; sie öffnet sich in einem neuen Tab.
+Direkt unter der Überschrift führt ein Link zur [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md) auf GitHub; sie öffnet sich in einem neuen Tab.
 
-Für jede verbundene Anwendung:
+Jede verbundene Anwendung hat eine eigene Karte; oben rechts darin stehen **„Änderungen zurücknehmen"** und **„Anwendung trennen"**. Darunter:
 
-- **Die Anwendung darf** – die Berechtigungen, die sie hat.
+- **Die Anwendung darf** – die Berechtigungen, die sie hat, als Markierungen.
 - **Installationen** – jede Installation mit ihrem Namen, wann sie **zuerst** und wann **zuletzt gesehen** wurde (Zeiten in UTC). Eine neu verbundene Installation ist mit **„Neu"** hervorgehoben, und darüber steht ein Warnhinweis. Die Markierung bleibt, bis du in der Zeile der Installation auf **„Gesehen"** klickst (oder die zugehörige Benachrichtigung liest) – das Öffnen der Seite allein reicht nicht. Klicke nur dann auf „Gesehen", wenn du die Verbindung gerade selbst in der Anwendung gestartet hast; sonst **trenne** die Installation sofort.
 - **Letzte Änderungen** – die zehn letzten Änderungen der Anwendung an deinen Blueprints, deinem Lager und deinem Hangar, mit Zeit und Eintrag; zurückgenommene sind markiert.
 

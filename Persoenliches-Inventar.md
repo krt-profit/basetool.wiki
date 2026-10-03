@@ -1,26 +1,34 @@
 # Persönliches Inventar
 
-Menü → deine Nutzerzeile → *Persönlich* → **Mein Inventar** — deine **private** Ablage. Anders als das [Lager](Lager) (das den Bestand einer Org-Einheit verwaltet) ist das persönliche Inventar nur für dich sichtbar. Die Seite **„Persönliches Inventar"** hat zwei Tabs: **Items** und **Blueprints**.
+Menü → deine Nutzerzeile → *Persönlich* → **Mein Inventar** — deine **private** Ablage. Anders als das [Lager](Lager) (das den Bestand einer Org-Einheit verwaltet) ist das persönliche Inventar nur für dich sichtbar. Die Seite heißt **„Mein Inventar"** (oben klein „Persönlich") und hat zwei Tabs: **Items** und **Blueprints**, beide mit der Anzahl deiner Einträge. Der Menüpunkt **„Meine Blueprints"** öffnet dieselbe Seite direkt auf dem Tab Blueprints.
 
 ## Items
 
 Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
-- **Spalten:** Bezeichnung, Standort (mit Stadt-/Stations-Marker), Menge, Notiz, Aktionen.
-- **Anlegen / Bearbeiten** — über **„Eintrag anlegen"** bzw. **„Bearbeiten"** öffnet sich ein Fenster mit **Bezeichnung**, **Standort** (Tippsuche „Stadt oder Raumstation suchen..."; Pflichtfeld), **Menge** und optionaler **Notiz**.
-- **Löschen** — pro Zeile in der Aktionen-Spalte; eine Sicherheitsabfrage nennt den Eintrag.
-- **Suchen** — Freitext-Filter oben (über Name und Notiz). Ist nichts (mehr) da, zeigt die Seite einen Leerzustand statt einer leeren Tabelle.
+- **Spalten:** Bezeichnung, Standort (mit Stadt-/Stations-Marker), Menge, Notiz, rechts die Symbole zum Bearbeiten und Löschen.
+- **Anlegen / Bearbeiten** — über **„Eintrag anlegen"** oben rechts im Seitenkopf bzw. das Stift-Symbol **„Bearbeiten"** einer Zeile öffnet sich ein Fenster mit **Bezeichnung**, **Standort** (Tippsuche „Stadt oder Raumstation suchen..."; Pflichtfeld), **Menge** und optionaler **Notiz**.
+- **Löschen** — über das Papierkorb-Symbol der Zeile; eine Sicherheitsabfrage nennt den Eintrag.
+- **Suchen** — das Suchfeld über der Liste („In meinem Inventar suchen …", über Name und Notiz) filtert schon beim Tippen; einen „Filtern"-Knopf gibt es nicht mehr. Ist nichts (mehr) da, zeigt die Seite einen Leerzustand statt einer leeren Tabelle.
 
 ## Blueprints
 
 Hier führst du deine **ingame freigeschalteten Crafting-Baupläne**: Tab **Blueprints** bzw. Menü → deine Nutzerzeile → *Persönlich* → **Meine Blueprints**.
 
-Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner Baupläne (das Suchfeld filtert sofort), rechts ein Detailbereich. Die Liste ist **nicht** begrenzt — es werden alle deine Baupläne geladen, sodass die Anzahl stimmt und die Suche den vollständigen Bestand durchsucht. Der ausgewählte Bauplan steht in der Adresse, du kannst den Link also teilen oder als Lesezeichen ablegen; mit ↑/↓/Pos1/Ende wechselst du die Auswahl. Auf schmalen Geräten klappt die Ansicht auf Liste → Detail mit Zurück-Button um.
+Oben im Seitenkopf stehen **„Importieren"** (JSON-Import), der Hauptknopf **„Blueprints hinzufügen"** und das Drei-Punkte-Menü (⋯ „Weitere Aktionen") mit **„SC Extractor laden"** und **„Alle löschen …"**.
+
+Darunter liegt die Werkzeugleiste:
+
+- **Suchfeld** („In meinen Blueprints suchen …") — die einzige Suche auf der Seite; sie filtert deine Liste sofort beim Tippen.
+- **Schalter „Alle n · Craftbar n"** — „Craftbar" zeigt nur Baupläne, die du gerade aus deinem Lager craften kannst; die Zahlen nennen, wie viele es jeweils sind.
+- rechts der Schalter **„Raffinerie einrechnen"** (Erklärung über das „?" daneben) — siehe [Craftbarkeit](#craftbarkeit-aus-dem-eigenen-lager).
+
+Die Seite ist eine **Master-Detail-Ansicht**: links die Liste deiner Baupläne, rechts ein Detailbereich. Jede Listenzeile zeigt einen farbigen **Status-Punkt**, den Namen, ein Stift-Symbol, wenn du eine Notiz hinterlegt hast, und rechts, **wie oft** du den Bauplan craften kannst (z. B. **„3×"**). Die Liste ist **nicht** begrenzt — es werden alle deine Baupläne geladen, sodass die Anzahl stimmt und die Suche den vollständigen Bestand durchsucht. Passen Suche und Schalter auf keinen Bauplan, steht „Keine Treffer" in der Liste. Der ausgewählte Bauplan steht in der Adresse, du kannst den Link also teilen oder als Lesezeichen ablegen; ohne Link ist der erste Bauplan ausgewählt. Mit ↑/↓/Pos1/Ende wechselst du die Auswahl. Auf Tablets und Smartphones klappt die Ansicht auf Liste → Detail mit dem Knopf **„Zurück zur Liste"** um.
 
 ### Baupläne hinzufügen
 
-- **Tippsuche mit Mehrfachauswahl** — rund 1600 Produkte, daher kein einfaches Dropdown. Über **„Blueprints suchen"** gefundene Baupläne sammelst du als Chips unter **„Auswahl"** und fügst sie gebündelt über **„Hinzufügen"** hinzu (der Button bleibt deaktiviert, bis etwas vorgemerkt ist). Bereits vorhandene Baupläne sind in der Suche als **„Bereits vorhanden"** markiert.
-- **„JSON importieren"** — du kannst einen JSON-Export importieren. Es werden fünf Quellen akzeptiert:
+- **„Blueprints hinzufügen"** öffnet ein Fenster mit einer **Tippsuche mit Mehrfachauswahl** — rund 1600 Produkte, daher kein einfaches Dropdown. Über **„Im Katalog suchen"** gefundene Baupläne sammelst du als Chips unter **„Auswahl"** und fügst sie gebündelt über **„Hinzufügen"** hinzu (der Button bleibt deaktiviert, bis etwas vorgemerkt ist); danach schließt sich das Fenster. Bereits vorhandene Baupläne sind in der Suche als **„Bereits vorhanden"** markiert.
+- **„Importieren"** — du kannst einen JSON-Export importieren. Es werden fünf Quellen akzeptiert:
   - der **SCMDB-Log-Watcher**,
   - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
@@ -34,7 +42,7 @@ Die Seite ist eine **Master-Detail-Ansicht**: links eine filterbare Liste deiner
   **Deutscher Spielclient:** Der Name wird genau so übernommen, wie das Spiel ihn schreibt — ein deutscher Client benennt Munition abweichend, etwa „S71 Rifle Magazine (30 Schuss)“ statt „(30 cap)“. Diese Schreibweisen sind hinterlegt und werden direkt erkannt. Taucht doch einmal eine unbekannte Variante auf (z. B. bei brandneuer Munition), landet sie nicht als Fehler, sondern als **Vorschlag mit dem richtigen Produkt an erster Stelle** — einmal bestätigen genügt, danach ist die Zuordnung dauerhaft gelernt.
   **Sprachpakete mit Klassen-Kürzeln:** Pakete wie StarStrings oder das deutsche Sprachpaket schreiben Klasse, Größe und Grad in den Namen, etwa „Sth/2/C Cirrus“, „[STH-S2-C] Cirrus“ oder „Cirrus (S2 C Stealth)“, wo das Spiel selbst nur „Cirrus“ sagt. Der Import erkennt diese Kürzel und ordnet solche Zeilen dem Produkt ohne Kürzel direkt zu.
 
-- **„SC Extractor laden“** — direkt neben „JSON importieren“ führt dich ein Knopf zum **neuesten Release** des Basetool SC Extractor auf GitHub. Wenn du das Desktop-Tool noch nicht hast, musst du also nicht danach suchen. Der Link öffnet sich in einem neuen Tab — deine Bauplan-Liste und eine offene Auswahl bleiben stehen.
+- **„SC Extractor laden“** — im Drei-Punkte-Menü (⋯) direkt neben „Importieren“ führt dich dieser Eintrag zum **neuesten Release** des Basetool SC Extractor auf GitHub. Wenn du das Desktop-Tool noch nicht hast, musst du also nicht danach suchen. Der Link öffnet sich in einem neuen Tab — deine Bauplan-Liste bleibt stehen.
 
 ### Import-Vorschau
 
@@ -51,29 +59,34 @@ Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe b
 
 ### Detailbereich
 
-Der Detailbereich zeigt Produktname, **„Erhalten am"** (in deiner Lokalzeit), die **Herkunft** (von Hand hinzugefügt, Datei-Import, Standard-Blueprint, aus dem Spiel-Log einer verbundenen Anwendung oder „Andere Quelle", wenn eine Anwendung keinen oder einen unbekannten Weg nennt — bei einer Anwendung mit deren Namen aus dem Verzeichnis der [Verbundenen Anwendungen](Verbundene-Anwendungen), etwa „Herkunft: Spiel-Log über VerseKit"; ist die Anwendung dort nicht mehr eingetragen, steht stattdessen ihre technische Kennung, etwa „über versekit"; Einträge von vor September 2026 haben keine), eine Notiz (**„Notiz bearbeiten"**) und **„Entfernen"** sowie unter **„Zutaten & Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert).
+Der Detailbereich zeigt oben den Produktnamen mit zwei Chips:
+
+- **„Erhalten <Datum>"** — wann du den Bauplan bekommen hast (in deiner Lokalzeit; die Uhrzeit steht im Tooltip),
+- die **Herkunft** — „Von Hand hinzugefügt", „Datei-Import", „Standard-Blueprint", „Spiel-Log" oder „Andere Quelle" (wenn eine Anwendung keinen oder einen unbekannten Weg nennt). Kam der Bauplan über eine [verbundene Anwendung](Verbundene-Anwendungen), steht deren Name dahinter, etwa **„Spiel-Log · VerseKit"**; der Tooltip nennt den ganzen Satz („Herkunft: Spiel-Log über VerseKit"). Ist die Anwendung dort nicht mehr eingetragen, steht stattdessen ihre technische Kennung, etwa „Spiel-Log · versekit". Einträge von vor September 2026 haben keine Herkunft.
+
+Rechts daneben die Symbole **„Notiz bearbeiten"** (Stift) und **„Entfernen"** (Papierkorb; fehlt bei Standard-Bauplänen). Darunter folgen der Craftbarkeits-Block (siehe unten), unter **„Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert; er steht anfangs auf der Qualität deines eigenen Materials) und — falls vorhanden — deine **Notiz**.
 
 ### Alle Baupläne entfernen
 
-Über **„Alle löschen"** entfernst du nach einer Sicherheitsabfrage **alle** deine Baupläne auf einmal — etwa, um nach einem Spiel-Wipe neu zu importieren. Standard-Baupläne bleiben erhalten. Das lässt sich nicht rückgängig machen.
+Über **„Alle löschen …"** im Drei-Punkte-Menü (⋯) entfernst du nach einer Sicherheitsabfrage („Alle Blueprints entfernen") **alle** deine Baupläne auf einmal — etwa, um nach einem Spiel-Wipe neu zu importieren. Standard-Baupläne bleiben erhalten. Das lässt sich nicht rückgängig machen.
 
 ### Craftbarkeit aus dem eigenen Lager
 
-Zu jedem Bauplan zeigt die Seite, ob und **wie oft** du ihn gerade aus deinem eigenen „Mein Lager“-Bestand craften kannst, welche **Output-Stats** die Qualität deiner gelagerten Materialien dabei liefern würde und welches **Material fehlt** (mit Bedarf, Bestand und Fehlmenge). Ein Schalter **„Raffinerie-Ertrag einrechnen“** (standardmäßig **aus**) zählt zusätzlich den Ertrag deiner offenen und laufenden Raffinerie-Aufträge mit; der Schalter behält seinen Zustand, wenn die Liste nach Hinzufügen, Import oder Entfernen aktualisiert wird. Beide Schalter — Raffinerie-Ertrag und der Filter **„Nur craftbare anzeigen"** — werden zudem **pro Browser gemerkt** und sind beim nächsten Öffnen wieder so gesetzt.
+Zu jedem Bauplan zeigt die Seite, ob und **wie oft** du ihn gerade aus deinem eigenen „Mein Lager“-Bestand craften kannst, welche **Output-Stats** die Qualität deiner gelagerten Materialien dabei liefern würde und welches **Material knapp ist**. Der Schalter **„Raffinerie einrechnen“** in der Werkzeugleiste (standardmäßig **aus**) zählt zusätzlich den Ertrag deiner offenen und laufenden Raffinerie-Aufträge mit; er behält seinen Zustand, wenn die Liste nach Hinzufügen, Import oder Entfernen aktualisiert wird. Beide Einstellungen — „Raffinerie einrechnen“ und der Schalter **„Alle · Craftbar“** — werden zudem **pro Browser gemerkt** und sind beim nächsten Öffnen wieder so gesetzt.
 
-**Craftbarkeits-Badge je Listenzeile.** Direkt in der Bauplan-Liste (links) trägt jede Zeile am rechten Rand ein kleines Status-Badge, das den Schalter-Zustand widerspiegelt:
+**Status-Punkt und Anzahl je Listenzeile.** In der Bauplan-Liste (links) zeigt jede Zeile vorne einen Punkt und rechts eine Anzahl; beides folgt dem Raffinerie-Schalter, und der Tooltip nennt den Zustand:
 
-- **×N** — der Bauplan ist craftbar, und zwar bis zu N-mal aus deinem aktuellen Bestand.
-- **„fehlt“** — du hast die Zutaten gerade nicht (mindestens ein Material fehlt).
-- **„–“** — keine Bewertung möglich, etwa wenn das Rezept keine bewertbaren Material-Zutaten hat (z. B. ein Bauplan aus craftbaren Unterbaugruppen).
+- **grüner Punkt, „3×“** — **Craftbar**, und zwar bis zu 3-mal aus deinem aktuellen Bestand.
+- **heller Punkt in der Akzentfarbe, „3×“** — **Craftbar mit Einschränkung**: craftbar nur dank (oder öfter dank) der eingerechneten Raffinerie, oder das Rezept enthält Item-Zutaten, die nicht bewertet werden.
+- **grauer Punkt, „–“** — **Nicht craftbar** (mindestens ein Material reicht nicht) oder **Nicht bewertbar** (kein Rezept oder keine bewertbaren Material-Zutaten, z. B. ein Bauplan aus craftbaren Unterbaugruppen).
 
-Steht der Raffinerie-Schalter auf **ein** und wird der Bauplan **erst dadurch** (oder häufiger) craftbar, bekommt das Badge einen **„nur dank Raffinerie“-Marker** — ein Hinweis darauf, dass die Craftbarkeit ohne den eingerechneten Raffinerie-Ertrag nicht (oder nicht so oft) gegeben wäre. Im Detailbereich nennt die Craftbarkeit zusätzlich das **limitierende Material**, also dasjenige, das deine craftbare Stückzahl gerade nach oben begrenzt.
+**Im Detailbereich** steht oben eine **Kennzahl**: die Anzahl („3×“) mit „Craftbar“ bzw. „Nicht craftbar“, darunter **„limitiert durch <Material>“** — das Material, das deine craftbare Stückzahl gerade nach oben begrenzt — und, wenn zutreffend, „Raffinerie eingerechnet“, „nur dank Raffinerie“ oder „Enthält ITEM-Zutaten (nicht bewertet).“. Die Kennzahl hat einen grünen Rand, wenn du craften kannst, einen Rand in der Akzentfarbe bei einer Einschränkung und einen grauen sonst. Darunter folgt die Tabelle **„Zutaten“** mit **Material · Bedarf · Vorrat · Qualität**: der Bedarf für **ein** Craften, dein passender Vorrat (knappe und limitierende Materialien sind hervorgehoben) und die Qualität deines Vorrats als Balken von 0 bis 1000 mit Zahl. Mengen stehen in SCU oder, bei Stück-Materialien, in Stück.
 
 Bewertet werden Material-Zutaten sowie handabgebaute **Stück-Zutaten** (z. B. Hadanite oder Beradom): Sie werden an das passende Material gekoppelt und in ganzen Stück mitgezählt, gegebenenfalls als limitierendes Material. Craftbare Unterbaugruppen bleiben **„nicht bewertet“**. Die Berechnung läuft im Hintergrund, sodass auch große Sammlungen flüssig laden, und sie greift ausschließlich auf **deine eigenen** Daten zu.
 
 ### Standard-Baupläne
 
-Ein kleiner Satz Crafting-Baupläne ist auf jedem Star-Citizen-Account von Anfang an freigeschaltet (Starter-Pistole, -Gewehr, deren Magazine und die Field-Recon-Suit-Teile). Diese tauchen in keinem Import auf, also vergibt das Basetool sie automatisch an **jeden** Nutzer. Solche Standard-Baupläne kannst du **nicht entfernen** (das Lösch-Symbol fehlt). Welche Produkte dazugehören, pflegt der Admin unter [Administration](Administration) → *Standard-Blueprints*.
+Ein kleiner Satz Crafting-Baupläne ist auf jedem Star-Citizen-Account von Anfang an freigeschaltet (Starter-Pistole, -Gewehr, deren Magazine und die Field-Recon-Suit-Teile). Diese tauchen in keinem Import auf, also vergibt das Basetool sie automatisch an **jeden** Nutzer. Solche Standard-Baupläne kannst du **nicht entfernen** (das Papierkorb-Symbol im Detailbereich fehlt). Welche Produkte dazugehören, pflegt der Admin unter [Administration](Administration) → *Standard-Blueprints*.
 
 > Die zentrale, gesyncte Bauplan-Datenbank (welche Zutat welchen Stat liefert) pflegt der Admin unter [Administration](Administration) — das ist getrennt von deiner persönlichen Liste „freigeschalteter“ Baupläne hier.
 

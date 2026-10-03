@@ -4,7 +4,7 @@ Was das Basetool über dich speichert, wie du eine Kopie davon bekommst und wie 
 deines Kontos beantragst. Alles davon findest du in **Menü → deine Nutzerzeile → *Persönlich* → Profil**.
 
 > [!NOTE]
-> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite (auf dem Smartphone über das Ende des Menüs) → **Datenschutz**. Diese Seite
+> Die vollständige Datenschutzerklärung erreichst du über den Fußbereich jeder Seite (auf dem Smartphone über das Ende des Menüs) → **Datenschutz**; oben auf der Seite springst du über das **Inhalt**-Verzeichnis direkt zu jedem Abschnitt. Diese Seite
 > erklärt nur, wo die Schaltflächen sind und was passiert, wenn du sie benutzt.
 
 ---

@@ -129,21 +129,22 @@ angerechnet werden, und bei geteilten Einträgen den Anteil („0,100 SCU von 2,
 
 ## Auftrag bearbeiten / Detail
 
-Die Detailseite ist in **Reiter** gegliedert: Der Kopf-/Übersichtsbereich bleibt oben, darunter steht ein **Kennzahlen-Band**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
+Die Detailseite hat oben einen **Seitenkopf**, darunter eine Übersichtskarte und **Kennzahlen**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
 
-- **Kennzahlen-Band** — direkt unter dem Kopf; vier Kacheln mit den wichtigsten Zahlen. Bei **Material-Aufträgen**: **Materialien erfüllt** (mit Fortschrittsbalken), **Offene Menge**, **Eingetragen (Claims)** (nur bei SK-Aufträgen) und **Übergaben**. Bei **Item-Aufträgen**: **Items geliefert**, **Offene Materialmenge**, **Eingetragen (Claims)** und **Übergaben**.
-- **Reiter** — bei **Material-Aufträgen**: *Materialien · Bearbeiter · Übergaben · Verknüpft*; bei **Item-Aufträgen**: *Bestellte Items · Aggregierte Materialien · Blaupausen · Bearbeiter · Übergaben*. Die **Herstellung** steckt im Reiter **Bestellte Items** (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter steht in der Adresse und lässt sich mit den **Pfeiltasten** wechseln.
+- **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item) und dem **Status**. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten); ein Admin findet **„Auftrag löschen"** im **„⋯"**-Menü.
+- **Übersichtskarte** — eine kompakte **Fakten-Leiste** mit Erstellt am, vergangenen Tagen, Priorität, **Auftraggeber**, **bearbeitender Einheit** (nur via Umschreiben änderbar) und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
+- **Kennzahlen** — vorneweg **„Geliefert / benötigt"** mit Fortschrittsbalken und „… % geliefert": bei Item-Aufträgen gelieferte gegen bestellte Stück, bei Material-Aufträgen die über Übergaben gelieferte Menge gegen den Gesamtbedarf (SCU und Stück jeweils in einer eigenen Zeile). Danach bei **Material-Aufträgen** **Materialien erfüllt** und **Offene Menge**, bei **Item-Aufträgen** **Offene Materialmenge**, dazu **Eingetragen (Claims)** (nur bei SK-Aufträgen) und **Übergaben**.
+- **Reiter** — bei **Material-Aufträgen**: *Bedarf · Übergaben · Bearbeiter · Verknüpft*; bei **Item-Aufträgen**: *Items · Materialien · Herstellung · Übergaben · Bearbeiter · Verknüpft*. Ein Reiter erscheint nur, wenn er etwas zeigt: *Materialien* fehlt, solange kein Materialbedarf abgeleitet ist, *Übergaben*, solange es keine gibt und du keine erfassen darfst, *Verknüpft*, solange nichts falsch zugeordnet ist. Der Reiter **Herstellung** zeigt, wer die Items craften kann (Blaupausen-Abdeckung); **gebucht** wird die Herstellung im Reiter **Items** (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter steht in der Adresse und lässt sich mit den **Pfeiltasten** wechseln.
 
-- **Kopfbereich** — eine **Titelzeile** (Auftragsnummer + Art + Status), darunter eine kompakte **Fakten-Leiste** und eine in drei Gruppen (**Auftrag** / **Zeit** / **Beteiligte**) gegliederte Karte mit ID, Erstellt am, vergangenen Tagen, Priorität, **bearbeitender Einheit** (nur via Umschreiben änderbar), **Auftraggeber** und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
-- **Status** — Logistiker+ setzen ihn über ein Dropdown (mit Bestätigung).
+- **Status** — Logistiker+ setzen ihn über ein Dropdown in der Übersichtskarte (mit Bestätigung).
 - **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet **„Bearbeiten"** ein Fenster (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
-  - **Bereits erfasste Herstellungen bleiben erhalten.** Eine bestehende Item-Zeile wird beim Speichern aktualisiert und nicht neu angelegt — die Spalte **Hergestellt** behält ihren Wert. Ist auf einer Zeile schon etwas hergestellt, gilt für sie: das **Item** lässt sich nicht mehr wechseln, die **Anzahl** nicht unter die bereits hergestellte Menge senken, und die Zeile lässt sich nicht mehr **entfernen** (der Entfernen-Knopf entfällt; stattdessen steht die hergestellte Menge unter der Zeile). Der **Bauplan** bleibt änderbar — genau darüber wird eine Zeile mit veraltetem Rezept repariert (siehe [Bestellte Items](#bestellte-items-nur-item-auftrag)).
+  - **Bereits erfasste Herstellungen bleiben erhalten.** Eine bestehende Item-Zeile wird beim Speichern aktualisiert und nicht neu angelegt — die Spalte **Hergestellt** behält ihren Wert. Ist auf einer Zeile schon etwas hergestellt, gilt für sie: das **Item** lässt sich nicht mehr wechseln, die **Anzahl** nicht unter die bereits hergestellte Menge senken, und die Zeile lässt sich nicht mehr **entfernen** (der Entfernen-Knopf entfällt; stattdessen steht die hergestellte Menge unter der Zeile). Der **Bauplan** bleibt änderbar — genau darüber wird eine Zeile mit veraltetem Rezept repariert (siehe [Items](#items-nur-item-auftrag)).
 - **Auftraggeber-Bearbeitung** (Mitglied der auftraggebenden Einheit, auch ohne Logistiker-Flag) — dasselbe Material-Modal in reduzierter Form (nur Materialzeilen, Mindestqualität und Kommentar), solange der Auftrag **noch keine Übergabe** hat; siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
-- **Löschen** — nur Admin.
+- **Löschen** — nur Admin, über **„Auftrag löschen"** im **„⋯"**-Menü.
 
-### Bestellte Items (nur Item-Auftrag)
+### Items (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items** mit den fertigen Items, der bestellten Anzahl sowie **Hergestellt** und **Geliefert** (jeweils mit **Fortschrittsbalken**) und **Ausstehend** (zählt mit jeder Item-Übergabe hoch). Für Logistiker+ enthält dieselbe Tabelle auch die **Herstellung** (siehe [Herstellung](#herstellung-nur-item-auftrag)): je Zeile ein **Pfeil**, der den **Bedarf je Stück** ausklappt, und als letzte Spalte die Aktion **„Herstellung erfassen"**.
+Bei einem **Item-Auftrag** zeigt der Reiter **Items** die Tabelle mit den fertigen Items, der bestellten Anzahl sowie **Hergestellt** und **Geliefert** (jeweils mit **Fortschrittsbalken**) und **Ausstehend** (zählt mit jeder Item-Übergabe hoch). Für Logistiker+ enthält dieselbe Tabelle auch das Buchen der Herstellung (siehe [Herstellung erfassen](#herstellung-erfassen-nur-item-auftrag)): je Zeile ein **Pfeil**, der den **Bedarf je Stück** ausklappt, und als letzte Spalte die Aktion **„Herstellung erfassen"**.
 
 - **Unterbaugruppen-Markierung** — Items, die nicht direkt bestellt wurden, sondern als Teil eines übergeordneten Items aus dessen Bauplan stammen (z. B. eine verbaute Komponente), tragen die Markierung **„Unterbaugruppe"** hinter dem Namen. So ist auf einen Blick erkennbar, was eigenständig bestellt und was als Zwischenstufe abgeleitet wurde.
 - **Items ohne ableitbare Materialien** — Konnte für ein bestelltes Item aus seinem Bauplan **kein** Material abgeleitet werden (z. B. weil die Zutaten unbekannt sind oder selbst nur aus Items bestehen), erscheint über den Materiallisten ein **Warnhinweis** „Items ohne ableitbare Materialien" mit der Liste der betroffenen Items. Hinweis aus dem System: dann den Bauplan prüfen oder fehlende Zutaten manuell ergänzen — sonst taucht das Item in keiner Material- oder Sammelliste auf.
@@ -151,7 +152,7 @@ Bei einem **Item-Auftrag** zeigt die Detailseite die Tabelle **Bestellte Items**
 
 ### Bearbeiter (mit Notiz)
 
-Der Abschnitt **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Jeder, der den Auftrag sieht, kann sich über **„Mich eintragen"** selbst ein- und wieder austragen; ein Logistiker+ kann beliebige Nutzer zuweisen und entfernen.
+Der Reiter **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Jeder, der den Auftrag sieht, kann sich über **„Mich eintragen"** selbst ein- und wieder austragen; ein Logistiker+ kann beliebige Nutzer zuweisen und entfernen.
 
 Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **500 Zeichen**) — z. B. „mache ich am Wochenende" oder welchen Teil jemand übernimmt. Die Notiz ist für **alle sichtbar, die den Auftrag sehen**.
 
@@ -163,9 +164,9 @@ Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Än
 
 > Der **Auftraggeber** in seiner reduzierten Ansicht (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)) sieht den Bearbeiter-Bereich **nicht**.
 
-### Blaupausen-Abdeckung (nur Item-Auftrag)
+### Reiter „Herstellung": Blaupausen-Abdeckung (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern eine **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils.
+Bei einem **Item-Auftrag** zeigt der Reiter **Herstellung** die **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils.
 
 - Die Ansicht ist **personenzentriert** (eine Zeile je besitzendem Mitglied mit den tatsächlich gehaltenen Bauplänen) und ergänzt eine **Pro-Item-Übersicht** (je bestelltem Item die Anzahl der Mitglieder mit passendem Bauplan; Items, die **niemand** besitzt, sind als Lücke markiert).
 - Gezählt wird über die **Varianten-Familie**: Ein Basis-Item und seine kosmetischen Varianten zählen in **beide** Richtungen (z. B. `Fresnel Energy LMG` ↔ `Fresnel "Molten" Energy LMG`). **Magazine** zählen nie zur Waffe.
@@ -178,9 +179,9 @@ Bei einem **Item-Auftrag** zeigt die Detailseite direkt unter den Bearbeitern ei
 
 Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inventar) gepflegt; diese Ansicht ist nur lesend.
 
-### Herstellung (nur Item-Auftrag)
+### Herstellung erfassen (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** erfassen Bearbeiter (Logistiker+) direkt im Reiter **Bestellte Items**, wie viele Einheiten eines bestellten Items bereits **hergestellt** wurden — unabhängig von der Auslieferung. Je Item lässt sich über den **Pfeil** der **Bedarf je Stück** (aus dem Bauplan abgeleitet) ausklappen, und die letzte Spalte trägt die Aktion **„Herstellung erfassen"**. Vollständig hergestellte Items sind mit **„vollständig"** markiert.
+Bei einem **Item-Auftrag** erfassen Bearbeiter (Logistiker+) direkt im Reiter **Items**, wie viele Einheiten eines bestellten Items bereits **hergestellt** wurden — unabhängig von der Auslieferung. Je Item lässt sich über den **Pfeil** der **Bedarf je Stück** (aus dem Bauplan abgeleitet) ausklappen, und die letzte Spalte trägt die Aktion **„Herstellung erfassen"**. Vollständig hergestellte Items sind mit **„vollständig"** markiert.
 
 Beim Buchen (Dialog **„Herstellung erfassen"**):
 
@@ -191,7 +192,7 @@ Beim Buchen (Dialog **„Herstellung erfassen"**):
 - **Einbuchen der produzierten Items**: Der Dialog fragt außerdem, **wo** und **bei wem** die hergestellten Items eingelagert werden — Lager-**Ort**, **Eigentümer** (Standard: du) und dessen **Org-Einheit**. Standardmäßig wird der neue Bestand **dem Auftrag zugeordnet**; als **persönlich** markierter Bestand wird nie zugeordnet (der Haken „dem Auftrag zuordnen" ist dann gesperrt und abgewählt). Ohne gewählten Ort lässt sich die Herstellung nicht buchen.
   Als **Eigentümer** kannst du nur Mitglieder wählen, deren Lager du auch sonst verwalten darfst (dieselbe Regel wie beim [Einbuchen im Lager](Lager)). **„Als persönlichen Eintrag einlagern"** ist nur möglich, wenn du selbst als Eigentümer eingetragen bist — für jemand anderen lehnt das Basetool eine persönliche Einlagerung ab.
 - Beim Buchen werden die zugewiesenen **Lagerbestände entsprechend reduziert** (ein vollständig aufgebrauchter Eintrag wird entfernt; als **„Nicht ausbuchen"** markierte Materialien bleiben unangetastet), der Hergestellt-Zähler des Items erhöht und die produzierten Items als **Item-Bestand ins Lager eingebucht** — sichtbar in der [Items-Ansicht des Lagers](Lager#materialien--items-zwei-ansichten), auch für andere gerade geöffnete Lager-Ansichten ohne Neuladen. Der verknüpfte Bestand und die Materialübersicht aktualisieren sich ebenfalls ohne Neuladen.
-- Der **aggregierte Materialbedarf** (Reiter *Aggregierte Materialien*) und die Kennzahl **„Offene Menge"** zeigen nur noch den Bedarf für die **noch nicht hergestellten** Einheiten. Jede Herstellung verringert den aggregierten Bedarf anteilig — egal ob das Material ausgebucht oder als „Nicht ausbuchen" markiert wurde; eine vollständig hergestellte Position trägt 0 bei. Die Eintragungen-Zielmenge (bei öffentlichen SK-Aufträgen) bleibt hingegen auf dem vollen Auftragsbedarf.
+- Der **aggregierte Materialbedarf** (Reiter *Materialien*) und die Kennzahl **„Offene Materialmenge"** zeigen nur noch den Bedarf für die **noch nicht hergestellten** Einheiten. Jede Herstellung verringert den aggregierten Bedarf anteilig — egal ob das Material ausgebucht oder als „Nicht ausbuchen" markiert wurde; eine vollständig hergestellte Position trägt 0 bei. Die Eintragungen-Zielmenge (bei öffentlichen SK-Aufträgen) bleibt hingegen auf dem vollen Auftragsbedarf.
 
 **Item-Bestand am Auftrag:** Unter der Items-Tabelle zeigt das Panel **„Item-Bestand"** den dem Auftrag zugeordneten Lagerbestand je bestelltem Item — mit Besitzer, Ort, zugeordneter Stückzahl sowie Bestellt/Hergestellt als Kontext. Je Eintrag lässt sich dort der **Geliefert**-Haken setzen (wie bei der Materialsammlung). Das Panel aktualisiert sich live: Herstellungs-Buchungen und Lager-Änderungen anderer Nutzer erscheinen ohne Neuladen.
 
@@ -199,7 +200,7 @@ Beim Buchen (Dialog **„Herstellung erfassen"**):
 
 ### Material-Übergabe (mit PDF-Protokoll)
 
-Logistiker+ dokumentieren die Übergabe an den Auftraggeber über **„Übergabe protokollieren"** (Zeitpunkt, Empfänger, Staffel, übergebene Lagereinträge mit Menge).
+Logistiker+ dokumentieren die Übergabe an den Auftraggeber im Reiter **Übergaben** über **„Übergabe erfassen"**: Es öffnet sich der gleichnamige Dialog (Zeitpunkt, Empfänger, Staffel, übergebene Lagereinträge mit Menge), gespeichert wird mit **„Übergabe speichern"**. Bei Item-Aufträgen heißen Knopf und Dialog genauso.
 
 Braucht der Auftrag ein Material in **mehreren** [Qualitätsstufen](#qualitätsstufen), wählst du je Position unter **„Anrechnen auf"**, für welche Stufe die übergebene Menge zählt. Angeboten werden nur Stufen, deren Mindestqualität der Eintrag erfüllt; vorausgewählt ist die Stufe, der der Eintrag gerade angerechnet wird. Willst du einen Eintrag auf zwei Stufen aufteilen, füge ihn ein zweites Mal hinzu und wähle dort die andere Stufe. Was eine Stufe nicht mehr braucht, wird auf die nächste passende Stufe angerechnet. Ein Eintrag unter jeder geforderten Mindestqualität lässt sich nicht übergeben. Die übrigen Zuordnungen eines Materials werden erst gelöst, wenn **alle** seine Stufen erfüllt sind. Mehrere Teil-Übergaben sind möglich; zu jeder gibt es ein **PDF-Übergabeprotokoll** zum Download (vor dem Speichern auch als Vorschau). Bei Item-Aufträgen werden Items stückweise übergeben (**Item-Übergabe**, höchstens die bereits **hergestellte** Menge), und der Auftrag schließt automatisch ab, sobald alle Items geliefert sind.
 
@@ -207,9 +208,9 @@ Braucht der Auftrag ein Material in **mehreren** [Qualitätsstufen](#qualitätss
 
 ### Materialsammelübersicht
 
-Über die Übergaben verlinkt (Knopf **„Materialsammelübersicht"**). Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload). Bei Item-Aufträgen erreichst du die Übersicht auch über den Button **„Materialsammelübersicht"** an der aggregierten Materialliste.
+Im Reiter **Übergaben** eines Material-Auftrags verlinkt (Knopf **„Materialsammelübersicht"**). Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload).
 
-Das Gegenstück für die Items eines Item-Auftrags ist die **„Itemsammelübersicht"** (Knopf bei den Item-Übergaben, für Logistiker+): alle dem Auftrag zugeordneten Item-Bestände mit **Item**, **Besitzer**, **Standort**, **Menge** (samt „von … im Bestand") und dem Haken **Geliefert**. Besitzer, Standort und Lieferstatus änderst du direkt in der Zeile, ohne Neuladen; **„Zurück zum Auftrag"** führt zurück.
+Das Gegenstück für die Items eines Item-Auftrags ist die **„Itemsammelübersicht"** (Knopf im Reiter **Übergaben** eines Item-Auftrags, für Logistiker+): alle dem Auftrag zugeordneten Item-Bestände mit **Item**, **Besitzer**, **Standort**, **Menge** (samt „von … im Bestand") und dem Haken **Geliefert**. Besitzer, Standort und Lieferstatus änderst du direkt in der Zeile, ohne Neuladen; **„Zurück zum Auftrag"** führt zurück.
 
 ### Lagerbestand zuordnen — nur an passende Aufträge
 
@@ -281,7 +282,7 @@ Nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird, ersche
 - **Eingetragen** — welche Staffel welche Teilmenge übernommen hat. Gibt es bei beiden Auftragsarten.
 - **Offen** — benötigt minus Summe der Eintragungen. Gibt es **nur bei Material-Aufträgen**.
 
-Im Reiter *Aggregierte Materialien* eines **Item-Auftrags** fehlt die Spalte „Offen" bewusst: Eintragungen zielen dort auf den **vollen** Auftragsbedarf, während „Gesamtmenge" daneben nur den Bedarf der **noch nicht hergestellten** Einheiten zeigt. Sobald etwas hergestellt war, stand in derselben Zeile also mehr „offen" als überhaupt „gebraucht" — kein Fehler in den Zahlen, sondern zwei verschiedene Bezugsgrößen nebeneinander. Wie viel du höchstens eintragen kannst, nennt weiterhin der Eintragen-Dialog.
+Im Reiter *Materialien* eines **Item-Auftrags** fehlt die Spalte „Offen" bewusst: Eintragungen zielen dort auf den **vollen** Auftragsbedarf, während „Gesamtmenge" daneben nur den Bedarf der **noch nicht hergestellten** Einheiten zeigt. Sobald etwas hergestellt war, stand in derselben Zeile also mehr „offen" als überhaupt „gebraucht" — kein Fehler in den Zahlen, sondern zwei verschiedene Bezugsgrößen nebeneinander. Wie viel du höchstens eintragen kannst, nennt weiterhin der Eintragen-Dialog.
 
 So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 

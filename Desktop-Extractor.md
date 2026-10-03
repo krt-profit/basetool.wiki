@@ -8,7 +8,7 @@ Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.**
 
 Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner und erzeugt JSON-Dateien für zwei Zwecke — aus **zwei verschiedenen Quellen**: Raffinerie-Aufträge liest er aus deinen **Screenshots** des SETUP-Bildschirms, Baupläne dagegen aus den **`Game.log`-Dateien** deiner Star-Citizen-Installation (dafür braucht er keine Screenshots).
 
-- Repo & Downloads: <https://github.com/krt-profit/basetool-sc-extractor> — den gleichen Weg zum neuesten Release nimmt der Knopf **„SC Extractor laden“** auf der Seite [Meine Blueprints](Persoenliches-Inventar).
+- Repo & Downloads: <https://github.com/krt-profit/basetool-sc-extractor> — den gleichen Weg zum neuesten Release nimmt der Eintrag **„SC Extractor laden“** im Drei-Punkte-Menü (⋯) der Seite [Meine Blueprints](Persoenliches-Inventar#blueprints).
 - Die Bildverarbeitung passiert **vollständig auf deinem Rechner**. Screenshots bzw. Bilddaten verlassen deine Maschine nie — nur das fertige JSON wird (wenn du es willst) übertragen.
 - **Eigenes Handbuch:** Installation, beide Workflows, Ollama-Einrichtung, Datenschutz und Fehlerbehebung stehen im [Handbuch des SC Extractors](https://github.com/krt-profit/basetool-sc-extractor/wiki). Warnt Windows Defender beim Download, erklärt dort die Seite [Virenwarnung & Echtheit prüfen](https://github.com/krt-profit/basetool-sc-extractor/wiki/Virenwarnung-und-Echtheit), warum das ein Fehlalarm ist und wie du deine Datei selbst überprüfst.
 
@@ -28,7 +28,7 @@ Du dokumentierst Raffinerie-Aufträge ohnehin per Screenshot? Daraus macht der E
 
 Auf der Seite **„Neuer Raffinerieauftrag"** gibt es den Knopf **„Aus Screenshot-Extract importieren (JSON)"**: Du wählst die vom Extractor erzeugte JSON-Datei aus, und das Formular wird direkt im Seitenkontext mit dem Entwurf gefüllt (kein Neuladen nötig). Was du vorher schon ins Formular getippt hattest, wird dabei **verworfen** — der Import ersetzt den Formularinhalt komplett.
 
-Direkt daneben steht der Knopf **„SC Extractor laden“**, der dich zum neuesten Release des Desktop-Tools auf GitHub führt — falls du es noch nicht hast. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Knopf gibt es auf [Meine Blueprints](Persoenliches-Inventar).
+Direkt daneben steht der Knopf **„SC Extractor laden“**, der dich zum neuesten Release des Desktop-Tools auf GitHub führt — falls du es noch nicht hast. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Link gibt es auf [Meine Blueprints](Persoenliches-Inventar#blueprints), dort im Drei-Punkte-Menü (⋯) neben „Importieren".
 
 ### Prüfen vor dem Speichern
 

@@ -18,47 +18,49 @@ Die Liste aktualisiert sich ohne Neuladen der Seite.
 
 ## Operation anlegen / bearbeiten
 
-**„Operation anlegen"** und bearbeiten dürfen Einsatz-Manager, Offiziere und Admins. KRT-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung.
+**„Operation anlegen"** und bearbeiten dürfen Einsatz-Manager, Offiziere und Admins. KRT-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung; bearbeitet wird auf der Detailseite über **„Bearbeiten"** (siehe [Bearbeiten](#bearbeiten)).
 
 > **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine Operation **ohne Org-Einheit** anlegen. Sie ist für alle Mitglieder sichtbar. Bearbeiten darf sie jeder Einsatz-Manager, löschen jeder Admin.
 
 ## Operation-Detail
 
-Die Detailseite nutzt dasselbe **Tab-Layout** wie die [Einsatz](Einsätze)-Seite: **Übersicht**, **Einsatzverwaltung** (die verknüpften Einsätze), **Auszahlung**, **Finanzen** und **Verwaltung**.
+Oben steht der Seitenkopf: der Zurück-Link **„← Operationen"**, der Name und der Status (**GEPLANT** / **AKTIV** / **ABGESCHLOSSEN** / **ABGEBROCHEN**). Wer Operationen bearbeiten darf, findet rechts daneben **„Bearbeiten"**; Admins zusätzlich das Menü **„⋯"** mit **„Operation löschen …"** (mit Sicherheitsabfrage).
+
+Darunter vier Kennzahlen: **Einsätze**, **Gesamtergebnis**, **Davon gespendet** (Beträge in aUEC mit Tausenderpunkt; ein negatives Ergebnis steht in Rot) und **Teilnehmende**. Dann folgen vier **Tabs**: **Übersicht**, **Einsätze**, **Auszahlung** und **Finanzen**. Einen Tab „Verwaltung" gibt es nicht mehr.
 
 ### Übersicht
-**„Operation auf einen Blick"** — Name und Status (**GEPLANT** / **AKTIV** / **ABGESCHLOSSEN** / **ABGEBROCHEN**), das **Ergebnis je Einsatz**, die verknüpften Einsätze und die ausklappbare Beschreibung.
+**Ergebnis je Einsatz** zeigt für jeden verknüpften Einsatz seinen Namen, einen **Balken** und sein Ergebnis als Zahl. Die Balkenlänge misst sich am **größten Einsatz-Ergebnis**, sodass du auf einen Blick siehst, welcher Einsatz wie viel beigetragen hat; negative Ergebnisse werden rot ausgewiesen. Ein Klick auf die Zeile öffnet den Einsatz.
 
-**Ergebnis je Einsatz** zeigt für jeden verknüpften Einsatz seinen Namen, einen **proportionalen Balken** und sein Ergebnis als Zahl. Die Balkenlänge stellt den **Anteil des Einsatzes am Gesamtergebnis** dar (gemessen am größten Einsatz-Ergebnis), sodass du auf einen Blick siehst, welcher Einsatz wie viel beigetragen hat; negative Ergebnisse werden rot ausgewiesen. Darunter steht das **Gesamtergebnis** als Summe.
+Daneben die Karte **Auszahlung**: wie viele Teilnehmende schon ausgezahlt sind („2 / 5 Teilnehmende ausgezahlt") mit Fortschrittsbalken, der noch **offene** Betrag, der **Spenden-Wunsch** (wie viele Personen spenden möchten) und der Knopf **„Zur Auszahlung"**, der in den Auszahlung-Tab springt.
 
-Die **Beschreibung** ist auf dem Übersicht-Tab **nur lesend** und liegt hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt). Bearbeitet wird sie im [Verwaltung](#verwaltung)-Tab.
+Die **Beschreibung** steht darunter, nur lesend, hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt).
 
-### Einsatzverwaltung (verknüpfte Einsätze)
-Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Direktlink in die jeweilige Einsatz-Detailseite. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
-
-### Finanzen
-Das **Gesamtergebnis** der Operation, aggregiert über die Finanz-Einträge **aller** verknüpften Einsätze, dazu **„Davon gespendet"**. Je Einsatz gibt es eine aufklappbare Karte mit dessen Einnahmen/Ausgaben; auch verknüpfte [Raffinerieaufträge](Raffinerie) zählen als Ausgabe hinein. Den Finanzen-Tab sieht nur, wer die Operation über die eigene Org-Einheit (oder als Leitungs-Operation ohne Org-Einheit) sieht — nicht, wer sie nur über eine Teilnahme sieht (siehe [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation)).
-
-### Verwaltung
-Operation bearbeiten (Name, Status, Beschreibung) — für Einsatz-Manager+; löschen nur durch Admin.
-
-Die **Beschreibung** bearbeitest du hier mit einem **Markdown-Editor**: ein Eingabefeld mit einer Formatierungs-Leiste (**Fett**, *Kursiv*, Überschrift, Liste, Link) und zwei Umschaltern **Bearbeiten** / **Vorschau**. Die **Vorschau** entspricht exakt der Darstellung, wie sie später auf dem Übersicht-Tab erscheint.
+### Einsätze
+Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
 
 ### Auszahlung
 Die zentrale Abrechnungstabelle. Pro Teilnehmer:
 
-- **Anteil (%)** — aus der (tatsächlichen) Teilnahmezeit über alle Einsätze der Operation.
-- **Auszahlungsart** — `Auszahlen` oder `Spenden` (vom Teilnehmer gewählt).
+- **Anteil** — aus der (tatsächlichen) Teilnahmezeit über alle Einsätze der Operation.
+- **Auszahlungsart** — `Auszahlen` oder `Spenden` (vom Teilnehmer gewählt), als Markierung.
 - **Auszahlungsbetrag** — errechnet aus Anteil × Operations-Profit; mit Unterzeilen für **„davon Auslagen"** (erstattete persönliche Ausgaben) und die **„bereits abgezogene Überweisungsgebühr"** (konfigurierbar, siehe [Systemeinstellungen](Administration#systemeinstellungen)).
 - **Bezahlt** — Häkchen, das die erfolgte Auszahlung protokolliert (mit „bezahlt von" und Zeitstempel).
 - **Gelöschte Konten:** Ein zwischenzeitlich [endgültig gelöschtes](Administration#mitglied-endgültig-löschen) Mitglied bleibt mit seinem Anteil in der Tabelle und erscheint als **„Gelöschter Nutzer“**. Eine bereits abgerechnete Operation verändert sich dadurch **nicht** — weder die Prozente noch die Beträge der übrigen Teilnehmer verschieben sich, und seine Auslagen bleiben ihm zugerechnet.
 
-> **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — die Seite weist oben darauf hin. Unter der Tabelle steht die Summe **„Spenden gesamt"**.
+Die letzte Zeile **„Summe"** zeigt den gesamten Auszahlungsbetrag, darunter **„Spenden gesamt"**, und wie viele schon bezahlt sind; sie bleibt beim Scrollen am unteren Rand stehen. Gibt es noch keine Teilnehmenden, steht dort „Keine Teilnehmenden".
+
+> **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — ein Hinweis über der Tabelle sagt das.
 
 > **Asymmetrie beim „Bezahlt"-Status:** Jeder **Einsatz-Manager** darf eine Auszahlung als **bezahlt markieren** — aber ein bestätigtes „bezahlt" wieder **zurückzunehmen** dürfen nur **Offiziere/Admins**. Das verhindert versehentliches Zurücksetzen.
 
+### Finanzen
+Je verknüpftem Einsatz eine aufklappbare Zeile mit seinem Ergebnis; aufgeklappt zeigt sie dessen Einnahmen/Ausgaben, auch verknüpfte [Raffinerieaufträge](Raffinerie) als Ausgabe. Die Summen (Gesamtergebnis, Davon gespendet) stehen in den Kennzahlen oben. Den Finanzen-Tab sieht nur, wer die Operation über die eigene Org-Einheit (oder als Leitungs-Operation ohne Org-Einheit) sieht — nicht, wer sie nur über eine Teilnahme sieht (siehe [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation)).
+
+### Bearbeiten
+**„Bearbeiten"** öffnet den Dialog **„Operation bearbeiten"** mit Name, Status und Beschreibung — für Einsatz-Manager, Offiziere und Admins. Die **Beschreibung** bearbeitest du mit einem **Markdown-Editor**: ein Eingabefeld mit einer Formatierungs-Leiste (**Fett**, *Kursiv*, Überschrift, Liste, Link) und zwei Umschaltern **Bearbeiten** / **Vorschau**. Die **Vorschau** entspricht exakt der Darstellung, wie sie später in der Übersicht erscheint. **„Änderungen speichern"** speichert ohne Neuladen und schließt den Dialog; schließt du ihn ohne zu speichern, werden deine Eingaben verworfen. Löschen geht nur über das Menü **„⋯"** (nur Admin).
+
 ### Live-Aktualisierung
-Änderungen anderer Nutzer an einer Operation erscheinen **live, ohne die Seite neu zu laden** — genau wie auf der [Einsatz](Einsätze)-Seite. Speichert jemand die Kern-Daten (Name, Status, Beschreibung) oder markiert er eine Auszahlung als **bezahlt** (bzw. nimmt das zurück), aktualisiert sich die Ansicht auf allen anderen geöffneten Operations-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
+Änderungen anderer Nutzer an einer Operation erscheinen **live, ohne die Seite neu zu laden** — genau wie auf der [Einsatz](Einsätze)-Seite. Speichert jemand die Kern-Daten (Name, Status, Beschreibung) oder markiert er eine Auszahlung als **bezahlt** (bzw. nimmt das zurück), aktualisiert sich die Ansicht auf allen anderen geöffneten Operations-Seiten automatisch — Seitenkopf, Kennzahlen und die Auszahlung-Karte eingeschlossen. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
 
 ## Sichtbarkeit (wer sieht eine Operation?)
 

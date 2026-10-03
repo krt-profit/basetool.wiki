@@ -1,13 +1,27 @@
 # Hangar
 
-Sidebar → *Flotte & Logistik* → **Hangar** — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status). Daneben gibt es eine Org-Einheitsübersicht über alle für dich sichtbaren Org-Einheiten. Schiffe gehören immer dir persönlich und sind auf eine Org-Einheit (Staffel oder SK) gebucht.
+Sidebar → *Flotte & Logistik* → **Hangar** — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status) und die Flotte aller für dich sichtbaren Org-Einheiten. Schiffe gehören immer dir persönlich und sind auf eine Org-Einheit (Staffel oder SK) gebucht.
 
-## Sichten
+## Zwei Tabs
 
-- **Hangar** mit der Tabelle **„Meine Schiffe"** — deine eigenen Schiffe.
-- **Org-Einheitsübersicht** — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp aggregiert.
+Der Hangar ist **eine Seite mit zwei Tabs**:
 
-Du erreichst die Org-Einheitsübersicht über den Button **„Org-Einheitsübersicht"** oben im Hangar.
+- **„Meine Schiffe"** — deine eigenen Schiffe. Die Zahl am Tab nennt, wie viele deiner Schiffe zur aktuellen Suche passen.
+- **„Org-Einheit IRI"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe.
+
+Beide Tabs haben eine eigene Adresse (`/hangar` und `/hangar/squadron`), alte Links und Lesezeichen funktionieren weiter. Früher war die Org-Einheitsübersicht eine eigene Seite hinter dem Button „Org-Einheitsübersicht"; diesen Button und „Zurück zum Hangar" gibt es nicht mehr.
+
+## Die Liste „Meine Schiffe"
+
+Jede Zeile zeigt:
+
+- **Schiff** — den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"),
+- **Standort**,
+- **Versicherung** als Chip: **LTI**, **Keine** oder die Laufzeit, z. B. **„6 Mon."**,
+- **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**,
+- rechts das Stift-Symbol **„Bearbeiten"**.
+
+Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 
 ## Schiff anlegen / bearbeiten
 
@@ -21,25 +35,35 @@ Du erreichst die Org-Einheitsübersicht über den Button **„Org-Einheitsübers
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
 - **Zuordnen zu** (besitzende Org-Einheit) — erscheint nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
 
-Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage.
+Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage.
 
-## Suchen, Sortieren und Blättern
+## Suchen, Filtern, Sortieren und Blättern
 
-„Meine Schiffe" lädt deine Schiffe **seitenweise** statt alle auf einmal:
+„Meine Schiffe" lädt deine Schiffe **seitenweise** statt alle auf einmal. Die Werkzeugleiste über der Liste hat:
 
-- **Suchfeld** („Nach Schiffstyp suchen...") über der Tabelle: filtert serverseitig über die **gesamte Flotte** (nicht nur die gerade angezeigte Seite) nach Hersteller oder Schiffstyp. Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt die Suche auf.
-- **Seitengröße** 10 / 50 / 100 (Standard 50) mit Blättern.
-- Feste **Sortierung** nach Hersteller, Typ, Versicherung, Ort und Name.
+- **Suchfeld** („Nach Schiffstyp suchen..."): filtert schon beim Tippen serverseitig über die **gesamte Flotte** (nicht nur die gerade angezeigte Seite) nach Hersteller oder Schiffstyp.
+- **Schalter „Alle · Bereit · Nicht bereit"**: zeigt alle Schiffe, nur einsatzbereite oder nur nicht einsatzbereite.
+- rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche, nicht auf den Schalter.
 
-Suche und Seite bleiben beim Hinzufügen, Bearbeiten, Löschen und Import erhalten, ohne dass die Seite neu lädt.
+Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt Suche und Schalter auf. Darunter wählst du die **Seitengröße** 10 / 50 / 100 (Standard 50) und blätterst. Die **Sortierung** ist fest: Hersteller, Typ, Versicherung, Ort und Name.
 
-## Home-Location für alle Schiffe setzen
+Suche, Schalter und Seite bleiben beim Hinzufügen, Bearbeiten, Löschen und Import erhalten, ohne dass die Seite neu lädt.
 
-Mit **„Home-Location setzen"** buchst du den Ort **aller** deiner Schiffe in einem Schritt auf eine vom Admin kuratierte Home-Location um; der Dialog nennt vorher, wie viele Schiffe betroffen sind. Sind keine Home-Locations konfiguriert, weist der Dialog darauf hin („Keine Home-Locations konfiguriert. Bitte an einen Admin wenden.").
+## Weitere Aktionen (⋯)
+
+Rechts neben **„Schiff hinzufügen"** öffnet das Drei-Punkte-Menü (**„Weitere Aktionen"**) zwei Einträge. Solange dein Hangar leer ist, sind beide ausgegraut („Keine Schiffe im Hangar.").
+
+### Home-Location für alle setzen
+
+Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Schiffe in einem Schritt auf eine vom Admin kuratierte Home-Location um; der Dialog nennt vorher, wie viele Schiffe betroffen sind. Sind keine Home-Locations konfiguriert, weist der Dialog darauf hin („Keine Home-Locations konfiguriert. Bitte an einen Admin wenden.").
+
+### Hangar leeren …
+
+**„Hangar leeren …"** entfernt alle deine eigenen Schiffe (nicht die fremder Mitglieder). Erfordert eine Bestätigung im Dialog („Ja, alle löschen") und lässt sich nicht rückgängig machen.
 
 ## Schiffs-Import
 
-Sektion **„Schiffs-Import"** auf der Hangar-Seite: Du wählst eine JSON-Exportdatei und klickst **„Importieren"**; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
+Der Knopf **„Fleetview importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
 
 - **CCU Game Fleetview**
 - **HangarXPLOR** (Shiplist)
@@ -57,13 +81,9 @@ Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importier
 
 Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe im Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie.
 
-## Hangar leeren
+## Tab „Org-Einheit"
 
-Sektion **„Hangar leeren"** — der Knopf **„Alle Schiffe löschen"** entfernt alle deine eigenen Schiffe (nicht die fremder Mitglieder). Erfordert eine Bestätigung im Dialog („Ja, alle löschen") und lässt sich nicht rückgängig machen.
-
-## Org-Einheitsübersicht
-
-Aggregiert die Schiffe nach **Schiffstyp** (eine Zeile je Schiffstyp mit **Anzahl** und **davon gefittet**). **Offiziere und Admins** können je Schiffstyp über **„Details"** die Eigentümer-Liste aufklappen (**Besitzer**, **Ort**, **Fitted**); Mitglieder sehen nur die Stückzahlen. **„Zurück zum Hangar"** führt zurück.
+Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere und Admins** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
 
 Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbaren** Org-Einheiten:
 
@@ -73,13 +93,13 @@ Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbare
 
 Wählst du in der Sidebar unter **„Aktive Org-Einheit"** eine einzelne Org-Einheit, schränkt sich die Übersicht wieder auf genau diese ein.
 
-- **Suchfeld** über der Tabelle: filtert serverseitig über alle sichtbaren Org-Einheiten nach Schiffstyp oder Hersteller (kein stilles Abschneiden).
+- **Suchfeld** über der Tabelle: filtert beim Tippen serverseitig über alle sichtbaren Org-Einheiten nach Schiffstyp oder Hersteller (kein stilles Abschneiden).
 - **Seitengröße** 10 / 50 / 100 mit Blättern; Filter bleibt beim Blättern und Umstellen erhalten.
 - Ein Admin **ohne** gewählte Org-Einheit („Alle Org-Einheiten") sieht alle Org-Einheiten zusammen; ein Hinweis über der Tabelle weist darauf hin. In „Meine Schiffe" zeigt der Admin dann zusätzlich eine **Staffel**-Spalte.
 
 ## Schiffsdaten-Seite (Admin)
 
-Die Stammdaten hinter dem Hangar pflegst du im Admin-Bereich auf der Seite **[Schiffsdaten](Administration)** (Administration → *Stammdaten* → *Schiffsdaten*). Die Seite ist **Admins** vorbehalten. Sie zeigt zwei Tabellen nebeneinander — **Schiffstypen** und **Hersteller** —, jeweils mit einem Suchfeld („Nach Namen filtern..."). Aus diesen Stammdaten speist sich die Schiffstyp- und Hersteller-Auswahl im Hangar.
+Die Stammdaten hinter dem Hangar pflegst du im Admin-Bereich auf der Seite **[Schiffsdaten](Administration)** (Administration → *Stammdaten* → *Schiffsdaten*). Die Seite ist **Admins** vorbehalten. Sie zeigt zwei Abschnitte untereinander — **Schiffstypen** und **Hersteller** —, jeweils mit der Zahl der Einträge und einem Suchfeld („Nach Namen filtern..."). In der Schiffstyp-Liste steht der Hersteller unter dem Namen. Aus diesen Stammdaten speist sich die Schiffstyp- und Hersteller-Auswahl im Hangar.
 
 ### Sichtbarkeit von Schiffstypen und Herstellern
 
@@ -92,7 +112,7 @@ Der Schalter wirkt sofort und ohne Seiten-Reload. Die Stammdaten selbst kommen a
 
 ## Alle Fitted-Status zurücksetzen
 
-Diese Aktion liegt **nicht** im Hangar, sondern oben auf der Admin-Seite **[Schiffsdaten](Administration)**: Im Abschnitt **„Alle unfitted"** setzt der Knopf **„Zurücksetzen"** mit Bestätigung **alle** Schiffe aller Spieler auf „nicht einsatzbereit" (z. B. nach einem Patch). Das Recht auf diese Aktion haben laut Rollenmatrix **Offiziere und Admins**; weil die Schiffsdaten-Seite selbst aber nur Admins offensteht, erreichst du den Button in der Oberfläche derzeit als **Admin**.
+Diese Aktion liegt **nicht** im Hangar, sondern auf der Admin-Seite **[Schiffsdaten](Administration)**: Oben rechts im Menü **„⋯"** öffnet **„Alle unfitted"** eine Rückfrage, und **„Zurücksetzen"** setzt dann **alle** Schiffe aller Spieler auf „nicht einsatzbereit" (z. B. nach einem Patch). Das Recht auf diese Aktion haben laut Rollenmatrix **Offiziere und Admins**; weil die Schiffsdaten-Seite selbst aber nur Admins offensteht, erreichst du den Button in der Oberfläche derzeit als **Admin**.
 
 ## Fremde Hangars verwalten (Admin)
 
@@ -116,8 +136,8 @@ Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt 
 |---|:-:|:-:|:-:|
 | Eigenen Hangar ansehen & pflegen | x | x | x |
 | Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x | x |
-| Org-Einheitsübersicht (Stückzahlen) ansehen | x | x | x |
-| Eigentümer-Detail je Schiffstyp aufklappen | | x | x |
+| Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x | x |
+| Besitzer je Schiffstyp aufklappen | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | x |
 | Schiffsdaten-Seite öffnen / Schiffstypen & Hersteller aus-/einblenden | | | x |
 | Alle Fitted-Status zurücksetzen | | x¹ | x |

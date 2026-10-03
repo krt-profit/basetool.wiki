@@ -24,7 +24,15 @@ Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **
 
 ## Einsatz anlegen
 
-Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Pflichtfeld ist der Name; dazu kommen geplanter Start/Ende, Treffpunkt-Zeit, **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen), Kalender-Link, der **Intern**-Schalter und optional die Zuordnung zu einer [Operation](Operationen). **Direkt über dem Beschreibungsfeld** kannst du optional schon beim Anlegen **Ziele** (mit Klassifizierung Haupt-/Neben-/Nicht-Ziel) und **Ablauf-Schritte** (mit optionaler Zeit/Ort-Angabe) erfassen — beides ist freiwillig und lässt sich auch später im Verwaltungs-Tab pflegen. Das Anlege-Formular wird ohne Tabs gerendert; **nach dem Speichern landest du direkt im Verwaltungs-Tab** des neuen Einsatzes, um ihn weiter einzurichten.
+Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
+
+1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
+2. **Zeitplan** — Treffen Teamspeak, geplanter Start und geplantes Ende.
+3. **Sichtbarkeit** — der Schalter **Intern**.
+4. **Ziele** · optional — einzelne Ziele mit Klassifizierung Haupt-/Neben-/Nicht-Ziel.
+5. **Ablauf** · optional — Ablauf-Schritte mit optionaler Zeit/Ort-Angabe.
+
+Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modus pflegen. Unten bleibt eine Leiste mit **„Abbrechen"** und **„Einsatz anlegen"** stehen, während du scrollst. **Nach dem Anlegen landest du direkt im Bearbeiten-Modus** des neuen Einsatzes, um ihn weiter einzurichten.
 
 ### Einsatz ohne Org-Einheit (Bereichsleitung/OL)
 
@@ -37,11 +45,13 @@ Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manage
 
 ## Einsatz-Status
 
-**GEPLANT** → **AKTIV** → **ABGESCHLOSSEN** (oder **ABGEBROCHEN**). Den Status setzt du in der Verwaltung. Sobald ein Einsatz **tatsächliche** Start-/Endzeiten hat, werden die Teilnahme-Anteile (für Auszahlungen) endgültig.
+**GEPLANT** → **AKTIV** → **ABGESCHLOSSEN** (oder **ABGEBROCHEN**). Den Status setzt du über **„Bearbeiten"** im Abschnitt „Einsatz" — die vier Werte stehen dort als Auswahlleiste nebeneinander. Sobald ein Einsatz **tatsächliche** Start-/Endzeiten hat, werden die Teilnahme-Anteile (für Auszahlungen) endgültig.
 
 ## Einsatz-Detail
 
-Klick auf einen Einsatz → Detailansicht. Sie ist mehrspaltig mit vier **Tabs** aufgebaut: **Übersicht**, **Teilnehmer & Einheiten**, **Finanzen & Auszahlung** und **Verwaltung**. Der aktive Tab steht in der Adresse — Links auf einen bestimmten Tab und der Zurück-Button des Browsers funktionieren also direkt. Hast du in einem Tab ungespeicherte Eingaben, fragt die App vor dem Wechsel nach. Oben sitzt eine Kopfzeile (Titel, Org-Einheit-Badge, Status, „Anmelden") und eine Faktenleiste mit fünf Icon-Angaben (TS-Treffen, Server-Join, Ende, Einsatzleiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht. Die Finanz-Gesamtsumme steht im Finanzen-Tab, nicht in der Faktenleiste.
+Klick auf einen Einsatz → Detailansicht. Oben steht der Seitenkopf: der Zurück-Link **„← Einsätze"**, der Name, das Badge der Org-Einheit und der Status. Rechts daneben **„Bearbeiten"** (nur wenn du den Einsatz verwalten darfst), **„Anmelden"** und — nur für Admins — das Menü **„⋯"** mit **„Einsatz löschen …"**. Darunter eine Faktenleiste mit Icon-Angaben (TS-Treffen, Server-Join, Ende, der Treffpunkt, falls gesetzt, der Leiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht.
+
+Darunter folgen drei **Tabs**: **Übersicht**, **Teilnehmer & Einheiten** und **Finanzen & Auszahlung**. Der aktive Tab steht in der Adresse — Links auf einen bestimmten Tab und der Zurück-Button des Browsers funktionieren also direkt. Einen Tab „Verwaltung" gibt es nicht mehr: Bearbeitet wird über **„Bearbeiten"** im Seitenkopf (siehe [Bearbeiten](#bearbeiten)).
 
 Unter **„Leiter"** steht der **Einsatzleiter**, also der Teilnehmer mit der als Einsatzleiter
 markierten Rolle. Ist keiner eingetragen, steht dort der Besitzer des Einsatzes. (Bis zum Update
@@ -50,8 +60,8 @@ vom 23.09.2026 stand dort wegen eines Fehlers immer der Besitzer.)
 ### Übersicht
 Schreibgeschützter Einstiegs-Tab, in kompakte Karten aufgeteilt: links **Ziele**, **Ablauf**, **Teilnehmer-Fortschritt** und **Kalender**, rechts **Mission auf einen Blick**, **Weitere Leads** und **Funk** — dazu das Briefing (die Beschreibung, formatiert) und dein persönlicher Teilnahme-Status. Die **Detaillierte Beschreibung** ist **standardmäßig aufgeklappt**, sodass das Briefing ohne Klick sichtbar ist.
 
-- **Ziele:** Die Ziele eines Einsatzes werden im Verwaltungs-Tab als einzelne Punkte gepflegt und als **Hauptziel**, **Nebenziel** oder **Nicht-Ziel** klassifiziert; in der Übersicht erscheinen sie gruppiert in der **Ziele**-Karte. Sind keine Ziele hinterlegt, wird die Karte **ganz ausgeblendet** — sie taucht wieder auf, sobald das erste Ziel angelegt ist.
-- **Ablauf-Checkliste:** Der Einsatz hat einen sortierbaren Ablauf aus Schritten (Titel und optional Zeit/Ort), den Bearbeiter im Verwaltungs-Tab pflegen. In der Übersicht erscheint er als Checkliste; die **aktuelle Phase** ist der erste noch offene Schritt. Bearbeiter setzen die Häkchen **live für alle** — der Fortschritt aktualisiert sich auf allen geöffneten Einsatz-Seiten ohne Neuladen. Sind keine Schritte hinterlegt, wird die **Ablauf-Karte ausgeblendet**; sie erscheint wieder, sobald der erste Schritt angelegt ist.
+- **Ziele:** Die Ziele eines Einsatzes werden im Bearbeiten-Modus als einzelne Punkte gepflegt und als **Hauptziel**, **Nebenziel** oder **Nicht-Ziel** klassifiziert; in der Übersicht erscheinen sie gruppiert in der **Ziele**-Karte. Sind keine Ziele hinterlegt, wird die Karte **ganz ausgeblendet** — sie taucht wieder auf, sobald das erste Ziel angelegt ist.
+- **Ablauf-Checkliste:** Der Einsatz hat einen sortierbaren Ablauf aus Schritten (Titel und optional Zeit/Ort), den Bearbeiter im Bearbeiten-Modus pflegen. In der Übersicht erscheint er als Checkliste; die **aktuelle Phase** ist der erste noch offene Schritt. Bearbeiter setzen die Häkchen **live für alle** — der Fortschritt aktualisiert sich auf allen geöffneten Einsatz-Seiten ohne Neuladen. Sind keine Schritte hinterlegt, wird die **Ablauf-Karte ausgeblendet**; sie erscheint wieder, sobald der erste Schritt angelegt ist.
 - **Funk-Karte:** Neben den zentralen, einheitslosen Frequenzen listet die Karte zusätzlich die **Frequenz jeder Einheit**, die eine hat (mit „Einheit"-Hinweis). Leere Einträge werden ausgeblendet — zentrale Frequenztypen ohne hinterlegten Wert und Einheiten ohne Frequenz erscheinen nicht; ist gar nichts eingetragen, verschwindet die Karte. Sie aktualisiert sich beim Setzen einer Frequenz oder beim Bearbeiten einer Einheit ohne Neuladen.
 - **Mission auf einen Blick:** zeigt auch den **Einsatzleiter** — direkt **über dem Partyleiter** und nach derselben Logik wie das „Leiter"-Feld in der Faktenleiste (der Teilnehmer mit der zugewiesenen Einsatzleiter-Aufgabe, ersatzweise der Besitzer).
 
@@ -72,10 +82,12 @@ Das **Crew-Board**: Mitglieder melden sich hier an und werden Einheiten zugeordn
 - **Einheiten** = Schiffe im Einsatz: **Anzeigename** (Pflichtfeld, mit `*` markiert — das einzige Pflichtfeld der Einheit), Schiffstyp/Schiff (optional), Verantwortlicher, **High Value Unit**-Marker, **Frequenz** und Notiz. Das Schiff-Dropdown bietet nur Schiffe an, deren Besitzer als **Teilnehmer eingetragen** ist (auch aus anderen Org-Einheiten); ein zugewiesenes Schiff bleibt erhalten, selbst wenn sein Besitzer den Einsatz verlässt.
 
 ### Finanzen & Auszahlung
-Einnahmen/Ausgaben je Nutzer mit Notiz und Gesamtsumme (in aUEC), die Auszahlungstabelle und die Wirtschafts-Abschnitte. Das Finanz-Ledger sieht jedes Mitglied, das den Einsatz sehen darf. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
+Oben stehen vier Kennzahlen: **Gesamtergebnis**, **Einnahmen**, **Ausgaben** (inklusive Raffinerie) und **Je Anteil** — was bei Gleichverteilung auf die angemeldeten Teilnehmer auf jeden käme. Darunter zwei Listen: **Finanzen** mit den Einnahmen/Ausgaben je Nutzer samt Notiz (oben rechts in dieser Karte der Knopf **„Finanzeintrag hinzufügen"**) und **Auszahlung** mit Teilnahme-Anteil und Auszahlungsart je Teilnehmer. Ist eine Liste leer, steht dort ein kurzer Hinweis („Noch keine Finanzeinträge" bzw. „Noch keine Teilnehmer"). Verknüpfte Raffinerieaufträge und Lagereinträge folgen darunter als aufklappbare Abschnitte. Das Finanz-Ledger sieht jedes Mitglied, das den Einsatz sehen darf. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
-### Verwaltung
-Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Formular (inkl. **Ziel** und **Treffpunkt**), den **Ablauf**, die **Organisation** (Partyleiter, Frequenzen), **Owner & Co-Manager**, die **Verantwortliche Einheit** und die Löschaktion (nur Admin).
+### Bearbeiten
+Der Knopf **„Bearbeiten"** im Seitenkopf ist nur da, wenn du den Einsatz verwalten darfst. Er öffnet den Bearbeiten-Modus **„Einsatz bearbeiten"** anstelle der Tabs; **„Fertig"** oder ein Klick auf einen Tab bringt dich zurück. Hast du ungespeicherte Eingaben, fragt die App vorher nach. (Alte Links mit `?tab=verw` öffnen weiterhin den Bearbeiten-Modus.)
+
+Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Name, Status, Operation, Treffpunkt, Beschreibung, Kalender-Link), **2 · Zeitplan** (Treffen Teamspeak, geplanter und tatsächlicher Start/Ende) und **3 · Sichtbarkeit** (Intern) — mit **„Änderungen speichern"** in einer Leiste, die beim Scrollen unten stehen bleibt. Rechts stehen die Karten **Ziele**, **Ablauf**, **Organisation** (Partyleiter, Frequenzen) und **Verwaltungsrechte** (Owner & Co-Manager, Verantwortliche Einheit). Wer nur Co-Manager verwalten darf, sieht das Stammdaten-Formular gesperrt. **Löschen** liegt nicht mehr hier, sondern im Menü **„⋯"** im Seitenkopf (nur Admin).
 
 - **Ablauf** — die sortierbare Schrittliste (Titel und optional Zeit/Ort). Hier legst du Schritte an, sortierst sie um und entfernst sie; in der Übersicht erscheinen sie als Checkliste, deren Häkchen du live für alle setzt.
 - **Co-Manager** — weitere Nutzer, die den Einsatz mitverwalten dürfen.
@@ -101,12 +113,12 @@ Nur sichtbar, wenn du den Einsatz verwalten darfst. Enthält das Stammdaten-Form
 
 ## Einsätze der nächsten 7 Tage (Startseite)
 
-Auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** als Kacheln — der **nächstgelegene Start zuerst**, danach aufsteigend.
+Auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** in der Liste **„Nächste 7 Tage"** — der **nächstgelegene Start zuerst**, danach aufsteigend.
 
 - **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Interne Einsätze fremder Einheiten bleiben verborgen.
-- **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Kachel die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
+- **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Zeile die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
 
-Jede Kachel zeigt Name, **Verantwortliche Einheit** (bzw. **Keine**, wenn herrenlos), Status, **Treffen Teamspeak**, **Serverjoin**, optional **Treffpunkt** und **Link zum Kalendereintrag** sowie den Knopf **„Einsatz öffnen"**. Die **Beschreibung wird nach drei Zeilen abgeschnitten** — den vollständigen Text findest du auf der Einsatz-Detailseite.
+Jede Zeile zeigt links das Datum (Wochentag, Tag, Monat), dann Name, **Treffen Teamspeak**, **Serverjoin**, optional **Treffpunkt** und die verantwortliche Einheit, rechts den Status. Die ganze Zeile ist der Link zum Einsatz; einen eigenen Knopf je Einsatz gibt es nicht. **„Alle Einsätze →"** führt zur Liste.
 
 Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-Startzeit. Steht in den nächsten 7 Tagen nichts an, zeigt der Bereich einen entsprechenden Hinweis.
 

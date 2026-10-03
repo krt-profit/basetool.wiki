@@ -26,28 +26,30 @@ Das System hat drei Achsen:
 
 ## Was du als Mitglied siehst
 
-- **Beförderungssystem** — die offizielle Definition aller Themenbereiche/Kategorien/Levels deiner Staffel („Bewertungskategorien"). Aufklappbare Rang-Gruppen unter „Rangvoraussetzungen" zeigen, welcher Rang welche Mindeststufe erwartet.
-  - Mit **„Alle ausklappen"** / **„Alle einklappen"** öffnest oder schließt du alle Rang-Gruppen auf einmal.
-  - Steht dein Rang fest, ist die Gruppe deines **aktuellen Rangs** hervorgehoben und beim Laden bereits geöffnet.
-  - Die Spalte **Anzahl** zeigt je Voraussetzung, wie viele passende Bewertungen für die jeweilige Stufe gefordert sind.
-- **Meine Bewertungen** — deine aktuelle Bewertung pro Kategorie, als Badge.
-  - **Orange eingefärbte Stufe** = deine Stufe liegt unter der höchsten Mindeststufe, die eine Rangvoraussetzung für diese Kategorie verlangt. Das markiert eine Lücke, an der du arbeiten kannst.
-  - **„Keine Stufe"** (grau) = noch keine Bewertung gesetzt.
+### Beförderungssystem
 
-### Beförderbarkeit (auf „Meine Bewertungen")
+Die Seite **„Beförderungssystem"** hat zwei Karten:
 
-Oben auf der Seite steht der Abschnitt **Beförderbarkeit**. Er zeigt pro Rangsprung (z. B. „Rang 20 → Rang 19"), ob du die hinterlegten Rangvoraussetzungen schon erfüllst — auf Basis deiner aktuellen Bewertungen.
+- **Rangvoraussetzungen** — der Weg durch die Ränge als Schrittfolge, vom niedrigsten Rang aufwärts. Jeder Schritt ist ein Rangsprung (z. B. „Rang 20 → 19") und listet seine Voraussetzungen: Kategorie (bzw. Themenbereich oder „Alle Themen" bei einer globalen Regel), die geforderte **Mindeststufe** und die **Anzahl** passender Bewertungen (z. B. „2×"). Steht dein Rang fest, ist dein aktueller Schritt mit **„Du bist hier"** markiert, die Schritte darunter mit **„Erreicht"**; oben rechts steht **„Dein Rang: …"**.
+- **Bewertungskategorien** — die offizielle Definition aller Themenbereiche, Kategorien und Stufen deiner Staffel.
 
-- Pro Rangsprung gibt es eine eigene Karte mit einem Status:
-  - **Beförderbar** (grün) — alle Voraussetzungen für diesen Sprung sind erfüllt.
-  - **Voraussetzungen offen** (orange) — es fehlt noch mindestens eine Kategorie/Stufe.
-  - **Keine Regeln definiert** (grau) — für diesen Sprung wurden (noch) keine Rangvoraussetzungen hinterlegt.
-- Eine **Fortschrittsleiste** je Karte zeigt, wie viele der geforderten Bewertungen du insgesamt schon zusammen hast.
-- Eine **Tabelle** schlüsselt die Voraussetzungen auf: Themenbereich, Kategorie, geforderte **Mindeststufe**, **deine Stufe**, die Spalte **Erfüllt** (deine erreichte Anzahl im Verhältnis zur geforderten, z. B. `1 / 3`) und die Beschreibung. So siehst du genau, welche Kategorien dir noch fehlen.
-- Steht ein Rang als **dein Rang** fest, ist die Karte deines **nächsten Sprungs** markiert („Dein nächster Sprung"), damit du gleich das Relevante im Blick hast.
-- Mit dem Schalter **Nur offene Voraussetzungen** blendest du erfüllte Voraussetzungen aus und siehst nur noch das, woran du arbeiten musst. Der Schalter wird **pro Browser gemerkt** und ist beim nächsten Besuch wieder so gesetzt.
+### Meine Bewertungen
 
-Darunter folgt wie gehabt **Meine Stufen je Kategorie** mit deiner Stufe und der maximal benötigten Stufe je Kategorie.
+Ganz oben steht die Karte **„Fortschritt zum nächsten Rang"** für deinen nächsten Rangsprung:
+
+- ein Status: **Beförderbar** (grün — alle Voraussetzungen erfüllt), **Voraussetzungen offen** (orange) oder **Keine Regeln definiert** (grau — für diesen Sprung gibt es noch keine Rangvoraussetzungen);
+- vier Kennzahlen: **Dein Rang**, **Nächster Rang**, **Voraussetzungen erfüllt** (z. B. „2 / 3") und **Fortschritt** in Prozent, dazu ein Fortschrittsbalken. Gezählt wird je Voraussetzung höchstens die geforderte Anzahl — wer eine Voraussetzung übererfüllt, gleicht damit keine andere aus.
+
+Ist für deinen Rang kein nächster Sprung hinterlegt, sagt die Karte das.
+
+Darunter die Tabelle **Voraussetzungen**, gruppiert nach Rangsprung — dein nächster Sprung steht oben und ist mit **„Dein nächster Sprung"** markiert. Jede Gruppe zeigt ihren Status und „x / y erfüllt"; jede Zeile die Voraussetzung, die geforderte **Mindeststufe**, **deine Stufe** und **Erfüllt** (deine erreichte Anzahl im Verhältnis zur geforderten, z. B. `1 / 3`).
+
+Mit der Auswahl **„Alle · Offen"** über der Tabelle blendest du bei „Offen" erfüllte Voraussetzungen aus und siehst nur noch das, woran du arbeiten musst; ist nichts mehr offen, steht dort „Alles erfüllt". Die Auswahl wird **pro Browser gemerkt**.
+
+Ganz unten folgt **Meine Stufen je Kategorie** mit deiner Stufe je Kategorie:
+
+- **Orange eingefärbte Stufe** = deine Stufe liegt unter der höchsten Mindeststufe, die eine Rangvoraussetzung für diese Kategorie verlangt (daneben „max. benötigt: …"). Das markiert eine Lücke, an der du arbeiten kannst.
+- **„Keine Stufe"** (grau) = noch keine Bewertung gesetzt.
 
 ## Was Offiziere/Admin zusätzlich sehen (in der Sidebar)
 
@@ -58,14 +60,17 @@ Darunter folgt wie gehabt **Meine Stufen je Kategorie** mit deiner Stufe und der
   - **„Alle ausklappen"** / **„Alle einklappen"** — klappt alle Mitglieds-Zeilen auf einmal auf oder zu.
   - **Bulk-Bearbeitung** — über die Auswahl-Kästchen markierst du mehrere Mitglieder, wählst im eingeblendeten Bereich eine **Kategorie** und eine **Stufe** und setzt sie mit **„Auf Auswahl anwenden"** in einem Schritt für alle ausgewählten Mitglieder. Vor dem Speichern erscheint eine Rückfrage; **„Auswahl aufheben"** verwirft die Markierung wieder.
   - **„CSV-Export"** — exportiert die aktuelle Mitgliederliste (Name, Rang, Beförderbarkeit, zuletzt bewertet) als CSV-Datei zum Weiterverarbeiten.
-- **Themenbereiche** (Seite „Themenbereiche verwalten") — Themenbereiche/Kategorien/Levels pflegen.
+- **Themenbereiche** (Seite **„Themenbereiche verwalten"**) — Themenbereiche, Kategorien und Stufen pflegen. Links steht die Liste der Themenbereiche (mit der Zahl ihrer Kategorien), rechts der ausgewählte Themenbereich. Ein Klick auf einen Eintrag links — oder die Pfeiltasten — wählt ihn aus; die Auswahl steht in der Adresse, ein Link führt also direkt zu diesem Themenbereich. **„Neuer Themenbereich"** steht oben rechts.
+  - **Im ausgewählten Themenbereich** — Bearbeiten (Stift) und Löschen (Papierkorb) des Themenbereichs, **„Neue Kategorie"** und darunter seine Kategorien, jede mit eigenem Bearbeiten und Löschen.
   - **Reihenfolge ändern** — Themenbereiche und Kategorien lassen sich über Pfeil-Schaltflächen (hoch/runter) umsortieren; die Reihenfolge bestimmt, wie sie auf allen Seiten erscheinen.
-  - **Stufeninhalte bearbeiten** — je Kategorie pflegst du direkt in Textfeldern die Beschreibung für Stufe A, B und C. Geänderte Felder werden als ungespeichert markiert und einzeln gespeichert.
-  - **Alle aus-/einklappen** — klappt alle Themenbereich-Karten gemeinsam auf oder zu.
-- **Rangvoraussetzungen** — pro Rang die geforderte Mindeststufe je Kategorie definieren.
+  - **Stufeninhalte bearbeiten** — je Kategorie pflegst du direkt in Textfeldern die Beschreibung für Stufe A, B und C. Geänderte Felder werden als ungespeichert markiert und einzeln gespeichert — oder alle auf einmal über **„Alle speichern"** in der Leiste, die bei ungespeicherten Änderungen erscheint (**„Verwerfen"** nimmt sie zurück).
+- **Rangvoraussetzungen** (Seite **„Rangvoraussetzungen verwalten"**) — pro Rang die geforderte Mindeststufe je Kategorie definieren.
+  - **Übersicht „Rangsprung × Themenbereich"** — eine Tabelle mit einer Zeile je Rangsprung und einer Spalte für „Alle Themen" und je Themenbereich. Ein gefülltes Feld zeigt die höchste geforderte Mindeststufe (A, B oder C); ein Klick darauf springt zu den passenden Voraussetzungen weiter unten und hebt sie hervor. Ein Klick auf ein **leeres** Feld öffnet **„Neue Anforderung"** mit Rangsprung und Themenbereich schon vorausgefüllt.
+  - **Suche** — das Suchfeld filtert die Voraussetzungen nach Rang, Themenbereich, Kategorie oder Beschreibung.
+  - Darunter steht je Rangsprung eine Karte mit seinen Voraussetzungen zum Bearbeiten und Löschen.
   - **Anwendungsbereich** — beim Anlegen/Bearbeiten legst du fest, worauf die Regel zielt: **beide Felder leer** = globale Regel; **nur Themenbereich** = gilt für den ganzen Themenbereich; **Themenbereich + Kategorie** = gilt nur für diese eine Kategorie.
-  - **Anzahl** — gibt an, wie viele Bewertungen, die die geforderte Mindeststufe erreichen, im gewählten Anwendungsbereich vorliegen müssen, damit die Voraussetzung erfüllt ist (z. B. „2" = zwei passende Bewertungen nötig). Diese Anzahl steht in der Übersichtstabelle in der Spalte **Anzahl** und taucht auf „Meine Bewertungen" als `erreicht / gefordert` in der Spalte **Erfüllt** wieder auf.
-  - **Alle löschen** — entfernt mit einem Schritt sämtliche Voraussetzungen eines kompletten Rangsprungs (Gruppen-Löschung), nach Rückfrage.
+  - **Anzahl** — gibt an, wie viele Bewertungen, die die geforderte Mindeststufe erreichen, im gewählten Anwendungsbereich vorliegen müssen, damit die Voraussetzung erfüllt ist (z. B. „2" = zwei passende Bewertungen nötig). Diese Anzahl steht in der Spalte **Anzahl** und taucht auf „Meine Bewertungen" als `erreicht / gefordert` in der Spalte **Erfüllt** wieder auf.
+  - **Alle löschen** — der Papierkorb im Kopf einer Rangsprung-Karte entfernt mit einem Schritt sämtliche Voraussetzungen dieses Rangsprungs (Gruppen-Löschung), nach Rückfrage.
 
 Offiziere pflegen die Einträge und Bewertungen **ihrer eigenen Staffel(n)** (staffel-gescopt). Gehört ein Offizier zwei Staffeln an, muss er vor dem **Anlegen** eines Themenbereichs oder einer Rangvoraussetzung zuerst die Ziel-Staffel unter „Aktive Org-Einheit" wählen, damit der neue Eintrag der richtigen Staffel zugeordnet wird. Das Feature pro Staffel an-/abzuschalten bleibt Admin-only.
 

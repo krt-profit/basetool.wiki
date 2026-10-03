@@ -40,10 +40,11 @@ Was sich zuletzt geändert hat und was das für dich heißt, steht unter [Nutzun
 
 ## Die Startseite nach dem Login
 
-Bist du angemeldet, landest du auf der **Startseite**. Sie begrüßt dich oben namentlich mit deinem Anzeigenamen. Darunter findest du:
+Bist du angemeldet, landest du auf der **Startseite**. Oben steht deine aktive Org-Einheit mit dem heutigen Datum und darunter **„Willkommen, <dein Anzeigename>"**. Darunter ist die Seite zweigeteilt (auf dem Smartphone und Tablet untereinander):
 
-- **„Information"** — eine Ankündigungskarte über die volle Breite, sobald die Administration eine Mitteilung hinterlegt hat (Administration → *Information*). Eine ungelesene Ankündigung ist aufgeklappt und trägt den Knopf **„Als gelesen markieren"**; danach klappt sie zu und die Karte zeigt fortan nur noch den Titel, den du bei Bedarf wieder aufklappst. Eingeklappt nimmt sie nur minimal Platz ein.
-- **„Einsätze der nächsten 7 Tage"** — alle anstehenden [Einsätze](Einsätze) der kommenden Woche als Kacheln, der nächstgelegene Start zuerst. Jede Kachel zeigt Name, **Verantwortliche Einheit**, Status, **Treffen Teamspeak** und **Serverjoin**, falls gepflegt auch **Treffpunkt** und den **Link zum Kalendereintrag**; die Beschreibung wird nach drei Zeilen abgeschnitten (vollständig auf der Einsatz-Detailseite). Über **„Einsatz öffnen"** springst du direkt in die Details. Einsätze deiner eigenen Einheit sind mit **„Meine Einheit"** markiert. Steht in den nächsten 7 Tagen nichts an, erscheint ein Hinweis.
+- **„Nächste 7 Tage"** (links) — alle anstehenden [Einsätze](Einsätze) der kommenden Woche, der nächstgelegene Start zuerst. Jede Zeile zeigt das Datum, den Namen, darunter **TS**-Zeit, **Join**-Zeit, falls gepflegt den **Treffpunkt** und die verantwortliche Einheit, rechts den Status; Einsätze deiner eigenen Einheit sind mit **„Meine Einheit"** markiert. Ein Klick auf die Zeile öffnet den Einsatz, **„Alle Einsätze →"** die Liste. Steht in den nächsten 7 Tagen nichts an, erscheint ein Hinweis.
+- **„Information"** (rechts) — die Ankündigung der Administration (Administration → *Information*), sobald eine hinterlegt ist. Eine ungelesene ist mit einem Punkt markiert und trägt den Knopf **„Gelesen"**. Der Text ist auf drei Zeilen gekürzt; **„Weiterlesen"** klappt ihn ganz auf.
+- **„Benachrichtigungen"** (rechts darunter) — deine drei neuesten [Benachrichtigungen](Benachrichtigungen); **„Alle anzeigen →"** öffnet die ganze Liste.
 
 ## Ohne Anmeldung
 

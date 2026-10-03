@@ -9,7 +9,7 @@ Die Börse hat **zwei Richtungen**:
 - **Angebote** — du gibst eigenen Bestand zum Tausch frei („das biete ich an").
 - **Gesuche** — du stellst ein, was du **suchst** („das brauche ich"), und andere melden sich, wenn sie liefern können.
 
-Beide leben auf **derselben Seite**: über die Tabs wechselst du zwischen Angeboten und Gesuchen, und die beiden Schaltflächen oben wechseln passend zwischen **„Material anbieten"/„Item anbieten"** und **„Material suchen"/„Item suchen"**.
+Beide leben auf **derselben Seite**: über die Tabs **„Angebote"** und **„Gesuche"** wechselst du zwischen den beiden Richtungen. Oben rechts gibt es genau **eine** Schaltfläche zum Erstellen, die zum Tab passt: **„Angebot erstellen"** öffnet ein kleines Menü mit **„Material anbieten"** und **„Item anbieten"**, auf dem Tab Gesuche heißt sie **„Gesuch erstellen"** mit **„Material suchen"** und **„Item suchen"**.
 
 > **Zwei bewusste Grenzen:** Der **Standort** eines Postens (und ein Übergabeort) wird **nie** an die Börse übertragen — das besprecht ihr selbst. Und die **Namen der Interessenten** (bei Angeboten) bzw. der **Lieferanten** (bei Gesuchen) sieht ausschließlich der jeweilige Ersteller; alle anderen sehen nur die Anzahl.
 
@@ -22,7 +22,7 @@ Ein Angebot entsteht aus einem deiner eigenen **Lager**-Posten:
 3. Es öffnet sich der Dialog **„Material für die Börse freigeben"**: eine kleine Fakten-Leiste (Material · Qualität · Menge), das Feld **„Menge anbieten"** (vorbelegt mit dem ganzen Bestand, „max. … verfügbar"; über **„Alles"** springst du zurück auf den vollen Bestand) und ein Textfeld für deine **Bemerkung** — beschreibe hier in **Markdown**, was du im Gegenzug suchst (max. 20.000 Zeichen; ein Zähler zeigt die Länge). Nach **„Freigeben"** erscheint der Posten **sofort** in der Börse.
 4. Entfernst du den Haken wieder, wird der Posten von der Börse genommen (nach einer kurzen Rückfrage). Der Eintrag im Lager bleibt unverändert.
 
-Alternativ öffnest du denselben Dialog direkt in der Börse über die Schaltfläche **„Material anbieten"**. Dort legst du zuerst mit dem Umschalter **Material / Item** fest, welche Art von Posten du anbieten willst (Standard: Material) — die Auswahlliste zeigt dann nur deine freigebbaren **Material**- bzw. **Item**-Lagerposten — und suchst darin den passenden Posten heraus. Die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst; ein Wechsel der Art setzt eine bereits getroffene Auswahl zurück.
+Alternativ öffnest du denselben Dialog direkt in der Börse über **„Angebot erstellen" → „Material anbieten"**. Dort legst du zuerst mit dem Umschalter **Material / Item** fest, welche Art von Posten du anbieten willst (Standard: Material) — die Auswahlliste zeigt dann nur deine freigebbaren **Material**- bzw. **Item**-Lagerposten — und suchst darin den passenden Posten heraus. Die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst; ein Wechsel der Art setzt eine bereits getroffene Auswahl zurück.
 
 Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Menge darf den Lagerbestand nie übersteigen: Sinkt der Bestand (Ausbuchen, Umbuchen, Übergabe, Produktion), schrumpft das Angebot automatisch mit. Verschwindet der Lager-Posten ganz — weil du alles ausbuchst oder umbuchst, das Lager geleert oder ein Konto gelöscht wird —, verschwindet auch das Angebot. Steigt der Bestand später wieder, wächst das Angebot **nicht** von selbst mit. Material und Qualität kommen immer aus dem Lager-Posten. Freigeben verschiebt **keinen** Bestand; es ist ein reines Signal „das biete ich an".
 
@@ -30,8 +30,8 @@ Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Men
 
 Neben Materialien lassen sich auch **Items** (herstellbare Gegenstände, für die ein Bauplan existiert) anbieten — in zwei Varianten:
 
-- **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile — über den Haken „Für Börse freigeben" im Lager oder im Dialog **„Material anbieten"** mit dem Umschalter auf **Item**. Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
-- **Frei angeboten** (auf Zuruf herstellbar): Über **„Item anbieten"** (Dialog „Item für die Börse freigeben") wählst du ein herstellbares Item aus dem Katalog und gibst eine **Menge (Stück)** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
+- **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile — über den Haken „Für Börse freigeben" im Lager oder über **„Angebot erstellen" → „Material anbieten"** mit dem Umschalter auf **Item**. Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
+- **Frei angeboten** (auf Zuruf herstellbar): Über **„Angebot erstellen" → „Item anbieten"** (Dialog „Item für die Börse freigeben") wählst du ein herstellbares Item aus dem Katalog und gibst eine **Menge (Stück)** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
 
 Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-weit sichtbar und verschieben keinen Bestand.
 
@@ -39,34 +39,35 @@ Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-w
 
 Die Börse ist eine **Master-Detail**-Ansicht: links eine schlanke, scanbare Liste der Angebote, rechts das vollständige Angebot mit Bemerkung und Interessenten. Auf schmalen Bildschirmen zeigt sie erst die Liste; ein Tippen öffnet das Detail mit einem **„Liste"**-Zurück-Knopf.
 
-### Tabs
+### Tabs und „Alle · Meine"
 
-- **Alle Angebote** — jedes aktive Angebot der Organisation.
-- **Meine Angebote** — nur deine eigenen Angebote.
-- **Alle Gesuche** — jedes aktive Gesuch der Organisation.
-- **Meine Gesuche** — nur deine eigenen Gesuche.
+- **Angebote** — die Angebote der Organisation.
+- **Gesuche** — die Gesuche der Organisation.
 
-Die Zahl neben dem Tab-Namen ist die jeweilige Gesamtanzahl (unabhängig von den Filtern). Je nachdem, ob du gerade einen Angebote- oder einen Gesuche-Tab geöffnet hast, wechseln die beiden Schaltflächen oben zwischen „Material/Item anbieten" und „Material/Item suchen".
+Die Zahl im Tab ist die jeweilige Gesamtanzahl (unabhängig von den Filtern). Darunter wählst du in der Werkzeugleiste mit dem Umschalter **„Alle · Meine"**, ob du alle Einträge oder nur deine eigenen siehst — ebenfalls mit Zahlen. „Meine" auf dem Tab Gesuche zeigt also deine eigenen Gesuche.
+
+Die gewählte Ansicht steht auch in der Adresszeile (z. B. `?view=requests&scope=mine` für deine eigenen Gesuche) — du kannst sie als Lesezeichen speichern oder verlinken. Ältere Links auf die Börse funktionieren weiter.
 
 ### Suche, Filter & Sortierung
 
-- **Suche** — nach Material **oder** Spieler (bei Gesuchen auch nach Item).
-- **Min. Qualität** (0–1000) und **Min. Menge**.
-- **Ohne gestohlene** — blendet Angebote aus, deren Bestand als [„gestohlen"](Lager#markierung-gestohlen) markiert ist.
-- **Sortieren** — Qualität ↓ · Menge ↓ · Name A–Z · Neueste zuerst.
+- **Suche** — immer sichtbar; nach Material **oder** Spieler (bei Gesuchen auch nach Item).
+- **Filter** — öffnet ein kleines Fenster mit **Min. Qualität** (0–1000), **Min. Menge** und **Ohne gestohlene** (blendet Angebote aus, deren Bestand als [„gestohlen"](Lager#markierung-gestohlen) markiert ist; nur bei Angeboten). Die Zahl am Knopf sagt, wie viele Filter aktiv sind.
+- Jeder aktive Filter erscheint als **Chip** unter der Werkzeugleiste; ein Klick auf das ✕ des Chips entfernt ihn, **„Alle zurücksetzen"** entfernt alle.
+- **Sortieren** — das kleine Menü rechts: Qualität ↓ · Menge ↓ · Name A–Z · Neueste zuerst.
 
-Der aktive Tab sowie Mindestqualität, Mindestmenge und Sortierung (je Board getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
+Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Tab, „Alle · Meine" sowie Mindestqualität, Mindestmenge, „Ohne gestohlene" und Sortierung (für Angebote und Gesuche getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
 
 ### Die Angebotsliste
 
-Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), „Q {Qualität} · {Menge} SCU · vor …" und einen kleinen Interessenten-Zähler. Deine eigenen Angebote sind markiert, gestohlene Ware trägt den roten Chip „Gestohlen" — auch im Detail und in der Freigabe-Auswahl.
+Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), rechts „Q {Qualität}" und die Menge. Deine eigenen Angebote sind markiert, gestohlene Ware trägt den roten Chip „Gestohlen" — auch im Detail und in der Freigabe-Auswahl.
 
 ### Das Detail
 
-- **Titel** = Material, darunter **„von {Spieler}"** mit Staffel-Badge; bei einem eigenen Angebot der Marker **„Dein Angebot"**.
-- **Fakten** — Qualität (reine Zahl), Menge und **Freigegeben** (wann). Kein Standort — darauf weist ein Hinweis im Detail ausdrücklich hin.
+- **Titel** = Material, darunter **„von {Spieler}"** mit Staffel-Badge, **„Freigegeben vor …"** und bei einem eigenen Angebot der Marker **„Dein Angebot"**.
+- **Drei Kennzahlen** — Qualität (reine Zahl; bei einem Item steht dort „Art: Item"), Menge und **Interessenten** (Anzahl).
 - **Bemerkung** — die vollständige Bemerkung des Anbieters, als formatierter Markdown-Text.
-- **Interessenten** — für den Anbieter die Namensliste, für alle anderen nur die Anzahl.
+- **Interessenten** — für den Anbieter zusätzlich die Namensliste.
+- Darunter die Aktion (**„Interesse anmelden"**) mit dem kleinen Hinweis, dass Standort und Übergabeort bewusst nicht angezeigt werden.
 
 ## Interesse anmelden
 
@@ -87,8 +88,8 @@ Ein **Gesuch** ist das Gegenstück zum Angebot: statt eigenen Bestand freizugebe
 
 ### Ein Gesuch einstellen
 
-1. Öffne einen der Gesuche-Tabs (**„Alle Gesuche"** oder **„Meine Gesuche"**). Die Schaltflächen oben heißen jetzt **„Material suchen"** und **„Item suchen"**.
-2. Klick auf **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein herstellbares Item). Es öffnet sich der Gesuch-Dialog.
+1. Öffne den Tab **„Gesuche"**. Die Schaltfläche oben heißt jetzt **„Gesuch erstellen"**.
+2. Klick auf **„Gesuch erstellen"** und wähle **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein herstellbares Item). Es öffnet sich der Gesuch-Dialog.
 3. Wähle unter **„Was suchst du?"** mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten wählst du hier aus dem **gesamten Katalog** — nicht aus deinem Lager.
 4. Gib die gewünschte **Menge** an — in **SCU** bzw. **Stück**, je nach Material- bzw. Item-Typ.
 5. Optional: eine **Mindestqualität** (0–1000). Diese kannst du sowohl bei Material- als auch bei Item-Gesuchen angeben — bei Items ist sie ein reiner Wunsch, da Items selbst keine Qualität tragen.
@@ -99,7 +100,7 @@ Du kannst dasselbe Material oder Item auch mehrfach als Gesuch einstellen.
 
 ### Die Gesuch-Liste & das Detail
 
-Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item, den **Suchenden** (mit Staffel-Kürzel), die gewünschte Menge, — falls gesetzt — die Mindestqualität („Q≥ …") und wie lange das Gesuch schon läuft. Im Detail stehen **„gesucht von {Spieler}"**, die Fakten (Mindestqualität, Menge, seit wann), die formatierte Beschreibung und die **Lieferanten**.
+Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item, den **Suchenden** (mit Staffel-Kürzel), — falls gesetzt — die Mindestqualität („Q≥ …") und rechts die gewünschte Menge. Im Detail stehen **„gesucht von {Spieler}"** mit **„Gesucht vor …"**, drei Kennzahlen (Min. Qualität, Menge, Lieferanten), die formatierte Beschreibung und die **Lieferanten**.
 
 ### „Ich kann liefern"
 
@@ -121,7 +122,7 @@ Bei deinem eigenen Gesuch hast du zwei Aktionen:
 
 ## Live-Aktualisierung
 
-Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, Filter, Auswahl eines Eintrags, Interesse/Lieferung an-/abmelden, Einstellen und Deaktivieren. Betrachten mehrere Mitglieder die Börse gleichzeitig, wird die jeweils sichtbare Liste bei einer Änderung eines anderen (neues Angebot oder Gesuch, deaktiviert, neues Interesse bzw. neuer Lieferant) automatisch nachgezogen.
+Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, „Alle · Meine", Filter, Sortierung, Auswahl eines Eintrags, Interesse/Lieferung an-/abmelden, Einstellen und Deaktivieren. Betrachten mehrere Mitglieder die Börse gleichzeitig, wird die jeweils sichtbare Liste bei einer Änderung eines anderen (neues Angebot oder Gesuch, deaktiviert, neues Interesse bzw. neuer Lieferant) automatisch nachgezogen.
 
 ## Wer darf was?
 

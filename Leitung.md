@@ -27,58 +27,59 @@ Die Delegationskette ist fest und wird serverseitig erzwungen — um einen Rang 
 
 ## Aufbau der Seite
 
-Die Seite ist nach **Ebenen** gegliedert. Sichtbar sind nur die Abschnitte mit Einheiten, die du leitest oder die unter deiner Leitung liegen:
+Die Seite ist zweigeteilt:
 
-- **Organisationsleitung** — die OL-Einheiten mit ihren OL-Mitgliedern und dem **Grand Admiral**.
-- **Bereiche** — deine Bereiche mit Bereichsleitern, -koordinatoren und -operatoren.
-- **Staffeln** — deine Staffeln mit Rang-Auswahl je Mitglied und der Kommandogruppen-Verwaltung.
-- **Spezialkommandos** — die SKs, deren SK-Leiter du ernennst (mit dem SK-Lead-Schalter je Mitglied), und die SKs, die du selbst leitest (mit dem Knopf **„Mitglieder verwalten“**).
+- **Links die Einheiten** — gruppiert nach **Organisationsleitung**, **Bereiche**, **Staffeln** und **Spezialkommandos**, jede Einheit mit dem Farbquadrat ihres Bereichs und der Zahl ihrer Mitglieder. Darüber ein Suchfeld **„Einheit oder Person …"**: Es findet Einheiten nach Name oder Kürzel und auch nach den Namen ihrer Mitglieder. Mit den Pfeiltasten wechselst du durch die Liste.
+- **Rechts die gewählte Einheit** — oben Art und Bereich (z. B. „Staffel · …"), der Name und, wo du Mitglieder hinzufügen darfst, der Knopf **„Mitglied hinzufügen"**. Darunter die Tabs **„Mitglieder"** und — nur bei einer Staffel — **„Kommandogruppen"**, jeweils mit ihrer Anzahl.
 
-Jede Einheit ist eine eigene Box mit ihrem Namen, einer Mitgliederliste und — je nach Ebene — den passenden Aktionen.
+Die gewählte Einheit steht in der Adresse (`?unit=…`, beim Tab Kommandogruppen zusätzlich `&tab=groups`) — ein Link führt also direkt zu ihr.
+
+Seltene und folgenreiche Aktionen stehen im Menü **„⋯"** am Ende der jeweiligen Zeile und fragen vorher nach.
 
 ## Mitglied mit Rang hinzufügen
 
-In der Organisationsleitung und in den Bereichen fügst du ein Mitglied über die Schaltfläche **„Mitglied hinzufügen“** (in der OL: „OL-Mitglied hinzufügen“) oben in der jeweiligen Einheit hinzu. Es öffnet sich ein Dialog mit zwei Auswahlfeldern:
+In der Organisationsleitung, in den Bereichen und in den Spezialkommandos fügst du ein Mitglied über **„Mitglied hinzufügen"** oben in der gewählten Einheit hinzu. Es öffnet sich ein Dialog mit zwei Auswahlfeldern:
 
 - **Nutzer** — wähle die Person aus der Liste.
 - **Rang** — wähle den zu vergebenden Rang. Angeboten werden nur die Ränge, die du auf dieser Ebene vergeben darfst.
 
-Mit **Zuweisen** wird der Rang gesetzt; **Abbrechen** schließt den Dialog ohne Änderung. Zum Entfernen eines vergebenen Rangs nutzt du in der Mitgliederliste die Aktion **Entfernen**.
+Mit **Zuweisen** wird der Rang gesetzt; **Abbrechen** schließt den Dialog ohne Änderung. Zum Entfernen nutzt du in der Mitgliederliste im Menü **„⋯"** die Aktion **Entfernen**.
+
+Eine Staffel hat diesen Knopf nicht: Wer zu einer Staffel gehört, ergibt sich aus den Mitgliedschaften (die pflegt ein Admin in der Mitgliederverwaltung). In der Staffel vergibst du nur die Ränge.
 
 ## Grand Admiral ernennen
 
-In der Organisationsleitung trägt jede OL-Mitglied-Zeile die Aktion **„Zum Grand Admiral ernennen“**. Ein Klick macht dieses Mitglied zum **Grand Admiral** — dem einzelnen Posten, der im [Organigramm](Organigramm) ganz oben über den übrigen OL-Mitgliedern steht. Der aktuelle Grand Admiral ist mit dem Abzeichen **„Grand Admiral“** gekennzeichnet und trägt die Aktion **„Grand Admiral entfernen“** (danach ist er wieder ein normales OL-Mitglied).
+In der Organisationsleitung trägt jede OL-Mitglied-Zeile im Menü **„⋯"** die Aktion **„Zum Grand Admiral ernennen"**. Sie macht dieses Mitglied zum **Grand Admiral** — dem einzelnen Posten, der im [Organigramm](Organigramm) ganz oben über den übrigen OL-Mitgliedern steht. Der aktuelle Grand Admiral ist mit dem Abzeichen **„Grand Admiral"** gekennzeichnet; sein Menü trägt **„Grand Admiral entfernen"** (danach ist er wieder ein normales OL-Mitglied).
 
 Es gibt immer **höchstens einen** Grand Admiral; ernennst du ein anderes Mitglied, wechselt der Posten. Zusätzliche Rechte bekommt er dadurch nicht — es sind exakt die eines OL-Mitglieds. Ein **Freitext-Grand-Admiral** für ein Mitglied ohne Account wird stattdessen direkt im [Organigramm](Organigramm) gepflegt.
 
 ## Rang-Auswahl in der Staffel
 
-In einer Staffel hat jede Zeile der Mitgliederliste eine direkte **Rang-Auswahl**:
+Im Tab **„Mitglieder"** einer Staffel hat jede Zeile, die du ändern darfst, zwei Auswahlfelder:
 
-- **Rang** — ein Klappmenü mit den Stufen, die du vergeben darfst (Mitglied, Staffelleiter, Kommandoleiter, Stv. Kommandoleiter, Ensign).
-- **Kommandogruppe** — ein zweites Klappmenü, in dem du das Mitglied einer Kommandogruppe zuordnest. „— allgemein —“ bedeutet keine feste Gruppe (Zuordnung direkt zur Staffelleitung).
-- **Speichern** — übernimmt die gewählte Kombination aus Rang und Gruppe für dieses Mitglied.
+- **Rang** — die Stufen, die du vergeben darfst (Mitglied, Staffelleiter, Kommandoleiter, Stv. Kommandoleiter, Ensign).
+- **Kommandogruppe** — die Gruppe des Mitglieds; „— allgemein —" bedeutet keine feste Gruppe (Zuordnung direkt zur Staffelleitung). Sie lässt sich nur bei Kommandoleitern, Stellvertretern und Ensigns wählen.
 
-So kannst du je Mitglied den Rang setzen oder zurück auf „Mitglied“ entfernen und zugleich die Gruppenzuordnung pflegen.
+**Jede Änderung wird sofort gespeichert** und mit einer Meldung bestätigt — einen Speichern-Knopf je Zeile gibt es nicht mehr. Hat jemand anderes die Zeile inzwischen geändert, erscheint der Hinweis „Konflikt: Jemand war schneller", und du kannst den aktuellen Stand laden. Einen vergebenen Rang nimmst du über das Menü **„⋯"** → **„Rang entziehen"** zurück; die Person bleibt Mitglied der Staffel.
 
-Zeilen, deren Rang du nicht ändern darfst, zeigen statt der Klappmenüs nur den **aktuellen Rang** und die Kommandogruppe: deine eigene Zeile, alle Zeilen einer Staffel, die du nur siehst (etwa als OL-Mitglied), und als Bereichsleiter die Kommandoleiter, Stellvertreter und Ensigns (die verwaltet der Staffelleiter).
+Zeilen, deren Rang du nicht ändern darfst, zeigen statt der Auswahlfelder nur den **aktuellen Rang** und die Kommandogruppe: deine eigene Zeile, alle Zeilen einer Staffel, die du nur siehst (etwa als OL-Mitglied), und als Bereichsleiter die Kommandoleiter, Stellvertreter und Ensigns (die verwaltet der Staffelleiter).
 
 ## Kommandogruppen verwalten
 
-Oberhalb der Mitgliederliste einer Staffel liegt die **Kommandogruppen-Verwaltung**. Jede Staffel kann **höchstens vier** Kommandogruppen haben:
+Im Tab **„Kommandogruppen"** einer Staffel pflegst du ihre Gruppen. Jede Staffel kann **höchstens vier** Kommandogruppen haben:
 
-- **Anlegen** — gib in das leere Feld einen Gruppennamen ein und klicke **„+ Gruppe“**. Das Feld zum Anlegen verschwindet, sobald vier Gruppen bestehen.
-- **Umbenennen** — ändere den Namen direkt im Feld der Gruppe und klicke auf **Speichern**.
-- **Löschen** — entfernt die Gruppe über das Papierkorb-Symbol.
+- **Anlegen** — gib unten einen Gruppennamen ein und klicke **„+ Gruppe"**. Das Feld verschwindet, sobald vier Gruppen bestehen.
+- **Umbenennen** — ändere den Namen direkt im Feld der Gruppe; gespeichert wird, sobald du das Feld verlässt.
+- **Löschen** — über das Papierkorb-Symbol, nach Rückfrage.
 
 Kommandoleiter und ihre Stellvertreter gehören jeweils zu einer Kommandogruppe; Ensigns können einer Gruppe zugeordnet werden oder allgemein der Staffelleitung unterstehen.
 
-## Spezialkommandos: SK-Lead-Schalter und Mitglieder verwalten
+## Spezialkommandos: Mitglieder und SK-Leiter
 
-Im Abschnitt **Spezialkommandos** trägt jede Mitgliederzeile eine Markierung (**SK-Leiter** oder **Mitglied**). Was du dort tun kannst, hängt davon ab, welche Rolle du für das SK hast:
+Wählst du links ein Spezialkommando, zeigt der Tab **„Mitglieder"** seine Mitgliederliste mit **Name**, den **Rollen** Logistiker und Einsatzleiter und der Spalte **Leiter**. Was du dort tun kannst, hängt davon ab, welche Rolle du für das SK hast:
 
-- **Als Bereichsleiter** (oder Admin) hat jede Zeile eine Schaltfläche, mit der du den **SK-Lead-Status** umschaltest — **„Zum SK-Leiter ernennen“** bzw. **„SK-Leiter entfernen“**. Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört.
-- **Als SK-Leiter** siehst du dein eigenes SK mit dem Knopf **„Mitglieder verwalten“** im Kopf der Box. Er öffnet die Mitgliederseite deines SK: Dort fügst du Mitglieder hinzu, entfernst sie und setzt ihre Rollen Logistiker und Einsatz-Manager. Jede Änderung erscheint sofort, ohne dass die Seite neu lädt. Den SK-Lead-Schalter hast du für dein eigenes SK nicht — ein Lead kann sich nicht selbst ernennen oder absetzen.
+- **Als SK-Leiter** (oder Admin) pflegst du die Mitglieder direkt hier: **„Mitglied hinzufügen"** oben, die Rollen **Logistiker** und **Einsatzleiter** per Klick an- und ausschalten und im Menü **„⋯"** **Entfernen**. Jede Änderung erscheint sofort, ohne dass die Seite neu lädt. Eine eigene Mitgliederseite musst du dafür nicht mehr öffnen.
+- **Als Bereichsleiter** (oder Admin) trägt das Menü **„⋯"** jeder Zeile **„Zum SK-Leiter ernennen"** bzw. **„SK-Leiter entfernen"**. Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört. Als SK-Leiter hast du diese Aktion für dein eigenes SK nicht — ein Lead kann sich nicht selbst ernennen oder absetzen.
 
 Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation).
 

@@ -8,25 +8,45 @@ Sidebar → *Flotte & Logistik* → **Raffinerieverwaltung** — Raffinerie-Auft
 
 ## Lifecycle
 
+Ein Auftrag hat einen gespeicherten **Status**, den du im Formular setzt:
+
 | Status | Bedeutung |
 |---|---|
-| **Offen** | Geplant, noch nicht gestartet. |
-| **In Bearbeitung** | Läuft (von „Gestartet" bis „Ende"). |
-| **Abgeschlossen** | Fertig — Materialien können ins Lager gebucht werden. |
+| **Offen** | Angelegt, noch nicht eingelagert. |
+| **In Bearbeitung** | Wie „Offen" — der Auftrag läuft bzw. wartet aufs Einlagern. |
+| **Abgeschlossen** | Die Ausbeute ist eingelagert. |
 | **Abgebrochen** | Abgebrochen / verworfen. |
+
+Liste und Detailseite zeigen daraus, **wo der Auftrag gerade steht** — berechnet aus Startzeit und Dauer:
+
+| Anzeige | Bedeutung |
+|---|---|
+| **Läuft** | Offen oder in Bearbeitung, und „Fertig am" liegt noch in der Zukunft. |
+| **Abholbereit** | Offen oder in Bearbeitung, und die Laufzeit ist vorbei (oder es ist keine Laufzeit eingetragen) — die Ausbeute kann eingelagert werden. |
+| **Abgeschlossen** / **Eingelagert** | Die Ausbeute wurde eingelagert. |
+| **Abgebrochen** | Der Auftrag wurde abgebrochen. |
 
 ## Liste
 
-Die Liste zeigt **ID**, **Besitzer**, **Status**, **Ende**, **Ort**, **Einsatz**, **Materialien** und **Aktionen**; über **„Neuer Auftrag"** legst du einen an. Das Startdatum steht (zur Platzersparnis) nur in den Auftragsdetails. Ist bei einem Admin „Alle Org-Einheiten" gewählt, gibt es zusätzlich die Spalte **Staffel**.
+Die Seite **„Raffinerie"** zeigt oben rechts **„Neuer Auftrag"**. Darunter die Werkzeugleiste:
 
-Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Über die Seiten-Navigation blätterst du, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Die aktiven Filter (Status / „Meine Aufträge") bleiben beim Blättern erhalten.
+- **„Läuft · Abholbereit · Abgeschlossen · Alle"** — wählt, welche Aufträge du siehst; jede Option zeigt ihre Anzahl, die Zahl bei „Abholbereit" ist grün.
+- **Suche** — nach Material, Ort oder Besitzer („Material, Ort oder Besitzer …"). Die Suche läuft über **alle** Aufträge, nicht nur über die gerade angezeigte Seite.
+- **Meine Aufträge** — Schalter, um nur die eigenen Aufträge zu sehen.
 
-### Filter
+Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Jede Zeile zeigt:
 
-- **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen).
-- **Meine Aufträge** — Haken setzen, um nur die eigenen Aufträge zu sehen.
+- **Ausbeute** — das Ergebnis (z. B. „Quantanium 18,4 SCU"), darunter die Kurz-ID und das Eingangsmaterial;
+- **Raffinerie** — Ort und Raffiniermethode;
+- **Fertig** — bei laufenden Aufträgen „in 3 h 20 min · 03.10. 18:00", bei abholbereiten „abholbereit seit …", dazu ein Fortschrittsbalken (grün, sobald abholbereit);
+- **Besitzer**;
+- **Einlagern** — nur bei abholbereiten Aufträgen; öffnet den Auftrag direkt mit dem Einlagern-Dialog.
 
-Beide Filter werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt — wie bei der Warenauftrags-Warteschlange.
+Abholbereite Zeilen haben links eine grüne Kante. Ein Klick auf die Zeile öffnet den Auftrag. Der verknüpfte Einsatz steht nicht mehr in der Liste, sondern im Auftrag selbst.
+
+Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Unter der Tabelle steht „1–50 von 120" mit der Seiten-Navigation, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Auswahl und „Meine Aufträge" bleiben beim Blättern erhalten.
+
+Die Auswahl („Läuft", „Abholbereit", …) und „Meine Aufträge" werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt; das Suchfeld startet bewusst leer. Eine alte gespeicherte Status-Auswahl wird beim ersten Öffnen passend übernommen.
 
 ### Live-Aktualisierung
 
@@ -34,17 +54,15 @@ Legt jemand einen Raffinerie-Auftrag an, bearbeitet, lagert ein oder bricht ihn 
 
 ## Auftrag anlegen
 
-Die Seite **„Neuer Raffinerieauftrag"** enthält:
+Die Seite **„Neuer Raffinerieauftrag"** (oben **„← Raffinerie"** zurück zur Liste) ist ein Formular in nummerierten Abschnitten:
 
-- **Raffinerie** (Ort / Station)
-- **Raffiniermethode** (siehe unten)
-- **Materialien** — je Zeile **Eingangsmaterial**, **Eingangsmenge (Units)** und **Qualität**, dazu **Ausgangsmaterial (Optional)** mit **Ausgangsmenge (Units)**; die **Ausgangsmenge (SCU)** wird automatisch berechnet. Weitere Zeilen über **„Material hinzufügen"**.
-- Laufzeit: **Startdatum** (mit **„Jetzt"**-Knopf) + **Dauer** in Stunden/Minuten; **„Fertig am"** wird daraus berechnet
-- Auftragsfinanzen (siehe unten)
-- **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze). Speichern lässt sich nur ein Einsatz, an dem der **Besitzer** des Auftrags teilnimmt (siehe unten).
-- **Status** (Offen / In Bearbeitung / Abgeschlossen / Abgebrochen)
+1. **Raffinerie** — **Raffinerie** (Ort / Station), **Raffiniermethode** (siehe unten) und **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze). Speichern lässt sich nur ein Einsatz, an dem der **Besitzer** des Auftrags teilnimmt (siehe unten).
+2. **Zeit** — **Startdatum** (mit **„Jetzt"**-Knopf) und **Dauer** in Stunden/Minuten; **„Fertig am"** wird daraus berechnet.
+3. **Materialien** — je Zeile **Eingang (Erz)**, **Qualität** und **Units**, daneben **Ausgang** mit **Units** und **SCU**; die SCU werden automatisch berechnet. Weitere Zeilen über **„Material hinzufügen"**.
+4. **Finanzen** — Auftragskosten, Sonstige Kosten, Ore Sales (siehe unten).
+5. **Besitzer** — Logistiker können Aufträge hier auch **für andere Mitglieder** anlegen.
 
-Logistiker können Aufträge über das Feld **„Besitzer"** auch **für andere Mitglieder** anlegen.
+Rechts daneben zeigt eine Karte **„Gewinn / Verlust"** groß mit dem Rechenweg. Unten bleibt die Leiste mit **„Abbrechen"** und **„Auftrag anlegen"** stehen, auch wenn du scrollst. Ein neuer Auftrag startet als **Offen**; den Status änderst du später im Auftrag selbst.
 
 **Einsatz nur mit Teilnahme.** Ein verknüpfter Auftrag fließt in die Auszahlung der Operation ein: Sein Ergebnis landet im Topf, seine Kosten werden dem Besitzer gutgeschrieben. Deshalb lässt sich ein Auftrag nur mit einem Einsatz verknüpfen, an dem sein Besitzer als Teilnehmer eingetragen ist — das gilt auch, wenn ein Logistiker oder Einsatzleiter den Auftrag anlegt oder ändert. Andernfalls erscheint „Dieser Einsatz kann nicht verknüpft werden: Der Besitzer des Auftrags nimmt nicht an ihm teil." Trag den Besitzer zuerst beim Einsatz ein, oder lass das Feld leer. Eine bestehende Verknüpfung bleibt beim Bearbeiten erhalten, und das Feld zu leeren ist immer möglich.
 
@@ -81,7 +99,7 @@ Daraus berechnet das Basetool live ein schreibgeschütztes Feld **Gewinn/Verlust
 
 > Gewinn/Verlust = Ore Sales − Auftragskosten − Sonstige Kosten
 
-Der Wert aktualisiert sich sofort beim Tippen (ohne Speichern) und wird bei einem Verlust **rot** hervorgehoben. Leere Beträge zählen als 0. Maßgeblich gespeichert wird erst beim Klick auf **Speichern** — die Vorschau ist nur eine Anzeigehilfe.
+Der Wert steht in der Karte rechts, aktualisiert sich sofort beim Tippen (ohne Speichern) und wird bei einem Verlust **rot** hervorgehoben; darunter steht der Rechenweg („Verkauf … – Kosten …"). Leere Beträge zählen als 0. Maßgeblich gespeichert wird erst beim Klick auf **„Auftrag anlegen"** bzw. **„Speichern"** — die Vorschau ist nur eine Anzeigehilfe.
 
 ## Auftrag aus Screenshot vorausfüllen (Extractor-Import)
 
@@ -90,9 +108,9 @@ Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus ein
 So läuft es ab:
 
 1. Du erstellst mit dem [Desktop-Extractor](Desktop-Extractor) die JSON-Datei (Setup-Panel des Raffinerie-Bildschirms, nach „GET QUOTE").
-2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Screenshot-Extract importieren (JSON)"**) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Neben dem Import-Button führt dich **„SC Extractor laden“** zum neuesten Release des Desktop-Tools, falls du es noch nicht hast.
+2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Extract importieren"** oben rechts, er öffnet die Dateiauswahl) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Das Download-Symbol neben dem Import-Knopf (**„SC Extractor laden“**) führt dich zum neuesten Release des Desktop-Tools, falls du es noch nicht hast.
 3. Das Basetool gleicht **Materialien, Ort und Methode** gegen die Stammdaten ab und füllt das Formular vor. Du bekommst einen **ungespeicherten Entwurf** zur Kontrolle — nichts wird automatisch gespeichert.
-4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **Speichern**.
+4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **„Auftrag anlegen"**.
 
 Das Speichern läuft danach über denselben normalen Anlege-Weg wie ein von Hand erfasster Auftrag — mit voller Prüfung und Org-Einheits-Zuordnung. Der Import legt also nie selbst einen Auftrag an.
 
@@ -117,11 +135,11 @@ Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt di
 
 ## Abschluss
 
-Wenn der Auftrag läuft und endet, setzt du den Status auf **Abgeschlossen**. Beim Abschluss kannst du die Ergebnis-Materialien direkt ins [Lager](Lager) buchen.
+Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du die Ergebnis-Materialien ins [Lager](Lager): in der Liste über **„Einlagern"** in der Zeile oder im Auftrag über **„Ausbeute einlagern"**. Mit dem Einlagern wird der Auftrag automatisch **Abgeschlossen** — einen Status musst du dafür nicht selbst setzen.
 
 ### Einlagern-Dialog
 
-Über **Einlagern** öffnet sich ein Dialog mit einem Block je Ergebnis-Material. Pro Block füllst du:
+Über **„Ausbeute einlagern"** (bzw. **„Einlagern"** in der Liste) öffnet sich ein Dialog mit einem Block je Ergebnis-Material. Pro Block füllst du:
 
 - **Menge** — die einzulagernde Menge. Die Einheit (Stück oder SCU) richtet sich nach dem Material; bei SCU bekommst du den passenden SCU-Hinweis eingeblendet.
 - **Qualität** — Qualitätswert (0–1000).
@@ -151,9 +169,11 @@ Beim Einlagern bietet dir die Auswahl **„Auftrag"** alle aktiven [Warenaufträ
 
 ## Auftrag bearbeiten oder abbrechen
 
-Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), öffnest du ihn aus der Liste über **„Details"** und änderst die Felder direkt auf der Seite **„Raffinerieauftrag Details"**. **Speichern** schreibt die Änderungen; bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
+Ein Klick auf eine Zeile der Liste öffnet den Auftrag (**„Auftrag #…"** mit dem aktuellen Stand als Abzeichen). Er ist genauso aufgebaut wie das Anlege-Formular; der fünfte Abschnitt heißt hier **„Besitzer & Status"** und enthält zusätzlich den **Status**. Rechts zeigt die Karte die Schritte **Läuft → Abholbereit → Eingelagert** (erledigte Schritte abgehakt), den **Gewinn / Verlust** und — sobald der Auftrag abholbereit ist — die Hauptaktion **„Ausbeute einlagern"**. Darunter steht die Karte **„Zugeordnet"** mit dem verknüpften Einsatz (oder „Kein Einsatz verknüpft") und dem Besitzer.
 
-Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht zusätzlich **„Auftrag Abbrechen"** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste sichtbar (über den Status-Filter „Abgebrochen" findest du ihn wieder). Ein Löschen von Raffinerieaufträgen gibt es in der Oberfläche nicht.
+Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), änderst du die Felder direkt auf der Seite. Sobald du etwas änderst, zeigt die Leiste unten **„Ungespeicherte Änderungen"**; **„Speichern"** schreibt die Änderungen, **„Verwerfen"** setzt das Formular zurück. Bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
+
+Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht im **„⋯"**-Menü der Statuskarte **„Auftrag Abbrechen"** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste unter **„Alle"** sichtbar. Ein Löschen von Raffinerieaufträgen gibt es in der Oberfläche nicht.
 
 ## Rundungsverhalten (Units → SCU)
 

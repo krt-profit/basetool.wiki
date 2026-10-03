@@ -138,7 +138,7 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-R
 | Raffinerieaufträge der Org-Einheit / für andere verwalten | | x | | x | x |
 | Hangar / Lager ansehen | x | x | x | x | x |
 | Lager bearbeiten / ein- & ausbuchen | x³ | x | x³ | x | x |
-| Eigentümer-Detail in der Org-Einheitsübersicht aufklappen | | | | x | x |
+| Besitzer im Hangar-Tab „Org-Einheit" aufklappen | | | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | x | x | x | x | x |
 | Blueprint-Verfügbarkeit der Org-Einheit ansehen | | x⁴ | | x | x |
@@ -158,7 +158,7 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account ohne Admin-R
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK; Admins frei.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
-⁵ **SK-Mitgliederverwaltung** steht **Admin oder dem Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; die Seite erreicht der Lead über [Leitung](Leitung) → „Mitglieder verwalten“.)
+⁵ **SK-Mitgliederverwaltung** steht **Admin oder dem Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
 
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 ⁷ **Mitglied endgültig löschen** ist **Admin-only** und **unwiderruflich**. Es greift nur bei Konten, deren Keycloak-Login bereits entfernt ist — das prüft das Tool direkt bei Keycloak nach, nicht nur am angezeigten Stand. Was dabei gelöscht wird, was erhalten bleibt und wo der Betroffene als „Gelöschter Nutzer“ erscheint: [Administration](Administration#mitglied-endgültig-löschen).

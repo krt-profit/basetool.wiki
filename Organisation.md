@@ -36,7 +36,7 @@ Die Auswahl bleibt für deine Sitzung gespeichert und wird gegen deine echten Mi
 |---|---|---|
 | **Sichtbarkeit der Daten** | privat für die Staffel (+ Admins) | hängt vom Kontext ab — die SK-**Warenauftrags**-Warteschlange ist für alle profit-berechtigten Staffeln sichtbar |
 | **Lead** | — | ein **SK-Lead** je SK ist dort automatisch Logistiker **und** Einsatz-Manager (flach + kontextuell) |
-| **Mitglieder verwalten** | nur Admin | Admin und der SK-Lead des eigenen SK (Seite „Leitung“ → „Mitglieder verwalten“) |
+| **Mitglieder verwalten** | nur Admin | Admin und der SK-Lead des eigenen SK (Seite „Leitung“, Tab „Mitglieder“ des SK) |
 | **Beförderungssystem** | unterstützt (pro Staffel ab-/zuschaltbar) | **nie** — SKs sind dauerhaft ausgeschlossen |
 | **Profit-fähig** | per Admin-Schalter | per Admin-Schalter |
 
@@ -109,7 +109,7 @@ Innerhalb einer Staffel haben die Ränge unterhalb des Staffelleiters folgende B
 | Staffel-/SK-Lifecycle, Profit-Flag, Bereich/OL-Struktur | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
 ¹ Nur zwischen den eigenen Mitgliedschaften; Admins zusätzlich „Alle Org-Einheiten“ inkl. Pin.
-² Auf der Mitgliederseite des SK, erreichbar über „Leitung“ → „Mitglieder verwalten“. Den SK-Leiter-Schalter zeigt sie dem SK-Lead nicht — den Lead-Rang setzen nur Bereichsleitung und Admin.
+² Direkt auf der Seite „Leitung“ im Tab „Mitglieder“ des SK. Den SK-Leiter-Schalter zeigt sie dem SK-Lead nicht — den Lead-Rang setzen nur Bereichsleitung und Admin.
 
 Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). **Bei Abweichungen zählt immer der Code.**
 
@@ -123,7 +123,7 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 | Aufgabe | Ort | Wer |
 |---|---|---|
 | SK anlegen/umbenennen/(de)aktivieren, profit-fähig markieren | Administration → Spezialkommandos ([Administration](Administration)) | Admin |
-| SK-Mitglieder verwalten (Mitgliederseite des SK) | Seite „Leitung“ → „Mitglieder verwalten“; für Admins auch Administration → Spezialkommandos → „Mitglieder verwalten“ | SK-Lead (eigenes SK) bzw. Admin |
+| SK-Mitglieder verwalten | Seite „Leitung“, Tab „Mitglieder“ des SK; für Admins auch Administration → Spezialkommandos → Klick auf die Zeile des SK (Mitgliederseite des SK) | SK-Lead (eigenes SK) bzw. Admin |
 | Bereiche/OL anlegen und Einheiten einordnen (Staffel/SK → Bereich, Bereich → OL) | Administration → Organisationsstruktur | Admin |
 | Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Organisation → Leitung) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) bzw. Admin |
 

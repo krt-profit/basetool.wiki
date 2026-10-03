@@ -54,7 +54,7 @@ Im Organigramm erscheinen solche Sitze deshalb **nur lesend** (im Bearbeiten-Mod
 
 ## Bearbeiten im Organigramm
 
-Im Organigramm bleiben nur die **Freitext-Namen für Mitglieder ohne Account** pflegbar (siehe nächster Abschnitt) sowie frei — also ohne Leitungs-Kommandogruppe — angelegte Kommandos. Mit dem Schalter **„Bearbeiten"** (rechts in der Titelbox, nur für Admins sichtbar) blendest du die zugehörigen Schaltflächen ein; **„Bearbeitung beenden"** blendet sie wieder aus.
+Im Organigramm bleiben nur die **Freitext-Namen für Mitglieder ohne Account** pflegbar (siehe nächster Abschnitt) sowie frei — also ohne Leitungs-Kommandogruppe — angelegte Kommandos. Mit dem Schalter **„Bearbeiten"** (oben rechts im Seitenkopf, nur für Admins sichtbar) blendest du die zugehörigen Schaltflächen ein; **„Bearbeitung beenden"** blendet sie wieder aus.
 
 ### Freitext-Namen je Sitzart hinzufügen
 
