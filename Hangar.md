@@ -16,7 +16,7 @@ Du erreichst die Org-Einheitsübersicht über den Button **„Org-Einheitsübers
 - **Hersteller** — filtert die Schiffstyp-Auswahl.
 - **Schiffstyp** (Pflichtfeld) — aus den Stammdaten in [Admin → Schiffsdaten](Administration). Die Stammdaten kommen aus der UEX-Synchronisation; fehlt ein Schiffstyp, muss ein Admin ihn pflegen bzw. eine UEX-Sync anstoßen.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
-- **Versicherung** (Pflichtfeld) — Keine / LTI / 1 Monat bis 120 Monate.
+- **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten.
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
 - **Zuordnen zu** (besitzende Org-Einheit) — erscheint nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
