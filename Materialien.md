@@ -54,7 +54,7 @@ Wählst du eine **Hull C**, erscheint daneben der Hinweis-Chip **„Hull C · nu
 Die Tabelle aktualisiert sich bei jeder Änderung automatisch. Schiffs- und Systemauswahl werden **pro Browser gemerkt** und beim nächsten Öffnen der Seite wiederhergestellt. Die Ergebnisse sind **nach Max Profit sortiert** und durchnummeriert; Platz 1 ist hervorgehoben. Pro Material zeigt sie:
 
 - **Material** — mit Platzziffer; der Name verlinkt auf die **Material-Detailseite**
-- **Route** — zwei Zeilen: **„Kauf"** mit dem Terminal und dem niedrigsten Kaufpreis je SCU, **„Verkauf"** mit dem Terminal und dem höchsten Verkaufspreis je SCU (z. B. „Kauf TDD Lorville · 20"). Fährst du mit der Maus über den Terminalnamen, zeigt ein Tooltip den Ort (Planet oder System, dann Stadt, Station oder Außenposten). Haben mehrere Terminals denselben besten Preis, steht das alphabetisch erste da.
+- **Route** — zwei Zeilen: **„Kauf"** mit dem Terminal und dem niedrigsten Kaufpreis je SCU, **„Verkauf"** mit dem Terminal und dem höchsten Verkaufspreis je SCU (z. B. „Kauf TDD (Hurston · Lorville) · 20"). In Klammern hinter dem Terminal steht sein Ort (Planet oder System, dann Stadt, Station oder Außenposten). Haben mehrere Terminals denselben besten Preis, steht das alphabetisch erste da.
 - **je SCU** — der Gewinn je SCU, also die Differenz aus Verkauf und Einkauf
 - **Marge (%)** — der prozentuale Aufschlag
 - **Kapital** — der Einkaufspreis für eine volle Schiffsladung
