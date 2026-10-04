@@ -117,6 +117,7 @@ Auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login) erscheinen al
 
 - **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Interne Einsätze fremder Einheiten bleiben verborgen.
 - **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Zeile die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
+- **Deine Anmeldungen markiert:** Hast du dich für einen Einsatz angemeldet, trägt seine Zeile unter dem Status die Markierung **„Angemeldet"**.
 
 Jede Zeile zeigt links das Datum (Wochentag, Tag, Monat), dann Name, **Treffen Teamspeak**, **Serverjoin**, optional **Treffpunkt** und die verantwortliche Einheit, rechts den Status. Die ganze Zeile ist der Link zum Einsatz; einen eigenen Knopf je Einsatz gibt es nicht. **„Alle Einsätze →"** führt zur Liste.
 
