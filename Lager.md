@@ -60,7 +60,8 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
 - **Markieren** — beim Einbuchen über den Haken „Gestohlen", nachträglich über die Zeilen-Aktion für
   einen ganzen Eintrag oder einen Teil davon (der Teil wird als eigener Eintrag abgespalten), und in
   „Mein Lager" für mehrere markierte eigene Einträge auf einmal. Markieren und Aufheben darf, wer den
-  Eintrag bearbeiten darf.
+  Eintrag bearbeiten darf: als Mitglied die eigenen Einträge, als Logistiker auch die anderer
+  Mitglieder der Einheit. Dasselbe gilt für die Auftrags- und Einsatz-Zuordnung.
 
 > **Noch nicht freigeschaltet:** Markieren und Aufheben sind serverseitig abgeschaltet, bis die
 > Android-App die Markierung anzeigen kann. Chip und Filter funktionieren schon jetzt.
