@@ -75,7 +75,10 @@ Der Sammelfortschritt einer Materialzeile ist `angerechneter Lagerbestand / ben�
 
 ### Filter
 
-- **Meine · Alle** — wer sowohl die Warteschlange als auch die eigenen Aufträge sehen darf, wechselt mit diesem Schalter zwischen **allen** Aufträgen und den von der eigenen Einheit **gestellten** (reduzierte Ansicht wie unter „Meine Aufträge", ohne Staffel-Filter). Die Wahl merkt sich der Browser.
+- **Meine · Zu bearbeiten · Alle** — wer die Warteschlange sehen darf, wählt mit diesem Schalter, welche Aufträge die Liste zeigt. Die Wahl merkt sich der Browser.
+  - **Meine** — die von der eigenen Einheit **gestellten** Aufträge (reduzierte Ansicht wie unter „Meine Aufträge", ohne Staffel-Filter).
+  - **Zu bearbeiten** — die Aufträge, für die **deine eigene Einheit** die **bearbeitende Einheit** ist: deine Staffel bzw. dein Spezialkommando, sofern es unter „Auftragsbearbeitung" freigeschaltet ist. Hast du im Einheiten-Umschalter eine Einheit gewählt, sind es nur deren Aufträge. Der Status-Filter gilt weiter (Standard: Offen + In Bearbeitung), der Staffel-Filter entfällt. Hier steht nie mehr als unter „Alle".
+  - **Alle** — die ganze Warteschlange, die du sehen darfst.
 - Status und Staffel liegen hinter dem Knopf **„Filter"**; die Zahl daran zeigt, wie viele gesetzt sind, aktive Filter stehen zusätzlich als Chips unter der Werkzeugleiste. Einen „Filtern"-Knopf gibt es nicht mehr — die Liste aktualisiert sich sofort.
 - **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 - **Staffel** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
