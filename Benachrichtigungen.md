@@ -19,7 +19,7 @@ Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene 
 Über **„Alle anzeigen"** in der Glocke oder den Sidebar-Eintrag **„Benachrichtigungen"** erreichst du die vollständige Liste **deiner** Benachrichtigungen.
 
 - **Ungelesen · Alle** — der Schalter über der Liste. Standard ist **„Ungelesen"**: gelesene Benachrichtigungen sind ausgeblendet. Deine Wahl merkt sich der Browser. Sind alle bisher geladenen gelesen, steht das dort — mit „Weitere laden" kannst du ältere nachholen.
-- **Direkt zur Sache:** Benachrichtigungen zu einem Auftrag, zur Materialbörse, zu verbundenen Anwendungen, zu deinem Löschantrag sowie (für Admins) zu Löschanträgen und Discord-Anmeldungen sind ein **Link** auf die passende Seite. Bank-Benachrichtigungen haben keinen Link. Das Öffnen markiert die Benachrichtigung nicht als gelesen.
+- **Direkt zur Sache:** Benachrichtigungen zu einem Auftrag, zur Materialbörse, zu verbundenen Anwendungen, zu Lager-Umbuchungen („Mein Lager"), zu deinem Löschantrag sowie (für Admins) zu Löschanträgen und Discord-Anmeldungen sind ein **Link** auf die passende Seite. Bank-Benachrichtigungen haben keinen Link. Das Öffnen markiert die Benachrichtigung nicht als gelesen.
 
 Außerdem kannst du:
 
@@ -57,6 +57,8 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | **Löschantrag abgelehnt** | Das **Mitglied**, das ihn gestellt hat — mit dem Hinweis, wo es die Begründung findet. |
 | **Neue Anwendung verbunden** | Das **Mitglied**, mit dessen Konto sich eine neue Installation einer Anwendung (z. B. VerseKit) verbunden hat — mit dem Namen der Anwendung, damit dir eine Verbindung auffällt, die du nicht selbst hergestellt hast. Unter [Verbundene Anwendungen](Verbundene-Anwendungen) ist die neue Installation mit „Neu" markiert, bis du dort auf „Gesehen" klickst oder diese Benachrichtigung liest – das Öffnen der Seite allein reicht nicht. |
 | **Änderungen einer Anwendung zurückgenommen** | Jedes **Mitglied**, bei dem die Administration die Änderungen einer Anwendung zurückgenommen hat — einmal je Lauf, mit dem Namen der Anwendung und der Zahl der zurückgesetzten Einträge. Siehe [Verbundene Anwendungen](Verbundene-Anwendungen#änderungen-zurücknehmen). |
+| **Lager-Umbuchung auf dich** | Das **Mitglied**, auf das jemand anderes Bestand umgebucht hat — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort (z. B. „12 SCU Quantanium (Q800) in Area18"). Eine Sammel-Umbuchung ergibt **eine** Benachrichtigung mit allen Posten. Siehe [Lager](Lager#benachrichtigung-bei-umbuchungen). |
+| **Lager-Umbuchung aus deinem Lager** | Das **Mitglied**, dessen Bestand **jemand anderes** (z. B. ein Logistiker) auf ein anderes Mitglied umgebucht hat — mit dem Namen der umbuchenden Person, dem neuen Besitzer und je Posten Menge, Material, Qualität und dem Ort, von dem umgebucht wurde. Buchst du selbst um, bekommst du keine Benachrichtigung. |
 
 Welche Auslöser konkret aktiv sind, hängt von den vorkonfigurierten und von Admins gepflegten Regeln ab.
 

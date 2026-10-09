@@ -194,6 +194,14 @@ Abgebrochen wird dagegen **komplett** (es wird dann gar nichts umgebucht), wenn 
 
 Die Option **„Mit vorhandenem Bestand zusammenführen"** gilt wie beim einzelnen Umbuchen für diese eine Buchung und wird auf jeden verschobenen Eintrag angewendet.
 
+### Benachrichtigung bei Umbuchungen
+
+Bucht jemand Bestand auf ein **anderes Mitglied** um, bekommt dieses Mitglied eine [Benachrichtigung](Benachrichtigungen) — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort, z. B. „12 SCU Quantanium (Q800) in Area18" oder „3× Medpen (Q500) in Lorville". So weißt du, woher neuer Bestand in deinem Lager kommt. Eine **Sammel-Umbuchung** ergibt eine einzige Benachrichtigung mit allen Posten (bis zu 20 werden aufgezählt, dann „…").
+
+Bucht **jemand anderes** deinen Bestand auf ein anderes Mitglied um — etwa ein Logistiker —, bekommst auch **du** eine Benachrichtigung: wer umgebucht hat, an wen, und je Posten Menge, Material, Qualität und der Ort, von dem umgebucht wurde.
+
+Über eine Umbuchung, die du selbst vorgenommen hast, wirst du nicht benachrichtigt. Ebenfalls keine Benachrichtigung gibt es, wenn nur der Ort oder die Einheit wechselt, und beim Umbuchen zwischen persönlich und gemeinsamem Lager. Ein Klick auf die Benachrichtigung öffnet „Mein Lager".
+
 ### Einheit eines persönlichen Eintrags ändern
 
 Einen **eigenen persönlichen** Eintrag kannst du nachträglich einer anderen Einheit zuordnen — oder
