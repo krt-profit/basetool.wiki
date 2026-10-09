@@ -60,7 +60,19 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | **Lager-Umbuchung auf dich** | Das **Mitglied**, auf das jemand anderes Bestand umgebucht hat — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort (z. B. „12 SCU Quantanium (Q800) in Area18"). Eine Sammel-Umbuchung ergibt **eine** Benachrichtigung mit allen Posten. Siehe [Lager](Lager#benachrichtigung-bei-umbuchungen). |
 | **Lager-Umbuchung aus deinem Lager** | Das **Mitglied**, dessen Bestand **jemand anderes** (z. B. ein Logistiker) auf ein anderes Mitglied umgebucht hat — mit dem Namen der umbuchenden Person, dem neuen Besitzer und je Posten Menge, Material, Qualität und dem Ort, von dem umgebucht wurde. Buchst du selbst um, bekommst du keine Benachrichtigung. |
 
+| **Bank-Buchungsantrag vom Antragsteller geändert** | Dieselben Empfänger wie beim Anlegen — Bankleitung, berechtigte Bankmitarbeiter und Kontoverantwortliche — ohne den Antragsteller. Die alte Benachrichtigung zu diesem Antrag wird dabei durch die neue mit dem geänderten Betrag ersetzt. Siehe [Kartellbank](Kartellbank). |
+| **Neu für ein Bankkonto verantwortlich** | Die Person, die neu **Kontoverantwortliche/r** geworden ist (z. B. durch eine neue Staffelleitung) — mit der Kontonummer und der Zahl der Anträge, die auf ihre Freigabe warten. Die Hinweise zu offenen Anträgen des Kontos wandern dabei zu ihr. Siehe [Kartellbank](Kartellbank). |
+
 Welche Auslöser konkret aktiv sind, hängt von den vorkonfigurierten und von Admins gepflegten Regeln ab.
+
+### Erledigte Hinweise verschwinden von selbst
+
+Manche Benachrichtigungen fordern zum Handeln auf. Ist die Sache erledigt, entfernt das Tool sie aus **allen** Posteingängen, in denen sie noch liegen:
+
+- **Neue Anmeldung wartet auf Freigabe** — sobald ein Admin die Anmeldung freigibt oder ablehnt oder sie gelöscht wird (auch wenn sie mit einem bestehenden Konto verknüpft wird). Die anderen Admins müssen also nicht mehr nachsehen, ob sie schon erledigt ist.
+- **Neuer Warenauftrag** und **Warenauftrag vom Auftraggeber geändert** — sobald der Auftrag abgeschlossen, abgelehnt oder gelöscht ist.
+- **Bank-Buchungsantrag angelegt/geändert** — sobald der Antrag bestätigt, abgelehnt oder zurückgezogen ist.
+- **Löschantrag gestellt** — sobald der Antrag abgelehnt, zurückgezogen oder ausgeführt ist.
 
 > **Hinweis für Offiziere:** Offiziersstatus stammt aus deiner Keycloak-Rolle und wird ins Tool gespiegelt. Wirst du frisch zum Offizier befördert, wirst du erst nach dem nächsten Rollen-Abgleich (bis zu 5 Minuten) zum Empfänger der entsprechenden Regeln.
 
