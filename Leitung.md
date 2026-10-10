@@ -83,6 +83,10 @@ Wählst du links ein Spezialkommando, zeigt der Tab **„Mitglieder"** seine Mit
 
 Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation).
 
+## Benachrichtigungen
+
+Wenn du jemanden in die Leitung berufst oder absetzt und seine OFFICER-Rolle (die im Identitätsdienst von Hand vergeben wird) dazu nicht passt, erfahren die Admins davon. Scheidet ein Mitglied aus, erfährt es die Leitung seiner Einheiten. Beide Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+
 ## Was außerdem wichtig ist
 
 - **Keine Selbstbeförderung.** Auf keiner Ebene kannst du deinen eigenen Rang setzen, ändern oder entfernen — die Vergabe greift immer nur eine Stufe nach unten und immer nur für andere. Den eigenen Rang ändert ausschließlich ein Admin.

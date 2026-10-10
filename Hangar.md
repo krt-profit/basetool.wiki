@@ -130,6 +130,10 @@ Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, d
 
 Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt („Konflikt: Jemand war schneller"). Lade über „Aktuelle Werte laden" den aktuellen Stand und speichere erneut.
 
+## Benachrichtigungen
+
+Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert ein Admin deinen Hangar, erfährst du das ebenfalls. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+
 ## Wer darf was?
 
 | Aktion | Mitglied | Offizier | Admin |

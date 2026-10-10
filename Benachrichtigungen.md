@@ -62,6 +62,40 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 
 | **Bank-Buchungsantrag vom Antragsteller geändert** | Dieselben Empfänger wie beim Anlegen — Bankleitung, berechtigte Bankmitarbeiter und Kontoverantwortliche — ohne den Antragsteller. Die alte Benachrichtigung zu diesem Antrag wird dabei durch die neue mit dem geänderten Betrag ersetzt. Siehe [Kartellbank](Kartellbank). |
 | **Neu für ein Bankkonto verantwortlich** | Die Person, die neu **Kontoverantwortliche/r** geworden ist (z. B. durch eine neue Staffelleitung) — mit der Kontonummer und der Zahl der Anträge, die auf ihre Freigabe warten. Die Hinweise zu offenen Anträgen des Kontos wandern dabei zu ihr. Siehe [Kartellbank](Kartellbank). |
+| **Einsatz verschoben, abgesagt oder gelöscht** | Alle **Teilnehmer** des Einsatzes — ohne die Person, die es getan hat. Bei einer Verschiebung steht die alte und die neue Zeit dabei; es bleibt nur die jeweils letzte Änderung stehen. Siehe [Einsätze](Einsätze). |
+| **Erinnerung vor dem Einsatz** | Jeder **Teilnehmer**, 24 Stunden und eine Stunde vor dem Treffen — mit Zeit, Treffpunkt und der eigenen Funktion. Wird der Einsatz verschoben, beginnt die Erinnerung von vorn. |
+| **Einsatz gestartet, Check-in offen** | Alle **Teilnehmer, die noch nicht eingecheckt sind**; der eigene Check-in räumt die Meldung nur bei dir weg. Ein später Check-in verringert den Auszahlungsanteil. |
+| **Zu einem Einsatz hinzugefügt / daraus entfernt** | Das **Mitglied**, das **jemand anderes** hinzugefügt oder entfernt hat — mit Einsatz, Start und der vorbelegten Auszahlungswahl. |
+| **Teilnehmer abgesprungen** | Die **Einsatzleitung** (Besitzer und Co-Manager), wenn jemand mit Platz im Schiff oder geplanter Funktion — oder kurz vor dem Start — den Einsatz selbst verlässt. |
+| **Einsatz nie beendet** | Die **Einsatzleitung**, wenn ein Einsatz als abgeschlossen markiert wurde, aber keine Endzeit hat, oder lange nach dem geplanten Ende noch läuft (Voreinstellung: sechs Stunden). Eintragen der Endzeit räumt die Meldung weg. |
+| **Verantwortung übertragen** | Das **Mitglied**, das Besitzer, Co-Manager, Partyleiter oder Verantwortlicher einer Einheit eines Einsatzes geworden ist. Siehe [Einsätze](Einsätze). |
+| **Auszahlung ausgezahlt** | Das **Mitglied**, dessen Operation-Auszahlung jemand als ausgezahlt markiert hat — mit Betrag, Spende und Gebühr. Nimmt die Person die Markierung zurück, verschwindet die Meldung. Siehe [Operationen](Operationen). |
+| **Operation abgeschlossen, Auszahlung fällig** | Die **Einsatzmanager und Offiziere** der Einheit, der die Operation gehört (ohne Einheit: alle Offiziere) — mit Gesamt- und offenem Betrag. Die Meldung verschwindet, sobald die letzte Auszahlung ausgezahlt ist. |
+| **Auftrag an deine Einheit übergeben** | Die **Offiziere, Leads und Logistiker der neuen bearbeitenden Einheit** — mit Auftragsnummer, Kontakt und alter und neuer Einheit, ohne die Person, die ihn übergeben hat. Die frühere „Neuer Warenauftrag“-Meldung des Auftrags verschwindet. |
+| **Auftrag abgeschlossen, abgelehnt oder gelöscht** | Die **Offiziere, Leads und Logistiker der anfragenden Einheit** — mit dem neuen Zustand. |
+| **Einem Auftrag zugewiesen** | Das **Mitglied**, das jemand als Bearbeiter eines Auftrags eingetragen hat. Wird die Zuweisung entfernt, verschwindet die Meldung. |
+| **Zusage automatisch zurückgezogen** | Das **Mitglied**, dessen Material-Zusage entfällt, weil der Auftrag geändert oder an eine Staffel zurückgestuft wurde — mit Material und Grund. |
+| **Raffinerieauftrag abholbereit** | Der **Besitzer** des Auftrags, sobald die Laufzeit abgelaufen ist — mit Raffinerie und Ausbeute. Wird die Laufzeit geändert, der Auftrag eingelagert oder storniert, verschwindet die Meldung. |
+| **Raffinerieauftrag von jemand anderem geändert** | Der **Besitzer**, wenn jemand anderes seinen Auftrag ändert, storniert oder einlagert, und das **Mitglied**, auf dessen Lager die Ausbeute gebucht wurde. |
+| **Angebot nicht mehr verfügbar** | Jedes **Mitglied, das Interesse angemeldet hat** — wenn der Anbieter das Angebot zurückzieht oder der Bestand dahinter aufgebraucht ist. Beim Anbieter verschwinden die Interesse-Meldungen. |
+| **Gesuch zurückgezogen** | Jedes **Mitglied, das „Ich kann liefern“ gemeldet hat**. |
+| **Bestand von jemand anderem ausgebucht oder verkauft** | Der **Besitzer** des Bestands — mit Material, Menge, Qualität und Lagerort, eine Meldung pro Aktion. |
+| **Buchungsantrag freigegeben, bereit zur Bestätigung** | Die **Bankleitung**, die auf dem Konto **berechtigten Bankmitarbeiter** und der **Antragsteller** — ohne die Person, die freigegeben hat. Widerruf, Bestätigung, Ablehnung und Abbruch räumen die Meldung weg. |
+| **Bankberechtigung erteilt, geändert oder entzogen** | Der **Bankmitarbeiter**, dessen Berechtigung auf ein Konto sich ändert — mit den neuen Rechten. Eine neue Meldung ersetzt die alte zum selben Konto. |
+| **Auszahlung erhalten** | Das **Mitglied**, an das das Bankpersonal direkt ausgezahlt hat — mit Betrag, Gebühr und Konto. |
+| **aUEC zum Übernehmen** | Das **Mitglied**, auf dessen Halter das Bankpersonal aUEC übertragen hat. |
+| **Konto direkt belastet** | Die **Kontoverantwortlichen**, wenn das Bankpersonal ein Konto direkt belastet (Auszahlung, Überweisung) oder eine Buchung storniert. Einzahlungen melden nichts. |
+| **Halter deaktiviert, hält aber noch Geld** | Die **Bankleitung** — mit Halter und Betrag. Reaktivierung oder ein Guthaben von null räumen die Meldung weg. |
+| **Leitungswechsel, OFFICER-Rolle passt nicht** | Die **Admins**, wenn nach einer Ernennung oder Absetzung die Rolle OFFICER des Mitglieds nicht zu seinen Leitungsposten passt (fehlt oder ist übrig). Die Meldung verschwindet, sobald die Rollen übereinstimmen. |
+| **Mitglied ausgeschieden** | Die **Leitung jeder Einheit**, zu der das Mitglied gehörte — bei einem Leitungsposten auch die Leitung des übergeordneten Bereichs. Mit Ausscheidungsgrund und dem Hinweis, ob ein Posten frei wird. |
+| **Dein Schiff wurde einem Einsatz zugeteilt** | Der **Besitzer** des Schiffs, wenn jemand anderes es einer Einheit zuteilt — mit Einsatz, Einheit und Start. Wird das Schiff wieder abgezogen, verschwindet die Meldung. |
+| **Schiff fällt aus einem geplanten Einsatz** | Die **Einsatzleitung** und der **Verantwortliche der Einheit**, wenn ein zugeteiltes Schiff gelöscht wird und der Einsatz noch nicht beendet ist — mit Schiffstyp (nie dem Namen des Schiffs). |
+| **Ausgerüstet-Markierungen zurückgesetzt** | Jeder **Besitzer**, dessen Schiffe zurückgesetzt wurden — mit der Anzahl. |
+| **Hangar oder Blueprints von einem Admin geändert** | Das **Mitglied**, dessen Hangar oder Blueprints ein Admin ändert, importiert oder leert — bei „alle Blueprints geleert“ mit dem Hinweis, sie neu zu importieren oder zu synchronisieren. |
+| **Verbundene Anwendung gesperrt / wieder aktiv** | Alle, die die Anwendung verbunden haben — mit dem Namen aus der Registry. „Wieder aktiv“ ersetzt „gesperrt“. |
+| **Verbundene Anwendung muss aktualisiert werden** | Alle, die die Anwendung verbunden haben, wenn ein Admin die Mindestversion anhebt — mit der Version. |
+| **Verbundener Anwendung wurde eine Fähigkeit entzogen** | Alle, die die Anwendung verbunden haben — mit den entzogenen Fähigkeiten. |
+| **Austausch abgeschaltet** | Alle, die irgendeine Anwendung verbunden haben, wenn ein Admin den ganzen Austausch abschaltet. Beim Einschalten verschwindet die Meldung. |
 
 Welche Auslöser konkret aktiv sind, hängt von den vorkonfigurierten und von Admins gepflegten Regeln ab.
 
@@ -73,12 +107,20 @@ Manche Benachrichtigungen fordern zum Handeln auf. Ist die Sache erledigt, entfe
 - **Neuer Warenauftrag** und **Warenauftrag vom Auftraggeber geändert** — sobald der Auftrag abgeschlossen, abgelehnt oder gelöscht ist.
 - **Bank-Buchungsantrag angelegt/geändert** — sobald der Antrag bestätigt, abgelehnt oder zurückgezogen ist.
 - **Löschantrag gestellt** — sobald der Antrag abgelehnt, zurückgezogen oder ausgeführt ist.
+- **Einsatz-Erinnerung, Check-in offen, Einsatz nie beendet** — sobald der Einsatz abgesagt, gelöscht oder (beim Check-in bzw. bei „nie beendet“) die Endzeit eingetragen ist; Hinweise zu einem Mitglied verschwinden, wenn es entfernt wird.
+- **Operation abgeschlossen** — sobald die letzte Auszahlung ausgezahlt ist.
 
 > **Hinweis für Offiziere:** Offiziersstatus stammt aus deiner Keycloak-Rolle und wird ins Tool gespiegelt. Wirst du frisch zum Offizier befördert, wirst du erst nach dem nächsten Rollen-Abgleich (bis zu 5 Minuten) zum Empfänger der entsprechenden Regeln.
 
 ## Discord-Anmeldungen (für Admins)
 
 Reicht sich jemand neu über Discord — oder per Benutzername/Passwort — an und wartet auf Freigabe, werden **alle Admins** über eine **In-App-Benachrichtigung** informiert, damit die Anmeldung nicht liegen bleibt. Eine zusätzliche Hinweis-E-Mail an jeden Admin mit hinterlegter Adresse ist eingebaut, derzeit aber abgeschaltet (siehe oben). Die Freigabe selbst läuft über den Admin-Bereich — siehe [Discord-Anmeldung](Discord-Anmeldung) und [Administration](Administration).
+
+## Benachrichtigungen abbestellen
+
+Nicht jede Benachrichtigung ist für jeden Pflicht. Unter **Profil → Benachrichtigungen** steht jede Art von Benachrichtigung, nach Bereichen geordnet, mit einem Häkchen. Nimmst du das Häkchen heraus, bekommst du diese Art **weder im Posteingang noch in der App** mehr; die Änderung gilt sofort und wird ohne Neuladen gespeichert. Was du schon erhalten hast, bleibt stehen. Setzt du das Häkchen wieder, kommen neue Benachrichtigungen dieser Art wieder an.
+
+Drei Arten lassen sich **nicht** abbestellen und sind ausgegraut: die beiden Benachrichtigungen zum Löschantrag (dafür gelten gesetzliche Fristen) und der Hinweis auf eine **neue Verbindung einer Anwendung** — er warnt dich, falls sich jemand fremdes mit deinem Konto verbindet.
 
 ## Regeln verwalten (Admins)
 
@@ -103,7 +145,7 @@ Ein Klick auf **Bearbeiten** füllt das Formular darunter mit allen Werten der R
 
 Unter der Liste sitzt das Formular **„Regel anlegen"** (beim Bearbeiten vorbefüllt). Es hat diese Felder:
 
-- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört. Sie enthält alle vierzehn Ereignisse des Tools: Aufträge, Buchungsanträge der Bank, Discord-Registrierung, Materialbörse, Kontolöschung, neue verbundene Anwendungen und von der Administration zurückgenommene Änderungen einer Anwendung.
+- **Ereignis** — Auswahlliste des Auslösers, auf den die Regel hört. Sie enthält alle Ereignisse des Tools: Aufträge, Buchungsanträge der Bank, Discord-Registrierung, Materialbörse, Kontolöschung, neue verbundene Anwendungen und von der Administration zurückgenommene Änderungen einer Anwendung.
 - **Benachrichtigungstyp** — Auswahlliste, welche Benachrichtigung beim Auslösen erstellt wird. Bei den Buchungsanträgen gibt es je eine Fassung für die antragstellende Person und eine für die Kontoverantwortlichen.
 - **Beschreibung** — kurzer Freitext, der die Regel in der Liste erklärt.
 - **Aktiv** — Schalter, der die Regel scharfschaltet oder pausiert, ohne sie zu löschen.
@@ -113,14 +155,18 @@ Darunter pflegst du die **Empfänger-Selektoren**: Mit **„Selektor hinzufügen
 
 | Art des Selektors | Wen sie adressiert |
 |:--|:--|
-| **Org-relative Rolle** | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: Offizier, Lead (SK-Leiter), Logistiker oder Einsatz-Manager. Zusätzlich wählst du die **Kontext-Einheit** — die verantwortliche oder die anfragende Einheit des Vorgangs. |
+| **Org-relative Rolle** | Eine Rolle innerhalb der Einheit, die am Ereignis hängt: Offizier, Lead (SK-Leiter), Logistiker, Einsatz-Manager oder die **Einheitsleitung** (alle Mitglieder mit einem Leitungsrang der Einheit, auch ohne die Offiziersrolle). Zusätzlich wählst du die **Kontext-Einheit** — die verantwortliche oder die anfragende Einheit des Vorgangs. |
 | **Feste Rolle** | Alle Träger einer globalen Rolle, unabhängig von der Einheit (Admin, Offizier, KRT-Mitglied, Bankmitarbeiter, Bankleitung). Die Auswahl kennt nur Rollen, die es wirklich gibt — eine Regel auf eine gelöschte Rolle erreicht für immer niemanden und sagt es nicht. |
 | **Bestimmter Nutzer** | Genau eine Person, ausgewählt über die Nutzersuche im Feld „Benutzer". |
 | **Kontoberechtigte** | Die für das betroffene Bankkonto berechtigten Bankmitarbeiter. |
 | **Kontoverantwortliche** | Die/der Kontoverantwortliche des betroffenen Bankkontos (Staffelleiter, SK-Leiter, Bereichsleiter bzw. OL-Mitglieder — je nach Kontoart). |
 | **Ereignis-Adressat** | Die eine Person, an die sich das Ereignis konkret richtet (z. B. der antragstellende Offizier/Lead, dessen Bankantrag entschieden wurde, oder der Anbieter, an dessen Materialbörse-Angebot jemand Interesse angemeldet hat). |
+| **Einsatz-Teilnehmer** | Alle angemeldeten Teilnehmer des Einsatzes, an dem das Ereignis hängt (Gäste ohne Konto ausgenommen); je nach Ereignis nur die, die noch nicht eingecheckt sind. |
+| **Einsatzleitung** | Der Eigentümer des Einsatzes und seine Co-Manager. |
+| **Inhaber der verbundenen Anwendung** | Alle Mitglieder mit einer aktiven Verbindung der betroffenen Anwendung; bei einem Ereignis, das den ganzen Austausch betrifft, die Inhaber jeder Anwendung. |
+| **Ereignis-Adressaten** | Mehrere Personen, die das Ereignis selbst aufzählt (z. B. alle, deren Schiffe oder Blaupausen eine Sammelaktion getroffen hat). |
 
-Die letzten drei Arten brauchen keine weiteren Angaben — wer gemeint ist, ergibt sich aus dem Ereignis, und die Zeile sagt das auch. Sie wirken deshalb nur bei Ereignissen, die ein Bankkonto bzw. eine angesprochene Person mitbringen (Buchungsanträge, Materialbörse, Kontolöschung, verbundene Anwendungen); an einer Auftrags-Regel treffen sie niemanden.
+Alle Arten ab „Kontoberechtigte“ brauchen keine weiteren Angaben — wer gemeint ist, ergibt sich aus dem Ereignis, und die Zeile sagt das auch. Sie wirken deshalb nur bei Ereignissen, die ein Bankkonto, einen Einsatz, eine Anwendung bzw. angesprochene Personen mitbringen (Buchungsanträge, Einsätze, Materialbörse, Kontolöschung, verbundene Anwendungen); an einer Auftrags-Regel treffen sie niemanden.
 
 Mit **Speichern** sicherst du die Regel, **Abbrechen** verwirft die Eingaben.
 

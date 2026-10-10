@@ -115,6 +115,10 @@ Bei deinem eigenen Gesuch hast du zwei Aktionen:
 - **Gesuch bearbeiten** — passt Menge, Mindestqualität und Beschreibung an (das gesuchte Material/Item selbst bleibt fest).
 - **Gesuch zurückziehen** — nimmt das Gesuch nach einer Rückfrage von der Börse; es ist danach nicht mehr öffentlich sichtbar.
 
+## Benachrichtigungen
+
+Zieht der Anbieter ein Angebot zurück oder ist sein Bestand aufgebraucht, erfahren alle, die Interesse angemeldet haben, dass es nicht mehr verfügbar ist. Wird ein Gesuch zurückgezogen, erfahren es alle, die „Ich kann liefern“ gemeldet haben. Beide Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+
 ## Anonymität & Datenschutz
 
 - **Standort/Übergabeort** erscheinen **nirgends** in der Börse und werden auch technisch nie dorthin übertragen — sie bleiben allein in deinem Lager sichtbar.

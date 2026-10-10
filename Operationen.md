@@ -75,6 +75,11 @@ Für Mitglieder gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
 - **Operation** = strategische Klammer **plus** gemeinsame Finanzen/Auszahlung über mehrere Einsätze.
 - **Einsatz** = ein konkreter, planbarer Einsatz mit Teilnehmern, Schiffen und Zeitfenster (eigene Finanz-Einträge, die in die Operation einfließen).
 
+## Benachrichtigungen zur Operation
+
+- **Auszahlung ausgezahlt:** Wird deine Auszahlung als ausgezahlt markiert, erfährst du es — mit Betrag, Spende und Gebühr. Nimmt jemand die Markierung zurück, verschwindet die Meldung wieder.
+- **Operation abgeschlossen:** Schließt jemand die Operation ab, erfahren die Einsatzmanager und Offiziere der Einheit, dass die Auszahlung fällig ist, mit Gesamt- und offenem Betrag; die Meldung verschwindet mit der letzten Auszahlung. Siehe [Benachrichtigungen](Benachrichtigungen).
+
 ## Wer darf was?
 
 | Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |

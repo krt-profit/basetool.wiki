@@ -123,6 +123,17 @@ Jede Zeile zeigt links das Datum (Wochentag, Tag, Monat), dann Name, **Treffen T
 
 Abgeschlossene/abgebrochene Einsätze tauchen nie auf, auch nicht mit Zukunfts-Startzeit. Steht in den nächsten 7 Tagen nichts an, zeigt der Bereich einen entsprechenden Hinweis.
 
+## Benachrichtigungen zum Einsatz
+
+Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)):
+
+- **Verschoben, abgesagt, gelöscht:** Teilnehmer erfahren es, wenn Treffzeit oder geplanter Start sich ändern, der Einsatz abgesagt oder gelöscht wird. Es bleibt immer nur die letzte Änderung stehen.
+- **Erinnerung:** 24 Stunden und eine Stunde vor dem Treffen, mit Zeit, Treffpunkt und deiner geplanten Funktion.
+- **Check-in offen:** Sobald der Einsatz auf „Aktiv“ geht, bekommen alle, die noch nicht eingecheckt sind, den Hinweis — ein später Check-in verringert deinen Auszahlungsanteil.
+- **Hinzugefügt / entfernt:** Wer jemand anderen einträgt oder entfernt, benachrichtigt ihn.
+- **Verantwortung:** Wirst du Besitzer, Co-Manager, Partyleiter oder Verantwortlicher einer Einheit, erfährst du es.
+- **Für die Einsatzleitung:** Springt ein Teilnehmer mit Platz oder Funktion ab, oder ein Einsatz wird nie beendet, melden sich Besitzer und Co-Manager.
+
 ## Wer darf was?
 
 | Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |

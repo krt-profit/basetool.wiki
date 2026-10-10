@@ -103,6 +103,10 @@ Kennst du eine Anwendung nicht, trennst du sie am besten gleich und sagst einem 
 
 Verlässt du die Organisation oder wird dein Konto deaktiviert, beendet das Basetool den Zugang aller verbundenen Anwendungen automatisch.
 
+## Benachrichtigungen
+
+Sperrt ein Admin eine Anwendung, die du verbunden hast, hebt er ihre Mindestversion an, entzieht er ihr eine Fähigkeit oder schaltet er den ganzen Austausch ab, bekommst du eine Meldung — und eine weitere, wenn sie wieder aktiv ist. Die Meldungen nennen den Namen, unter dem die Anwendung in der Registry steht. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+
 ## Für Admins
 
 Welche Anwendungen überhaupt zugelassen sind, legt die Administration fest: [Administration → Verbundene Anwendungen](Administration#verbundene-anwendungen).

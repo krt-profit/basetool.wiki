@@ -268,6 +268,10 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 
 Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch, Admins org-übergreifend. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
+## Benachrichtigungen
+
+Bucht jemand anderes — etwa ein Logistiker — Bestand von dir aus oder verkauft ihn, bekommst du eine Meldung mit Material, Menge, Qualität und Lagerort. Eigene Aktionen melden nichts. Umbuchungen auf ein anderes Mitglied haben ihre eigene Meldung (siehe [Benachrichtigungen](Benachrichtigungen)); jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
+
 ## Verbundene Anwendungen
 
 Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu lesen oder zu ändern, gleicht sie **alles ab, was du hältst** – deine persönlichen Einträge und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, so wie „Mein Lager" sie zeigt. Bestand anderer Mitglieder fasst sie nicht an.

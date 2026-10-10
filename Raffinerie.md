@@ -179,6 +179,10 @@ Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht im **„�
 
 Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Umrechnung rundet je nach Systemeinstellung **auf** („Aufrunden (Ceil)") oder **ab** („Abrunden (Floor)"). Konfiguration durch Admins unter [Administration → Systemeinstellungen](Administration#systemeinstellungen).
 
+## Benachrichtigungen zur Raffinerie
+
+Ist die Laufzeit eines offenen Auftrags abgelaufen, bekommt sein Besitzer genau einmal die Meldung „Raffinerieauftrag abholbereit“ (mit Raffinerie und Ausbeute). Änderst du Start oder Dauer, beginnt das Warten von vorn. Änderst, stornierst oder lagerst du einen fremden Auftrag ein, erfährt es der Besitzer; wurde die Ausbeute auf ein anderes Mitglied gebucht, erfährt auch dieses davon. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+
 ## Wer darf was?
 
 | Aktion | Mitglied | Logistiker | Offizier | Admin |

@@ -294,6 +294,10 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 - Über **„Eintragen"** (je Materialzeile — bei Item-Aufträgen in der Spalte *Eingetragen*, bei Material-Aufträgen in der Spalte *Offen*) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
 - **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel, der Logistiker bzw. Lead/Offizier des bearbeitenden SK sowie ein Admin.
 
+## Benachrichtigungen zum Auftrag
+
+Neben der Meldung über einen neuen Auftrag (siehe [Benachrichtigungen](Benachrichtigungen)) meldet das Tool: wenn ein Auftrag an eine andere Einheit übergeben wird (an die neue Einheit), wenn ein Auftrag abgeschlossen, abgelehnt oder gelöscht wird (an die anfragende Einheit), wenn du einem Auftrag zugewiesen wirst und wenn eine Material-Zusage von dir automatisch zurückgezogen wird. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
+
 ## Live-Aktualisierung
 
 Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
