@@ -10,6 +10,12 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 ---
 
+> **Wichtig, 13.10.2026: Update auf 0.6.1 erforderlich.** Ältere Versionen zeigen jetzt „Update
+> erforderlich“. Der Server führt Auszahlungspräferenz und Blueprint-Freigabe seit diesem Tag
+> getrennt; die ältere App würde beim Speichern dieser Einstellungen einen Konflikt melden. Mit 0.6.1
+> speichern Auszahlungspräferenz, Blueprint-Freigabe und RSI-Handle wieder jeweils für sich.
+> Obtainium bietet das Update von selbst an; sonst die APK von der Release-Seite installieren.
+
 > **Wichtig, 25.09.2026: Update auf 0.3.1 erforderlich.** Ältere Versionen zeigen jetzt „Update
 > erforderlich“. Mit 0.3.1 können Einsatzleitungen wieder Mitglieder zu einem Einsatz hinzufügen,
 > und ein Speichern wird bei einem Verbindungsabbruch nicht mehr heimlich doppelt gesendet.
