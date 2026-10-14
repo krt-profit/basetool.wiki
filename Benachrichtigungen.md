@@ -51,7 +51,7 @@ Diese Auslöser sind aktuell eingebaut (die Regeln dahinter sind admin-editierba
 | **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
 | **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
 | **Spende zugesagt** ([Bedarf & Spenden](Bedarf-und-Spenden)) | Die Leitung und die Logistiker der empfangenden Einheit — ohne den Spender. Verschwindet, sobald die Zusage erhalten, abgelehnt oder zurückgezogen ist |
-| **Spende erhalten** | Der **Spender**, auch bei einer anonymen Spende |
+| **Spende erhalten** | Der **Spender** |
 | **Spende abgelehnt** | Der **Spender**, mit dem Ablehnungsgrund |
 | **Zukauf freigegeben** ([Ankauf](Ankauf)) | Die aktiven Handelsbeauftragten, wenn eine Einheit einen Bedarf zum Zukauf freigibt. Verschwindet, sobald der Bedarf erfüllt oder zurückgezogen ist. Als einziger Ankauf-Hinweis stummschaltbar |
 | **Lieferung erfasst** | Die Leitung und die Logistiker der empfangenden Einheit; verschwindet mit der Entscheidung |

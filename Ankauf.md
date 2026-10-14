@@ -11,14 +11,14 @@ Das Geld kommt von der [Kartellbank](Kartellbank): Jede Zahlung ist ein ganz nor
 | **Handelsbeauftragter** (bestellt, nicht abgelaufen) | Partner anlegen und pflegen, Geschäfte anlegen, Mittel anfordern, Lieferungen erfassen und abschließen, abrechnen — jeweils nur für deine **eigenen** Geschäfte |
 | **Ehemaliger HB** | deine laufenden Geschäfte lesen, zu Ende liefern und **abrechnen**; neue Geschäfte oder Mittel nicht |
 | **Leiter oder Logistiker der Einheit** | Geschäfte deiner Einheit lesen, **Lieferungen annehmen oder ablehnen**, den Ankauf für deine Einheit pausieren |
-| **Bereichsleitung, Organisationsleitung, Admin** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, global pausieren |
+| **Bereichsleiter oder Bereichskoordinator eines Ankauf-Bereichs, Organisationsleitung, Admin** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, global pausieren — **Bereichsoperatoren nicht** |
 | **Bankmitarbeiter** | Geschäfte lesen (ohne Partner-Notizen) und die Anträge wie gewohnt bestätigen |
 
-Der Ankauf wird von **Admins** eingeschaltet; sie legen auch das **Finanzierungskonto**, das **Monatslimit**, den **Budgetdeckel**, die **Abrechnungsfrist**, die **erlaubten Qualitätsstufen** und die **Risikoklassen** fest (*Administration → Ankauf*).
+Der Ankauf wird von **Admins** eingeschaltet; sie legen auch fest, **welche Bereiche** Handelsbeauftragte einsetzen dürfen (standardmäßig der Bereich Profit), und das **Finanzierungskonto**, das **Monatslimit**, den **Budgetdeckel**, die **Abrechnungsfrist**, die **erlaubten Qualitätsstufen** und die **Risikoklassen** fest (*Administration → Ankauf*).
 
 ## Handelsbeauftragte
 
-Unter **Handelsbeauftragte** (nur für Bereichs- und Organisationsleitung sowie Admins) bestellst du ein Mitglied, optional mit **Enddatum** und **persönlichem Monatslimit**, und widerrufst die Bestellung wieder. Die Bestellung gilt sofort und endet sofort — es ist keine Rolle in Keycloak. Das Mitglied wird benachrichtigt.
+Unter **Handelsbeauftragte** (nur für Bereichsleiter und Bereichskoordinatoren der **Ankauf-Bereiche**, die Organisationsleitung und Admins) bestellst du ein Mitglied, optional mit **Enddatum** und **persönlichem Monatslimit**, und widerrufst die Bestellung wieder. Die Bestellung gilt sofort und endet sofort — es ist keine Rolle in Keycloak. Das Mitglied wird benachrichtigt.
 
 ## Partner
 

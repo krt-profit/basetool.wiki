@@ -25,12 +25,12 @@ Sieht die Einheit auch einen **Ankauf** vor, trägt der Bedarf zusätzlich einen
 ## Eine Spende anmelden
 
 1. In **Bedarf** bei einem offenen Bedarf **Spende anmelden** wählen — oder in **Meine Spenden** ohne Bedarf eine Einheit, ein Material und eine Menge angeben.
-2. Menge und Qualität eintragen. Mit **Anonym** sieht die empfangende Einheit deinen Namen nicht.
+2. Menge und Qualität eintragen. Die empfangende Einheit sieht deinen Namen — sie muss ja wissen, von wem sie das Material im Spiel bekommt.
 3. Die Zusage steht jetzt als **zugesagt** in *Meine Spenden*. Die Leitung und die Logistiker der Einheit bekommen eine Benachrichtigung.
 
 Passt die Qualität nicht zur Stufe des Bedarfs, lehnt die Seite die Zusage mit einer Meldung ab.
 
-Eine Zusage **aus einer Lagerzeile** startest du in **Mein Lager** mit dem Symbol **Spenden** der Zeile: Einheit wählen, Menge bis zum freien Rest eintragen, optional anonym. Die Menge wird dort reserviert und die Zeile zeigt den Chip **Zugesagt**; bis zum Empfang kannst du sie nicht verkaufen, ausbuchen, umbuchen oder ein zweites Mal zusagen. Zurückziehen, Ablehnen oder Empfang geben die Reservierung wieder frei.
+Eine Zusage **aus einer Lagerzeile** startest du in **Mein Lager** mit dem Symbol **Spenden** der Zeile: Einheit wählen, Menge bis zum freien Rest eintragen. Die Menge wird dort reserviert und die Zeile zeigt den Chip **Zugesagt**; bis zum Empfang kannst du sie nicht verkaufen, ausbuchen, umbuchen oder ein zweites Mal zusagen. Zurückziehen, Ablehnen oder Empfang geben die Reservierung wieder frei.
 
 ## Eine Spende entgegennehmen
 
@@ -38,7 +38,7 @@ Unter **Eingehende Spenden** sieht die Einheit ihre Zusagen. Pro Zusage:
 
 - **Empfangen** — die erhaltene Menge (bis zur zugesagten) und den Lagerort angeben. Die Menge wandert im selben Schritt ins Lager der Einheit und zählt auf den Bedarf. Weniger als zugesagt ergibt **teilweise erhalten**.
 - **Ablehnen** — mit einem Grund (falsches Item, nicht mehr gebraucht, Qualität zu niedrig, Spender nicht erreichbar, sonstiges). Der Spender wird benachrichtigt.
-- **Erfassen** — eine bereits übergebene Spende nachtragen, ohne dass vorher eine Zusage bestand; den Spender wählst du aus der Mitgliedersuche (oder lässt ihn leer), auf Wunsch anonym.
+- **Erfassen** — eine bereits übergebene Spende nachtragen, ohne dass vorher eine Zusage bestand; den Spender wählst du aus der Mitgliedersuche (oder lässt ihn leer).
 
 Der Spender wird benachrichtigt, wenn seine Spende **erhalten** oder **abgelehnt** wurde.
 
