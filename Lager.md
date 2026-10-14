@@ -288,3 +288,4 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 - Sinkt die Menge eines Eintrags (Ausbuchen, Umbuchen, Ändern) unter die Summe seiner zugeordneten Mengen, wird die Aktion abgelehnt — reduziere dann zuerst die betroffenen Zuordnungen.
 - Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 - Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint der Hinweis „Konflikt: Jemand war schneller" — über **„Aktuelle Werte laden"** holst du den aktuellen Stand.
+- Ist [Bedarf & Spenden](Bedarf-und-Spenden) eingeschaltet, hat jede Zeile das Symbol **Spenden**. Eine zugesagte Menge zeigt der Chip **Zugesagt** und ist bis zum Empfang, zur Ablehnung oder zum Zurückziehen reserviert: Sie lässt sich nicht verkaufen, ausbuchen, umbuchen oder erneut zusagen.

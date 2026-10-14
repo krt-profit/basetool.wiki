@@ -213,6 +213,10 @@ Anonymisierung. Daten Dritter sind einem Administrator nicht eher zugänglich al
 selbst. Mehr: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz) und
 [Administration](Administration#datenschutz).
 
+## Bedarf & Spenden und Ankauf
+
+[Bedarf & Spenden](Bedarf-und-Spenden) und [Ankauf](Ankauf) folgen **keiner Keycloak-Rolle**, sondern der Einheit und der Bestellung: Leitung und Logistiker einer Einheit pflegen deren Bedarfe, nehmen Spenden und Lieferungen an. **Handelsbeauftragte** werden von der Bereichs- oder Organisationsleitung (oder einem Admin) im Basetool bestellt — mit optionalem Enddatum und persönlichem Monatslimit — und verlieren die Fähigkeit mit dem Widerruf oder dem Ablauf sofort, ohne neue Anmeldung. Ein ehemaliger Handelsbeauftragter behält Lesezugriff auf seine laufenden Geschäfte und rechnet sie ab. Partner-Notizen sehen nur Handelsbeauftragte und die Leitung, nie die Bank oder die annehmende Einheit.
+
 ## Default-Rolle
 
 Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passende Rolle wird abgewiesen („Keine Rolle vergeben"), bis ein Admin eine Rolle vergibt. Ein Admin vergibt die richtige Rolle und die Org-Einheit, damit du loslegen kannst. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.

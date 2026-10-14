@@ -15,6 +15,8 @@
 - [Hangar](Hangar)
 - [Lager](Lager)
 - [Materialbörse](Materialboerse)
+- [Bedarf & Spenden](Bedarf-und-Spenden)
+- [Ankauf](Ankauf)
 - [Raffinerie](Raffinerie)
 - [Warenaufträge](Warenauftraege)
 - [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
