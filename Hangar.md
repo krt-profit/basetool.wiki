@@ -15,7 +15,7 @@ Beide Tabs haben eine eigene Adresse (`/hangar` und `/hangar/squadron`), alte Li
 
 Jede Zeile zeigt:
 
-- **Schiff** — den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"),
+- **Schiff** — links ein Kästchen zum Markieren, daneben den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"),
 - **Standort**,
 - **Versicherung** als Chip: **LTI**, **Keine** oder die Laufzeit, z. B. **„6 Mon."**,
 - **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**,
@@ -43,6 +43,16 @@ Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkop
 Über das Personen-Symbol **„Einheit ändern"** einer Zeile buchst du ein eigenes Schiff nachträglich auf eine andere Org-Einheit um. Zur Wahl stehen **„Keine Einheit"** und alle Org-Einheiten, in denen du **direkt** Mitglied bist (Staffel, Spezialkommando, Bereich, Organisationsleitung). Nach dem Speichern zeigt die Zeile sofort die neue Einheit, und das Schiff erscheint im Tab „Org-Einheit" dieser Einheit; mit „Keine Einheit" verschwindet es dort wieder. Das ist z. B. nötig, wenn eine [verbundene Anwendung](Verbundene-Anwendungen) ein Schiff ohne Einheit angelegt hat, weil du mehreren Einheiten angehörst.
 
 Die Einheit wird getrennt vom übrigen Schiff gespeichert: Ändert jemand parallel Name, Ort oder Fitted-Status desselben Schiffs, gibt es **keinen** Konflikt. Nur zwei gleichzeitige Einheiten-Änderungen am selben Schiff melden einen Konflikt. Deine anderen geöffneten Hangar-Seiten aktualisieren sich ohne Reload.
+
+### Mehrere Schiffe auf einmal
+
+Willst du viele Schiffe umbuchen – etwa nachdem eine verbundene Anwendung deine ganze Flotte ohne Einheit angelegt hat –, markierst du sie über die Kästchen links in den Zeilen. Das Kästchen im Tabellenkopf markiert alle Schiffe der angezeigten Seite. Sobald etwas markiert ist, erscheint unter der Liste eine Leiste mit der Anzahl, **„Auswahl aufheben"** und **„Einheit ändern"**.
+
+„Einheit ändern" öffnet denselben Dialog wie die Zeilenaktion und nennt die Zahl der markierten Schiffe. Haben alle dieselbe Einheit, ist sie schon ausgewählt, sonst „Keine Einheit". Nach dem Speichern zeigen alle Zeilen sofort ihre neue Einheit, und eine Meldung sagt, wie viele Schiffe umgebucht wurden und wie viele schon in dieser Einheit waren (die werden übersprungen).
+
+- Markiert bleiben nur Schiffe, die du gerade siehst: Suchen, Filtern oder Blättern hebt die Markierung der übrigen auf.
+- Gehört ein markiertes Schiff nicht (mehr) dir, wird die ganze Aktion abgelehnt und nichts geändert.
+- Hast du ein Schiff schon vorher im Einzel-Dialog geöffnet, meldet dieser nach einer Mehrfach-Änderung einen Konflikt – lade dann die aktuellen Werte.
 
 ## Suchen, Filtern, Sortieren und Blättern
 
@@ -148,6 +158,7 @@ Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zie
 | Eigenen Hangar ansehen & pflegen | x | x | x |
 | Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x | x |
 | Einheit eines eigenen Schiffs ändern (auf eine eigene Einheit oder keine) | x | x | x |
+| Einheit mehrerer eigener Schiffe auf einmal ändern (Auswahlleiste) | x | x | x |
 | Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x | x |
 | Besitzer je Schiffstyp aufklappen | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | x |
