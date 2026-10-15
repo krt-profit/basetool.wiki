@@ -51,6 +51,8 @@ Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann d
 - **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt. Solange die [Markierung „gestohlen"](Lager#markierung-gestohlen) noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
 - **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren – aber nur, soweit die Menge am neuen Ort den Abgang vollständig deckt.
 
+Eine Anwendung mit der Berechtigung „Schiffe im Hangar lesen" sieht deine **eigenen** Schiffe mit den Angaben aus dem Hangar, auch die Einheit, der ein Schiff zugeordnet ist (Name, Kürzel und Art). Ordnest du ein Schiff einer anderen Einheit zu oder wird seine Einheit umbenannt, bekommt die Anwendung das beim nächsten Abgleich mit. Kaufdaten sieht sie nie.
+
 Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine **eigenen** Schiffe ab:
 
 - Beim ersten Abgleich **ordnet sie ihre Schiffe deinen vorhandenen zu**, bevor sie neue anlegt. Jede Installation macht das für sich, damit sich zwei Geräte nicht in die Quere kommen.
