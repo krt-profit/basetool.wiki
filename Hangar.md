@@ -127,7 +127,7 @@ Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt 
 
 ## Benachrichtigungen
 
-Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls; eine schon geöffnete Seite „Meine Schiffe" zeigt eine solche Änderung erst nach dem nächsten Laden. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls – auch wenn dabei die Einheit eines deiner Schiffe geändert wird; bei mehreren Schiffen auf einmal bekommst du eine einzige Sammelmeldung mit der Anzahl. Eine schon geöffnete Seite „Meine Schiffe" zeigt eine solche Änderung erst nach dem nächsten Laden. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Wer darf was?
 

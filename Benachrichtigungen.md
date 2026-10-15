@@ -96,7 +96,8 @@ Diese Auslöser sind aktuell eingebaut:
 | **Dein Schiff wurde einem Einsatz zugeteilt** | Der **Besitzer** des Schiffs, wenn jemand anderes es einer Einheit zuteilt — mit Einsatz, Einheit und Start. Wird das Schiff wieder abgezogen, verschwindet die Meldung. |
 | **Schiff fällt aus einem geplanten Einsatz** | Die **Einsatzleitung** und der **Verantwortliche der Einheit**, wenn ein zugeteiltes Schiff gelöscht wird und der Einsatz noch nicht beendet ist — mit Schiffstyp (nie dem Namen des Schiffs). |
 | **Ausgerüstet-Markierungen zurückgesetzt** | Jeder **Besitzer**, dessen Schiffe zurückgesetzt wurden — mit der Anzahl. |
-| **Hangar oder Blueprints ohne dein Zutun geändert** | Das **Mitglied**, dessen Hangar oder Blueprints ohne sein Zutun geändert, importiert oder geleert wurden — bei „alle Blueprints geleert“ mit dem Hinweis, sie neu zu importieren oder zu synchronisieren. |
+| **Hangar oder Blueprints ohne dein Zutun geändert** | Das **Mitglied**, dessen Hangar oder Blueprints ohne sein Zutun geändert, importiert oder geleert wurden — bei „alle Blueprints geleert“ mit dem Hinweis, sie neu zu importieren oder zu synchronisieren. Dazu zählt auch, wenn die Einheit eines Schiffs geändert wird. |
+| **Einheit mehrerer Schiffe geändert** | Das **Mitglied**, bei dem die Einheit mehrerer Schiffe in einem Schritt geändert wurde — eine einzige Meldung mit der Anzahl. |
 | **Verbundene Anwendung gesperrt / wieder aktiv** | Alle, die die Anwendung verbunden haben — mit dem Namen aus der Registry. „Wieder aktiv“ ersetzt „gesperrt“. |
 | **Verbundene Anwendung muss aktualisiert werden** | Alle, die die Anwendung verbunden haben, wenn die Mindestversion angehoben wird — mit der Version. |
 | **Verbundener Anwendung wurde eine Fähigkeit entzogen** | Alle, die die Anwendung verbunden haben — mit den entzogenen Fähigkeiten. |
