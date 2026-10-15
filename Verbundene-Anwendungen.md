@@ -67,6 +67,12 @@ Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organis
 - Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also zu mindestens einer profit-berechtigten Einheit gehörst. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verliert deine Einheit die Profit-Berechtigung, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
 
+Eine Anwendung mit der Berechtigung „Eigene Einheiten lesen" sieht, **welchen Einheiten du direkt angehörst** – Staffel, Sonderkommando, Bereich oder Organisationsleitung, jeweils mit Name, Kürzel und Art. So kann sie dir die Einheiten zur Auswahl anbieten, etwa wenn du ein Schiff einer Einheit zuordnen willst:
+
+- Sie sieht nur Einheiten, in denen du selbst Mitglied bist; Einheiten unterhalb einer Einheit, die du leitest, gehören nicht dazu.
+- Sie sieht keine anderen Mitglieder und nicht, welche Rolle du in einer Einheit hast.
+- Gehörst du keiner Einheit an, bekommt sie eine leere Liste.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Große Änderungen bestätigen
