@@ -78,6 +78,17 @@ Eine Anwendung mit der Berechtigung „Eigene Einheiten lesen" sieht, **welchen 
 
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
+## Deinen Namen zurückhalten
+
+Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten. Eine Ausnahme ist geplant: Logistiker und Leitungen einer Einheit sollen den **gemeinsamen Lagerbestand ihrer Einheit** in einer dafür zugelassenen Anwendung pflegen können, so wie im Globalen Lager im Web. Dort sähen sie bei den geteilten Posten, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, und **deine Notiz** zum Posten, und du stündest in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+
+Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
+
+- Deine geteilten Posten erscheinen dort **ohne Namen und ohne Notiz**; sie zählen aber weiter zum Bestand der Einheit und lassen sich weiter buchen.
+- Du stehst **nicht in der Mitgliederliste** der Anwendung, und niemand kann dich dort als Inhaber auswählen.
+
+Der Schalter ist zu Beginn aus und gehört zu deinem [Datenexport](Meine-Daten-und-Datenschutz). Im Web siehst du und sehen die Logistiker deiner Einheit alles wie bisher.
+
 ## Große Änderungen bestätigen
 
 Will eine Anwendung auf einmal viele Einträge entfernen, zeigt sie dir einen Link. Er öffnet die Seite **„Große Änderung bestätigen"**:
