@@ -6,10 +6,7 @@ Die Sidebar-Gruppe **Handel** bündelt drei Werkzeuge rund um Materialien und Pr
 
 Katalogliste aller bekannten Materialien (Erze, Komponenten, Trade Goods, …) als Karten. Je Material: Name und die Eckpreise **„Min. Einkaufspreis"** / **„Max. Verkaufspreis"**; ein Warnsymbol markiert illegale bzw. flüchtige Materialien (Tooltip beim Überfahren). Das Suchfeld **„Material suchen..."** filtert die Karten sofort. Klick auf ein Material öffnet die **Material-Detailseite** mit allen Preisen je Terminal.
 
-Standardmäßig sind die Einträge nach den admin-gepflegten **Material-Kategorien** gruppiert (unsortierte Einträge unter "Unsortiert"). Über den Schalter **„Nach Kategorie gruppieren"** kannst du die Gruppierung abschalten und stattdessen eine flache, alphabetisch nach Materialname sortierte Liste sehen. Die Wahl wird pro Browser gemerkt und nur lokal angewendet — sie ändert keine Daten.
-
-Die Pflege der Stammdaten erfolgt im [Admin-Bereich](Administration#materialien).
-
+Standardmäßig sind die Einträge nach den **Material-Kategorien** gruppiert (unsortierte Einträge unter "Unsortiert"). Über den Schalter **„Nach Kategorie gruppieren"** kannst du die Gruppierung abschalten und stattdessen eine flache, alphabetisch nach Materialname sortierte Liste sehen. Die Wahl wird pro Browser gemerkt und nur lokal angewendet — sie ändert keine Daten.
 ### Material-Detailseite
 
 Die Detailansicht eines einzelnen Materials, erreichbar per Klick auf einen Eintrag der Material-Übersicht (oder über den verlinkten Materialnamen in der Profitberechnung). Oben führt **„← Material-Übersicht"** zurück. Neben dem Namen stehen Chips für die **Kategorie** und die Kennzeichen — **„Illegales Material"** rot, die beiden **„Flüchtiges Material"**-Hinweise gelb. Darunter eine optionale Beschreibung und vier Kennzahlen:
@@ -70,6 +67,6 @@ Nicht hier, sondern beim einzelnen Warenauftrag findest du die **Materialsammel�
 
 ---
 
-Die UEX-Preise werden automatisch einmal täglich abgeglichen; ein Admin sieht den Stand und kann unter [Administration → UEX-Daten](Administration#uex-daten) nachsteuern. Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
+Die UEX-Preise werden automatisch einmal täglich abgeglichen. Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 
-Verwandte Seiten: [Persönliches Inventar](Persoenliches-Inventar) · [Warenaufträge](Warenauftraege) · [Administration](Administration). Die vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Verwandte Seiten: [Persönliches Inventar](Persoenliches-Inventar) · [Warenaufträge](Warenauftraege). Die vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

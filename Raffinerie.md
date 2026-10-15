@@ -144,7 +144,7 @@ Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du d
 - **Menge** — die einzulagernde Menge. Die Einheit (Stück oder SCU) richtet sich nach dem Material; bei SCU bekommst du den passenden SCU-Hinweis eingeblendet.
 - **Qualität** — Qualitätswert (0–1000).
 - **Lagerort** — wohin das Material gebucht wird.
-- **Mitglied** — auf wessen Inventar die Buchung läuft. Ein **anderes** Mitglied auswählen dürfen nur Logistiker (sowie Offiziere und Admins); allen anderen zeigt das Feld unveränderlich den eigenen Namen. Sonst ließen sich beliebige Mengen in fremde Bestände buchen.
+- **Mitglied** — auf wessen Inventar die Buchung läuft. Ein **anderes** Mitglied auswählen dürfen nur Logistiker (sowie Offiziere); allen anderen zeigt das Feld unveränderlich den eigenen Namen. Sonst ließen sich beliebige Mengen in fremde Bestände buchen.
 - **Org-Einheit** — in welche Org-Einheit (Staffel oder SK) eingelagert wird; vorbelegt mit der Org-Einheit des Auftrags.
 - **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
 - **Als persönlichen Eintrag einlagern** — bucht diese Zeile direkt in den **privaten** Bestand des gewählten Mitglieds statt ins geteilte Staffellager (siehe unten).
@@ -177,7 +177,7 @@ Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht im **„�
 
 ## Rundungsverhalten (Units → SCU)
 
-Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Umrechnung rundet je nach Systemeinstellung **auf** („Aufrunden (Ceil)") oder **ab** („Abrunden (Floor)"). Konfiguration durch Admins unter [Administration → Systemeinstellungen](Administration#systemeinstellungen).
+Die Raffinerie rechnet in *Units*, das Lager in *SCU*. Die Umrechnung rundet je nach Systemeinstellung **auf** („Aufrunden (Ceil)") oder **ab** („Abrunden (Floor)").
 
 ## Benachrichtigungen zur Raffinerie
 
@@ -185,12 +185,12 @@ Ist die Laufzeit eines offenen Auftrags abgelaufen, bekommt sein Besitzer genau 
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Logistiker | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|
-| Auftrag ansehen | x | x | x | x |
-| Eigene Aufträge anlegen / bearbeiten / abschließen | x | x | x | x |
-| Auftrag aus Screenshot vorausfüllen (Import-Entwurf) | x | x | x | x |
-| Aufträge der Org-Einheit verwalten / für andere anlegen | | x | x | x |
-| Ausbeute auf **ein anderes Mitglied** einlagern | | x | x | x |
+| Aktion | Mitglied | Logistiker | Offizier |
+|---|:-:|:-:|:-:|
+| Auftrag ansehen | x | x | x |
+| Eigene Aufträge anlegen / bearbeiten / abschließen | x | x | x |
+| Auftrag aus Screenshot vorausfüllen (Import-Entwurf) | x | x | x |
+| Aufträge der Org-Einheit verwalten / für andere anlegen | | x | x |
+| Ausbeute auf **ein anderes Mitglied** einlagern | | x | x |
 
 Den Screenshot-Import darf jedes angemeldete Mitglied nutzen — er erzeugt nur einen Entwurf, keine gespeicherten Daten. Bearbeiten, abbrechen und ins Lager buchen darf neben dem Besitzer des Auftrags auch ein Logistiker. Die maßgebliche Rollen-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.

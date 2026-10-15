@@ -1,6 +1,6 @@
 # Ankauf
 
-Sidebar → *Beschaffung* → **Ankauf** — hier kaufen die **Handelsbeauftragten** (HB) Material für einen Bedarf bei **externen Partnern** ein. Der Bereich ist ein Schalter der Administration: solange er **aus** ist, erscheint der Eintrag nicht in der Sidebar. Er setzt [Bedarf & Spenden](Bedarf-und-Spenden) voraus: gekauft wird nur für einen Bedarf, dessen Einheit den **Zukauf** freigegeben hat.
+Sidebar → *Beschaffung* → **Ankauf** — hier kaufen die **Handelsbeauftragten** (HB) Material für einen Bedarf bei **externen Partnern** ein. Solange der Bereich **ausgeschaltet** ist, erscheint der Eintrag nicht in der Sidebar. Er setzt [Bedarf & Spenden](Bedarf-und-Spenden) voraus: gekauft wird nur für einen Bedarf, dessen Einheit den **Zukauf** freigegeben hat.
 
 Das Geld kommt von der [Kartellbank](Kartellbank): Jede Zahlung ist ein ganz normaler **Auszahlungsantrag** vom Finanzierungskonto an den HB. Die Ware geht nach der Übergabe über die annehmende Einheit ins **Einheitenlager**.
 
@@ -11,14 +11,12 @@ Das Geld kommt von der [Kartellbank](Kartellbank): Jede Zahlung ist ein ganz nor
 | **Handelsbeauftragter** (bestellt, nicht abgelaufen) | Partner anlegen und pflegen, Geschäfte anlegen, Mittel anfordern, Lieferungen erfassen und abschließen, abrechnen — jeweils nur für deine **eigenen** Geschäfte |
 | **Ehemaliger HB** | deine laufenden Geschäfte lesen, zu Ende liefern und **abrechnen**; neue Geschäfte oder Mittel nicht |
 | **Leiter oder Logistiker der Einheit** | Geschäfte deiner Einheit lesen, **Lieferungen annehmen oder ablehnen**, den Ankauf für deine Einheit pausieren |
-| **Bereichsleiter oder Bereichskoordinator eines Ankauf-Bereichs, Organisationsleitung, Admin** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, global pausieren — **Bereichsoperatoren nicht** |
+| **Bereichsleiter oder Bereichskoordinator eines Ankauf-Bereichs, Organisationsleitung** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, global pausieren — **Bereichsoperatoren nicht** |
 | **Bankmitarbeiter** | Geschäfte lesen (ohne Partner-Notizen) und die Anträge wie gewohnt bestätigen |
-
-Der Ankauf wird von **Admins** eingeschaltet; sie legen auch fest, **welche Bereiche** Handelsbeauftragte einsetzen dürfen (standardmäßig der Bereich Profit), und das **Finanzierungskonto**, das **Monatslimit**, den **Budgetdeckel**, die **Abrechnungsfrist**, die **erlaubten Qualitätsstufen** und die **Risikoklassen** fest (*Administration → Ankauf*).
 
 ## Handelsbeauftragte
 
-Unter **Handelsbeauftragte** (nur für Bereichsleiter und Bereichskoordinatoren der **Ankauf-Bereiche**, die Organisationsleitung und Admins) bestellst du ein Mitglied, optional mit **Enddatum** und **persönlichem Monatslimit**, und widerrufst die Bestellung wieder. Die Bestellung gilt sofort und endet sofort — es ist keine Rolle in Keycloak. Das Mitglied wird benachrichtigt.
+Unter **Handelsbeauftragte** (nur für Bereichsleiter und Bereichskoordinatoren der **Ankauf-Bereiche** und die Organisationsleitung) bestellst du ein Mitglied, optional mit **Enddatum** und **persönlichem Monatslimit**, und widerrufst die Bestellung wieder. Die Bestellung gilt sofort und endet sofort — es ist keine Rolle in Keycloak. Das Mitglied wird benachrichtigt.
 
 ## Partner
 
@@ -26,7 +24,7 @@ Ein **Partner** ist die Gegenpartei eines Geschäfts: eine **Organisation** oder
 
 **Mitglieder sind keine Partner**: Passt das Handle einer Einzelperson zu einem Konto (Benutzername, Anzeigename oder RSI-Handle), lehnt der Ankauf das Geschäft ab. Gekauft wird nur von externen Quellen.
 
-Ein Admin kann das Handle und die Notizen einer Einzelperson auf Anfrage **löschen**; die Geschäfte bleiben mit einem Platzhalter erhalten.
+Das Handle und die Notizen einer Einzelperson werden auf Anfrage **gelöscht**; die Geschäfte bleiben mit einem Platzhalter erhalten.
 
 ## Ein Geschäft
 
@@ -53,7 +51,7 @@ Die Abrechnung ist nach der eingestellten Frist **fällig**. Danach erscheint da
 
 ## Pause
 
-Die Leitung einer Einheit, die Bereichs- und die Organisationsleitung und Admins können den Ankauf **pausieren** — für die ganze Organisation oder eine Einheit, mit einem Grund (Vertrauensbedenken, Budget, Zwischenfall, sonstiges). Solange er pausiert ist, können keine Mittel angefordert werden; Lieferungen, Annahme und Abrechnung laufen weiter, damit kein Geld hängen bleibt. Die HB werden benachrichtigt, und die Geschäfte-Seite zeigt ein Banner.
+Die Leitung einer Einheit sowie die Bereichs- und die Organisationsleitung können den Ankauf **pausieren** — für die ganze Organisation oder eine Einheit, mit einem Grund (Vertrauensbedenken, Budget, Zwischenfall, sonstiges). Solange er pausiert ist, können keine Mittel angefordert werden; Lieferungen, Annahme und Abrechnung laufen weiter, damit kein Geld hängen bleibt. Die HB werden benachrichtigt, und die Geschäfte-Seite zeigt ein Banner.
 
 ## Bericht
 
@@ -74,4 +72,3 @@ Deine Geschäfte und Bestellungen stehen in deinem **Datenexport**. Löschst du 
 - [Lager](Lager) — wohin die angenommene Ware kommt
 - [Benachrichtigungen](Benachrichtigungen)
 - [Rollen und Berechtigungen](Rollen-und-Berechtigungen)
-- [Administration](Administration)

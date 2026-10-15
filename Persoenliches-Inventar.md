@@ -86,13 +86,11 @@ Bewertet werden Material-Zutaten sowie handabgebaute **Stück-Zutaten** (z. B. H
 
 ### Standard-Baupläne
 
-Ein kleiner Satz Crafting-Baupläne ist auf jedem Star-Citizen-Account von Anfang an freigeschaltet (Starter-Pistole, -Gewehr, deren Magazine und die Field-Recon-Suit-Teile). Diese tauchen in keinem Import auf, also vergibt das Basetool sie automatisch an **jeden** Nutzer. Solche Standard-Baupläne kannst du **nicht entfernen** (das Papierkorb-Symbol im Detailbereich fehlt). Welche Produkte dazugehören, pflegt der Admin unter [Administration](Administration) → *Standard-Blueprints*.
-
-> Die zentrale, gesyncte Bauplan-Datenbank (welche Zutat welchen Stat liefert) pflegt der Admin unter [Administration](Administration) — das ist getrennt von deiner persönlichen Liste „freigeschalteter“ Baupläne hier.
+Ein kleiner Satz Crafting-Baupläne ist auf jedem Star-Citizen-Account von Anfang an freigeschaltet (Starter-Pistole, -Gewehr, deren Magazine und die Field-Recon-Suit-Teile). Diese tauchen in keinem Import auf, also vergibt das Basetool sie automatisch an **jeden** Nutzer. Solche Standard-Baupläne kannst du **nicht entfernen** (das Papierkorb-Symbol im Detailbereich fehlt).
 
 ### Protokoll
 
-Jede Änderung an Bauplänen wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: hinzufügen (auch mehrere auf einmal), Erwerbsdatum oder Notiz ändern, entfernen, alle entfernen, Import, die globale Freigabe und die Standard-Baupläne samt ihrer Vergabe — egal ob über die Web-Oberfläche, die App oder durch einen Admin. Der Text einer Notiz wird dabei nie mitgeschrieben, nur dass sie sich geändert hat.
+Jede Änderung an Bauplänen wird protokolliert: hinzufügen (auch mehrere auf einmal), Erwerbsdatum oder Notiz ändern, entfernen, alle entfernen, Import, die globale Freigabe und die Vergabe der Standard-Baupläne — egal ob über die Web-Oberfläche oder die App. Der Text einer Notiz wird dabei nie mitgeschrieben, nur dass sie sich geändert hat.
 
 ## Meine Blaupausen allen zur Verfügung stellen
 
@@ -110,25 +108,14 @@ Auf deinem [Profil](Erste-Schritte#dein-profil) kannst du in der Karte **„Blau
 |:----|:--------|
 | Du selbst | volle Verwaltung deiner Items und Baupläne |
 | Andere Mitglieder / Offiziere / Leitung | **kein** Zugriff auf deine privaten Einträge |
-| Admin | kann unter Administration → *Persönliche Inventare* bzw. *Pers. Blueprints (Admin)* das Inventar und die Baupläne jedes Mitglieds ansehen/pflegen (z. B. wenn ein Mitglied offline ist) — siehe [Administration](Administration) |
 
 Als **Besitzer** siehst und bearbeitest du deine eigenen Einträge immer, unabhängig von der Org-Einheit, auf die sie gebucht sind — auch nach einem Wechsel der aktiven Org-Einheit.
-
-### Admin: fremde Blueprints verwalten
-
-Über [Administration](Administration) → *Pers. Blueprints (Admin)* erreicht der Admin die Ansicht **„Admin: Blueprints"** („Verwaltung fremder Blueprints"). Dort wählt er zunächst ein **Mitglied** aus einer Liste; danach sieht er dessen Bauplan-Liste (Produkt, „Erhalten am“, Notiz) und kann sie an dessen Stelle pflegen — etwa wenn das Mitglied offline ist:
-
-- **Baupläne hinzufügen** über dieselbe Tippsuche mit Mehrfachauswahl wie in deiner eigenen Liste,
-- **JSON importieren** (gleiche Import-Vorschau wie oben),
-- eine **Notiz bearbeiten** und einen **Bauplan entfernen** (Standard-Baupläne bleiben auch hier unentfernbar).
-
-Das ist die Admin-Variante deiner eigenen Blueprint-Verwaltung; reguläre Mitglieder, Offiziere oder die Leitung haben **keinen** Zugriff auf fremde persönliche Baupläne.
 
 Die maßgebliche Rechte-Übersicht steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in <https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md>. Bei Abweichungen zählt immer der Code.
 
 ## Stammdaten
 
-Die verfügbaren Orte (Städte / Stationen) für Items kommen aus den UEX-Stammdaten — siehe [Administration](Administration).
+Die verfügbaren Orte (Städte / Stationen) für Items kommen aus den UEX-Stammdaten.
 
 ## Hinweis zu parallelen Änderungen
 

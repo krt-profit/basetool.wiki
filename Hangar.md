@@ -29,12 +29,12 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
 - **Hersteller** — filtert die Schiffstyp-Auswahl.
-- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten in [Admin → Schiffsdaten](Administration). Die Stammdaten kommen aus der UEX-Synchronisation; fehlt ein Schiffstyp, muss ein Admin ihn pflegen bzw. eine UEX-Sync anstoßen.
+- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten.
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
-- **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
+- **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
 
@@ -72,7 +72,7 @@ Rechts neben **„Schiff hinzufügen"** öffnet das Drei-Punkte-Menü (**„Weit
 
 ### Home-Location für alle setzen
 
-Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Schiffe in einem Schritt auf eine vom Admin kuratierte Home-Location um; der Dialog nennt vorher, wie viele Schiffe betroffen sind. Sind keine Home-Locations konfiguriert, weist der Dialog darauf hin („Keine Home-Locations konfiguriert. Bitte an einen Admin wenden.").
+Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Schiffe in einem Schritt auf eine der festgelegten Home-Locations um; der Dialog nennt vorher, wie viele Schiffe betroffen sind. Sind keine Home-Locations konfiguriert, weist der Dialog darauf hin („Keine Home-Locations konfiguriert. Bitte an einen Admin wenden.").
 
 ### Hangar leeren …
 
@@ -100,7 +100,7 @@ Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung
 
 ## Tab „Org-Einheit"
 
-Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere und Admins** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
+Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
 
 Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbaren** Org-Einheiten:
 
@@ -112,32 +112,6 @@ Wählst du in der Sidebar unter **„Aktive Org-Einheit"** eine einzelne Org-Ein
 
 - **Suchfeld** über der Tabelle: filtert beim Tippen serverseitig über alle sichtbaren Org-Einheiten nach Schiffstyp oder Hersteller (kein stilles Abschneiden).
 - **Seitengröße** 10 / 50 / 100 mit Blättern; Filter bleibt beim Blättern und Umstellen erhalten.
-- Ein Admin **ohne** gewählte Org-Einheit („Alle Org-Einheiten") sieht alle Org-Einheiten zusammen; ein Hinweis über der Tabelle weist darauf hin.
-
-## Schiffsdaten-Seite (Admin)
-
-Die Stammdaten hinter dem Hangar pflegst du im Admin-Bereich auf der Seite **[Schiffsdaten](Administration)** (Administration → *Stammdaten* → *Schiffsdaten*). Die Seite ist **Admins** vorbehalten. Sie zeigt zwei Abschnitte untereinander — **Schiffstypen** und **Hersteller** —, jeweils mit der Zahl der Einträge und einem Suchfeld („Nach Namen filtern..."). In der Schiffstyp-Liste steht der Hersteller unter dem Namen. Aus diesen Stammdaten speist sich die Schiffstyp- und Hersteller-Auswahl im Hangar.
-
-### Sichtbarkeit von Schiffstypen und Herstellern
-
-Je Zeile gibt es einen **Sichtbarkeits-Schalter** (**„Ausblenden" / „Einblenden"**), mit dem du einen Schiffstyp bzw. Hersteller aus der Auswahl nimmst oder wieder freigibst:
-
-- **Ausblenden** entfernt den Eintrag aus den Auswahllisten im Hangar (z. B. ein Schiffstyp, den es nicht mehr gibt), ohne ihn zu löschen. Ausgeblendete Einträge bleiben in der Tabelle stehen, werden aber **abgeblendet** dargestellt.
-- **Einblenden** macht den Eintrag wieder verfügbar.
-
-Der Schalter wirkt sofort und ohne Seiten-Reload. Die Stammdaten selbst kommen aus der UEX-Synchronisation; das Ausblenden steuert nur, was im Hangar zur Auswahl steht.
-
-## Alle Fitted-Status zurücksetzen
-
-Diese Aktion liegt **nicht** im Hangar, sondern auf der Admin-Seite **[Schiffsdaten](Administration)**: Oben rechts im Menü **„⋯"** öffnet **„Alle unfitted"** eine Rückfrage, und **„Zurücksetzen"** setzt dann **alle** Schiffe aller Spieler auf „nicht einsatzbereit" (z. B. nach einem Patch). Das Recht auf diese Aktion haben laut Rollenmatrix **Offiziere und Admins**; weil die Schiffsdaten-Seite selbst aber nur Admins offensteht, erreichst du den Button in der Oberfläche derzeit als **Admin**.
-
-## Fremde Hangars verwalten (Admin)
-
-Als normales Mitglied siehst und bearbeitest du **nur deine eigenen** Schiffe. **Admins** dürfen darüber hinaus die Schiffe **anderer Mitglieder** verwalten — also auch fremde Hangars einsehen und Schiffe daran pflegen.
-
-Dafür öffnet ein Admin in der **Mitgliederverwaltung** das Mitglied („Mitglied bearbeiten") und klickt oben rechts auf **„Hangar"**. Die Seite „Hangar von …" listet die Schiffe des Mitglieds mit denselben Spalten wie „Meine Schiffe". Über **„Schiff hinzufügen"**, das Stift-Symbol einer Zeile und **„Löschen"** im Bearbeiten-Dialog legt der Admin Schiffe an, ändert oder löscht sie; die Liste aktualisiert sich sofort. Hat das Mitglied mehrere Einheiten, muss der Admin beim Anlegen unter „Zuordnen zu" wählen, welcher Einheit das Schiff gehört. Das Mitglied bekommt zu jeder Änderung eine Benachrichtigung. Eine schon geöffnete Seite „Meine Schiffe" des Mitglieds zeigt die Änderung erst nach dem nächsten Laden.
-
-Über das Auswahlfeld **„Aktive Org-Einheit"** in der Sidebar wechselt ein Admin außerdem in den Kontext einer anderen Org-Einheit (siehe [Organisation](Organisation)). Die seitenweite „Alle unfitted"-Aktion auf der Schiffsdaten-Seite greift ebenfalls über alle Spieler hinweg.
 
 ## Cross-Org-Einheit
 
@@ -145,7 +119,7 @@ Du siehst **nie** den Hangar einer fremden Org-Einheit. Als Eigentümer siehst u
 
 ## Protokoll
 
-Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, Einheit ändern, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App, eine verbundene Anwendung oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben – bei „Einheit ändern" die alte und die neue Einheit als Art und Kennung, nicht ihr Name –, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
+Jede Änderung am Hangar wird protokolliert: Schiff anlegen, bearbeiten, Einheit ändern, löschen, Hangar leeren, Import und Home-Location — egal ob über die Web-Oberfläche, die App oder eine verbundene Anwendung. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben – bei „Einheit ändern" die alte und die neue Einheit als Art und Kennung, nicht ihr Name –, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
 
 ## Konflikte beim Speichern
 
@@ -153,23 +127,18 @@ Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt 
 
 ## Benachrichtigungen
 
-Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert ein Admin deinen Hangar, erfährst du das ebenfalls. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls; eine schon geöffnete Seite „Meine Schiffe" zeigt eine solche Änderung erst nach dem nächsten Laden. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Offizier | Admin |
-|---|:-:|:-:|:-:|
-| Eigenen Hangar ansehen & pflegen | x | x | x |
-| Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x | x |
-| Einheit eines eigenen Schiffs ändern (auf eine eigene Einheit oder keine) | x | x | x |
-| Einheit mehrerer eigener Schiffe auf einmal ändern (Auswahlleiste) | x | x | x |
-| Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x | x |
-| Besitzer je Schiffstyp aufklappen | | x | x |
-| Schiffe anderer Mitglieder verwalten | | | x |
-| Schiffsdaten-Seite öffnen / Schiffstypen & Hersteller aus-/einblenden | | | x |
-| Alle Fitted-Status zurücksetzen | | x¹ | x |
-
-¹ Das Recht auf „Alle unfitted" haben Offiziere und Admins. Der Button liegt jedoch nur auf der Schiffsdaten-Seite, und die ist Admins vorbehalten — in der Oberfläche löst die Aktion deshalb derzeit nur ein Admin aus.
+| Aktion | Mitglied | Offizier |
+|---|:-:|:-:|
+| Eigenen Hangar ansehen & pflegen | x | x |
+| Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x |
+| Einheit eines eigenen Schiffs ändern (auf eine eigene Einheit oder keine) | x | x |
+| Einheit mehrerer eigener Schiffe auf einmal ändern (Auswahlleiste) | x | x |
+| Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x |
+| Besitzer je Schiffstyp aufklappen | | x |
 
 Logistiker und Einsatz-Manager sind Mitglieder mit Zusatzrechten in anderen Bereichen; im Hangar haben sie keine über das Mitglied hinausgehenden Rechte. Maßgeblich ist immer der Code — die vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 

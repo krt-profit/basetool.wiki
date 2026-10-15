@@ -14,11 +14,7 @@ Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); 
 | **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
 | **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
 
-Ist bei einem Admin **„Alle Org-Einheiten"** gewählt, wird die Aggregation über **alle** Org-Einheiten gerechnet — die App weist über der Tabelle darauf hin.
-
 **So sind „Mein Lager" und „Globales Lager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im globalen Lager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
-
-**Globales Lager leeren** (nur Admins): Im globalen Lager löscht der Eintrag **„Globales Lager leeren"** im **„⋯"**-Menü oben rechts nach einer Sicherheitsabfrage alle geteilten Lagereinträge. Persönliche Lagereinträge bleiben erhalten. Das lässt sich nicht rückgängig machen.
 
 ## Materialien & Items: zwei Ansichten
 
@@ -122,7 +118,7 @@ Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint
 ### Beim Einbuchen: was gilt, wenn du nichts auswählst
 
 - **Nutzer zuordnen** leer („Eigener Eintrag") — der Eintrag gehört dir.
-- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus der Sidebar darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle Org-Einheiten" bzw. „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Globalen Lager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
+- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus der Sidebar darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Globalen Lager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
 - **Aufträge / Einsätze** leer — der Bestand ist frei und keinem Auftrag oder Einsatz vorgemerkt. Bei **genau einer** Zeile ohne Menge geht die ganze Menge an diesen Auftrag bzw. Einsatz. Bei **mehreren** Zeilen braucht jede eine Menge: Fehlt eine, markiert das Formular das Feld rot, zeigt „Bei mehreren Zuordnungen braucht jede eine Menge." und bucht erst, wenn du sie einträgst. Eine Zeile auf „Kein Auftrag" bzw. „Kein Einsatz" wird nicht gespeichert. Was nicht verteilt ist, bleibt frei.
 - **Zu viel verteilt** — übersteigt die Summe einer Spalte die Menge, zeigt das Formular „Zuordnung übersteigt die Menge", und das Tool lehnt die ganze Buchung ab. Derselbe Auftrag oder Einsatz darf je Buchung nur einmal vorkommen.
 - **Persönlich** — blendet beide Zuordnungsblöcke aus und leert sie; ein persönlicher Eintrag ist nie vorgemerkt.
@@ -257,16 +253,15 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Logistiker | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|
-| Lager ansehen | x | x | x | x |
-| Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x | x |
-| Einheit eigener persönlicher Einträge ändern | x | x | x | x |
-| Einträge als „gestohlen" markieren oder die Markierung aufheben (sobald freigeschaltet) | eigene | x | x | x |
-| Bestände der Org-Einheit verwalten | | x | x | x |
-| Globales Lager leeren | | | | x |
+| Aktion | Mitglied | Logistiker | Offizier |
+|---|:-:|:-:|:-:|
+| Lager ansehen | x | x | x |
+| Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x |
+| Einheit eigener persönlicher Einträge ändern | x | x | x |
+| Einträge als „gestohlen" markieren oder die Markierung aufheben (sobald freigeschaltet) | eigene | x | x |
+| Bestände der Org-Einheit verwalten | | x | x |
 
-Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch, Admins org-übergreifend. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Benachrichtigungen
 

@@ -1,6 +1,6 @@
 # Bedarf & Spenden
 
-Sidebar → *Beschaffung* → **Bedarf** und **Meine Spenden** — hier melden Einheiten, was ihnen fehlt, und Mitglieder sagen Materialspenden zu. Der Bereich ist ein Schalter der Administration: solange er **aus** ist, erscheint die Gruppe *Beschaffung* nicht in der Sidebar.
+Sidebar → *Beschaffung* → **Bedarf** und **Meine Spenden** — hier melden Einheiten, was ihnen fehlt, und Mitglieder sagen Materialspenden zu. Solange der Bereich **ausgeschaltet** ist, erscheint die Gruppe *Beschaffung* nicht in der Sidebar.
 
 Es geht um **Material, nicht um Geld**. Eine Spende bucht Bestand ins Lager der empfangenden Einheit, mehr nicht.
 
@@ -10,9 +10,9 @@ Es geht um **Material, nicht um Geld**. Eine Spende bucht Bestand ins Lager der 
 | --- | --- |
 | **Mitglied** | offene Bedarfe sehen, eine Spende anmelden (auch aus deinem eigenen Lager), eine unbestätigte Zusage zurückziehen, deine eigenen Spenden und Summen sehen |
 | **Leiter oder Logistiker einer Einheit** | Bedarfe der Einheit melden, ändern, pausieren und zurückziehen; Zusagen bestätigen oder ablehnen; erhaltene Spenden erfassen; die Statistik deiner Einheit sehen |
-| **Bereichsleitung, Organisationsleitung, Admin** | alle Bedarfe, alle Spenden mit Spender und die Statistik aller Einheiten sehen; ein Admin schaltet den Bereich ein und legt fest, welche Einheiten melden oder empfangen dürfen |
+| **Bereichsleitung, Organisationsleitung** | alle Bedarfe, alle Spenden mit Spender und die Statistik aller Einheiten sehen |
 
-Welche Einheiten Bedarf melden und welche Spenden annehmen dürfen, legt ein Admin unter **Administration → Bedarf & Spenden** fest; keine Einheit ist fest eingetragen.
+Welche Einheiten Bedarf melden und welche Spenden annehmen dürfen, ist je Einheit festgelegt; keine Einheit ist fest eingetragen.
 
 ## Bedarf
 
@@ -60,4 +60,3 @@ Deine Spenden stehen in deinem **Datenexport**. Löschst du dein Konto, bleibt d
 - [Warenaufträge](Warenauftraege) — der optionale Auftrag eines Bedarfs
 - [Benachrichtigungen](Benachrichtigungen)
 - [Rollen und Berechtigungen](Rollen-und-Berechtigungen)
-- [Administration](Administration)

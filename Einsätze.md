@@ -20,7 +20,7 @@ Einsätze gibt es nur nach der Anmeldung zu sehen (seit 06.09.2026). Was für Mi
 
 Aktive Filter stehen als Chips unter der Werkzeugleiste; ein Klick auf einen Chip entfernt diesen Filter, **„Alle zurücksetzen"** entfernt alle. Jede Zeile ist ein Link zum Einsatz und zeigt Name, Treffpunkt, Status, geplanten Start mit „in 5 Tagen"/„heute"/„läuft" und die Zahl der Anmeldungen; auf dem Smartphone wird jede Zeile zu einem zweizeiligen Eintrag. Unter der Liste steht „1–20 von 54" mit der Seiten-Navigation, die Zahl im Seitenkopf zeigt alle Treffer.
 
-Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Ist bei einem Admin **„Alle Org-Einheiten"** gewählt, gibt es zusätzlich die Spalte **Staffel** mit dem Kürzel der verantwortlichen Org-Einheit. Die aktive Org-Einheit schaltest du in der Sidebar unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
+Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Die aktive Org-Einheit schaltest du in der Sidebar unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
 ## Einsatz anlegen
 
@@ -41,7 +41,7 @@ Ein Nutzer **ohne** Staffel-/SK-Mitgliedschaft (z. B. die Bereichsleitung oder O
 - **nicht intern → für jedes Mitglied der Organisation sichtbar**,
 - **intern → nur für die eigene Einheit**.
 
-Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manager/Offizier, Admin) — ohne Einschränkung auf eine Staffel.
+Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manager/Offizier) — ohne Einschränkung auf eine Staffel.
 
 ## Einsatz-Status
 
@@ -49,7 +49,7 @@ Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manage
 
 ## Einsatz-Detail
 
-Klick auf einen Einsatz → Detailansicht. Oben steht der Seitenkopf: der Zurück-Link **„← Einsätze"**, der Name, das Badge der Org-Einheit und der Status. Rechts daneben **„Bearbeiten"** (nur wenn du den Einsatz verwalten darfst), **„Anmelden"** und — nur für Admins — das Menü **„⋯"** mit **„Einsatz löschen …"**. Darunter eine Faktenleiste mit Icon-Angaben (TS-Treffen, Server-Join, Ende, der Treffpunkt, falls gesetzt, der Leiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht.
+Klick auf einen Einsatz → Detailansicht. Oben steht der Seitenkopf: der Zurück-Link **„← Einsätze"**, der Name, das Badge der Org-Einheit und der Status. Rechts daneben **„Bearbeiten"** (nur wenn du den Einsatz verwalten darfst) und **„Anmelden"**. Darunter eine Faktenleiste mit Icon-Angaben (TS-Treffen, Server-Join, Ende, der Treffpunkt, falls gesetzt, der Leiter und Teilnehmer mit eingeklapptem „eingecheckt"-Zähler); die Zeiten erscheinen dort nur als Uhrzeit, das volle Datum steht in der Übersicht.
 
 Darunter folgen drei **Tabs**: **Übersicht**, **Teilnehmer & Einheiten** und **Finanzen & Auszahlung**. Der aktive Tab steht in der Adresse — Links auf einen bestimmten Tab und der Zurück-Button des Browsers funktionieren also direkt. Einen Tab „Verwaltung" gibt es nicht mehr: Bearbeitet wird über **„Bearbeiten"** im Seitenkopf (siehe [Bearbeiten](#bearbeiten)).
 
@@ -77,22 +77,22 @@ Das **Crew-Board**: Mitglieder melden sich hier an und werden Einheiten zugeordn
 - **Funktion an Bord:** Drei Felder sind hier streng getrennt: der **Aufgabenwunsch** (was sich die Person wünscht), der vom Manager **zugewiesene Job** und die **Funktion an Bord**. Letztere setzt du als Bearbeiter direkt auf dem Crew-Board über einen **Schnellauswahl-Chip** an der Einheiten-Zeile — eine Funktion ist mit einem Klick gewählt. Über den Eintrag **„Funktionen bearbeiten…"** öffnet sich ein **Dialog mit Mehrfachauswahl**, falls eine Person an Bord mehrere Funktionen übernimmt (z. B. Pilot und Gunner); sind mehrere gesetzt, zeigt der Chip sie als zusammengefasste Liste.
 - **Auszahlungsart-Vorbelegung:** Beim Anmelden ist die Auszahlungsart aus deiner Profil-Einstellung **„Standard-Auszahlungsart"** (im [Profil](Erste-Schritte#dein-profil) gesetzt) vorbelegt — pro Einsatz aber weiter frei änderbar. Wer nie etwas einstellt, wird wie bisher als `Auszahlen` angemeldet; eine spätere Änderung der Profil-Vorgabe wirkt nur **vorwärts** und ändert bestehende Teilnahmen nicht. Externe Teilnehmer haben kein Profil und werden immer als `Auszahlen` eingetragen.
 - **Zuordnung** zu einer Einheit läuft per Drag & Drop (am Handy und Tablet auch mit dem Finger), per Klick (Person wählen → Ziel klicken) oder per Tastatur; Ablegen im Pool „Ohne Einheit" hebt die Zuordnung auf. Zieht man einen Teilnehmer aus einer Einheit und lässt ihn **im leeren Bereich** (über keiner anderen Einheit) los, wird er ebenfalls aus der Einheit entfernt und wieder unter „Ohne Einheit" geführt — man muss bei langen Listen nicht bis zum Pool scrollen. Während des Ziehens **scrollt die Seite automatisch**, sobald man den oberen oder unteren Fensterrand erreicht, sodass auch gerade nicht sichtbare Einheiten als Ziel erreichbar sind.
-- **Gelöschte Konten:** Wird ein Mitglied [endgültig gelöscht](Administration#mitglied-endgültig-löschen), bleibt seine Teilnehmerzeile im Einsatz bestehen und wird als **„Gelöschter Nutzer“** ausgewiesen — die Historie des Einsatzes bleibt damit vollständig. Solche Zeilen sind **nicht extern**: sie tragen kein „Extern"-Kennzeichen und lassen sich nur noch von Einsatzberechtigten bearbeiten.
+- **Gelöschte Konten:** Wird ein Mitglied endgültig gelöscht, bleibt seine Teilnehmerzeile im Einsatz bestehen und wird als **„Gelöschter Nutzer“** ausgewiesen — die Historie des Einsatzes bleibt damit vollständig. Solche Zeilen sind **nicht extern**: sie tragen kein „Extern"-Kennzeichen und lassen sich nur noch von Einsatzberechtigten bearbeiten.
 - Versuchst du dich doppelt einzutragen, bekommst du eine klare Fehlermeldung.
 - **Einheiten** = Schiffe im Einsatz: **Anzeigename** (Pflichtfeld, mit `*` markiert — das einzige Pflichtfeld der Einheit), Schiffstyp/Schiff (optional), Verantwortlicher, **High Value Unit**-Marker, **Frequenz** und Notiz. Das Schiff-Dropdown bietet nur Schiffe an, deren Besitzer als **Teilnehmer eingetragen** ist (auch aus anderen Org-Einheiten); ein zugewiesenes Schiff bleibt erhalten, selbst wenn sein Besitzer den Einsatz verlässt.
 
 ### Finanzen & Auszahlung
-Oben stehen vier Kennzahlen: **Gesamtergebnis**, **Einnahmen**, **Ausgaben** (inklusive Raffinerie) und **Je Anteil** — was bei Gleichverteilung auf die angemeldeten Teilnehmer auf jeden käme. Darunter zwei Listen: **Finanzen** mit den Einnahmen/Ausgaben je Nutzer samt Notiz (oben rechts in dieser Karte der Knopf **„Finanzeintrag hinzufügen"**) und **Auszahlung** mit Teilnahme-Anteil und Auszahlungsart je Teilnehmer. Ist eine Liste leer, steht dort ein kurzer Hinweis („Noch keine Finanzeinträge" bzw. „Noch keine Teilnehmer"). Verknüpfte Raffinerieaufträge und Lagereinträge folgen darunter als aufklappbare Abschnitte. Das Finanz-Ledger sieht jedes Mitglied, das den Einsatz sehen darf. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit, Admins) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. Offizier/Admin. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
+Oben stehen vier Kennzahlen: **Gesamtergebnis**, **Einnahmen**, **Ausgaben** (inklusive Raffinerie) und **Je Anteil** — was bei Gleichverteilung auf die angemeldeten Teilnehmer auf jeden käme. Darunter zwei Listen: **Finanzen** mit den Einnahmen/Ausgaben je Nutzer samt Notiz (oben rechts in dieser Karte der Knopf **„Finanzeintrag hinzufügen"**) und **Auszahlung** mit Teilnahme-Anteil und Auszahlungsart je Teilnehmer. Ist eine Liste leer, steht dort ein kurzer Hinweis („Noch keine Finanzeinträge" bzw. „Noch keine Teilnehmer"). Verknüpfte Raffinerieaufträge und Lagereinträge folgen darunter als aufklappbare Abschnitte. Das Finanz-Ledger sieht jedes Mitglied, das den Einsatz sehen darf. **Anlegen** darf die Einsatzleitung (Owner, Co-Manager, Einsatzmanager und Offiziere der besitzenden Org-Einheit) für jeden Beteiligten — jedes andere Mitglied nur einen Eintrag auf den **eigenen** Namen und nur, solange es am Einsatz angemeldet ist. Einen Einsatz nur *sehen* zu dürfen genügt also nicht mehr zum Buchen. Bearbeiten/löschen darf nur der eigene Eintrag bzw. ein Offizier. Verknüpfte [Raffinerieaufträge](Raffinerie) erscheinen automatisch als Ausgabe.
 
 ### Bearbeiten
 Der Knopf **„Bearbeiten"** im Seitenkopf ist nur da, wenn du den Einsatz verwalten darfst. Er öffnet den Bearbeiten-Modus **„Einsatz bearbeiten"** anstelle der Tabs; **„Fertig"** oder ein Klick auf einen Tab bringt dich zurück. Hast du ungespeicherte Eingaben, fragt die App vorher nach. (Alte Links mit `?tab=verw` öffnen weiterhin den Bearbeiten-Modus.)
 
-Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Name, Status, Operation, Treffpunkt, Beschreibung, Kalender-Link), **2 · Zeitplan** (Treffen Teamspeak, geplanter und tatsächlicher Start/Ende) und **3 · Sichtbarkeit** (Intern) — mit **„Änderungen speichern"** in einer Leiste, die beim Scrollen unten stehen bleibt. Rechts stehen die Karten **Ziele**, **Ablauf**, **Organisation** (Partyleiter, Frequenzen) und **Verwaltungsrechte** (Owner & Co-Manager, Verantwortliche Einheit). Wer nur Co-Manager verwalten darf, sieht das Stammdaten-Formular gesperrt. **Löschen** liegt nicht mehr hier, sondern im Menü **„⋯"** im Seitenkopf (nur Admin).
+Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Name, Status, Operation, Treffpunkt, Beschreibung, Kalender-Link), **2 · Zeitplan** (Treffen Teamspeak, geplanter und tatsächlicher Start/Ende) und **3 · Sichtbarkeit** (Intern) — mit **„Änderungen speichern"** in einer Leiste, die beim Scrollen unten stehen bleibt. Rechts stehen die Karten **Ziele**, **Ablauf**, **Organisation** (Partyleiter, Frequenzen) und **Verwaltungsrechte** (Owner & Co-Manager, Verantwortliche Einheit). Wer nur Co-Manager verwalten darf, sieht das Stammdaten-Formular gesperrt.
 
 - **Ablauf** — die sortierbare Schrittliste (Titel und optional Zeit/Ort). Hier legst du Schritte an, sortierst sie um und entfernst sie; in der Übersicht erscheinen sie als Checkliste, deren Häkchen du live für alle setzt.
 - **Co-Manager** — weitere Nutzer, die den Einsatz mitverwalten dürfen.
 - **Besitzer** — Owner des Einsatzes (Standard: der Ersteller); übertragbar.
-- **Verantwortliche Einheit** — die Org-Einheit (Staffel/SK/Bereich/OL), der der Einsatz zugeordnet ist, lässt sich hier **nachträglich ändern** oder auf **Keine** (herrenloser Leitungs-Einsatz) setzen. Die Auswahl bietet die dir zuweisbaren Einheiten; die **Sichtbarkeit** des Einsatzes richtet sich danach neu aus (siehe „Wer darf was?"), und die Änderung wird im [Aktivitätsprotokoll](Administration) erfasst. Wer den **Besitzer** wechseln darf, darf auch die Einheit ändern (Admin, zuständiger Offizier oder der Einsatz-Besitzer); Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können sie **nicht** ändern.
+- **Verantwortliche Einheit** — die Org-Einheit (Staffel/SK/Bereich/OL), der der Einsatz zugeordnet ist, lässt sich hier **nachträglich ändern** oder auf **Keine** (herrenloser Leitungs-Einsatz) setzen. Die Auswahl bietet die dir zuweisbaren Einheiten; die **Sichtbarkeit** des Einsatzes richtet sich danach neu aus (siehe „Wer darf was?"), und die Änderung wird im Aktivitätsprotokoll erfasst. Wer den **Besitzer** wechseln darf, darf auch die Einheit ändern (zuständiger Offizier oder der Einsatz-Besitzer); zuweisen kannst du nur auf Einheiten, denen du angehörst oder die du verwaltest. Co-Manager können sie **nicht** ändern.
 - **Partyleiter** — ein bestehendes Mitglied **oder** ein freier Name (eine Person ohne Konto). Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
 - **Tatsächlicher Start / tatsächliches Ende** — neben den geplanten Zeiten trägst du im Stammdaten-Formular die **tatsächlichen** Start- und Endzeiten ein. Je Feld gibt es einen **„Jetzt"-Knopf**, der die aktuelle Uhrzeit übernimmt (er wird sofort gespeichert). Sobald ein **tatsächlicher Start** gesetzt ist, schaltet sich auf dem Crew-Board das **Ein-/Auschecken** frei; mit gesetztem **tatsächlichem Ende** werden die **Teilnahme-Anteile** für die Auszahlung endgültig.
 
@@ -136,23 +136,22 @@ Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unte
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Einsatz-Manager | Offizier | Admin |
-|---|:-:|:-:|:-:|:-:|
-| Einsätze in Reichweite ansehen (Personendaten bereinigt) | x | x | x | x |
-| Selbst beitreten / ein-/auschecken | x | x | x | x |
-| Eigene Auszahlungsart wählen | x | x | x | x |
-| Externen Teilnehmer eintragen | x | x | x | x |
-| Fremde Teilnehmerzeile ändern oder entfernen | | x | x | x |
-| Finanz-Ledger sehen | x | x | x | x |
-| Finanz-Eintrag anlegen | x² | x³ | x³ | x |
-| Eigenen Einsatz anlegen & verwalten | x | x | x | x |
-| Fremde Einsätze der eigenen Org-Einheit verwalten | | x | x | x |
-| Besitzer oder **Verantwortliche Einheit** ändern | x¹ | x¹ | x | x |
-| Einsatz löschen | | | | x |
+| Aktion | Mitglied | Einsatz-Manager | Offizier |
+|---|:-:|:-:|:-:|
+| Einsätze in Reichweite ansehen (Personendaten bereinigt) | x | x | x |
+| Selbst beitreten / ein-/auschecken | x | x | x |
+| Eigene Auszahlungsart wählen | x | x | x |
+| Externen Teilnehmer eintragen | x | x | x |
+| Fremde Teilnehmerzeile ändern oder entfernen | | x | x |
+| Finanz-Ledger sehen | x | x | x |
+| Finanz-Eintrag anlegen | x² | x³ | x³ |
+| Eigenen Einsatz anlegen & verwalten | x | x | x |
+| Fremde Einsätze der eigenen Org-Einheit verwalten | | x | x |
+| Besitzer oder **Verantwortliche Einheit** ändern | x¹ | x¹ | x |
 
 
 
-¹ Nur am **eigenen** Einsatz (als Besitzer). Offizier/Admin dürfen es auch ohne Besitz, im eigenen Org-Einheit-Scope; Nicht-Admins können nur auf Einheiten zuweisen, denen sie angehören oder die sie verwalten. Co-Manager können den Besitzer/die Einheit **nicht** ändern.
+¹ Nur am **eigenen** Einsatz (als Besitzer). Offiziere dürfen es auch ohne Besitz, im eigenen Org-Einheit-Scope. Zuweisen lässt sich nur auf Einheiten, denen man angehört oder die man verwaltet. Co-Manager können den Besitzer/die Einheit **nicht** ändern.
 
 ² Nur auf den **eigenen** Namen und nur, solange man am Einsatz angemeldet ist.
 

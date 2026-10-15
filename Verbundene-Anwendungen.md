@@ -1,6 +1,6 @@
 # Verbundene Anwendungen
 
-Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen sind und die die Administration freigeschaltet hat, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
+Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen und freigeschaltet sind, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
 
 Du findest die Seite im Menü über deine Nutzerzeile unten: **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar, nicht in der [Android-App](Android-App).
 
@@ -63,7 +63,7 @@ Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organis
 
 - Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
 - Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen.
-- Einheiten, die du nur leitest oder als Admin siehst, ohne Mitglied zu sein, gehören nicht dazu.
+- Einheiten, die du nur leitest, ohne Mitglied zu sein, gehören nicht dazu.
 - Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also zu mindestens einer profit-berechtigten Einheit gehörst. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verliert deine Einheit die Profit-Berechtigung, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
 
@@ -88,7 +88,7 @@ Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
 - Das Zurücknehmen steht im Audit-Protokoll.
 
-Nach einer fehlerhaften oder bösartigen Version einer Anwendung kann auch die **Administration** deren Änderungen bei allen Mitgliedern auf einmal zurücknehmen, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
+Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren Änderungen auch bei allen Mitgliedern auf einmal zurückgenommen werden, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
 
 ## Trennen
 
@@ -97,7 +97,7 @@ Beides fragt vorher nach und wirkt sofort:
 - **Trennen** bei einer Installation – nur dieses Gerät verliert den Zugriff. Andere Installationen derselben Anwendung bleiben verbunden. Willst du das Gerät später wieder nutzen, verbindest du es in der Anwendung neu.
 - **Anwendung trennen** – alle Installationen dieser Anwendung verlieren den Zugriff, und deine Zustimmung wird entfernt. Du kannst die Anwendung jederzeit neu verbinden.
 
-Kennst du eine Anwendung nicht, trennst du sie am besten gleich und sagst einem Admin Bescheid.
+Kennst du eine Anwendung nicht, trennst du sie am besten gleich und sagst der Administration Bescheid.
 
 ## Wenn du das Kartell verlässt
 
@@ -105,8 +105,4 @@ Verlässt du die Organisation oder wird dein Konto deaktiviert, beendet das Base
 
 ## Benachrichtigungen
 
-Sperrt ein Admin eine Anwendung, die du verbunden hast, hebt er ihre Mindestversion an, entzieht er ihr eine Fähigkeit oder schaltet er den ganzen Austausch ab, bekommst du eine Meldung — und eine weitere, wenn sie wieder aktiv ist. Die Meldungen nennen den Namen, unter dem die Anwendung in der Registry steht. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
-
-## Für Admins
-
-Welche Anwendungen überhaupt zugelassen sind, legt die Administration fest: [Administration → Verbundene Anwendungen](Administration#verbundene-anwendungen).
+Wird eine Anwendung, die du verbunden hast, gesperrt, ihre Mindestversion angehoben, ihr eine Fähigkeit entzogen oder der ganze Austausch abgeschaltet, bekommst du eine Meldung — und eine weitere, wenn sie wieder aktiv ist. Die Meldungen nennen den Namen, unter dem die Anwendung in der Registry steht. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).

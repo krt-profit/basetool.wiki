@@ -4,15 +4,15 @@
 
 ### Wie melde ich mich mit Discord an — und warum brauche ich eine Freigabe?
 
-Auf der Einstiegsseite und in der Sidebar gibt es **„Mit Discord anmelden"** (auch direkt auf der Keycloak-Anmeldeseite als Discord-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung wartet zunächst auf Freigabe: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis ein Admin dich freigibt. Erst danach werden Rollen und Org-Einheiten (manuell) vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Auf der Einstiegsseite und in der Sidebar gibt es **„Mit Discord anmelden"** (auch direkt auf der Keycloak-Anmeldeseite als Discord-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung wartet zunächst auf Freigabe: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis die Administration deinen Account freigibt. Erst danach werden dir Rollen und Org-Einheiten vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
 
 ### Ich warte seit Ewigkeiten auf meine Freigabe — was ist da los?
 
-Prüfe zuerst, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Ein Admin hat deine Registrierung abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an einen Administrator im DAS-KARTELL-Discord.
+Prüfe zuerst, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Deine Registrierung wurde abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an die Administration im DAS-KARTELL-Discord.
 
 Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung gefallen — die Freigabe läuft von Hand und kann ein bis zwei Tage dauern. Du musst dafür nichts tun und dich auch nicht neu anmelden; die Seite lässt dich von selbst hinein, sobald die Freigabe erteilt ist.
 
-Steht dort **„Keine Rolle vergeben"**, bist du zwar freigegeben, hast aber noch keine Rolle — auch hier hilft erneutes Anmelden nicht; eine Rolle vergibt die Administration.
+Steht dort **„Keine Rolle vergeben"**, bist du zwar freigegeben, hast aber noch keine Rolle — auch hier hilft erneutes Anmelden nicht; warte, bis dir eine Rolle vergeben wird, oder wende dich an die Administration.
 
 ### Wie verbinde ich meinen bestehenden Account mit Discord?
 
@@ -20,7 +20,7 @@ Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Date
 
 ### Meine Discord-Anmeldung wird abgewiesen — „Konto existiert bereits". Warum?
 
-Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen Benutzername, Anzeigename oder E-Mail zu deinem Discord-Benutzernamen, deinem Server-Nickname oder deiner Discord-E-Mail passt. Damit kein zweites, doppeltes Konto entsteht, weist das Tool die **Discord-Erstanmeldung** in diesem Fall ab. Lösung: Melde dich mit deinem bestehenden Konto an und **verknüpfe** Discord über die Kontoverwaltung (siehe oben) — danach führt „Mit Discord anmelden" auf genau dieses Konto. Hast du gar kein Konto und der Name kollidiert nur zufällig, wende dich an einen Admin. Details: [Discord-Anmeldung](Discord-Anmeldung#schon-ein-konto-doppelte-registrierung-wird-abgewiesen).
+Du hast vermutlich schon ein Basetool-Konto (per Benutzername/Passwort), dessen Benutzername, Anzeigename oder E-Mail zu deinem Discord-Benutzernamen, deinem Server-Nickname oder deiner Discord-E-Mail passt. Damit kein zweites, doppeltes Konto entsteht, weist das Tool die **Discord-Erstanmeldung** in diesem Fall ab. Lösung: Melde dich mit deinem bestehenden Konto an und **verknüpfe** Discord über die Kontoverwaltung (siehe oben) — danach führt „Mit Discord anmelden" auf genau dieses Konto. Hast du gar kein Konto und der Name kollidiert nur zufällig, wende dich an die Administration. Details: [Discord-Anmeldung](Discord-Anmeldung#schon-ein-konto-doppelte-registrierung-wird-abgewiesen).
 
 ### „Die Anmeldung konnte nicht abgeschlossen werden, weil dieser Browser den begonnenen Anmeldevorgang nicht kennt" — was tun?
 
@@ -45,17 +45,17 @@ Diese Meldung kommt nicht von einem Absturz, sondern von der Begrenzung gleichze
 
 ### Warum sehe ich Daten X nicht?
 
-Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte in der Sidebar unter **„Aktive Org-Einheit"** um. Admins können gezielt eine Org-Einheit pinnen.
+Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte in der Sidebar unter **„Aktive Org-Einheit"** um.
 
 Ausnahmen von der Org-Trennung:
 
 - **Nicht als intern markierte Einsätze** sind staffelübergreifend sichtbar.
 - **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
-- **Persönliches Inventar / Baupläne** sind nur für dich (und Admins) sichtbar.
+- **Persönliches Inventar / Baupläne** sind nur für dich sichtbar.
 
 ### Ich gehöre (noch) keiner Staffel an — warum sehe ich fast nichts?
 
-Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn dich ein Admin einer Org-Einheit zuordnet. Deine eigenen persönlichen Einträge bleiben dir immer sichtbar und bearbeitbar — auch nach einem Org-Einheit-Wechsel.
+Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieaufträge und Lagereinträge anlegen, die nur du selbst siehst. Staffel-/SK-Daten siehst du erst, wenn du einer Org-Einheit zugeordnet wirst. Deine eigenen persönlichen Einträge bleiben dir immer sichtbar und bearbeitbar — auch nach einem Org-Einheit-Wechsel.
 
 ### Beim Anlegen erscheint „Bitte oben eine Organisationseinheit auswählen" — was soll ich tun?
 
@@ -89,7 +89,7 @@ Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeit
 
 ### Wer bekommt bei einer Operation wie viel ausgezahlt?
 
-Die Auszahlung läuft auf [Operations](Operationen#auszahlung)-Ebene: Anteil aus der Teilnahmezeit, Auszahlungsart (Auszahlen/Spenden), abzüglich Überweisungsgebühr. Solange nicht alle Einsätze tatsächliche Zeiten haben, sind die Werte vorläufig. Ein „bezahlt" darf jeder Einsatz-Manager setzen, aber nur Offiziere/Admins wieder zurücknehmen.
+Die Auszahlung läuft auf [Operations](Operationen#auszahlung)-Ebene: Anteil aus der Teilnahmezeit, Auszahlungsart (Auszahlen/Spenden), abzüglich Überweisungsgebühr. Solange nicht alle Einsätze tatsächliche Zeiten haben, sind die Werte vorläufig. Ein „bezahlt" darf jeder Einsatz-Manager setzen, aber nur Offiziere wieder zurücknehmen.
 
 ## Daten / Anzeige
 
@@ -99,11 +99,7 @@ Die App speichert alle Zeiten in UTC. Im Browser werden sie in deine Lokalzeit u
 
 ### Warum ist mein Auftrag plötzlich rot oder gelb?
 
-Das ist die Alters-Markierung für Aufträge: Ein Auftrag wird nach einer bestimmten Anzahl Tagen gelb, später rot. Die Schwellen legen Admins in den [Systemeinstellungen](Administration#systemeinstellungen) fest (**„Tage bis gelbe Markierung"**, **„Tage bis rote Markierung"**).
-
-### Warum sehe ich „Alle Staffeln" / einen All-Modus?
-
-Du bist Admin und ohne Pin im übergreifenden Modus — der App-Titel (Kopfzeile + Browser-Tab) zeigt dann den All-Modus statt einer einzelnen Org-Einheit. Willst du nur eine Org-Einheit sehen, wähle sie in der Sidebar unter **„Aktive Org-Einheit"**.
+Das ist die Alters-Markierung für Aufträge: Ein Auftrag wird nach einer bestimmten Anzahl Tagen gelb, später rot.
 
 ### Die Preis-Übersicht zeigt leicht veraltete Preise?
 
@@ -133,7 +129,7 @@ Die Import-Vorschau zeigt nicht zugeordnete Zeilen separat; ordne sie manuell zu
 
 ### Warum sehe ich das Menü „Beförderung" nicht?
 
-Entweder ist das Beförderungssystem für deine Staffel deaktiviert (Admin-Einstellung), oder du bist in einem **Spezialkommando** unterwegs — SKs haben kein Beförderungssystem. Siehe [Beförderungssystem](Befoerderungssystem).
+Entweder ist das Beförderungssystem für deine Staffel deaktiviert, oder du bist in einem **Spezialkommando** unterwegs — SKs haben kein Beförderungssystem. Siehe [Beförderungssystem](Befoerderungssystem).
 
 ### Warum ist eine Stufe bei „Meine Bewertungen" orange markiert?
 

@@ -17,16 +17,12 @@ Der Menüpunkt erscheint nur für Leitungsrollen; einfache Mitglieder, reine Log
 | **Offizier** (OFFICER) | nur die **eigene Staffel** |
 | **SK-Lead** | die eigene(n) **SK** (als **SK-Lead** ihres SK, **nicht** über das reine Logistiker-Recht) — nicht automatisch die eigene Staffel |
 | **Bereichsleitung / OL** | offiziersgleich über alle Staffeln/SKs ihres Bereichs bzw. (OL) über alles |
-| **Admin** | ohne Pin **alle** Org-Einheiten, mit gewählter [aktiver Org-Einheit](Erste-Schritte#bereich--aktiver-kontext) nur die angepinnte |
 | Logistiker, Einsatz-Manager, KRT-Mitglied | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |
 
 Die Übersicht aggregiert **enger** als die normalen Listen: maßgeblich sind die Einheiten, die der Aufrufer **beaufsichtigt**, nicht seine gesamte Mitgliedschaft. Die Sichtbarkeit folgt exakt der [Rollen-Matrix](Rollen-und-Berechtigungen).
-
-**Admin ohne Pin — Hinweis über der Tabelle.** Öffnet ein Admin die Seite, ohne eine [aktive Org-Einheit](Erste-Schritte#bereich--aktiver-kontext) gewählt zu haben, fasst die Übersicht **alle** Org-Einheiten zusammen. Darauf weist ein Banner über der Tabelle hin: Die Summen reichen über sämtliche Einheiten, und ein Klick im Switcher auf eine bestimmte Org-Einheit grenzt die Anzeige auf genau diese ein. Mit gepinnter Einheit erscheint das Banner nicht — gezählt wird dann nur die angepinnte.
-
 ## Blaupausen für alle zählen lassen
 
-Standardmäßig zählen die Blueprints einer Person nur in den Org-Einheiten, deren Mitglied sie ist. Über den Schalter **„Meine Blaupausen allen zur Verfügung stellen"** im eigenen [Profil](Erste-Schritte#dein-profil) kann sich ein Mitglied org-einheitsübergreifend einbeziehen lassen: Es taucht dann in dieser Übersicht (und in der [Blaupausen-Abdeckung von Item-Aufträgen](Warenauftraege)) auch bei Einheiten auf, denen es **nicht** angehört. Unter **Kann craften** steht ein auf diesem Weg eingeblendetes Mitglied als **gestrichelter, grauer Chip**; ein Tooltip darauf erklärt, dass es nur über die globale Blaupausen-Freigabe sichtbar ist und der gewählten Einheit nicht angehört (Screenreader lesen „kein Einheitsmitglied" mit). In der Admin-Sicht „alle Org-Einheiten" (ohne Pin) entfällt diese Markierung, weil dort ohnehin alle Einheiten zusammen betrachtet werden. Der Schalter ändert nur, **wessen** Blueprints gezählt werden — nie, **wer** die Übersicht öffnen darf. Default: aus.
+Standardmäßig zählen die Blueprints einer Person nur in den Org-Einheiten, deren Mitglied sie ist. Über den Schalter **„Meine Blaupausen allen zur Verfügung stellen"** im eigenen [Profil](Erste-Schritte#dein-profil) kann sich ein Mitglied org-einheitsübergreifend einbeziehen lassen: Es taucht dann in dieser Übersicht (und in der [Blaupausen-Abdeckung von Item-Aufträgen](Warenauftraege)) auch bei Einheiten auf, denen es **nicht** angehört. Unter **Kann craften** steht ein auf diesem Weg eingeblendetes Mitglied als **gestrichelter, grauer Chip**; ein Tooltip darauf erklärt, dass es nur über die globale Blaupausen-Freigabe sichtbar ist und der gewählten Einheit nicht angehört (Screenreader lesen „kein Einheitsmitglied" mit). Der Schalter ändert nur, **wessen** Blueprints gezählt werden — nie, **wer** die Übersicht öffnen darf. Default: aus.
 
 > Datenquelle ist die persönliche Blueprint-Liste jedes Mitglieds (siehe [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints)). Pflegt ein Mitglied seine freigeschalteten Baupläne nicht, taucht es hier auch nicht auf.
 

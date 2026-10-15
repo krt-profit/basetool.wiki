@@ -40,7 +40,6 @@
 - [Benachrichtigungen](Benachrichtigungen)
 
 **Mehr**
-- [Administration](Administration)
 - [Desktop-Extractor](Desktop-Extractor)
 - [Web-App installieren](Web-App-installieren)
 - [Android-App](Android-App)

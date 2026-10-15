@@ -1,6 +1,6 @@
 # Basetool-App für Android
 
-Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt dieselben Daten mit denselben Rechten — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool nicht: die Administration bleibt bewusst im Browser.
+Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt dieselben Daten mit denselben Rechten — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool nicht: manches bleibt bewusst im Browser.
 
 **Die App hat ein eigenes Handbuch:** <https://github.com/krt-profit/basetool-android/wiki> — Installation, Echtheit prüfen, Anmelden, Updates, Bedienung, was die App in jedem Bereich kann, Benachrichtigungen, Einstellungen, Datenschutz und Fehlerbehebung. Diese Seite fasst nur das Wichtigste zusammen; was ein Bereich fachlich bedeutet, steht hier im Basetool-Handbuch und gilt für die App genauso.
 
@@ -39,7 +39,7 @@ Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt 
 
 Fast alles, was ein Mitglied im Alltag braucht: [Einsätze](Einsätze) (an- und abmelden, ein- und auschecken, Auszahlungsart und Wunschfunktion, Finanzen), [Operationen](Operationen), [Aufträge](Warenauftraege), [Lager](Lager), [Hangar](Hangar) samt Fleetview-Import, [Persönliches Inventar](Persoenliches-Inventar) samt Blueprint-Import, [Materialbörse](Materialboerse), [Raffinerie](Raffinerie) (die Aufträge deiner Einheit, eigene anlegen und einlagern), die [Kartellbank](Kartellbank) (als Mitglied und — mit Bankrolle — die Verwaltungssicht) und den [Handel](Materialien). Die vollständige Übersicht je Bereich: [Bereiche](https://github.com/krt-profit/basetool-android/wiki/Bereiche).
 
-**Im Browser bleiben:** die [Administration](Administration), das Anlegen neuer Einsätze, das [Beförderungssystem](Befoerderungssystem), der Admin-Bereich der Bank und der KRT-Stufeneditor, der Raffinerie-Import aus dem [Desktop-Extractor](Desktop-Extractor), die [Verbundenen Anwendungen](Verbundene-Anwendungen) sowie Organigramm, Leitung und dein Profil.
+**Im Browser bleiben:** das Anlegen neuer Einsätze, das [Beförderungssystem](Befoerderungssystem), der KRT-Stufeneditor, der Raffinerie-Import aus dem [Desktop-Extractor](Desktop-Extractor), die [Verbundenen Anwendungen](Verbundene-Anwendungen) sowie Organigramm, Leitung und dein Profil.
 
 ## Wenn etwas nicht geht
 

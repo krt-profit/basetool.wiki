@@ -69,7 +69,7 @@ Ein paar Stellen behalten deinen Spielernamen auch nach der Löschung, weil sie 
 die beiden Audit-Protokolle, die Buchungshistorie der [Kartellbank](Kartellbank), die
 Buchungsanträge, die Halter-Registrierung, der Ansprechpartner eines Auftrags und die
 Übergabe-Belege in der [Auftragsverwaltung](Warenauftraege) — und die Benachrichtigungen, die
-andere Administratoren dazu bekommen haben.
+dazu verschickt wurden.
 
 Mit dem Haken beantragst du zusätzlich, dass dein Name an all diesen Stellen verschwindet. Gesucht
 wird dabei nach **jeder Schreibweise**, unter der du im Tool stehst: Benutzername, Anzeigename und
@@ -84,7 +84,7 @@ Discord-Name.
 >
 > **Freitexte sind davon ausgenommen** — ein Name mitten in einem Satz, etwa in einer
 > Buchungsbegründung oder einer Einsatzbeschreibung, lässt sich nicht maschinell ersetzen, ohne
-> den Satz zu zerstören. Solche Stellen sucht und bearbeitet ein Administrator von Hand.
+> den Satz zu zerstören. Solche Stellen werden von Hand bearbeitet.
 
 ### Wenn der Antrag abgelehnt wird
 
@@ -138,4 +138,3 @@ Die Buchungshistorie der Kartellbank bleibt dauerhaft erhalten — dafür gibt e
 - [Erste Schritte](Erste-Schritte#dein-profil) — die übrigen Karten auf der Profilseite
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen) — wer darf was
 - [Benachrichtigungen](Benachrichtigungen) — wie das Postfach funktioniert
-- [Administration](Administration) — für Administratoren: die Gegenseite dieser Anträge

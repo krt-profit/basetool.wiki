@@ -39,4 +39,4 @@ Weil sich der Text geändert hat, fragt dich das Basetool **einmal** erneut – 
 
 ## Warum überhaupt zustimmen?
 
-Das Basetool speichert, wer welcher Fassung wann zugestimmt hat. Nur so lässt sich später zeigen, welche Regeln für wen galten. Admins sehen unter [Administration → Nutzungsbedingungen](Administration#nutzungsbedingungen), wer der aktuellen Fassung noch nicht zugestimmt hat.
+Das Basetool speichert, wer welcher Fassung wann zugestimmt hat. Nur so lässt sich später zeigen, welche Regeln für wen galten.

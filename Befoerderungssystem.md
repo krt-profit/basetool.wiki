@@ -4,15 +4,14 @@ Sidebar-Gruppe **„Beförderung"** — das Bewertungs- und Beförderungssystem 
 
 > **Nur Staffeln:** Das Beförderungssystem gibt es ausschließlich für Staffeln. **Spezialkommandos sind dauerhaft ausgeschlossen.**
 
-> **Pro Staffel ab-/zuschaltbar:** Ein Admin kann das Feature je Staffel deaktivieren ([Systemeinstellungen](Administration#systemeinstellungen), „Beförderungssystem pro Staffel"). Ist es für deine Staffel aus, fehlt die Gruppe **Beförderung** in der Sidebar.
+> **Pro Staffel ab-/zuschaltbar:** Das Feature kann je Staffel deaktiviert sein. Ist es für deine Staffel aus, fehlt die Gruppe **Beförderung** in der Sidebar.
 
 ## Streng staffel-bezogen
 
 Das gesamte Beförderungssystem ist **durchgängig staffelbezogen**: jede Staffel führt ihr eigenes System (Themenbereiche, Kategorien, Level-Inhalte, Rangvoraussetzungen, Bewertungen) und sieht ausschließlich die eigenen Daten. Es gibt **keine** staffelübergreifende Vermischung.
 
 - **Mitglied/Offizier** sehen nur das System ihrer **eigenen Staffel(n)**. Wer zwei Staffeln angehört, sieht beide; welche dabei als aktive Staffel gilt (für Anzeige und automatische Zuweisung), folgt der Auswahl „Aktive Org-Einheit" in der Sidebar, sonst der alphabetisch ersten Staffel.
-- **Admins** sehen das System der in der Sidebar gewählten Staffel (siehe [Organisation](Organisation)). Ist „Alle Org-Einheiten" gewählt, zeigen die Seiten einen **„Staffel wählen"-Hinweis** statt einer Vermischung aller Staffeln.
-- Ein **Nutzer ohne Staffelzugehörigkeit, der kein Admin ist**, hat **kein** eigenes Beförderungssystem: die Gruppe ist ausgeblendet, und ein direkter Seitenaufruf wird abgewiesen.
+- Ein **Nutzer ohne Staffelzugehörigkeit** hat **kein** eigenes Beförderungssystem: die Gruppe ist ausgeblendet, und ein direkter Seitenaufruf wird abgewiesen.
 
 ## Konzept
 
@@ -51,9 +50,9 @@ Ganz unten folgt **Meine Stufen je Kategorie** mit deiner Stufe je Kategorie:
 - **Orange eingefärbte Stufe** = deine Stufe liegt unter der höchsten Mindeststufe, die eine Rangvoraussetzung für diese Kategorie verlangt (daneben „max. benötigt: …"). Das markiert eine Lücke, an der du arbeiten kannst.
 - **„Keine Stufe"** (grau) = noch keine Bewertung gesetzt.
 
-## Was Offiziere/Admin zusätzlich sehen (in der Sidebar)
+## Was Offiziere zusätzlich sehen (in der Sidebar)
 
-- **Bewertungsverwaltung** — Mitglieder bewerten / Stufen setzen. Die Bewertungsmatrix führt ausschließlich die **einfachen Mitglieder** einer Staffel: Offiziere und Admins werden ausgeblendet, weil sie die Bewertung durchführen und nicht selbst bewertet werden.
+- **Bewertungsverwaltung** — Mitglieder bewerten / Stufen setzen. Die Bewertungsmatrix führt ausschließlich die **einfachen Mitglieder** einer Staffel: Offiziere werden ausgeblendet, weil sie die Bewertung durchführen und nicht selbst bewertet werden.
   - **Suche** — ein Suchfeld („Mitglieder nach Name filtern…") filtert die Liste nach Mitgliedsname.
   - **Filter** — die Schalter **Nur Beförderbare** und **Nur ohne Bewertung** grenzen die Liste auf die Mitglieder ein, die gerade interessant sind. Suche und Filter wirken zusammen. Filter, Sortierung und der Auf-/Zuklapp-Zustand werden **pro Browser gemerkt** und bleiben auch über das Schließen des Browsers hinaus erhalten (die Suche startet bewusst leer).
   - **Sortierung** — ein Klick auf die Spaltenüberschrift **Mitglied** schaltet die Reihenfolge durch: Original → Name A–Z → Name Z–A → Rang aufsteigend → Rang absteigend.
@@ -72,25 +71,24 @@ Ganz unten folgt **Meine Stufen je Kategorie** mit deiner Stufe je Kategorie:
   - **Anzahl** — gibt an, wie viele Bewertungen, die die geforderte Mindeststufe erreichen, im gewählten Anwendungsbereich vorliegen müssen, damit die Voraussetzung erfüllt ist (z. B. „2" = zwei passende Bewertungen nötig). Diese Anzahl steht in der Spalte **Anzahl** und taucht auf „Meine Bewertungen" als `erreicht / gefordert` in der Spalte **Erfüllt** wieder auf.
   - **Alle löschen** — der Papierkorb im Kopf einer Rangsprung-Karte entfernt mit einem Schritt sämtliche Voraussetzungen dieses Rangsprungs (Gruppen-Löschung), nach Rückfrage.
 
-Offiziere pflegen die Einträge und Bewertungen **ihrer eigenen Staffel(n)** (staffel-gescopt). Gehört ein Offizier zwei Staffeln an, muss er vor dem **Anlegen** eines Themenbereichs oder einer Rangvoraussetzung zuerst die Ziel-Staffel unter „Aktive Org-Einheit" wählen, damit der neue Eintrag der richtigen Staffel zugeordnet wird. Das Feature pro Staffel an-/abzuschalten bleibt Admin-only.
+Offiziere pflegen die Einträge und Bewertungen **ihrer eigenen Staffel(n)** (staffel-gescopt). Gehört ein Offizier zwei Staffeln an, muss er vor dem **Anlegen** eines Themenbereichs oder einer Rangvoraussetzung zuerst die Ziel-Staffel unter „Aktive Org-Einheit" wählen, damit der neue Eintrag der richtigen Staffel zugeordnet wird.
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Offizier | Admin |
-|---|:-:|:-:|:-:|
-| Eigene Bewertungen sehen (eigene Staffel) | x | x | x |
-| Beförderungssystem ansehen (eigene Staffel) | x | x | x |
-| Mitglieder bewerten (eigene Staffel) | | x | x |
-| Bewertungen anderer ansehen, Mitglieder-Liste (eigene Staffel) | | x | x |
-| Themenbereiche / Rangvoraussetzungen pflegen (eigene Staffel) | | x | x |
-| Beförderungssystem pro Staffel an/aus | | | x |
+| Aktion | Mitglied | Offizier |
+|---|:-:|:-:|
+| Eigene Bewertungen sehen (eigene Staffel) | x | x |
+| Beförderungssystem ansehen (eigene Staffel) | x | x |
+| Mitglieder bewerten (eigene Staffel) | | x |
+| Bewertungen anderer ansehen, Mitglieder-Liste (eigene Staffel) | | x |
+| Themenbereiche / Rangvoraussetzungen pflegen (eigene Staffel) | | x |
 
-Mitglied = KRT-Mitglied; Logistiker-/Einsatz-Manager-Flags geben hier **keine** Zusatzrechte. Offiziere wirken nur auf ihre eigene Staffel; Admins auf die gewählte Staffel (bei „Alle Org-Einheiten" erscheint der „Staffel wählen"-Hinweis).
+Mitglied = KRT-Mitglied; Logistiker-/Einsatz-Manager-Flags geben hier **keine** Zusatzrechte. Offiziere wirken nur auf ihre eigene Staffel.
 
 Die maßgebliche Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Hinweise
 
-- **Alle Änderungen werden protokolliert.** Anlegen, Bearbeiten und Löschen von Themenbereichen, Kategorien, Stufen-Inhalten und Rangvoraussetzungen sowie das Setzen und Entfernen von Bewertungen erscheinen als eigener Reiter „Beförderung" im Aktivitätsprotokoll (Admin → Audit-Logs), inklusive Zeitraum-Export. Mehr dazu unter [Administration](Administration).
+- **Alle Änderungen werden protokolliert.** Anlegen, Bearbeiten und Löschen von Themenbereichen, Kategorien, Stufen-Inhalten und Rangvoraussetzungen sowie das Setzen und Entfernen von Bewertungen werden protokolliert.
 - Bei parallelen Änderungen kann ein Speichern mit dem Hinweis „Konflikt: Jemand war schneller" scheitern — lade über „Aktuelle Werte laden" den aktuellen Stand und übernimm deine Änderung erneut.
-- Mehr zur aktiven Org-Einheit und zur Org-Struktur: [Organisation](Organisation) und [Administration](Administration).
+- Mehr zur aktiven Org-Einheit und zur Org-Struktur: [Organisation](Organisation).
