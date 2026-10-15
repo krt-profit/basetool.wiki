@@ -19,7 +19,8 @@ Jede Zeile zeigt:
 - **Standort**,
 - **Versicherung** als Chip: **LTI**, **Keine** oder die Laufzeit, z. B. **„6 Mon."**,
 - **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**,
-- rechts das Stift-Symbol **„Bearbeiten"**.
+- **Einheit** — das Kürzel der Org-Einheit, auf die das Schiff gebucht ist, oder „—" ohne Einheit,
+- rechts das Personen-Symbol **„Einheit ändern"** und das Stift-Symbol **„Bearbeiten"**.
 
 Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 
@@ -33,9 +34,15 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten.
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
-- **Zuordnen zu** (besitzende Org-Einheit) — erscheint nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
+- **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit (nur für dich und Admins sichtbar).
 
-Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage.
+Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
+
+## Einheit ändern
+
+Über das Personen-Symbol **„Einheit ändern"** einer Zeile buchst du ein eigenes Schiff nachträglich auf eine andere Org-Einheit um. Zur Wahl stehen **„Keine Einheit"** und alle Org-Einheiten, in denen du **direkt** Mitglied bist (Staffel, Spezialkommando, Bereich, Organisationsleitung). Nach dem Speichern zeigt die Zeile sofort die neue Einheit, und das Schiff erscheint im Tab „Org-Einheit" dieser Einheit; mit „Keine Einheit" verschwindet es dort wieder. Das ist z. B. nötig, wenn eine [verbundene Anwendung](Verbundene-Anwendungen) ein Schiff ohne Einheit angelegt hat, weil du mehreren Einheiten angehörst.
+
+Die Einheit wird getrennt vom übrigen Schiff gespeichert: Ändert jemand parallel Name, Ort oder Fitted-Status desselben Schiffs, gibt es **keinen** Konflikt. Nur zwei gleichzeitige Einheiten-Änderungen am selben Schiff melden einen Konflikt. Deine anderen geöffneten Hangar-Seiten aktualisieren sich ohne Reload.
 
 ## Suchen, Filtern, Sortieren und Blättern
 
@@ -95,7 +102,7 @@ Wählst du in der Sidebar unter **„Aktive Org-Einheit"** eine einzelne Org-Ein
 
 - **Suchfeld** über der Tabelle: filtert beim Tippen serverseitig über alle sichtbaren Org-Einheiten nach Schiffstyp oder Hersteller (kein stilles Abschneiden).
 - **Seitengröße** 10 / 50 / 100 mit Blättern; Filter bleibt beim Blättern und Umstellen erhalten.
-- Ein Admin **ohne** gewählte Org-Einheit („Alle Org-Einheiten") sieht alle Org-Einheiten zusammen; ein Hinweis über der Tabelle weist darauf hin. In „Meine Schiffe" zeigt der Admin dann zusätzlich eine **Staffel**-Spalte.
+- Ein Admin **ohne** gewählte Org-Einheit („Alle Org-Einheiten") sieht alle Org-Einheiten zusammen; ein Hinweis über der Tabelle weist darauf hin.
 
 ## Schiffsdaten-Seite (Admin)
 
@@ -124,7 +131,7 @@ Du siehst **nie** den Hangar einer fremden Org-Einheit. Als Eigentümer siehst u
 
 ## Protokoll
 
-Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App, eine verbundene Anwendung oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
+Jede Änderung am Hangar wird im **[Audit-Log](Administration)** festgehalten, das nur Admins sehen: Schiff anlegen, bearbeiten, Einheit ändern, löschen, Hangar leeren, Import, Home-Location und „Alle unfitted" — egal ob über die Web-Oberfläche, die App, eine verbundene Anwendung oder durch einen Admin. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben – bei „Einheit ändern" die alte und die neue Einheit als Art und Kennung, nicht ihr Name –, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
 
 ## Konflikte beim Speichern
 
@@ -140,6 +147,7 @@ Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zie
 |---|:-:|:-:|:-:|
 | Eigenen Hangar ansehen & pflegen | x | x | x |
 | Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x | x |
+| Einheit eines eigenen Schiffs ändern (auf eine eigene Einheit oder keine) | x | x | x |
 | Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x | x |
 | Besitzer je Schiffstyp aufklappen | | x | x |
 | Schiffe anderer Mitglieder verwalten | | | x |
