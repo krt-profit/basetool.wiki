@@ -58,6 +58,14 @@ Hast du **bereits** einen Basetool-Account (per Benutzername/Passwort) und möch
 - **Ein Discord-Account pro Basetool-Account.** Jede Discord-Identität kann nur mit **einem** Basetool-Account verbunden sein. Ein Discord-Account, der bereits woanders verknüpft ist, lässt sich kein zweites Mal verknüpfen.
 - **Erst verknüpfen, dann mit Discord anmelden.** Verknüpfe am besten **zuerst** über die Kontoverwaltung. Meldest du dich als Bestandsnutzer einfach über „Mit Discord anmelden" an, **ohne** vorher zu verknüpfen, erkennt das Tool deine Discord-Identität nur über die Discord-Kennung (**nie** über deinen Benutzernamen). Stimmt dein Discord-Benutzername, dein Server-Nickname oder deine E-Mail mit einem vorhandenen Konto überein, wird diese Erstanmeldung **abgewiesen** — mit der Bitte, stattdessen zu verknüpfen (siehe **„Schon ein Konto? Doppelte Registrierung wird abgewiesen"** oben); es entsteht also **kein** doppeltes Konto. Der zuverlässige Weg bleibt: zuerst verknüpfen.
 
+## Discord-Benutzername oder E-Mail geändert?
+
+Das Basetool erkennt dich bei der Discord-Anmeldung an deiner **Discord-Kennung**, nicht an Name oder E-Mail. Änderst du bei Discord deinen Benutzernamen oder deine E-Mail-Adresse, kommst du also weiterhin ganz normal mit Discord hinein.
+
+- **Benutzername und E-Mail-Adresse bleiben die von deiner ersten Anmeldung.** Sie werden aus Discord **einmalig** übernommen und danach nicht automatisch angeglichen. Dein **Server-Nickname** dagegen wird bei jeder Discord-Anmeldung neu übernommen.
+- **E-Mail-Adresse anpassen:** [Profil](Erste-Schritte#dein-profil) → **„Daten in Keycloak bearbeiten"**. Dort kannst du die hinterlegte Adresse ändern. Den Benutzernamen kannst du selbst nicht ändern; wende dich dafür an die Administration.
+- **Passwort vergessen:** Gib dort deine **E-Mail-Adresse oder deinen Benutzernamen** ein, und zwar so, wie sie im Basetool hinterlegt sind (siehe oben). Server-Nickname und Anzeigename funktionieren dort nicht. Der Link geht an die im Basetool hinterlegte Adresse.
+
 ## Verwandte Seiten
 
 - [Erste Schritte](Erste-Schritte) — Anmeldung, Profil, aktive Org-Einheit.
