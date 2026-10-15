@@ -58,6 +58,7 @@ Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine 
 - Beim ersten Abgleich **ordnet sie ihre Schiffe deinen vorhandenen zu**, bevor sie neue anlegt. Jede Installation macht das für sich, damit sich zwei Geräte nicht in die Quere kommen.
 - Ändern oder löschen darf sie ein Schiff nur mit dem Stand, den sie **zuletzt gesehen** hat. Hast du es inzwischen im Web geändert, muss sie neu abgleichen.
 - **Was du im Web gelöscht hast**, legt sie nur nach Rückfrage bei dir wieder an.
+- Sie kann ein Schiff **einer deiner Einheiten zuordnen** oder es aus seiner Einheit nehmen – aber nur einer Einheit, in der du direkt Mitglied bist. Hast du die Einheit des Schiffs inzwischen im Web geändert, muss sie erst neu abgleichen. Wählt sie keine Einheit, bleibt die Einheit des Schiffs, wie sie ist; ein neues Schiff bekommt dann deine Einheit, wenn du genau einer angehörst, sonst keine.
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
 
