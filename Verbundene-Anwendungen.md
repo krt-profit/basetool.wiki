@@ -76,11 +76,20 @@ Eine Anwendung mit der Berechtigung „Eigene Einheiten lesen" sieht, **welchen 
 - Sie sieht keine anderen Mitglieder und nicht, welche Rolle du in einer Einheit hast.
 - Gehörst du keiner Einheit an, bekommt sie eine leere Liste.
 
+Eine Anwendung mit der Berechtigung „Gemeinsamen Lagerbestand der eigenen Einheiten lesen" sieht den **gemeinsamen Lagerbestand jeder Einheit, der du direkt angehörst** – also das, was die Mitglieder dort für die Einheit eingelagert haben:
+
+- Je Einheit, Material, Ort, Qualität und „gestohlen" fasst sie alles zu einem Posten zusammen, über alle Mitglieder hinweg. Dasselbe Material am selben Ort in zwei deiner Einheiten sind zwei Posten.
+- Zu jedem Posten sieht sie, wie viel davon für Aufträge und wie viel für Missionen reserviert ist.
+- Sie bekommt **keine Namen**: Wer welchen Teil eines Postens hält, sieht sie nicht.
+- Persönliche Posten – deine wie die anderer Mitglieder – gehören nicht dazu, ebenso wenig Einheiten, die du nur leitest, ohne Mitglied zu sein.
+- Verlässt du eine Einheit, verschwindet ihr Bestand bei der nächsten Abfrage der Anwendung.
+- Die Anwendung darf diesen Bestand bis zu sieben Tage zwischenspeichern.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
 
-Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten. Eine Ausnahme ist geplant: Logistiker und Leitungen einer Einheit sollen den **gemeinsamen Lagerbestand ihrer Einheit** in einer dafür zugelassenen Anwendung pflegen können, so wie im Globalen Lager im Web. Dort sähen sie bei den geteilten Posten, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, und **deine Notiz** zum Posten, und du stündest in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Eine Ausnahme ist geplant: Logistiker und Leitungen einer Einheit sollen den **gemeinsamen Lagerbestand ihrer Einheit** in einer dafür zugelassenen Anwendung pflegen können, so wie im Globalen Lager im Web. Dort sähen sie bei den geteilten Posten, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, und **deine Notiz** zum Posten, und du stündest in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
 
 Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
 
