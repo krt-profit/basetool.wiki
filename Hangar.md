@@ -133,7 +133,11 @@ Diese Aktion liegt **nicht** im Hangar, sondern auf der Admin-Seite **[Schiffsda
 
 ## Fremde Hangars verwalten (Admin)
 
-Als normales Mitglied siehst und bearbeitest du **nur deine eigenen** Schiffe. **Admins** dürfen darüber hinaus die Schiffe **anderer Mitglieder** verwalten — also auch fremde Hangars einsehen und Schiffe daran pflegen. Über das Auswahlfeld **„Aktive Org-Einheit"** in der Sidebar wechselt ein Admin dazu in den Kontext einer anderen Org-Einheit (siehe [Organisation](Organisation)). Die seitenweite „Alle unfitted"-Aktion auf der Schiffsdaten-Seite greift ebenfalls über alle Spieler hinweg.
+Als normales Mitglied siehst und bearbeitest du **nur deine eigenen** Schiffe. **Admins** dürfen darüber hinaus die Schiffe **anderer Mitglieder** verwalten — also auch fremde Hangars einsehen und Schiffe daran pflegen.
+
+Dafür öffnet ein Admin in der **Mitgliederverwaltung** das Mitglied („Mitglied bearbeiten") und klickt oben rechts auf **„Hangar"**. Die Seite „Hangar von …" listet die Schiffe des Mitglieds mit denselben Spalten wie „Meine Schiffe". Über **„Schiff hinzufügen"**, das Stift-Symbol einer Zeile und **„Löschen"** im Bearbeiten-Dialog legt der Admin Schiffe an, ändert oder löscht sie; die Liste aktualisiert sich sofort. Hat das Mitglied mehrere Einheiten, muss der Admin beim Anlegen unter „Zuordnen zu" wählen, welcher Einheit das Schiff gehört. Das Mitglied bekommt zu jeder Änderung eine Benachrichtigung. Eine schon geöffnete Seite „Meine Schiffe" des Mitglieds zeigt die Änderung erst nach dem nächsten Laden.
+
+Über das Auswahlfeld **„Aktive Org-Einheit"** in der Sidebar wechselt ein Admin außerdem in den Kontext einer anderen Org-Einheit (siehe [Organisation](Organisation)). Die seitenweite „Alle unfitted"-Aktion auf der Schiffsdaten-Seite greift ebenfalls über alle Spieler hinweg.
 
 ## Cross-Org-Einheit
 
