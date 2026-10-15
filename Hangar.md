@@ -110,6 +110,8 @@ Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbare
 
 Wählst du in der Sidebar unter **„Aktive Org-Einheit"** eine einzelne Org-Einheit, schränkt sich die Übersicht wieder auf genau diese ein.
 
+Die Übersicht aktualisiert sich von selbst: Legt jemand ein Schiff in einer der angezeigten Org-Einheiten an, ändert oder löscht es oder verschiebt es in eine andere Einheit, erscheint das ohne Neuladen – auch wenn eine [verbundene Anwendung](Verbundene-Anwendungen) die Änderung geschrieben hat.
+
 - **Suchfeld** über der Tabelle: filtert beim Tippen serverseitig über alle sichtbaren Org-Einheiten nach Schiffstyp oder Hersteller (kein stilles Abschneiden).
 - **Seitengröße** 10 / 50 / 100 mit Blättern; Filter bleibt beim Blättern und Umstellen erhalten.
 
@@ -127,7 +129,7 @@ Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt 
 
 ## Benachrichtigungen
 
-Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls – auch wenn dabei die Einheit eines deiner Schiffe geändert wird; bei mehreren Schiffen auf einmal bekommst du eine einzige Sammelmeldung mit der Anzahl. Eine schon geöffnete Seite „Meine Schiffe" zeigt eine solche Änderung erst nach dem nächsten Laden. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls – auch wenn dabei die Einheit eines deiner Schiffe geändert wird; bei mehreren Schiffen auf einmal bekommst du eine einzige Sammelmeldung mit der Anzahl. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Wer darf was?
 
