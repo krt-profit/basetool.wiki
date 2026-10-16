@@ -95,10 +95,13 @@ Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, ka
 
 Ändert jemand seinen Namen, schaltet das Zurückhalten um oder wird eine Mission umbenannt, holt die Anwendung die betroffenen Posten mit der nächsten Abfrage neu ab.
 
-Mit der Berechtigung „Lagerbestand in die gemeinsamen Lager der Einheiten ein- und ausbuchen, in denen du Logistiker bist" kannst du als Logistiker einer Einheit den gemeinsamen Bestand **dieser Einheit** auch aus der Anwendung heraus pflegen – mit denselben Regeln wie im Globalen Lager:
+Mit der Berechtigung „Gemeinsamen Lagerbestand der Einheiten, in denen du Logistiker bist, ein- und ausbuchen, verkaufen, umbuchen und bearbeiten" kannst du als Logistiker einer Einheit den gemeinsamen Bestand **dieser Einheit** auch aus der Anwendung heraus pflegen – mit denselben Regeln wie im Globalen Lager:
 
 - **Einbuchen** für dich oder ein anderes Mitglied der Einheit, mit Ort, Qualität, „gestohlen", Menge und auf Wunsch Notiz und Reservierungen für Aufträge und Missionen. Das Mitglied wählst du aus der Mitgliederliste der Einheit; wer seinen Namen zurückhält, steht dort nicht.
 - **Ausbuchen** aus einem Eintrag eines beliebigen Mitglieds der Einheit. Reservierte Mengen bleiben geschützt, solange du nicht ausdrücklich angibst, aus welcher Reservierung die Menge kommt; Angebote in der Materialbörse werden wie im Web verringert, und das Mitglied bekommt eine Benachrichtigung.
+- **Verkaufen** aus einem Eintrag, mit Terminal und Erlös. Nimmst du die Menge aus einer Missionsreservierung, bekommt die Mission ihren Anteil am Erlös – wie im Web nur, wenn du an der Mission teilnimmst. Das Mitglied wird benachrichtigt.
+- **Umbuchen** eines Eintrags an einen anderen Ort oder an ein Mitglied einer Einheit, in der du ebenfalls Logistiker bist – dann landet der Bestand im gemeinsamen Lager dieser Einheit. Das neue Mitglied wählst du aus deren Mitgliederliste; wer seinen Namen zurückhält, steht dort nicht. Bisheriger und neuer Inhaber werden benachrichtigt.
+- **Notiz** eines Eintrags setzen oder löschen und **„gestohlen"** für den ganzen Eintrag oder einen Teil davon setzen oder entfernen.
 - Nur in Einheiten, in denen du selbst Logistiker bist – persönliche Posten und andere Einheiten bleiben unberührt.
 - Jede Buchung steht im Lager-Protokoll mit deinem Namen und der Anwendung und zählt einzeln zum Tageskontingent der Anwendung.
 - Diese Buchungen lassen sich unter „Verbundene Anwendungen" noch nicht rückgängig machen; korrigiere sie bei Bedarf im Globalen Lager.
