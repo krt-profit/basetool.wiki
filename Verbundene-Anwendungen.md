@@ -95,11 +95,19 @@ Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, ka
 
 Ändert jemand seinen Namen, schaltet das Zurückhalten um oder wird eine Mission umbenannt, holt die Anwendung die betroffenen Posten mit der nächsten Abfrage neu ab.
 
+Mit der Berechtigung „Lagerbestand in die gemeinsamen Lager der Einheiten ein- und ausbuchen, in denen du Logistiker bist" kannst du als Logistiker einer Einheit den gemeinsamen Bestand **dieser Einheit** auch aus der Anwendung heraus pflegen – mit denselben Regeln wie im Globalen Lager:
+
+- **Einbuchen** für dich oder ein anderes Mitglied der Einheit, mit Ort, Qualität, „gestohlen", Menge und auf Wunsch Notiz und Reservierungen für Aufträge und Missionen. Das Mitglied wählst du aus der Mitgliederliste der Einheit; wer seinen Namen zurückhält, steht dort nicht.
+- **Ausbuchen** aus einem Eintrag eines beliebigen Mitglieds der Einheit. Reservierte Mengen bleiben geschützt, solange du nicht ausdrücklich angibst, aus welcher Reservierung die Menge kommt; Angebote in der Materialbörse werden wie im Web verringert, und das Mitglied bekommt eine Benachrichtigung.
+- Nur in Einheiten, in denen du selbst Logistiker bist – persönliche Posten und andere Einheiten bleiben unberührt.
+- Jede Buchung steht im Lager-Protokoll mit deinem Namen und der Anwendung und zählt einzeln zum Tageskontingent der Anwendung.
+- Diese Buchungen lassen sich unter „Verbundene Anwendungen" noch nicht rückgängig machen; korrigiere sie bei Bedarf im Globalen Lager.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
 
-Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Geplant ist außerdem, dass sie den Bestand dort pflegen können; dann stündest du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Außerdem können sie den Bestand dort pflegen; dafür stehst du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
 
 Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
 
