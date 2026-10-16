@@ -65,10 +65,17 @@ Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine 
 Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organisation lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
 
 - Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
-- Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen.
+- Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen – außer mit der Zusatzberechtigung für Logistiker (siehe unten).
 - Einheiten, die du nur leitest, ohne Mitglied zu sein, gehören nicht dazu.
 - Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also zu mindestens einer profit-berechtigten Einheit gehörst. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verliert deine Einheit die Profit-Berechtigung, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
+
+Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, kann eine Anwendung mit der zusätzlichen Berechtigung „Offene Aufträge mit Nummer, Auftraggeber und Kommentar der Einheiten lesen, in denen du Logistiker bist" dir die offenen und laufenden Aufträge, für die **diese Einheit** zuständig ist, einzeln zeigen:
+
+- je Auftrag die **Auftragsnummer**, Art, Status, Priorität, die zuständige und die auftraggebende Einheit, den **Auftraggeber** und den **Kommentar**, so wie sie beim Auftrag eingetragen sind, und was dem Auftrag noch an Material und Items fehlt;
+- **nie, wer an einem Auftrag arbeitet**;
+- nur für Einheiten, in denen genau diese Mitgliedschaft dich zum Logistiker macht: Leitest du einen Bereich, siehst du die Aufträge der Staffeln darunter so nicht;
+- Aufträge deiner anderen Einheiten bleiben in der Übersicht oben zusammengefasst und anonym.
 
 Eine Anwendung mit der Berechtigung „Eigene Einheiten lesen" sieht, **welchen Einheiten du direkt angehörst** – Staffel, Sonderkommando, Bereich oder Organisationsleitung, jeweils mit Name, Kürzel und Art. So kann sie dir die Einheiten zur Auswahl anbieten, etwa wenn du ein Schiff einer Einheit zuordnen willst:
 
