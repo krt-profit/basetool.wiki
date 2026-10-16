@@ -82,7 +82,8 @@ Eine Anwendung mit der Berechtigung „Gemeinsamen Lagerbestand der eigenen Einh
 - Zu jedem Posten sieht sie, wie viel davon für Aufträge und wie viel für Missionen reserviert ist.
 - Sie bekommt **keine Namen**: Wer welchen Teil eines Postens hält, sieht sie nicht.
 - Persönliche Posten – deine wie die anderer Mitglieder – gehören nicht dazu, ebenso wenig Einheiten, die du nur leitest, ohne Mitglied zu sein.
-- Verlässt du eine Einheit, verschwindet ihr Bestand bei der nächsten Abfrage der Anwendung.
+- Nach dem ersten vollständigen Abruf holt die Anwendung nur noch die Änderungen ab: Ein- und Auslagerungen, Umbuchungen zwischen persönlich und gemeinsam, ein Wechsel der Einheit oder des Orts und neue oder geänderte Reservierungen.
+- Verlässt du eine Einheit, verschwindet ihr Bestand bei der nächsten Abfrage der Anwendung; trittst du einer bei, kommt ihr Bestand mit der nächsten Abfrage hinzu.
 - Die Anwendung darf diesen Bestand bis zu sieben Tage zwischenspeichern.
 
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
