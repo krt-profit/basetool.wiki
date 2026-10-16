@@ -86,6 +86,7 @@ Diese Auslöser sind aktuell eingebaut:
 | **Angebot nicht mehr verfügbar** | Jedes **Mitglied, das Interesse angemeldet hat** — wenn der Anbieter das Angebot zurückzieht oder der Bestand dahinter aufgebraucht ist. Beim Anbieter verschwinden die Interesse-Meldungen. |
 | **Gesuch zurückgezogen** | Jedes **Mitglied, das „Ich kann liefern“ gemeldet hat**. |
 | **Bestand von jemand anderem ausgebucht oder verkauft** | Der **Besitzer** des Bestands — mit Material, Menge, Qualität und Lagerort, eine Meldung pro Aktion. |
+| **Bestand von jemand anderem in ein anderes Lager verschoben** | Der **Inhaber** eines gemeinsamen Eintrags, den jemand anderes in das Lager einer anderen Einheit verschoben hat — mit beiden Einheiten, Material, Menge, Qualität und Lagerort. Siehe [Lager](Lager#eintrag-in-ein-anderes-lager-verschieben). |
 | **Buchungsantrag freigegeben, bereit zur Bestätigung** | Die **Bankleitung**, die auf dem Konto **berechtigten Bankmitarbeiter** und der **Antragsteller** — ohne die Person, die freigegeben hat. Widerruf, Bestätigung, Ablehnung und Abbruch räumen die Meldung weg. |
 | **Bankberechtigung erteilt, geändert oder entzogen** | Der **Bankmitarbeiter**, dessen Berechtigung auf ein Konto sich ändert — mit den neuen Rechten. Eine neue Meldung ersetzt die alte zum selben Konto. |
 | **Auszahlung erhalten** | Das **Mitglied**, an das das Bankpersonal direkt ausgezahlt hat — mit Betrag, Gebühr und Konto. |

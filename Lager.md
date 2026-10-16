@@ -210,7 +210,7 @@ Die Einheit entscheidet, wer den Eintrag außer dir sieht: Mitglieder mit Bearbe
 Einheit können ihn dann sehen und ändern, **ohne Einheit siehst nur du ihn**. Der Dialog weist vor dem
 Bestätigen darauf hin.
 
-- Geteilte Einträge wechseln ihre Einheit weiterhin nur durchs [Umbuchen](#der-umbuchen-dialog).
+- Geteilte Einträge wechseln ihre Einheit über [„Pool wechseln"](#eintrag-in-ein-anderes-lager-verschieben) oder durchs [Umbuchen](#der-umbuchen-dialog).
   Steckt in einer Auswahl ein geteilter oder fremder Eintrag, wird **gar nichts** geändert.
 - Einträge, die schon die gewählte Einheit tragen, werden übersprungen; die Rückmeldung nennt beide
   Zahlen.
@@ -218,6 +218,27 @@ Bestätigen darauf hin.
   (bei Stück-Einträgen automatisch, bei SCU nur auf Wunsch). Einträge, die auf der
   [Materialbörse](Materialboerse) stehen, werden nie zusammengeführt.
 - Jede Änderung steht im Audit-Log des Lagers.
+
+### Eintrag in ein anderes Lager verschieben
+
+Gehört ein Mitglied mehreren Einheiten an — etwa einer Staffel und einem Spezialkommando —, kann
+es in beiden gemeinsamen Lagern Bestand halten. Bist du **in beiden Einheiten Logistiker**, kannst
+du einen gemeinsamen Eintrag im Globalen Lager über **„Pool wechseln"** in der Zeile des Eintrags
+in das Lager der anderen Einheit verschieben. Inhaber und Ort bleiben gleich, nur die Einheit
+wechselt.
+
+- Zur Auswahl stehen nur Einheiten, denen der Inhaber direkt angehört und in denen du Logistiker
+  bist. Gibt es keine, sagt der Dialog das.
+- **Der ganze Eintrag** nimmt seine Reservierungen für Aufträge und Einsätze und sein Angebot in
+  der [Materialbörse](Materialboerse) mit. Ist Bestand des Eintrags für eine Spende zugesagt,
+  lässt er sich nicht als Ganzes verschieben.
+- **Eine Teilmenge** kommt aus dem freien Bestand und wird ein eigener Eintrag im anderen Lager;
+  die Reservierungen bleiben beim Rest. Der Rest darf nicht kleiner werden als das, was er
+  reserviert hat oder in der Materialbörse anbietet.
+- Wie beim Umbuchen kann der Eintrag mit passendem Bestand zusammengeführt werden (bei Stück-Einträgen
+  automatisch, bei SCU nur auf Wunsch).
+- Hat jemand anderes deinen Eintrag verschoben, bekommst du eine Benachrichtigung. Jede
+  Verschiebung steht im Audit-Log des Lagers.
 
 ### Bearbeiten je Eintrag
 
@@ -258,6 +279,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Lager ansehen | x | x | x |
 | Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x |
 | Einheit eigener persönlicher Einträge ändern | x | x | x |
+| Geteilten Eintrag in das Lager einer anderen Einheit des Inhabers verschieben | | in beiden Einheiten | x |
 | Einträge als „gestohlen" markieren oder die Markierung aufheben (sobald freigeschaltet) | eigene | x | x |
 | Bestände der Org-Einheit verwalten | | x | x |
 
@@ -265,7 +287,7 @@ Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfülle
 
 ## Benachrichtigungen
 
-Bucht jemand anderes — etwa ein Logistiker — Bestand von dir aus oder verkauft ihn, bekommst du eine Meldung mit Material, Menge, Qualität und Lagerort. Eigene Aktionen melden nichts. Umbuchungen auf ein anderes Mitglied haben ihre eigene Meldung (siehe [Benachrichtigungen](Benachrichtigungen)); jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
+Bucht jemand anderes — etwa ein Logistiker — Bestand von dir aus, verkauft ihn oder verschiebt ihn in das Lager einer anderen Einheit, bekommst du eine Meldung mit Material, Menge, Qualität und Lagerort. Eigene Aktionen melden nichts. Umbuchungen auf ein anderes Mitglied haben ihre eigene Meldung (siehe [Benachrichtigungen](Benachrichtigungen)); jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
 
 ## Verbundene Anwendungen
 
