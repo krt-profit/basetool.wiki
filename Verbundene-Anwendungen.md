@@ -106,7 +106,8 @@ Mit der Berechtigung „Gemeinsamen Lagerbestand der Einheiten, in denen du Logi
 - **Reservierungen** eines Eintrags für Aufträge und Missionen anlegen, ändern und entfernen – wie mit „+ Zuordnen" im Globalen Lager. Die Anwendung bekommt dafür dieselben Aufträge und Missionen zur Auswahl, die dir das Web für die Einheit anbietet. Je Art lässt sich höchstens so viel reservieren, wie der Eintrag hält.
 - Nur in Einheiten, in denen du selbst Logistiker bist – persönliche Posten und andere Einheiten bleiben unberührt.
 - Jede Buchung steht im Lager-Protokoll mit deinem Namen und der Anwendung und zählt einzeln zum Tageskontingent der Anwendung.
-- Diese Buchungen lassen sich unter „Verbundene Anwendungen" noch nicht rückgängig machen; korrigiere sie bei Bedarf im Globalen Lager.
+- Nimmt die Anwendung auf einmal viel aus dem Lager einer Einheit heraus – ausbuchen, verkaufen, an ein Mitglied einer anderen Einheit umbuchen oder in ein anderes Lager verschieben –, wartet die Änderung auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)). Gezählt wird je Einheit; Umbuchungen innerhalb der Einheit, Notizen, „gestohlen" und Reservierungen zählen nicht.
+- Diese Buchungen kannst du unter [Änderungen zurücknehmen](#änderungen-zurücknehmen) wieder zurücksetzen, solange du in der Einheit noch Logistiker bist. Das Mitglied, dem ein Eintrag gehört, kann deine Buchungen nicht zurücknehmen.
 
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
@@ -138,6 +139,7 @@ Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung
 - **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf, inzwischen verschwundene als „nicht mehr vorhanden".
 - **Materialbörse-Angebote**, die durch eine Ausbuchung gekürzt oder entfernt wurden, kommen nicht zurück.
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
+- Als Logistiker setzt du damit auch zurück, was die Anwendung für dich im gemeinsamen Lager deiner Einheiten gebucht hat: Eingebuchte Einträge verschwinden, ausgebuchte, verkaufte und umgebuchte kommen an ihren alten Platz zurück, Reservierungen bekommen ihren alten Stand. Eine geänderte Notiz und der Anteil einer Mission an einem Verkaufserlös kommen nicht zurück. Das Mitglied, dem ein Eintrag gehört, bekommt dafür keine Benachrichtigung; die Rücknahme steht im Lager-Protokoll.
 - Das Zurücknehmen steht im Audit-Protokoll.
 
 Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren Änderungen auch bei allen Mitgliedern auf einmal zurückgenommen werden, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
