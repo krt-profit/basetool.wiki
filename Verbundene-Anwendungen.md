@@ -80,21 +80,30 @@ Eine Anwendung mit der Berechtigung „Gemeinsamen Lagerbestand der eigenen Einh
 
 - Je Einheit, Material, Ort, Qualität und „gestohlen" fasst sie alles zu einem Posten zusammen, über alle Mitglieder hinweg. Dasselbe Material am selben Ort in zwei deiner Einheiten sind zwei Posten.
 - Zu jedem Posten sieht sie, wie viel davon für Aufträge und wie viel für Missionen reserviert ist.
-- Sie bekommt **keine Namen**: Wer welchen Teil eines Postens hält, sieht sie nicht.
+- Sie bekommt **keine Namen**: Wer welchen Teil eines Postens hält, sieht sie nicht – außer mit der Zusatzberechtigung für Logistiker (siehe unten).
 - Persönliche Posten – deine wie die anderer Mitglieder – gehören nicht dazu, ebenso wenig Einheiten, die du nur leitest, ohne Mitglied zu sein.
 - Nach dem ersten vollständigen Abruf holt die Anwendung nur noch die Änderungen ab: Ein- und Auslagerungen, Umbuchungen zwischen persönlich und gemeinsam, ein Wechsel der Einheit oder des Orts und neue oder geänderte Reservierungen.
 - Verlässt du eine Einheit, verschwindet ihr Bestand bei der nächsten Abfrage der Anwendung; trittst du einer bei, kommt ihr Bestand mit der nächsten Abfrage hinzu.
 - Die Anwendung darf diesen Bestand bis zu sieben Tage zwischenspeichern.
 
+Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, kann eine Anwendung mit der zusätzlichen Berechtigung „Einzelne Einträge mit Namen im gemeinsamen Lagerbestand der Einheiten lesen, in denen du Logistiker bist" dir für **diese Einheit** die einzelnen Einträge eines Postens zeigen – so wie das Globale Lager im Web:
+
+- je Eintrag den **Namen** des Mitglieds, auf das er gebucht ist, die Menge, die **Notiz** und die Reservierungen für Aufträge (mit Auftragsnummer und ob geliefert) und Missionen (mit Missionsname);
+- statt der Nutzer-ID eine **Kennung**, die bei dieser Anwendung immer gleich ist und bei jeder anderen Anwendung anders, damit Anwendungen Mitglieder nicht untereinander abgleichen können;
+- nur für Einheiten, in denen genau diese Mitgliedschaft dich zum Logistiker macht: Leitest du einen Bereich, siehst du die Einträge der Staffeln darunter so nicht;
+- Mitglieder, die ihren Namen zurückhalten, erscheinen **ohne Namen, Kennung und Notiz**.
+
+Ändert jemand seinen Namen, schaltet das Zurückhalten um oder wird eine Mission umbenannt, holt die Anwendung die betroffenen Posten mit der nächsten Abfrage neu ab.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
 
-Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Eine Ausnahme ist geplant: Logistiker und Leitungen einer Einheit sollen den **gemeinsamen Lagerbestand ihrer Einheit** in einer dafür zugelassenen Anwendung pflegen können, so wie im Globalen Lager im Web. Dort sähen sie bei den geteilten Posten, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, und **deine Notiz** zum Posten, und du stündest in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Geplant ist außerdem, dass sie den Bestand dort pflegen können; dann stündest du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
 
 Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
 
-- Deine geteilten Posten erscheinen dort **ohne Namen und ohne Notiz**; sie zählen aber weiter zum Bestand der Einheit und lassen sich weiter buchen.
+- Deine geteilten Posten erscheinen dort **ohne Namen, Kennung und Notiz**; sie zählen aber weiter zum Bestand der Einheit und lassen sich weiter buchen.
 - Du stehst **nicht in der Mitgliederliste** der Anwendung, und niemand kann dich dort als Inhaber auswählen.
 
 Der Schalter ist zu Beginn aus und gehört zu deinem [Datenexport](Meine-Daten-und-Datenschutz). Im Web siehst du und sehen die Logistiker deiner Einheit alles wie bisher.
