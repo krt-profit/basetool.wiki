@@ -151,7 +151,7 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account) landet zun�
 
 ⁸ Für **jeden** Beteiligten, aber nur an Einsätzen der eigenen Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur *sehen* zu dürfen, genügt zum Buchen nicht — Buchen ist eine Verwaltungshandlung am Einsatz, kein Leserecht.
 
-⁹ Nur im Browser mit deiner eigenen Anmeldung (**Persönlich → Verbundene Anwendungen**) — nicht über die Android-App und nicht über die verbundene Anwendung selbst.
+⁹ Nur im Browser mit deiner eigenen Anmeldung (**Persönlich → Verbundene Anwendungen**) — nicht über die verbundene Anwendung selbst.
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles). Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs.
 

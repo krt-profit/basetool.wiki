@@ -56,7 +56,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)** — eine vollständige Kopie deiner Daten als PDF oder JSON herunterladen, die Löschung des Kontos beantragen und nachsehen, wie lange welche Daten gespeichert bleiben.
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
 - **[Web-App installieren](Web-App-installieren)** — das Basetool als App auf dem Startbildschirm, auf jedem Gerät: eigenes Symbol, eigenes Fenster, voller Funktionsumfang.
-- **[Android-App](Android-App)** — die eigenständige App für Android, **eingestellt am 17.10.2026**; auf dem Handy führt der Weg jetzt über die Web-App.
+- **[Basetool als App installieren (PWA)](Android-App)** — die frühere Android-App ist eingestellt und kann sich nicht mehr anmelden; auf dem Handy nimmst du die Web-App.
 
 ---
 

@@ -160,5 +160,3 @@ Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unte
 Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 Mehr zu Rollen und Berechtigungen: [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen).
-
-> **Android-App:** Die alten Schnittstellen, über die ältere App-Versionen (vor dem 07.09.2026) Einsätze bearbeitet haben, wurden am 25.09.2026 entfernt — solche Versionen müssen aktualisiert werden. Einsatzleitungen können in der App wieder Mitglieder zu einem Einsatz hinzufügen; dafür braucht es App-Version **0.3.1** (seit 25.09.2026 auch die Mindestversion).

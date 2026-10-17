@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-Die [Nutzungsbedingungen](https://profit-base.online/terms) regeln, wofür du das Basetool nutzen darfst und was dabei gilt. Du kannst sie jederzeit lesen, auch ohne Anmeldung. Nutzen kannst du das Basetool – im Browser, in der [Android-App](Android-App), mit dem [SC Extractor](Desktop-Extractor) oder über eine [verbundene Anwendung](Verbundene-Anwendungen) – erst, wenn du der **aktuellen Fassung** zugestimmt hast. Wie die Zustimmung abläuft, steht unter [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
+Die [Nutzungsbedingungen](https://profit-base.online/terms) regeln, wofür du das Basetool nutzen darfst und was dabei gilt. Du kannst sie jederzeit lesen, auch ohne Anmeldung. Nutzen kannst du das Basetool – im Browser, mit dem [SC Extractor](Desktop-Extractor) oder über eine [verbundene Anwendung](Verbundene-Anwendungen) – erst, wenn du der **aktuellen Fassung** zugestimmt hast. Wie die Zustimmung abläuft, steht unter [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
 
 > Maßgeblich ist immer der Text unter <https://profit-base.online/terms>. Diese Seite erklärt ihn nur.
 
@@ -28,7 +28,6 @@ Gleichzeitig hat die [Datenschutzerklärung](https://profit-base.online/privacy)
 Weil sich der Text geändert hat, fragt dich das Basetool **einmal** erneut – danach erst wieder, wenn sich der Text das nächste Mal ändert.
 
 - **Im Browser** erscheint beim nächsten Öffnen die Zustimmungsseite. Hattest du das Basetool gerade offen, wechselt der Tab von selbst dorthin.
-- **In der Android-App** erscheint die Zustimmung beim nächsten Start der App. Du kannst auch einmal im Browser zustimmen und die App danach neu starten.
 - **Der SC Extractor und jede verbundene Anwendung pausieren**, bis du zugestimmt hast: Jede Anfrage wird mit „Nutzungsbedingungen nicht bestätigt" abgelehnt. Stimme einmal im Browser zu und sende danach erneut – was noch auf deinem PC liegt, geht nicht verloren.
 - **„Ablehnen und abmelden"** meldet dich ab. Gelöscht wird dabei nichts; du kannst dich später wieder anmelden und zustimmen.
 

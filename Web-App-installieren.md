@@ -5,8 +5,8 @@ Fenstertitel, keine Adressleiste. Es bleibt dieselbe Anwendung wie im Browser �
 mehr danach aus.
 
 **Das ist der Weg auf jedes Gerät** — iPhone, iPad, Android-Handy, Tablet und Rechner. Die
-eigenständige [Android-App](Android-App) wird eingestellt (17.10.2026) und bekommt keine neuen
-Versionen mehr; wer sie nutzt, wechselt hierher.
+frühere eigenständige [Android-App](Android-App) ist eingestellt und kann sich seit dem
+17.10.2026 nicht mehr anmelden; wer sie genutzt hat, nimmt jetzt diesen Weg.
 
 ---
 
@@ -25,8 +25,8 @@ Startbildschirm mit dem Basetool-Zeichen, dann die Startseite.
 
 ## Android
 
-Auch mit installierter **[Android-App](Android-App)** lohnt sich der Weg: die App wird eingestellt,
-und die Web-App kann mehr als sie — alles, was auch der Browser kann.
+Ist die frühere **[Android-App](Android-App)** noch installiert, kannst du sie deinstallieren: sie
+kann sich nicht mehr anmelden. Die Web-App kann alles, was auch der Browser kann.
 
 1. Das Basetool in **Chrome** öffnen.
 2. Im Menü (drei Punkte) **„Zum Startbildschirm hinzufügen"** bzw. **„App installieren"** wählen —
@@ -83,5 +83,5 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 ## Was du als Nächstes lesen solltest
 
 - [Erste Schritte](Erste-Schritte) — Anmeldung, Freigabe, Nutzungsbedingungen, Orientierung
-- [Android-App](Android-App) — die eigenständige App für Android, eingestellt am 17.10.2026
+- [Basetool als App installieren (PWA)](Android-App) — was mit der eingestellten Android-App ist
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)

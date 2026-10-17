@@ -224,17 +224,8 @@ Betrachten mehrere Nutzer dieselbe Bank-Fläche, erscheinen Änderungen **live, 
 
 Schreibvorgänge tragen eine Version. Bearbeitet jemand parallel denselben Datensatz, erscheint der Hinweis „Konflikt: Jemand war schneller". Lade über „Aktuelle Werte laden" den aktuellen Stand und wiederhole die Aktion.
 
-## In der Android-App
-
-> **Die App wird eingestellt (17.10.2026).** Auf dem Handy nimmst du das Basetool künftig als
-> [Web-App](Web-App-installieren) — dort ist die Bank vollständig. Solange die App noch läuft, gilt
-> weiterhin:
-
-Die [Android-App](Android-App) kann fast alles, was hier beschrieben ist: als Mitglied die Org-Einheits-Bank mit Anträgen und — als Kontoverantwortliche/r — Freigaben, Kontoeinstellungen und Freigabe-Limits; mit Bankrolle über den Umschalter **„Mitglied | Verwaltung"** auch die Verwaltungssicht mit Direktbuchung, Anträgen, Konten, Haltern und Grants. Im Browser bleibt nur der KRT-Stufeneditor. Einzelheiten: [Bereiche → Bank im App-Handbuch](https://github.com/krt-profit/basetool-android/wiki/Bereiche#bank).
-
 ## Siehe auch
 
 - [Organisation](Organisation) — Staffeln, Spezialkommandos und die Hierarchie Bereich/OL
-- [Android-App](Android-App) — was die App von der Bank kann
 - [Benachrichtigungen](Benachrichtigungen) — In-App-Hinweise zum Antrags-Lebenszyklus
 - [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen) — alle Rollen im Überblick

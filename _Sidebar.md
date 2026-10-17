@@ -42,7 +42,7 @@
 **Mehr**
 - [Desktop-Extractor](Desktop-Extractor)
 - [Web-App installieren](Web-App-installieren)
-- [Android-App](Android-App)
+- [Basetool als App (PWA)](Android-App)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)
 
 ---
