@@ -14,9 +14,11 @@ Die Detailansicht eines einzelnen Materials, erreichbar per Klick auf einen Eint
 - **Bester Verkauf** — der höchste Preis, den ein Terminal dir zahlt, mit dem Terminal darunter,
 - **Bester Einkauf** — der niedrigste Preis, zu dem ein Terminal es verkauft, mit dem Terminal,
 - **Ø Verkauf** — der Durchschnitt aller Verkaufspreise und die Zahl der Terminals, die es ankaufen,
-- **Aktualisiert** — wie lange der letzte UEX-Abgleich her ist.
+- **Aktualisiert** („Letzter UEX-Sync") — wie lange der letzte UEX-Abgleich des Basetools her ist.
 
 Die Tabelle **„Preise und Terminals"** zeigt je Handelsterminal **Terminal**, **Ort** (Planet bzw. System und Station, mit farbigem Planeten-Streifen links), **Verkauf** und **Einkauf** (in aUEC je SCU; fehlt ein Preis, steht dort „–"). Sie ist nach dem Verkaufspreis sortiert, der beste zuerst. Ein Klick auf einen Spaltenkopf sortiert nach dieser Spalte — Terminal und Ort von A bis Z, Verkauf vom höchsten, Einkauf vom günstigsten Preis an —, ein zweiter Klick dreht die Reihenfolge um; der Pfeil im Kopf zeigt, wonach gerade sortiert ist. Auf dem Handy stehen die vier Spaltenköpfe als Leiste über der Liste und sortieren genauso. Terminals ohne Preis in der gewählten Spalte stehen immer am Ende. Über das Suchfeld **„Terminal suchen..."** grenzt du die Liste auf bestimmte Terminals ein. Die Detailseite zeigt die Preise tagesaktuell — anders als die zwischengespeicherte Preis-Übersicht.
+
+Die Spalte **„UEX-Stand"** zeigt je Terminal, wann dieser Preis zuletzt auf UEX gemeldet wurde — als Abstand („vor 3 Std", „vor 19 Tagen") und darunter mit Datum und Uhrzeit. Das ist etwas anderes als die Kachel „Aktualisiert": Das Basetool holt die Preise zwar regelmäßig von UEX ab, aber ein einzelner Terminal-Preis kann dort schon seit Wochen niemand mehr aktualisiert haben. Ist ein Preis **älter als sieben Tage**, steht der Abstand gelb mit einem Warnsymbol da — dann lohnt es sich, den Preis vor einer Handelsfahrt im Spiel zu prüfen. Kennt UEX keinen Zeitpunkt, steht dort „–".
 
 ## Preis-Übersicht
 
