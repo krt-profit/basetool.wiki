@@ -59,9 +59,6 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
   Eintrag bearbeiten darf: als Mitglied die eigenen Einträge, als Logistiker auch die anderer
   Mitglieder der Einheit. Dasselbe gilt für die Auftrags- und Einsatz-Zuordnung.
 
-> **Noch nicht freigeschaltet:** Markieren und Aufheben sind serverseitig abgeschaltet, bis die
-> Android-App die Markierung anzeigen kann. Chip und Filter funktionieren schon jetzt.
-
 ## Filter
 
 Gefiltert wird in der Werkzeugleiste über dem Baum, ohne Neuladen und ohne „Filtern"-Knopf:
@@ -158,7 +155,7 @@ In „Mein Lager" kannst du mehrere Einträge auf einmal bearbeiten, statt jeden
 
 - **„N ausgewählt"** — wie viele Einträge markiert sind,
 - **„Auswahl aufheben"** — hebt alle Markierungen auf,
-- das **„⋯"**-Menü mit **„Einheit ändern"** (siehe [Einheit eines persönlichen Eintrags ändern](#einheit-eines-persönlichen-eintrags-ändern)) und — sobald das Markieren freigeschaltet ist — **„Als gestohlen markieren"** / **„Markierung entfernen"**,
+- das **„⋯"**-Menü mit **„Einheit ändern"** (siehe [Einheit eines persönlichen Eintrags ändern](#einheit-eines-persönlichen-eintrags-ändern)) und **„Als gestohlen markieren"** / **„Markierung entfernen"**,
 - **„Umbuchen"** (siehe [Sammel-Umbuchung](#sammel-umbuchung)) und **„Ausbuchen"** (siehe unten).
 
 So markierst du:
@@ -280,7 +277,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x |
 | Einheit eigener persönlicher Einträge ändern | x | x | x |
 | Geteilten Eintrag in das Lager einer anderen Einheit des Inhabers verschieben | | in beiden Einheiten | x |
-| Einträge als „gestohlen" markieren oder die Markierung aufheben (sobald freigeschaltet) | eigene | x | x |
+| Einträge als „gestohlen" markieren oder die Markierung aufheben | eigene | x | x |
 | Bestände der Org-Einheit verwalten | | x | x |
 
 Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
@@ -296,7 +293,7 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 - **Mehr Bestand** wird als neuer persönlicher Eintrag **ohne Einheit** eingebucht; die Einheit kannst du danach über „Einheit ändern" zuordnen. Stückware landet auf dem schon vorhandenen Eintrag.
 - **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus deinen persönlichen Einträgen, dann aus Einträgen ohne Einheit, dann aus den ältesten. Was für einen Auftrag oder eine Mission reserviert ist, bleibt liegen. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.
 - **Jedes Material behält die Qualität**, die die Anwendung schickt – auch Erze, Edelsteine und Metalle. Einträge, die eine Anwendung vor dem 2. Oktober 2026 gebucht hat, stehen noch mit Qualität 0 im Lager; buche sie bei Bedarf aus und mit der richtigen Qualität neu ein, oder lass die Anwendung sie neu abgleichen.
-- Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht. Solange die Markierung noch nicht freigeschaltet ist, lehnt das Basetool jede Buchung einer Anwendung für gestohlenen Bestand ab.
+- Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht.
 - Jede dieser Änderungen steht im Audit-Protokoll des Lagers mit dem Namen der Anwendung und lässt sich unter „Verbundene Anwendungen" zurücknehmen.
 
 ## Gut zu wissen
