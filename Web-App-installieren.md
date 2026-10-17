@@ -48,6 +48,13 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 - **Die Ansicht ist fürs Handy gemacht.** Die Fußzeile klebt dort nicht mehr am unteren Rand,
   sondern scrollt mit — der Platz gehört dem Inhalt. Die Kopfzeile ist schlanker, breite Tabellen
   lassen sich seitlich schieben, und Knöpfe sind groß genug zum Treffen.
+- **Handy hochkant, Tablet in beiden Richtungen.** Auf dem Handy ist das Basetool fürs Hochformat
+  gebaut. Ein Tablet kannst du hochkant und quer halten: auch quer bleiben Knöpfe, Häkchen und
+  Eingabefelder groß genug für den Finger.
+- **Kein Hineinzoomen beim Tippen.** Eingabefelder sind auf Handy und Tablet so groß beschriftet,
+  dass iPhone und iPad beim Antippen nicht mehr in die Seite zoomen.
+- **Notch und Home-Leiste bleiben frei.** Auf dem iPhone liegen die Tab-Leiste unten und das Menü
+  nicht mehr unter der Home-Leiste oder der Kamera-Aussparung.
 
 - **Ohne Netz geht nichts.** Die installierte Version kann nicht offline arbeiten. Das ist eine
   bewusste Entscheidung: damit offline etwas anzeigbar wäre, müsste das Gerät Kontostände,
