@@ -39,7 +39,7 @@ Eine Anwendung mit der Berechtigung „Blueprints hinzufügen und entfernen" kan
 - **Entfernt eine Anwendung auf einmal viele Einträge**, wird nichts gelöscht: Die Änderung wartet auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)).
 - **Jede Änderung** steht im Audit-Protokoll mit dem Namen der Anwendung und wird 90 Tage mit dem Stand davor aufbewahrt, damit sie sich später rückgängig machen lässt.
 
-Eine Anwendung mit der Berechtigung „Lagerbestände lesen" sieht **alles, was du im Lager hältst** – deine persönlichen Posten und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, also genau das, was dir „Mein Lager" zeigt. Bestand anderer Mitglieder sieht sie nie. Je Material, Ort, Qualität und „gestohlen" fasst sie alles zu einem Posten zusammen; ob ein Teil davon persönlich oder geteilt ist, ändert daran nichts.
+Eine Anwendung mit der Berechtigung „Lagerbestände lesen" sieht **alles, was du im Lager hältst** – deine persönlichen Posten und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, also genau das, was dir „Mein Lager" zeigt. Bestand anderer Mitglieder sieht sie nie. Je Material, Ort, Qualität und „gestohlen" fasst sie alles zu einem Posten zusammen und zeigt dazu, wie viel davon persönlich ist und wie viel du selbst in welchem Einheiten-Lager hältst – auch in einer Einheit, die du verlassen hast, solange dort noch etwas von dir liegt. Buchst du im Lager zwischen persönlich und geteilt um, bleibt der Posten derselbe; die Anwendung bekommt nur die neue Aufteilung.
 
 Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann die Menge dieser Posten setzen:
 
