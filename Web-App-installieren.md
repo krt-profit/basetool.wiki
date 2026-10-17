@@ -4,9 +4,9 @@ Das Basetool lässt sich wie eine App auf dem Startbildschirm ablegen: eigenes S
 Fenstertitel, keine Adressleiste. Es bleibt dieselbe Anwendung wie im Browser — es sieht nur nicht
 mehr danach aus.
 
-**Für iPhone und iPad ist das der vorgesehene Weg.** Für Android gibt es zusätzlich eine echte App
-([Android-App](Android-App)); für Apple-Geräte gibt es die nicht und wird es auch nicht geben — die
-Wege, über die Apple Apps verteilt, stehen einem Fan-Projekt nicht offen.
+**Das ist der Weg auf jedes Gerät** — iPhone, iPad, Android-Handy, Tablet und Rechner. Die
+eigenständige [Android-App](Android-App) wird eingestellt (17.10.2026) und bekommt keine neuen
+Versionen mehr; wer sie nutzt, wechselt hierher.
 
 ---
 
@@ -25,8 +25,8 @@ Startbildschirm mit dem Basetool-Zeichen, dann die Startseite.
 
 ## Android
 
-Wenn du die **Android-App** installiert hast, brauchst du das hier nicht — die App kann mehr
-(Gerätesperre, Benachrichtigungs-Abzeichen). Ansonsten:
+Auch mit installierter **[Android-App](Android-App)** lohnt sich der Weg: die App wird eingestellt,
+und die Web-App kann mehr als sie — alles, was auch der Browser kann.
 
 1. Das Basetool in **Chrome** öffnen.
 2. Im Menü (drei Punkte) **„Zum Startbildschirm hinzufügen"** bzw. **„App installieren"** wählen —
@@ -83,5 +83,5 @@ Im Browsermenü gibt es je nach Version einen Eintrag wie **„Installieren"** o
 ## Was du als Nächstes lesen solltest
 
 - [Erste Schritte](Erste-Schritte) — Anmeldung, Freigabe, Nutzungsbedingungen, Orientierung
-- [Android-App](Android-App) — die eigenständige App für Android
+- [Android-App](Android-App) — die eigenständige App für Android, eingestellt am 17.10.2026
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)

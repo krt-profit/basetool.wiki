@@ -55,8 +55,8 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Beförderung, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.
 - **[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)** — eine vollständige Kopie deiner Daten als PDF oder JSON herunterladen, die Löschung des Kontos beantragen und nachsehen, wie lange welche Daten gespeichert bleiben.
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
-- **[Android-App](Android-App)** — das Basetool am Telefon und am Tablet: dieselben Daten mit denselben Rechten, für Mitglieder gedacht.
-- **[Web-App installieren](Web-App-installieren)** — das Basetool als App auf dem Startbildschirm, besonders für iPhone und iPad.
+- **[Web-App installieren](Web-App-installieren)** — das Basetool als App auf dem Startbildschirm, auf jedem Gerät: eigenes Symbol, eigenes Fenster, voller Funktionsumfang.
+- **[Android-App](Android-App)** — die eigenständige App für Android, **eingestellt am 17.10.2026**; auf dem Handy führt der Weg jetzt über die Web-App.
 
 ---
 

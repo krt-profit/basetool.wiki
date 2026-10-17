@@ -1,31 +1,29 @@
 # Basetool-App für Android
 
-Neben dem Browser gibt es das Basetool auch als **App für Android**. Sie zeigt dieselben Daten mit denselben Rechten — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool nicht: manches bleibt bewusst im Browser.
+> **Die App wird eingestellt — 17.10.2026.** Es kommt keine neue Version mehr; 0.6.1 bleibt die
+> letzte. Die Schnittstelle, über die die App mit dem Server spricht, wird abgeschaltet, und danach
+> kann sich eine installierte App **nicht mehr verbinden**. Ein Datum dafür steht noch nicht fest —
+> bis dahin läuft sie wie bisher.
+>
+> **Auf Handy und Tablet nimmst du ab jetzt die Web-App.** Einmal auf den Startbildschirm gelegt,
+> hat das Basetool dort ein eigenes Symbol und ein eigenes Fenster — und es kann alles, was der
+> Browser kann, also auch das, was die App nie konnte: Einsätze anlegen, das Beförderungssystem, die
+> Leitung, dein Profil. So geht es: **[Web-App installieren](Web-App-installieren)**. Für iPhone und
+> iPad war das ohnehin immer der Weg.
+>
+> **Verloren geht dabei nichts.** Deine Daten liegen auf dem Server, nicht auf dem Gerät. Du kannst
+> die App deinstallieren, sobald die Web-App eingerichtet ist — sie nimmt nur ihre gespeicherte
+> Anmeldung mit.
 
-**Die App hat ein eigenes Handbuch:** <https://github.com/krt-profit/basetool-android/wiki> — Installation, Echtheit prüfen, Anmelden, Updates, Bedienung, was die App in jedem Bereich kann, Benachrichtigungen, Einstellungen, Datenschutz und Fehlerbehebung. Diese Seite fasst nur das Wichtigste zusammen; was ein Bereich fachlich bedeutet, steht hier im Basetool-Handbuch und gilt für die App genauso.
+**Solange die App noch läuft,** braucht sie mindestens **0.6.1**; ältere Versionen zeigen „Update
+erforderlich“ und kommen nicht mehr an den Server. Ihr Handbuch bleibt stehen:
+<https://github.com/krt-profit/basetool-android/wiki> — Anmelden, Bedienung, Benachrichtigungen,
+Einstellungen, Datenschutz und Fehlerbehebung.
 
-> **iPhone oder iPad?** Dafür gibt es diese App nicht — die Wege, über die Apple Apps verteilt,
-> stehen einem Fan-Projekt nicht offen. Lege das Basetool stattdessen als App auf den
-> Startbildschirm: [Web-App installieren](Web-App-installieren).
+Der Rest dieser Seite beschreibt, was die App kann; was ein Bereich fachlich bedeutet, steht hier im
+Basetool-Handbuch und gilt für die App genauso.
 
 ---
-
-> **Wichtig, 13.10.2026: Update auf 0.6.1 erforderlich.** Ältere Versionen zeigen jetzt „Update
-> erforderlich“. Der Server führt Auszahlungspräferenz und Blueprint-Freigabe seit diesem Tag
-> getrennt; die ältere App würde beim Speichern dieser Einstellungen einen Konflikt melden. Mit 0.6.1
-> speichern Auszahlungspräferenz, Blueprint-Freigabe und RSI-Handle wieder jeweils für sich.
-> Obtainium bietet das Update von selbst an; sonst die APK von der Release-Seite installieren.
-
-> **Wichtig, 25.09.2026: Update auf 0.3.1 erforderlich.** Ältere Versionen zeigen jetzt „Update
-> erforderlich“. Mit 0.3.1 können Einsatzleitungen wieder Mitglieder zu einem Einsatz hinzufügen,
-> und ein Speichern wird bei einem Verbindungsabbruch nicht mehr heimlich doppelt gesendet.
-> Obtainium bietet das Update von selbst an; sonst die APK von der Release-Seite installieren.
-
-> **13.09.2026: Update erforderlich.** Die Anmeldung des Basetools ist auf eine neue
-> Adresse umgezogen (`profit-base.online/auth` statt eines eigenen Hostnamens). Eine ältere
-> Installation der App zeigt noch auf die alte Adresse, die es nicht mehr gibt, und kann sich
-> deshalb **gar nicht mehr anmelden**. Einen Übergangsweg gibt es bewusst nicht: installiere die
-> neue Version (ab **0.3.0**) und melde dich einmal neu an.
 
 ## Auf einen Blick
 
