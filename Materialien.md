@@ -32,10 +32,12 @@ Wie bei der Material-Übersicht lässt sich die **Kategorie-Gruppierung der Zeil
 
 Gefiltert wird in der Werkzeugleiste über der Matrix:
 
-- **„Materialien: …"** und **„System: …"** — Knöpfe mit Auswahlliste; der Knopf zeigt, was gewählt ist („Alle", ein einzelner Name oder z. B. „6 von 42").
-- **„+ Filter"** — öffnet **„Hat Loading Dock"** und **„Hat Auto Load"**. Jeder gesetzte Filter erscheint als **Chip**; ein Klick auf das ✕ entfernt ihn.
+- **„Materialien: …"** und **„System: …"** — Knöpfe mit Auswahlliste; der Knopf zeigt, was gewählt ist („Alle", ein einzelner Name oder z. B. „6 von 42"). Ist die Auswahl eingeschränkt, ist der Knopf orange markiert.
+- **„Filter"** — öffnet **„Hat Loading Dock"**, **„Hat Auto Load"** und **„Nur mit Einkaufsmöglichkeit"**. Der Knopf zeigt die Zahl gesetzter Filter, jeder gesetzte Filter erscheint außerdem als **Chip**; ein Klick auf das ✕ entfernt ihn.
 
-Die Filter werden serverseitig angewendet — die Seite lädt bei jeder Filteränderung nur den passenden Ausschnitt der Matrix nach. Die gesetzte Filterauswahl wird pro Browser gemerkt und beim nächsten Öffnen der Seite automatisch wiederhergestellt; ein Reload setzt sie nicht mehr zurück. Die ungefilterte Matrix wird bis zu 10 Minuten zwischengespeichert — Übersichtspreise können einem UEX-Abgleich daher um bis zu 10 Minuten nacheilen; gefilterte Ansichten und die Detailseite zeigen immer den aktuellen Stand.
+**„Nur mit Einkaufsmöglichkeit"** blendet alle Materialien aus, die du an keinem der angezeigten Terminals kaufen kannst — übrig bleiben nur Zeilen mit mindestens einem Einkaufspreis (−). Kategorien ohne verbleibende Zeile verschwinden mit. Dieser Filter wirkt sofort auf die geladene Matrix.
+
+Die übrigen Filter werden serverseitig angewendet — die Seite lädt bei jeder Filteränderung nur den passenden Ausschnitt der Matrix nach. Die gesetzte Filterauswahl wird pro Browser gemerkt und beim nächsten Öffnen der Seite automatisch wiederhergestellt; ein Reload setzt sie nicht mehr zurück. Die ungefilterte Matrix wird bis zu 10 Minuten zwischengespeichert — Übersichtspreise können einem UEX-Abgleich daher um bis zu 10 Minuten nacheilen; gefilterte Ansichten und die Detailseite zeigen immer den aktuellen Stand.
 
 ## Profitberechnung
 
