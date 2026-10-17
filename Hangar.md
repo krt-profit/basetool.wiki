@@ -80,7 +80,7 @@ Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Sc
 
 ## Schiffs-Import
 
-Der Knopf **„Fleetview importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
+Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
 
 - **CCU Game Fleetview**
 - **HangarXPLOR** (Shiplist)
@@ -91,6 +91,8 @@ Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der
 einem Hinweis ab, noch bevor sie hochgeladen werden.
 
 Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer und Fleetyards dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: pro Schiffstyp werden nur die **fehlenden** Schiffe angelegt — Versicherung kommt aus dem Export (HangarXPLOR `LTI`), sonst neutral „Keine".
+
+Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die in der Seitenleiste gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Nicht erkannt** und **Duplikate übersprungen** mit aufklappbaren Listen („Nicht erkannte Schiffe", „Übersprungene Duplikate").
 
