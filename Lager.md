@@ -65,7 +65,7 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
 
 Gefiltert wird in der Werkzeugleiste über dem Baum, ohne Neuladen und ohne „Filtern"-Knopf:
 
-- Der Knopf **„Filter"** öffnet ein kleines Fenster mit **Material** (in der Items-Ansicht **Item**), **Standort**, **Qualität ≥**, **Auftrag**, **Einsatz** und **„Gestohlen:"**. Es schließt mit Escape oder einem Klick daneben und ist beim Öffnen der Seite immer zu. Auf dem Smartphone öffnet es sich als Blatt vom unteren Rand.
+- Der Knopf **„Filter"** öffnet ein kleines Fenster mit **Material** (in der Items-Ansicht **Item**), **Standort**, **Qualität ≥**, **Auftrag**, **Einsatz** und **„Gestohlen:"**; die Items-Ansicht hat statt Qualität und Einsatz zusätzlich **Kategorie**, **Komponententyp**, **Größe** und **Grad**. Es schließt mit Escape oder einem Klick daneben und ist beim Öffnen der Seite immer zu. Auf dem Smartphone öffnet es sich als Blatt vom unteren Rand.
 - Solange Filter aktiv sind, zeigt der Knopf **„Filter"** ihre Anzahl, und jeder aktive Filter steht als **Chip** unter der Werkzeugleiste. Ein Klick auf das ✕ eines Chips entfernt diesen Filter, **„Alle zurücksetzen"** entfernt alle — eine gefilterte Liste ist also nie unerklärt kürzer als erwartet.
 
 ### „Mein Lager": Alle · Persönlich · Gemeinsam
@@ -80,9 +80,20 @@ Zur Auswahl stehen **nur Standorte, an denen aktuell Bestand liegt** — in „M
 
 Der Filter lässt sich mit allen anderen kombinieren, ist über die URL teilbar — und **„Alle markieren" erfasst genau den gefilterten Bestand**, also nur Einträge an den gewählten Standorten.
 
+### Filter „Kategorie", „Komponententyp", „Größe" und „Grad"
+
+In der **Items-Ansicht** beider Lager-Seiten schränkst du den Bestand nach Art des Gegenstands ein, z. B. auf „nur S2-Quantenantriebe, Grad A oder B":
+
+- **Kategorie** — die allgemeine Art, z. B. „Schiffskomponente", „Schiffswaffe", „Handwaffe" oder „Rüstung".
+- **Komponententyp** — die Art der Schiffskomponente, z. B. „Schild", „Kühler" oder „Quantenantrieb".
+- **Größe** — `S0` bis `S10`.
+- **Grad** — `A` bis `D`.
+
+Wie beim Standort stehen **nur Werte zur Auswahl, die in deinem sichtbaren Bestand vorkommen**, und eine aktive Auswahl nimmt die übrigen Werte nicht aus der Liste. Größe und Grad gelten nur für Schiffskomponenten: Ein Gegenstand ohne Größe oder Grad — etwa eine Lackierung — fällt bei einem Größen- oder Grad-Filter heraus. Die Filter lassen sich mit allen anderen kombinieren, zählen am „Filter"-Knopf mit, stehen als Chips unter der Werkzeugleiste, und **„Alle markieren"** erfasst genau den gefilterten Bestand.
+
 ### Was gemerkt wird
 
-Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item, „Gestohlen" sowie „Alle · Persönlich · Gemeinsam") werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
+Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item, Kategorie, Komponententyp, Größe, Grad, „Gestohlen" sowie „Alle · Persönlich · Gemeinsam") werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
 Bei den **Mehrfachfiltern** steht im Feld **„Alle"**, wenn keine oder alle Einträge angehakt sind,
 bei genau einem Eintrag dessen Name, sonst **„N ausgewählt"** — in „Mein Lager" und im globalen
