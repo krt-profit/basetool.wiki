@@ -61,6 +61,8 @@ Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Tab, „Alle ·
 
 Jede Zeile zeigt Material, Anbieter (mit Staffel-Kürzel), rechts „Q {Qualität}" und die Menge. Deine eigenen Angebote sind markiert, gestohlene Ware trägt den roten Chip „Gestohlen" — auch im Detail und in der Freigabe-Auswahl.
 
+Bei einem **Item** zeigt die Zeile neben dem Namen dieselben Chips wie das [Lager](Lager): eine Schiffskomponente ihren Typ, Größe und Grad sowie ihre Klasse, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`, jedes andere Item seine Kategorie. So siehst du, welche Variante angeboten wird. Dieselben Chips stehen im Detail und bei den Gesuchen.
+
 ### Das Detail
 
 - **Titel** = Material, darunter **„von {Spieler}"** mit Staffel-Badge, **„Freigegeben vor …"** und bei einem eigenen Angebot der Marker **„Dein Angebot"**.
@@ -100,7 +102,7 @@ Du kannst dasselbe Material oder Item auch mehrfach als Gesuch einstellen.
 
 ### Die Gesuch-Liste & das Detail
 
-Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item, den **Suchenden** (mit Staffel-Kürzel), — falls gesetzt — die Mindestqualität („Q≥ …") und rechts die gewünschte Menge. Im Detail stehen **„gesucht von {Spieler}"** mit **„Gesucht vor …"**, drei Kennzahlen (Min. Qualität, Menge, Lieferanten), die formatierte Beschreibung und die **Lieferanten**.
+Die Gesuche-Ansicht ist genauso aufgebaut wie die Angebote: links die Liste, rechts das Detail. Jede Zeile zeigt Material bzw. Item (ein Item mit denselben Chips wie bei den Angeboten), den **Suchenden** (mit Staffel-Kürzel), — falls gesetzt — die Mindestqualität („Q≥ …") und rechts die gewünschte Menge. Im Detail stehen **„gesucht von {Spieler}"** mit **„Gesucht vor …"**, drei Kennzahlen (Min. Qualität, Menge, Lieferanten), die formatierte Beschreibung und die **Lieferanten**.
 
 ### „Ich kann liefern"
 
