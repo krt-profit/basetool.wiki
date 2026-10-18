@@ -99,7 +99,7 @@ Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"
 
 - **Auftraggeber:** Der Auftraggeber kann eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein.
 - **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** — eine der [Qualitätsstufen](#qualitätsstufen), z. B. „Gut (650+)" oder „Keine", wenn keine bestimmte Qualität gefordert ist (Voreinstellung „Gut (650+)"). Dasselbe Material zweimal mit derselben Stufe wird beim Speichern zu einer Zeile zusammengefasst. Über **„Aus scmdb importieren"** im Kopf des Abschnitts Materialien lassen sich Materialien aus einem externen Export einlesen (öffnet ein Fenster). Jede Materialzeile hat rechts einen Papierkorb zum Entfernen; unten zeigt die Leiste laufend, was du gerade anlegst (z. B. „2 Materialien · 96 SCU · für IRIDIUM"), daneben **„Auftrag anlegen"**.
-- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualitätsstufe und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
+- **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Die Item-Suche findet nach dem Namen; eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär". Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualitätsstufe und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
 
 > Bestand ab Qualität **650** erfüllt **„Gut (650+)"**; Bestand jeder Qualität erfüllt **„Keine"**.
 
