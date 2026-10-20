@@ -1,5 +1,8 @@
 **[Start](Home)**
 
+**Demnächst**
+- [Neue Navigation & Dashboard](Demnaechst-Neue-Navigation)
+
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen)
