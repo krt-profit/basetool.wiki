@@ -85,11 +85,11 @@ Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter 
 
 ### Seiten-Navigation
 
-Die Liste lädt **seitenweise** — nicht alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Drag-&-Drop-Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Staffel**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
+Die Liste lädt **seitenweise** — nicht alle Aufträge auf einmal. Unter der Tabelle steht eine Seiten-Navigation samt Größenauswahl **50 / 100 / 200** (Default **100**). Die Seite ist bewusst groß gewählt, damit die Priorisierung der aktiven Warteschlange auf eine Seite passt. Die aktiven **Status**- und **Staffel**-Filter bleiben beim Blättern und beim Wechsel der Seitengröße erhalten.
 
 ### Drag-Reorder für Logistiker
 
-Logistiker (und höher) können Zeilen per Drag & Drop neu sortieren — das schreibt die Priorität. Sortieren zwei Logistiker gleichzeitig um, kommen sie sich dabei nicht ins Gehege.
+Logistiker (und höher) können Zeilen neu sortieren — das schreibt die Priorität. Dafür hat jede Zeile in der Spalte **Prio** zwei Pfeil-Schaltflächen (**nach oben** / **nach unten**), die den Auftrag um einen Platz verschieben; mit der Tastatur geht es mit **Alt + Pfeil hoch/runter** auf der fokussierten Zeile. Der Fokus bleibt auf dem verschobenen Auftrag, und ein Screenreader sagt die neue Position an. Am Desktop kannst du Zeilen zusätzlich per Drag & Drop ziehen; am Handy und Tablet nimmst du die Pfeile. Sortieren zwei Logistiker gleichzeitig um, kommen sie sich dabei nicht ins Gehege.
 
 ## Auftrag anlegen
 
@@ -298,7 +298,7 @@ Neben der Meldung über einen neuen Auftrag (siehe [Benachrichtigungen](Benachri
 
 Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **live, ohne die Seite neu zu laden**.
 
-- **Warteschlange (Liste):** Legt jemand einen Auftrag an oder ändert die Priorität per Drag & Drop, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile per Drag & Drop verschiebt, wird dabei nicht gestört.
+- **Warteschlange (Liste):** Legt jemand einen Auftrag an oder ändert die Priorität, ziehen alle anderen Betrachter der Warteschlange automatisch nach, **jeder in seiner eigenen Filter- und Seitenansicht**. Wer gerade selbst eine Zeile zieht, wird dabei nicht gestört.
 - **Materialbedarf:** Legt jemand einen Auftrag an, schließt ihn ab oder ändert den einem Auftrag zugeordneten Lagerbestand, rechnet die Übersicht bei allen Betrachtern neu — ohne Neuladen und ohne die aufgeklappten Zeilen zu schließen.
 - **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, **Herstellung**, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
 
