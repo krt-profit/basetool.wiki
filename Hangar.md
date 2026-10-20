@@ -80,21 +80,33 @@ Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Sc
 
 ## Schiffs-Import
 
-Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
+Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON- oder CSV-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
 
 - **CCU Game Fleetview**
 - **HangarXPLOR** (Shiplist)
 - **Fleetyards**
 - **StarJump FleetViewer** („Hangar Link")
+- **Star Citizen: Hangar Extension** – das Flotten-JSON (`my-fleet-….json`) und das Hangar-CSV (`my-hangar-….csv`)
 
 Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der Hangar sofort mit
 einem Hinweis ab, noch bevor sie hochgeladen werden.
 
-Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer und Fleetyards dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: pro Schiffstyp werden nur die **fehlenden** Schiffe angelegt — Versicherung kommt aus dem Export (HangarXPLOR `LTI`), sonst neutral „Keine".
+Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet, und nur was übrig bleibt, wird **neu angelegt**. Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
+
+### Star Citizen: Hangar Extension
+
+Die Browser-Erweiterung exportiert deinen RSI-Hangar als JSON und als CSV. Importiere am besten **zuerst das JSON, dann das CSV** – beide Dateien ergänzen dieselben Schiffe:
+
+- Übernommen werden **nur Schiffe** (im CSV die Zeilen „Ship" und „Included Ship"). Skins, Ausrüstung, Komponenten, Hangar-Deko, Credits und Gutscheine bleiben außen vor.
+- Aus dem **JSON** kommen Versicherung und der **Entwicklungsstand** des Schiffs. Er steht als Chip unter dem Schiffsnamen: **„Flugfähig"**, **„Konzept"** oder **„In Produktion"**.
+- Aus dem **CSV** kommen die **Pledge-Daten**: Pledge-ID, Kaufdatum, Preis des Pledges, ob er **schmelzbar** und ob er **verschenkbar** ist. Sie stehen klein unter dem Schiffsnamen, z. B. „Pledge #113735507 · 14.10.2026 · 275,00 USD · schmelzbar · verschenkbar". Enthält ein Pledge mehrere Schiffe, tragen alle denselben Preis – es ist der Preis des ganzen Pakets.
+- Die Pledge-Daten siehst **nur du**. Andere Mitglieder, auch Offiziere und die Einsatzplanung, sehen sie nicht; den Entwicklungsstand sehen alle, die das Schiff sehen.
+- Beim CSV ordnet der Import ein Schiff zuerst über die **Pledge-ID** zu, sonst einem Schiff desselben Typs ohne Pledge-ID (bevorzugt mit derselben Versicherung). Name, Ort, Fitted-Status und Einheit deiner Schiffe bleiben dabei unverändert.
+- Hast du einen Pledge geschmolzen oder verschenkt, bleibt sein Schiff im Hangar, bis du es selbst löschst.
 
 Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die in der Seitenleiste gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
-Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Nicht erkannt** und **Duplikate übersprungen** mit aufklappbaren Listen („Nicht erkannte Schiffe", „Übersprungene Duplikate").
+Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Bereits im Hangar** und **Nicht erkannt**, dazu die Liste „Nicht erkannte Schiffe".
 
 ### Verbundene Anwendungen
 
