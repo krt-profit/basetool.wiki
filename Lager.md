@@ -271,6 +271,8 @@ Jedes Material wird in einer von zwei Mengenarten geführt — die Eingabefelder
 - **SCU** (Standard Cargo Units): Dezimalwert größer als 0 mit **höchstens drei Nachkommastellen** (0,001er-Schritte). Die Trennzeichen richten sich nach deiner Sprache: auf Deutsch das Komma vor den Nachkommastellen und Punkte zwischen den Tausendern (`12.345,678`), auf Englisch umgekehrt (`12,345.678`); die Tausenderpunkte setzt das Feld beim Tippen selbst. Mehr als drei Nachkommastellen lassen sich nicht tippen, ein eingefügter Wert mit mehr Stellen wird kaufmännisch auf drei gerundet. Einzige Ausnahme: Beim Ausbuchen darf der **Ziel-Bestand 0** sein (= „alles entnehmen").
 - **Stück (PIECE)**: nur ganze Zahlen ≥ 1 — ein getipptes Dezimaltrennzeichen wird verworfen, Werte unter 1 abgelehnt; Tausendertrennzeichen setzt das Feld selbst (`1.250`).
 
+Auch die angezeigten Mengen im Lager, in Aufträgen und im Bedarf stehen mit den Trennzeichen deiner Sprache da, große Mengen mit Tausendertrennzeichen (`1.000,000 SCU` bzw. `1,000.000 SCU`).
+
 Diese Regeln gelten überall, wo eine Material-Menge eingegeben wird (Einbuchen, Ausbuchen, [Materialien](Materialien), [Warenauftraege](Warenauftraege), [Raffinerie](Raffinerie)), und werden auch serverseitig erzwungen — ein nicht-Browser-Client kann sie nicht umgehen.
 
 > Hinweis: Mengen des **[persönlichen Inventars](Persoenliches-Inventar)** sind eine andere Größe (immer ganze Stück ≥ 1), keine Material-SCU/Stück-Menge.
