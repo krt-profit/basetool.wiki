@@ -268,8 +268,8 @@ Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbu
 
 Jedes Material wird in einer von zwei Mengenarten geführt — die Eingabefelder passen sich dem gewählten Material an:
 
-- **SCU** (Standard Cargo Units): Dezimalwert größer als 0 mit **höchstens drei Nachkommastellen** (0,001er-Schritte). Du kannst Punkt oder Komma als Trennzeichen tippen; mehr als drei Stellen werden kaufmännisch auf drei gerundet. Einzige Ausnahme: Beim Ausbuchen darf der **Ziel-Bestand 0** sein (= „alles entnehmen").
-- **Stück (PIECE)**: nur ganze Zahlen ≥ 1 — Trennzeichen werden beim Tippen verworfen, Brüche und Werte unter 1 abgelehnt.
+- **SCU** (Standard Cargo Units): Dezimalwert größer als 0 mit **höchstens drei Nachkommastellen** (0,001er-Schritte). Die Trennzeichen richten sich nach deiner Sprache: auf Deutsch das Komma vor den Nachkommastellen und Punkte zwischen den Tausendern (`12.345,678`), auf Englisch umgekehrt (`12,345.678`); die Tausenderpunkte setzt das Feld beim Tippen selbst. Mehr als drei Nachkommastellen lassen sich nicht tippen, ein eingefügter Wert mit mehr Stellen wird kaufmännisch auf drei gerundet. Einzige Ausnahme: Beim Ausbuchen darf der **Ziel-Bestand 0** sein (= „alles entnehmen").
+- **Stück (PIECE)**: nur ganze Zahlen ≥ 1 — ein getipptes Dezimaltrennzeichen wird verworfen, Werte unter 1 abgelehnt; Tausendertrennzeichen setzt das Feld selbst (`1.250`).
 
 Diese Regeln gelten überall, wo eine Material-Menge eingegeben wird (Einbuchen, Ausbuchen, [Materialien](Materialien), [Warenauftraege](Warenauftraege), [Raffinerie](Raffinerie)), und werden auch serverseitig erzwungen — ein nicht-Browser-Client kann sie nicht umgehen.
 
