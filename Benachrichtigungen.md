@@ -127,6 +127,7 @@ Drei Arten lassen sich **nicht** abbestellen und sind ausgegraut: die beiden Ben
 
 - **Sprache:** Benachrichtigungen werden nicht in einer festen Sprache gespeichert, sondern erst beim Anzeigen in deine Sprache übersetzt.
 - **Zeiten:** Zeitpunkte werden intern in UTC gespeichert und in deiner lokalen Zeit angezeigt.
+- **Beträge:** aUEC-Beträge, Gebühren und Kontostände stehen mit Tausenderpunkten da, so wie auf den Bankseiten (`3.000.000 aUEC`).
 - **Quelle gelöscht?** Eine Benachrichtigung bleibt lesbar, auch wenn das ursprüngliche Objekt (z. B. der Auftrag) später entfernt wurde.
 
 ## Verwandte Seiten
