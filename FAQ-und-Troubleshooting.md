@@ -14,6 +14,12 @@ Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung ge
 
 Steht dort **„Keine Rolle vergeben"**, bist du zwar freigegeben, hast aber noch keine Rolle — auch hier hilft erneutes Anmelden nicht; warte, bis dir eine Rolle vergeben wird, oder wende dich an die Administration.
 
+Hast du die Seite geschlossen, bekommst du keine Nachricht, wenn die Freigabe erteilt ist. Schau einfach später wieder vorbei — und melde dich dabei so an, wie du dich registriert hast (siehe nächste Frage).
+
+### „Benutzername oder Passwort ist falsch" — dabei habe ich mich doch registriert?
+
+Hast du dich **mit Discord** registriert, hat dein Konto **kein Passwort**. Benutzername und Passwort auf der Anmeldeseite funktionieren deshalb nie, auch nicht nach der Freigabe. Klicke stattdessen auf **„Mit Discord anmelden"** bzw. auf der Anmeldeseite unten auf den **Discord-Button**.
+
 ### Wie verbinde ich meinen bestehenden Account mit Discord?
 
 Melde dich normal mit deinem bestehenden Account an, öffne **Profil → „Daten in Keycloak bearbeiten"** und verbinde Discord dort unter **Kontosicherheit → Verknüpfte Konten**. Dabei greift dieselbe Mitgliedschafts-Prüfung (das-kartell + KRT-Mitglied), deine Rechte ändern sich aber nicht. Klicke **nicht** einfach „Mit Discord anmelden", ohne vorher zu verknüpfen: Passt dein Discord-Benutzername, Server-Nickname oder deine E-Mail zu deinem vorhandenen Konto, wird die Discord-Erstanmeldung **abgewiesen** mit der Bitte, stattdessen zu verknüpfen — so entsteht kein doppeltes Konto. Schritt für Schritt: [Discord-Anmeldung](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen).
