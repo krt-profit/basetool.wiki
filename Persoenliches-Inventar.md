@@ -66,6 +66,8 @@ Der Detailbereich zeigt oben den Produktnamen mit zwei Chips:
 
 Rechts daneben die Symbole **„Notiz bearbeiten"** (Stift) und **„Entfernen"** (Papierkorb; fehlt bei Standard-Bauplänen). Darunter folgen der Craftbarkeits-Block (siehe unten), unter **„Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert; er steht anfangs auf der Qualität deines eigenen Materials) und — falls vorhanden — deine **Notiz**.
 
+**Stat-Werte.** Neben dem Regler stehen die Werte, die die Zutatengruppe beeinflusst. Ist der Grundwert des gecrafteten Gegenstands bekannt, siehst du ihn zusammen mit dem Wert bei der eingestellten Qualität, etwa **„Integrity 550 → 605"**, und grau dahinter den Faktor („×1,10"); der Wert folgt dem Regler. Einheiten stehen am Ende, z. B. „Min Temp -61 → -67,1 °C" oder „Damage Mitigation 30 → 36 %". Bei einer niedrigsten Temperatur heißt ein größerer Faktor also: Die Rüstung hält noch tiefere Temperaturen aus. Die Grundwerte stammen aus dem SC Wiki. Fehlt einer — etwa bei den drei Rückstoß-Werten einer Handwaffe, die keine Quelle liefert —, steht wie bisher nur der Faktor da.
+
 ### Alle Baupläne entfernen
 
 Über **„Alle löschen …"** im Drei-Punkte-Menü (⋯) entfernst du nach einer Sicherheitsabfrage („Alle Blueprints entfernen") **alle** deine Baupläne auf einmal — etwa, um nach einem Spiel-Wipe neu zu importieren. Standard-Baupläne bleiben erhalten. Das lässt sich nicht rückgängig machen.
