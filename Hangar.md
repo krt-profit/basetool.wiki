@@ -7,7 +7,7 @@ Sidebar → *Flotte & Logistik* → **Hangar** — Verwaltung deiner Schiffe (Ve
 Der Hangar ist **eine Seite mit zwei Tabs**:
 
 - **„Meine Schiffe"** — deine eigenen Schiffe. Die Zahl am Tab nennt, wie viele deiner Schiffe zur aktuellen Suche passen.
-- **„Org-Einheit IRI"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe.
+- **„Org-Einheit ALP"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe.
 
 Beide Tabs haben eine eigene Adresse (`/hangar` und `/hangar/squadron`), alte Links und Lesezeichen funktionieren weiter. Früher war die Org-Einheitsübersicht eine eigene Seite hinter dem Button „Org-Einheitsübersicht"; diesen Button und „Zurück zum Hangar" gibt es nicht mehr.
 
