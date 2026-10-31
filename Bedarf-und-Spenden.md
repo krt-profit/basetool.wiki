@@ -40,7 +40,7 @@ Passt die Qualität nicht zur Stufe des Bedarfs, lehnt die Seite die Zusage mit 
 
 Im Fenster **Spende anmelden** kannst du unter **Aus meinem Lager** direkt einen deiner Bestände wählen: Die Liste zeigt deine nicht als gestohlen markierten Bestände des Materials (bei einem Bedarf nur die mit passender Qualität), jeweils mit Ort, Qualität und freier Menge. Die Qualität kommt dann aus dem Bestand. Wählst du **Nicht aus dem Lager**, bleibt es eine Zusage ohne Lagerzeile. Ein gewählter Bestand bleibt bei dir und wird erst umgebucht, wenn die Einheit die Spende annimmt.
 
-Eine Zusage **aus einer Lagerzeile** startest du außerdem in **Mein Lager** mit dem Symbol **Spenden** der Zeile: Einheit wählen, Menge bis zum freien Rest eintragen. Die Menge wird dort reserviert und die Zeile zeigt den Chip **Zugesagt**; bis zum Empfang kannst du sie nicht verkaufen, ausbuchen, umbuchen oder ein zweites Mal zusagen. Zurückziehen, Ablehnen oder Empfang geben die Reservierung wieder frei.
+Eine Zusage **aus einer Lagerzeile** startest du außerdem in **Mein Lager** mit dem Symbol **Spenden** der Zeile oder im Umbuchen-Dialog mit der Umbuchungsart **Als Spende für einen Bedarf**: unter **Für Bedarf** einen offenen Bedarf wählen, zu dem Material und Qualität passen (die Einheit ergibt sich dann daraus), oder **Ohne Bedarf** eine Einheit wählen; dann die Menge bis zum freien Rest eintragen. Die Menge wird dort reserviert und die Zeile zeigt den Chip **Zugesagt**; bis zum Empfang kannst du sie nicht verkaufen, ausbuchen, umbuchen oder ein zweites Mal zusagen. Zurückziehen, Ablehnen oder Empfang geben die Reservierung wieder frei.
 
 ## Eine Spende entgegennehmen
 
