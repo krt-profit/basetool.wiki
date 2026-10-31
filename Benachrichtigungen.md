@@ -53,6 +53,7 @@ Diese Auslöser sind aktuell eingebaut:
 | **Spende zugesagt** ([Bedarf & Spenden](Bedarf-und-Spenden)) | Die Leitung und die Logistiker der empfangenden Einheit — ohne den Spender. Verschwindet, sobald die Zusage erhalten, abgelehnt oder zurückgezogen ist |
 | **Spende erhalten** | Der **Spender** |
 | **Spende abgelehnt** | Der **Spender**, mit dem Ablehnungsgrund |
+| **Auftrag eines offenen Bedarfs gedeckt** | Die Leitung und die Logistiker der Einheit, deren offener Bedarf mit einem Auftrag verknüpft ist, sobald der Auftrag das Material im Bestand hat. Einmal pro Verknüpfung; verschwindet, sobald der Bedarf erfüllt oder zurückgezogen ist |
 | **Zukauf freigegeben** ([Ankauf](Ankauf)) | Die aktiven Handelsbeauftragten, wenn eine Einheit einen Bedarf zum Zukauf freigibt. Verschwindet, sobald der Bedarf erfüllt oder zurückgezogen ist. Als einziger Ankauf-Hinweis stummschaltbar |
 | **Lieferung erfasst** | Die Leitung und die Logistiker der empfangenden Einheit; verschwindet mit der Entscheidung |
 | **Lieferung entschieden** | Der **Handelsbeauftragte** des Geschäfts: angenommen, teilweise angenommen oder abgelehnt |

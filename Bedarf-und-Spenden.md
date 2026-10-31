@@ -24,6 +24,8 @@ Den **Auftrag** wählst du beim Anlegen oder Bearbeiten aus einer Liste der offe
 
 Ist ein Bedarf mit einem Auftrag verknüpft, sehen die Leitung und die Logistiker der Einheit unter dem Fortschritt, wie viel der Auftrag von diesem Material in dieser Qualität schon im Bestand hat, z. B. „Auftrag #42: 12,4 von 12,4 SCU im Bestand“. Reicht der Bestand für den Auftrag, erscheint **Auftrag gedeckt**. Das ist nur ein Hinweis: Bestand, der dem Auftrag per Umbuchung zugebucht wurde, zählt **nicht** als Spende und erhöht den Fortschritt des Bedarfs nicht. Ist das Material über den Auftrag schon da, senkst du die Menge des Bedarfs oder ziehst ihn zurück. Trage dafür keine Spende nach, sonst wird die Ware doppelt eingebucht.
 
+Sobald der verknüpfte Auftrag das Material im Bestand hat und der Bedarf noch offen ist, bekommen die Leitung und die Logistiker der Einheit **einmal** eine [Benachrichtigung](Benachrichtigungen), die zur Bedarfsseite führt. Wird der Bedarf erfüllt oder zurückgezogen, verschwindet sie. Verknüpfst du den Bedarf mit einem anderen Auftrag, kommt die Benachrichtigung für den neuen Auftrag erneut.
+
 Ein Bedarf ist **offen**, **pausiert**, **erfüllt** oder **zurückgezogen**. Er wird von selbst **erfüllt**, sobald die Spenden die Menge decken. Die Menge lässt sich nie unter das bereits Gedeckte senken.
 
 Sieht die Einheit auch einen **Ankauf** vor, trägt der Bedarf zusätzlich einen Grund und einen **Höchstpreis pro Einheit**. Diese Felder sehen nur die Leitung und die Logistiker der meldenden Einheit sowie die Bereichs- und Organisationsleitung; allen anderen zeigt die Seite sie gar nicht.
