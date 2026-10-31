@@ -10,7 +10,7 @@ Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene 
 
 - **Zähler bleibt aktuell:** Trifft eine neue Benachrichtigung ein, aktualisiert sich die Glocke sofort, ohne dass du die Seite neu lädst. Bricht die Live-Verbindung einmal ab, holt die Glocke den Stand regelmäßig selbst nach (spätestens nach einer Minute) — der Zähler kann also nicht dauerhaft veralten. Du musst dafür nichts tun.
 - **Abgelaufene Anmeldung:** Ist deine Anmeldung abgelaufen, versucht ein offener Tab nicht mehr fortlaufend, die Live-Verbindung neu aufzubauen. Er prüft einmal, ob du noch angemeldet bist, und führt dich dann zur Anmeldung.
-- **Aufklappliste:** Ein Klick auf die Glocke öffnet eine Liste mit deinen jüngsten Benachrichtigungen; einzelne kannst du dort als gelesen markieren oder löschen.
+- **Aufklappliste:** Ein Klick auf die Glocke öffnet eine Liste mit deinen jüngsten Benachrichtigungen. Ein Klick auf eine Benachrichtigung bringt dich direkt zur betroffenen Stelle (siehe [Benachrichtigung öffnen](#benachrichtigung-öffnen)); einzelne kannst du dort auch nur als gelesen markieren oder löschen.
 - **Alle als gelesen markieren:** Im Kopf der Liste markierst du alle ungelesenen Benachrichtigungen auf einen Schlag als gelesen — der Zähler verschwindet.
 - **Alle anzeigen:** führt zur Übersichtsseite.
 
@@ -19,7 +19,7 @@ Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene 
 Über **„Alle anzeigen"** in der Glocke oder den Sidebar-Eintrag **„Benachrichtigungen"** erreichst du die vollständige Liste **deiner** Benachrichtigungen.
 
 - **Ungelesen · Alle** — der Schalter über der Liste. Standard ist **„Ungelesen"**: gelesene Benachrichtigungen sind ausgeblendet. Deine Wahl merkt sich der Browser. Sind alle bisher geladenen gelesen, steht das dort — mit „Weitere laden" kannst du ältere nachholen.
-- **Direkt zur Sache:** Benachrichtigungen zu einem Auftrag, zur Materialbörse, zu verbundenen Anwendungen, zu Lager-Umbuchungen („Mein Lager"), zu deinem Löschantrag sind ein **Link** auf die passende Seite. Bank-Benachrichtigungen haben keinen Link. Das Öffnen markiert die Benachrichtigung nicht als gelesen.
+- **Direkt zur Sache:** Auch hier öffnet ein Klick auf eine Benachrichtigung die betroffene Stelle und markiert sie als gelesen (siehe [Benachrichtigung öffnen](#benachrichtigung-öffnen)).
 
 Außerdem kannst du:
 
@@ -31,6 +31,16 @@ Außerdem kannst du:
 | **Gelesene löschen** | Löscht alle bereits gelesenen Benachrichtigungen in einem Schritt (mit Sicherheitsabfrage). Steht im Menü **„⋯"** oben rechts. |
 
 Löschen ist jederzeit möglich und unabhängig vom automatischen Aufräumen (siehe unten). Da der Posteingang an dein Konto gebunden ist, kannst du nur deine eigenen Benachrichtigungen lesen, markieren oder löschen. Das Löschen einer **einzelnen** Benachrichtigung erfolgt ohne Bestätigungsabfrage; nur das Sammel-Aufräumen der gelesenen Benachrichtigungen fragt vorher nach.
+
+### Benachrichtigung öffnen
+
+Ein Klick auf eine Benachrichtigung – in der Glocke oder auf der Übersichtsseite – bringt dich direkt dorthin, worum es geht, und markiert die Benachrichtigung dabei als **gelesen**. Der Zähler an der Glocke sinkt sofort.
+
+- **Die genaue Stelle:** Meldet die Benachrichtigung einen fertigen Raffinerieauftrag, öffnet sich genau dieser Auftrag. Einsätze und Aufträge öffnen sich auf dem passenden Reiter, etwa „Teilnehmer & Einheiten" bei einer Einsatz-Erinnerung oder „Bearbeiter", wenn du einem Auftrag zugewiesen wurdest. Bei Operationen landest du auf „Auszahlung".
+- **Einträge in Listen:** Gehört der Eintrag zu einer Liste – eine Spende, ein Bedarf, ein Bankantrag, eine verbundene Anwendung –, öffnet sich die Liste, springt zu diesem Eintrag und hebt ihn farbig hervor. Steht der Eintrag dort nicht (mehr), etwa auf einer späteren Seite oder weil er schon erledigt ist, siehst du einfach die Liste.
+- **Materialbörse:** Interesse an deinem Angebot oder eine Lieferzusage zu deinem Gesuch öffnet die Materialbörse mit genau diesem Eintrag.
+- **Neuer Tab:** Mit Strg-/Cmd-Klick oder mittlerer Maustaste öffnest du die Stelle in einem neuen Tab; die Benachrichtigung wird trotzdem als gelesen markiert. Nur „In neuem Tab öffnen" über das Rechtsklick-Menü lässt sie ungelesen.
+- **Ohne Link:** Manche Benachrichtigungen haben kein Ziel, etwa wenn ein Einsatz gelöscht wurde oder du die Seite dazu nicht öffnen darfst. Sie lassen sich wie bisher von Hand als gelesen markieren.
 
 ### Automatisches Aufräumen
 
