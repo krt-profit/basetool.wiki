@@ -16,9 +16,9 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
 |---|---|---|---|
 | **Admin** | `ADMIN` | Administration | Ihre Funktionen sind nicht Teil dieses Wikis; bei Fragen wende dich an die Administration. |
-| **Offizier** | `OFFICER` | Führungsebene der Staffel | Staffelinterne Verwaltung: Einsätze leiten, Operationen/Auszahlungen; Beförderungssystem der eigenen Staffel; Seite **Leitung**. Erbt Logistiker + Einsatz-Manager. |
-| **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Flag pro Mitgliedschaft**, nicht global. |
-| **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Flag pro Mitgliedschaft**. |
+| **Offizier** (Offiziersreichweite) | keine Keycloak-Rolle | Führungsebene einer Einheit | Verwaltung **in den Einheiten ihrer Reichweite**: Einsätze leiten, Operationen/Auszahlungen; Beförderungssystem; Seite **Leitung**. Ergibt sich aus der Leitungsposition (siehe unten). Schließt Logistiker + Einsatz-Manager in dieser Reichweite ein. |
+| **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Immer je Einheit** vergeben, nicht global. |
+| **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Immer je Einheit** vergeben. |
 | **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
 | **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
 | **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
@@ -31,32 +31,37 @@ Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Ro
 
 ### Eine Redaktionsstufe beim Einsatz-Detail
 
-Ein **Mitglied unterhalb Logistiker** bekommt das Detail gefiltert: Besitzer und Co-Manager verschwinden (außer du darfst den Einsatz selbst verwalten), und von Teilnehmern und Schiffsbesitzern bleibt nur das Callsign (Benutzername, Anzeigename, Rang) — E-Mail, Beschreibung, Rollen und Mitgliedschaften werden ausgeblendet. Die Teilnehmerliste selbst, die Beschreibung, die Auszahlungsart und die Kommentare bleiben sichtbar — ein Mitglied ist Teil der Organisation. Details: [Einsätze](Einsätze#was-mitglieder-voneinander-sehen).
+Von anderen Personen eines Einsatzes siehst du nur das, was jedes Mitglied von jedem sieht (siehe [Was andere Mitglieder von dir sehen](#was-andere-mitglieder-von-dir-sehen)) — das gilt für alle Mitglieder gleich, auch für Logistiker, Einsatz-Manager und Leitung. Der Besitzer und die Einsatz-Manager eines Einsatzes stehen mit Namen da, sobald du den Einsatz sehen darfst. Die Teilnehmerliste selbst, die Beschreibung, die Auszahlungsart und die Kommentare bleiben sichtbar — ein Mitglied ist Teil der Organisation. Details: [Einsätze](Einsätze#was-mitglieder-voneinander-sehen).
+
+### Was andere Mitglieder von dir sehen
+
+Andere Mitglieder sehen von dir **Anzeigename, Rang, Staffeln und deine Profilbeschreibung**. Deinen **Benutzernamen** sehen sie nur, wenn du keinen Anzeigenamen gesetzt hast (dann ist er der Name, den sie sehen). **Rollen, Berechtigungen, Logistiker-/Einsatz-Manager-Kennzeichen, Beitrittsdatum, ob dein Discord-Konto verknüpft ist, und deine zuletzt gelesene Ankündigung** bleiben der Administration vorbehalten — keine Leitungsposition und kein Logistiker-Recht ändert daran etwas, in keiner Einheit und an keiner Stelle der App. Deine E-Mail-Adresse siehst nur du selbst.
 
 Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und braucht zusätzlich das Recht, den Einsatz zu sehen. Namen, E-Mails und Zugangsdaten landen **nie** in einer redigierten Antwort.
 
 ## Rollenhierarchie
 
 ```
-OFFICER          > LOGISTICIAN
-OFFICER          > MISSION_MANAGER
 BANK_MANAGEMENT  > BANK_EMPLOYEE
 ```
 
-Heißt: Offiziere **erben** automatisch alle Logistiker- und Einsatz-Manager-Rechte; die Bankleitung erfüllt jeden Bankmitarbeiter-Check. Diese Rollen musst du nicht doppelt zuweisen.
+Heißt: Die Bankleitung erfüllt jeden Bankmitarbeiter-Check; die Rolle musst du nicht doppelt zuweisen. Die Keycloak-Rolle `OFFICER` gibt es nicht mehr: Wer eine Leitungsposition hat, bringt die Rechte eines Logistikers und Einsatz-Managers **in den Einheiten seiner Reichweite** mit (siehe unten), ohne dass dafür eine Rolle zugewiesen wird.
 
-## Zwei kontextuelle Flags: Logistiker & Einsatz-Manager
+## Logistiker & Einsatz-Manager: je Einheit
 
-Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags pro Mitgliedschaft** (auf der Zeile, die dich mit einer Staffel oder einem SK verknüpft). Daraus folgt:
+Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags pro Mitgliedschaft** (auf der Zeile, die dich mit einer Staffel oder einem SK verknüpft). Sie gelten **immer nur für die Einheit, in der du sie hast** — und zwar für Lesen, Listen und Aktionen gleichermaßen:
 
-- Trägt **irgendeine** deiner Mitgliedschaften ein Flag, passierst du grundsätzlich alle zugehörigen Gates.
-- Bei **schreibenden** Aktionen wird zusätzlich geprüft, ob das Flag für **genau die Org-Einheit** gilt, deren Daten du änderst. So bleibt ein Logistiker auf seine Org-Einheit(en) beschränkt.
+- Ein Flag in Einheit A gibt dir Rechte für A, **nie** für B, egal ob du A festgelegt hast oder nicht. Hast du Flags in A und C, gelten genau A und C: ohne festgelegte Einheit („Alle meine Einheiten") die Vereinigung von A und C, mit festgelegter Einheit nur die festgelegte, und auch nur, wenn sie eine von beiden ist.
+- Das gilt gleich für Flags, die du selbst trägst, und für solche, die du über eine Leitungsposition mitbringst.
+- **Kaskade:** Ein Recht, das du in einem **Bereich** hast, gilt für den Bereich und die Staffeln und Spezialkommandos darunter; ein Recht in der **Organisationsleitung** gilt für jede Einheit. Festgelegt: Die festgelegte Einheit muss in dieser Reichweite liegen.
+- Das betrifft alle Flächen mit Logistiker- oder Einsatz-Manager-Rechten: Lager, Mindestbestände, Aufträge und Eintragungen, Raffinerie, Bedarf & Spenden, Ankauf, Materialbörse, Einsätze und Operationen.
+- **Einsätze ohne eigene Einheit** (Leitungs-Einsätze) verwalten als Einsatz-Manager nur Inhaber eines Einsatz-Manager-Rechts oder einer Leitungsposition in einer Organisationsleitungs- oder Bereichseinheit; Staffel-Einsatz-Manager nicht.
 - Ein Mitglied kann **bis zu zwei Staffeln** angehören (plus beliebig vielen SKs), und **jede** dieser Mitgliedschaften trägt ihre **eigenen** Logistiker-/Einsatz-Manager-Flags. Du kannst also in der einen Staffel Logistiker sein und in der anderen nicht — die Flags gelten je Staffel getrennt.
-- Die Flags vergibt die **Administration** je Staffel; in einem SK setzt sie auch dessen Lead (siehe unten und [Organisation](Organisation)).
+- Die Flags vergibt die Administration je Staffel; in einem SK setzt sie auch dessen Lead (siehe unten und [Organisation](Organisation)). Im Menü erscheinen die zugehörigen Einträge und Reiter nur in den Einheiten, in denen du das Recht hast ([Navigation](Navigation)).
 
 ## SK-Lead (Sonderfall)
 
-Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass ein Offizier beide Rollen in seiner Staffel innehat. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — auf der Mitgliederseite seines SK, die er über [Leitung](Leitung) → „Mitglieder verwalten“ erreicht. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
+Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass eine Leitungsposition beide Rechte in der eigenen Staffel mitbringt. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — auf der Mitgliederseite seines SK, die er über [Leitung](Leitung) → „Mitglieder verwalten“ erreicht. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
 
 ## Bereichsleitung & Organisationsleitung (kaskadierend)
 
@@ -71,9 +76,17 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 
 Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter, Bereichsleitung und OL gehören **keiner** Staffel an. Mehr: [Organisation](Organisation).
 
-### Wo die Offizier-Rolle operativ mitläuft
+### Offiziersreichweite: wo eine Leitungsposition wirkt
 
-Die Keycloak-Rolle **Offizier** tragen **alle Führungsränge**: die **Staffel-Führung** (Staffelleiter, Kommandoleiter, stellvertretende Kommandoleiter und Ensigns) sowie — **operativ** zusätzlich vergeben — **alle Mitglieder der Organisationsleitung, der Bereichsleitung und jedes Spezialkommandos** und die **Bankleitung**. Hintergrund: einige Frontend-Flächen sind an die Rolle „Offizier" geknüpft und werden nur von ihr geöffnet. So ist die Seite **„Leitung" ausschließlich für Offiziere** erreichbar — ein **reiner Logistiker oder Einsatz-Manager ohne Führungsrang** kommt dort nicht mehr hinein (er hätte dort ohnehin keine Einheit zu verwalten). **Wichtig:** Die Offizier-Rolle öffnet damit nur die rollen-geschützten *Flächen* — die tatsächliche **Daten-Reichweite** im Backend bleibt **mitgliedschaftsbasiert** (Bereich/SK/Staffel, über den Owner-Scope). Ein SK-Mitglied mit Offizier-Rolle bekommt also dadurch **nicht** Zugriff auf fremde Staffeln; es bleibt bei dem, was seine Mitgliedschaft hergibt.
+„Offizier" ist keine Rolle mehr, die jemand zugewiesen bekommt, sondern ergibt sich **je Einheit aus einer Leitungsposition**:
+
+- Eine **Staffel-Führungsposition** (Staffelleiter, Kommandoleiter, stellvertretende Kommandoleiter, Ensign) und ein **SK-Leiter** wirken in der **eigenen Einheit**.
+- Die drei **Bereichs-Ränge** (Bereichsleiter, -koordinator, -operator) wirken im **Bereich und in seinen direkten Untereinheiten** (Staffeln und Spezialkommandos).
+- Ein Mitglied der **Organisationsleitung** wirkt in **jeder** Einheit.
+- Jede Leitungsposition setzt die Rolle **KRT-Mitglied** voraus. Eine Ernennung ohne sie wird abgelehnt; verliert der Inhaber sie später, bleibt der Posten im Organigramm stehen, gibt aber keine Rechte mehr.
+- Die **Bankleitung** hat keine Offiziersreichweite durch die Bankrolle; ihre Rechte sind rein die der Bank.
+- Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Beförderung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
+- Der Posten steuert auch, wer **Mitglied-Ränge 1–12** tragen darf (siehe unten).
 
 Bankmitarbeiter sind mindestens **KRT-Mitglied**, aber **nicht** automatisch Offizier — die Bank-Tore hängen ausschließlich an den Bank-Rollen, nie an „Offizier".
 
@@ -109,7 +122,9 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account) landet zun�
 
 ## Matrix: Wer sieht/macht was?
 
-| Funktion | Mitglied | Logistiker | Einsatz-Mgr | Offizier |
+In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in der betroffenen Einheit; Logistiker und Einsatz-Manager gelten je Einheit wie oben.
+
+| Funktion | Mitglied | Logistiker | Einsatz-Mgr | Leitung |
 |---|:-:|:-:|:-:|:-:|
 | Organisationsweite (nicht-interne) Einsätze ansehen / beitreten | x | x | x | x |
 | Finanz-Eintrag eines Einsatzes anlegen | x⁷ | x⁷ | x⁸ | x⁸ |
@@ -143,7 +158,7 @@ Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account) landet zun�
 ² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
-⁵ **SK-Mitgliederverwaltung** steht dem **Lead dieses SK** zu — *nicht* der globalen Offiziers-Rolle. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
+⁵ **SK-Mitgliederverwaltung** steht dem **Lead dieses SK** zu — *nicht* einer Leitungsposition in einer anderen Einheit. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
 
 ⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
 
@@ -166,7 +181,7 @@ Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den
 | Einzahlen / Auszahlen / Überweisen | | x (je Konto-Flag) | x |
 | Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x |
 
-Ohne Bankrolle sieht jedes Mitglied über die **Org-Einheits-Bank** (Sidebar → *Organisation*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
+Ohne Bankrolle sieht jedes Mitglied über die **Org-Einheits-Bank** (Menü → *Staffel* → *Organisation* → Reiter *Staffel-Bank*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
 
 **Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Org-Einheits-Bank kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Das **KRT-/Kartell-Konto** hat dabei eine Sonderregel: Auszahlungen/Transfers werden je nach Betrag freigegeben — bis zur ersten Schwelle durch einen **Bankmitarbeiter**, darüber durch die **Bankleitung**, über der zweiten Schwelle durch die **Organisationsleitung**; die Schwellen pflegt allein die Bankleitung. Bucht ein Bankmitarbeiter direkt über seiner Stufe, wird die Buchung automatisch als Freigabeantrag angelegt statt abgewiesen. Die **Organisationsleitung** ist als Kontoverantwortliche des KRT-Kontos von dieser Staffel **ausgenommen** und braucht für eigene Anträge keine Freigabe. Allgemein gilt: **wer für ein Konto verantwortlich ist** (Staffelleiter, SK-Leiter, Bereichsleiter, OL beim KRT-Konto), **unterliegt auf diesem Konto keinem Genehmigungslimit** — gebucht wird der Antrag aber weiterhin durch einen Bankmitarbeiter. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 
@@ -192,7 +207,7 @@ Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passe
 
 ## Ränge (Ranks)
 
-Offiziere haben Ränge **1–12**, KRT-Mitglieder **13–20**. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem). Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
+Ränge **1–12** tragen Mitglieder mit einer Leitungsposition (Offiziersreichweite in mindestens einer Einheit), die übrigen KRT-Mitglieder tragen **13–20**; die Administration kann jedem Mitglied jeden Rang 1–20 geben. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem). Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
 
 ---
 

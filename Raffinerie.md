@@ -1,10 +1,10 @@
 # Raffinerie
 
-Sidebar → *Flotte & Logistik* → **Raffinerieverwaltung** — Raffinerie-Aufträge bilden Refining-Jobs (Erz → SCU) inkl. Stammdaten, Laufzeit und Material-Ergebnissen ab. Sie gehören einer **Org-Einheit**: jede Org-Einheit sieht nur ihre eigenen Aufträge. Wer keiner Org-Einheit angehört, legt rein **persönliche** Aufträge an, die nur er selbst sieht.
+Menü → *Logistik* → **Raffinerie** — Raffinerie-Aufträge bilden Refining-Jobs (Erz → SCU) inkl. Stammdaten, Laufzeit und Material-Ergebnissen ab. Sie gehören einer **Org-Einheit**: jede Org-Einheit sieht nur ihre eigenen Aufträge. Wer keiner Org-Einheit angehört, legt rein **persönliche** Aufträge an, die nur er selbst sieht.
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 25 Treffer; einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-> Die aktive Org-Einheit (Staffel oder SK) steht im Anwendungstitel (Kopfzeile + Browser-Tab) und wird in der Sidebar unter **„Aktive Org-Einheit"** gewechselt. Sie bestimmt, welcher Org-Einheit ein neuer Auftrag zugeordnet wird und welche Aufträge du in der Liste siehst. Bist du in mehreren Einheiten und hast keine gewählt, fragt das Formular über **„Zuordnen zu"** nach.
+> Die aktive Org-Einheit (Staffel oder SK) steht im Anwendungstitel (Kopfzeile + Browser-Tab) und wird im Menü unter **„Aktive Org-Einheit"** gewechselt. Sie bestimmt, welcher Org-Einheit ein neuer Auftrag zugeordnet wird und welche Aufträge du in der Liste siehst. Bist du in mehreren Einheiten und hast keine gewählt, fragt das Formular über **„Zuordnen zu"** nach.
 
 ## Lifecycle
 

@@ -1,16 +1,16 @@
 # Beförderungssystem
 
-Sidebar-Gruppe **„Beförderung"** — das Bewertungs- und Beförderungssystem der **Staffel**. Es zeigt, welche fachlichen Schwerpunkte („Themenbereiche") welche Stufen-Anforderungen pro Rang haben — und wie weit du selbst auf jeder Skala bist.
+Menü → *Staffel* → **Beförderung** (Reiter **Übersicht**, **Meine Bewertungen** und für die Leitung **Verwaltung**) — das Bewertungs- und Beförderungssystem der **Staffel**. Es zeigt, welche fachlichen Schwerpunkte („Themenbereiche") welche Stufen-Anforderungen pro Rang haben — und wie weit du selbst auf jeder Skala bist.
 
 > **Nur Staffeln:** Das Beförderungssystem gibt es ausschließlich für Staffeln. **Spezialkommandos sind dauerhaft ausgeschlossen.**
 
-> **Pro Staffel ab-/zuschaltbar:** Das Feature kann je Staffel deaktiviert sein. Ist es für deine Staffel aus, fehlt die Gruppe **Beförderung** in der Sidebar.
+> **Pro Staffel ab-/zuschaltbar:** Das Feature kann je Staffel deaktiviert sein. Ist es für deine Staffel aus, fehlt der Eintrag **Beförderung** im Menü.
 
 ## Streng staffel-bezogen
 
 Das gesamte Beförderungssystem ist **durchgängig staffelbezogen**: jede Staffel führt ihr eigenes System (Themenbereiche, Kategorien, Level-Inhalte, Rangvoraussetzungen, Bewertungen) und sieht ausschließlich die eigenen Daten. Es gibt **keine** staffelübergreifende Vermischung.
 
-- **Mitglied/Offizier** sehen nur das System ihrer **eigenen Staffel(n)**. Wer zwei Staffeln angehört, sieht beide; welche dabei als aktive Staffel gilt (für Anzeige und automatische Zuweisung), folgt der Auswahl „Aktive Org-Einheit" in der Sidebar, sonst der alphabetisch ersten Staffel.
+- **Mitglied/Offizier** sehen nur das System ihrer **eigenen Staffel(n)**. Wer zwei Staffeln angehört, sieht beide; welche dabei als aktive Staffel gilt (für Anzeige und automatische Zuweisung), folgt der Auswahl „Aktive Org-Einheit" im Menü, sonst der alphabetisch ersten Staffel.
 - Ein **Nutzer ohne Staffelzugehörigkeit** hat **kein** eigenes Beförderungssystem: die Gruppe ist ausgeblendet, und ein direkter Seitenaufruf wird abgewiesen.
 
 ## Konzept
@@ -50,9 +50,11 @@ Ganz unten folgt **Meine Stufen je Kategorie** mit deiner Stufe je Kategorie:
 - **Orange eingefärbte Stufe** = deine Stufe liegt unter der höchsten Mindeststufe, die eine Rangvoraussetzung für diese Kategorie verlangt (daneben „max. benötigt: …"). Das markiert eine Lücke, an der du arbeiten kannst.
 - **„Keine Stufe"** (grau) = noch keine Bewertung gesetzt.
 
-## Was Offiziere zusätzlich sehen (in der Sidebar)
+## Was die Leitung zusätzlich sieht (Reiter „Verwaltung")
 
-- **Bewertungsverwaltung** — Mitglieder bewerten / Stufen setzen. Die Bewertungsmatrix führt ausschließlich die **einfachen Mitglieder** einer Staffel: Offiziere werden ausgeblendet, weil sie die Bewertung durchführen und nicht selbst bewertet werden.
+Den Reiter **„Verwaltung"** (Bewertungen, Themenbereiche, Rangvoraussetzungen) sieht, wer in mindestens einer Staffel eine **Leitungsposition** hat. Die Rechte gelten **je Staffel**: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, bewertet und pflegt nur die Daten von A — die Bewertungsliste, die Themenbereiche und die Rangvoraussetzungen von B bleiben ihm verschlossen. Hast du eine Einheit festgelegt, gilt nur diese; ohne Festlegung („Alle meine Einheiten") gelten alle Staffeln, in denen du Leitungsrechte hast. Bereichs- und Organisationsleitung decken die Staffeln unter sich mit ab.
+
+- **Bewertungsverwaltung** — Mitglieder bewerten / Stufen setzen. Die Bewertungsmatrix führt ausschließlich die **einfachen Mitglieder** einer Staffel: Mitglieder mit Leitungsposition werden ausgeblendet, weil sie die Bewertung durchführen und nicht selbst bewertet werden.
   - **Suche** — ein Suchfeld („Mitglieder nach Name filtern…") filtert die Liste nach Mitgliedsname.
   - **Filter** — die Schalter **Nur Beförderbare** und **Nur ohne Bewertung** grenzen die Liste auf die Mitglieder ein, die gerade interessant sind. Suche und Filter wirken zusammen. Filter, Sortierung und der Auf-/Zuklapp-Zustand werden **pro Browser gemerkt** und bleiben auch über das Schließen des Browsers hinaus erhalten (die Suche startet bewusst leer).
   - **Sortierung** — ein Klick auf die Spaltenüberschrift **Mitglied** schaltet die Reihenfolge durch: Original → Name A–Z → Name Z–A → Rang aufsteigend → Rang absteigend.

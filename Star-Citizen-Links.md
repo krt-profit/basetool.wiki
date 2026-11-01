@@ -1,6 +1,6 @@
 # Star-Citizen-Links
 
-Die Seite **Star-Citizen-Links** (Sidebar → *Ressourcen* → **Star-Citizen-Links**) sammelt hilfreiche Websites und Werkzeuge rund um Star Citizen an einem Ort — damit niemand die Adressen erst im Discord zusammensuchen muss. Jedes Mitglied kann sie öffnen.
+Die Seite **Star-Citizen-Links** (Link **Star-Citizen-Links** in der Fußleiste neben Handbuch und Impressum) sammelt hilfreiche Websites und Werkzeuge rund um Star Citizen an einem Ort — damit niemand die Adressen erst im Discord zusammensuchen muss. Jedes Mitglied kann sie öffnen.
 
 ## Was du siehst
 

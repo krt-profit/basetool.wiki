@@ -1,18 +1,20 @@
 # Lager
 
-Sidebar → *Flotte & Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
+Menü → *Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 50 Treffer (bei Orten 200); einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie in der Sidebar unter **„Aktive Org-Einheit"**.
+Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie im Menü unter **„Aktive Org-Einheit"**.
 
-## Drei Sichten
+## Zwei Reiter und eine Umschaltung
 
-| Sicht | URL | Was sie zeigt |
+Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**](#mindestbestände). Im Reiter „Lager" schaltest du oben mit einem Umschalter zwischen drei Sichten um. „Mein Lager" und „Globales Lager" sind keine eigenen Seiten mehr; alte Lesezeichen (`/inventory/my`, `/inventory/all`) führen auf den Reiter mit der passenden Auswahl, und ein Filter in der Adresse bleibt erhalten. Auch der [Schnellzugriff](Schnellzugriff) öffnet sie so.
+
+| Sicht | Auswahl im Umschalter | Was sie zeigt |
 |---|---|---|
-| **Aggregiertes Staffellager** | `/inventory` | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
-| **Mein Lager** | `/inventory/my` | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
-| **Globales Lager** | `/inventory/all` | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
+| **Aggregiertes Staffellager** | Übersicht (Standard) | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
+| **Mein Lager** | „Mein Lager" | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
+| **Globales Lager** | „Globales Lager" | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
 
 **So sind „Mein Lager" und „Globales Lager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im globalen Lager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
 
@@ -129,7 +131,7 @@ Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint
 ### Beim Einbuchen: was gilt, wenn du nichts auswählst
 
 - **Nutzer zuordnen** leer („Eigener Eintrag") — der Eintrag gehört dir.
-- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus der Sidebar darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Globalen Lager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
+- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus dem Menü darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Globalen Lager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
 - **Aufträge / Einsätze** leer — der Bestand ist frei und keinem Auftrag oder Einsatz vorgemerkt. Bei **genau einer** Zeile ohne Menge geht die ganze Menge an diesen Auftrag bzw. Einsatz. Bei **mehreren** Zeilen braucht jede eine Menge: Fehlt eine, markiert das Formular das Feld rot, zeigt „Bei mehreren Zuordnungen braucht jede eine Menge." und bucht erst, wenn du sie einträgst. Eine Zeile auf „Kein Auftrag" bzw. „Kein Einsatz" wird nicht gespeichert. Was nicht verteilt ist, bleibt frei.
 - **Zu viel verteilt** — übersteigt die Summe einer Spalte die Menge, zeigt das Formular „Zuordnung übersteigt die Menge", und das Tool lehnt die ganze Buchung ab. Derselbe Auftrag oder Einsatz darf je Buchung nur einmal vorkommen.
 - **Persönlich** — blendet beide Zuordnungsblöcke aus und leert sie; ein persönlicher Eintrag ist nie vorgemerkt.
@@ -278,6 +280,21 @@ Diese Regeln gelten überall, wo eine Material-Menge eingegeben wird (Einbuchen,
 
 > Hinweis: Mengen des **[persönlichen Inventars](Persoenliches-Inventar)** sind eine andere Größe (immer ganze Stück ≥ 1), keine Material-SCU/Stück-Menge.
 
+## Mindestbestände
+
+Im Reiter **„Mindestbestände"** legen die **Logistiker einer Einheit** fest, wie viel von einem Material oder einem Gegenstand ihr Lager mindestens halten soll. Alle, die das Lager der Einheit sehen dürfen, sehen die Liste; ändern dürfen nur die Logistiker dieser Einheit (und die Leitung mit Reichweite).
+
+- **Ein Mindestbestand gehört zu einer Einheit** und zu einem Material (optional mit Qualitätsstufe) oder einem Gegenstand. Du gibst ein **Minimum** an und optional ein **Ziel** (ohne Angabe gleich dem Minimum); das Ziel ist nie kleiner als das Minimum. Stück-Materialien und Gegenstände zählen in ganzen Stück.
+- **Gezählt wird der freie Bestand** des geteilten Lagers der Einheit: ohne persönliche Einträge, ohne als „gestohlen" markierte und abzüglich dessen, was Aufträgen, Einsätzen oder Spenden zugeordnet ist, über alle Lagerorte.
+- **Jede Menge zählt nur einmal.** Hat ein Material mehrere Stufen, wird der Bestand von der höchsten Stufe abwärts verteilt, jede Zeile bis zu ihrem Ziel. Eine Zeile ohne Stufe nimmt den Rest.
+- **Niedrig** heißt: weniger als das Minimum. Jede Zeile zeigt Bestand, Fehlmenge (Ziel minus Bestand), Füllstand und **„angefordert: X"** — die offenen Mengen aus Bedarfen und Aufträgen der Einheit. Das Angeforderte wird nur angezeigt und hebt den Niedrig-Status nicht auf.
+- **Bearbeitet wird in der Zeile**, ohne die Seite neu zu laden; die Änderung eines Kollegen erscheint bei dir von selbst. Hat jemand dieselbe Zeile gleichzeitig geändert, bekommst du den Konflikt-Hinweis.
+- In der Übersicht trägt ein Material oder Gegenstand das Kennzeichen **„niedrig"**, solange eine seiner Zeilen unterschritten ist.
+- Zwei Kurzwege in einer niedrigen Zeile für Logistiker der Einheit: **„Auftrag anlegen"** öffnet ein Auftragsformular mit Material bzw. Gegenstand, Stufe und Fehlmenge, die Einheit als Auftraggeber; **„Bedarf anlegen"** öffnet das Bedarfsformular von [Bedarf & Spenden](Bedarf-und-Spenden) — nur, solange dieser Bereich an ist und die Einheit Bedarfe stellen darf.
+- **Benachrichtigung:** Fällt eine Zeile unter ihr Minimum, bekommen die **Logistiker und die Leitung genau dieser Einheit** einmal die Meldung „Mindestbestand unterschritten". Sie kommt erst wieder, wenn der Bestand das **Ziel** erreicht hat und danach erneut unter das Minimum fällt. Du kannst die Meldung im Profil unter „Benachrichtigungen" abschalten. Bereichs- und Organisationsleitung bekommen sie nicht automatisch.
+- Wird eine Einheit stillgelegt oder ein Material bzw. Gegenstand aus dem Katalog genommen, verschwinden die Zeilen aus der Anzeige und lösen keine Meldung aus; sie kommen mit der Einheit bzw. dem Eintrag zurück. Wird ein Material gelöscht, werden seine Mindestbestände mit gelöscht. Eine abgeschaltete Qualitätsstufe markiert die Zeile als „Stufe inaktiv".
+- Auf dem [Dashboard](Startseite-und-Dashboard) zeigt die Kachel **„Bestand niedrig"** die unterschrittenen Zeilen, den leersten zuerst.
+
 ## Cross-Org-Einheit-Schutz
 
 Mitglieder sehen **nie** Bestände fremder Org-Einheiten. Einzige Ausnahme: Materialien, die explizit einem [Warenauftrag](Warenauftraege) zugeordnet sind, tauchen im Auftrags-Workspace org-übergreifend auf — aber **nicht** in der regulären Lager-View einer fremden Org-Einheit.
@@ -297,7 +314,7 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 | Einträge als „gestohlen" markieren oder die Markierung aufheben | eigene | x | x |
 | Bestände der Org-Einheit verwalten | | x | x |
 
-Logistiker und Einsatz-Manager sind Flags pro Mitgliedschaft; Offiziere erfüllen sie für die eigene Staffel automatisch. Bereichsleitung und Organisationsleitung haben offiziersgleiche Zuständigkeit über die Lager ihrer untergeordneten Einheiten. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Logistiker ist man **je Einheit**: Wer in Einheit A Logistiker ist, darf dort Lager verwalten, in Einheit B nur, wenn er es dort auch ist. Wer eine Leitungsposition hat, erfüllt das für die Einheiten seiner Reichweite automatisch; Bereichsleitung und Organisationsleitung gelten für die Einheiten darunter (siehe [Rollen & Berechtigungen](Rollen-und-Berechtigungen#logistiker--einsatz-manager-je-einheit)). Hast du eine Einheit festgelegt, gelten deine Rechte nur dort; ohne Festlegung („Alle meine Einheiten") siehst und darfst du in jeder Einheit, in der du sie hast. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Benachrichtigungen
 

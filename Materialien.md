@@ -1,6 +1,6 @@
 # Handel
 
-Die Sidebar-Gruppe **Handel** bündelt drei Werkzeuge rund um Materialien und Preise: **Material-Übersicht**, **Preis-Übersicht** und **Profitberechnung**. Das eigentliche [Lager](Lager) verwaltet die Bestände; hier geht es um Materialien, Preise und Profit.
+Der Menüeintrag **Material** (Gruppe *Handel*) bündelt drei Werkzeuge rund um Materialien und Preise als Reiter: **Liste** (Material-Übersicht), **Übersicht** (Preis-Übersicht) und **Profitberechnung**. Das eigentliche [Lager](Lager) verwaltet die Bestände; hier geht es um Materialien, Preise und Profit.
 
 ## Material-Übersicht
 

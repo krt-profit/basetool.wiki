@@ -1,8 +1,10 @@
 # Organigramm
 
-Das Organigramm (Sidebar → *Organisation* → **Organigramm**) zeigt die echte Struktur unserer Organisation: oben die **Organisationsleitung (OL)**, darunter die **Bereiche** (jeweils in ihrer Bereichsfarbe) und in jedem Bereich seine **Staffeln und Spezialkommandos** mit ihren Funktionsrängen.
+Das Organigramm (Menü → *Staffel* → **Organisation** → Reiter **Organigramm**) zeigt die echte Struktur unserer Organisation: oben die **Organisationsleitung (OL)**, darunter die **Bereiche** (jeweils in ihrer Bereichsfarbe) und in jedem Bereich seine **Staffeln und Spezialkommandos** mit ihren Funktionsrängen.
 
 Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsrang trägt — es vergibt **keine Rechte**. Berechtigungen kommen ausschließlich aus dem Rollenmodell und den Mitgliedschaften (siehe [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen)). Genau deshalb ist die Ansicht nicht an die aktive Org-Einheit gebunden, sondern für jedes Mitglied vollständig lesbar.
+
+Der [Schnellzugriff](Schnellzugriff) führt dich direkt hierher: Ein Treffer für eine **Org-Einheit** oder ein **Mitglied** öffnet das Organigramm und hebt die Einheit bzw. die Person hervor und scrollt dorthin. Gefunden werden nur Personen, die das Organigramm dir auch zeigt.
 
 ## Was du siehst
 
@@ -46,7 +48,7 @@ Ganz oben in der Organisationsleitung — direkt unter der OL-Kachel und über d
 
 ## Kontogebundene Sitze kommen aus der Leitung
 
-Kontogebundene Sitze — also Positionen, die mit einem echten Basetool-Account besetzt sind — werden **nicht mehr von Hand im Organigramm gesetzt**. Sie entstehen ausschließlich über die Seite [Leitung](Leitung) (Sidebar → *Organisation* → *Leitung*), wo Bereichsleiter, Staffelleiter und die Organisationsleitung ihre Führungsränge vergeben. Wird dort ein Bereichs-, Staffel-, Kommando- oder SK-Führungsrang vergeben, geändert oder entzogen, **spiegelt sich das in derselben Aktion automatisch ins Organigramm** — so kann es keine Abweichung zwischen Rang und Diagramm geben.
+Kontogebundene Sitze — also Positionen, die mit einem echten Basetool-Account besetzt sind — werden **nicht mehr von Hand im Organigramm gesetzt**. Sie entstehen ausschließlich über die Seite [Leitung](Leitung) (Menü → *Staffel* → *Organisation* → Reiter *Leitung*), wo Bereichsleiter, Staffelleiter und die Organisationsleitung ihre Führungsränge vergeben. Wird dort ein Bereichs-, Staffel-, Kommando- oder SK-Führungsrang vergeben, geändert oder entzogen, **spiegelt sich das in derselben Aktion automatisch ins Organigramm** — so kann es keine Abweichung zwischen Rang und Diagramm geben.
 
 Im Organigramm erscheinen solche Sitze deshalb **nur lesend**. Sie lassen sich hier nicht besetzen, umbenennen oder leeren — das geht alles über die Seite Leitung. Auch eine über die Seite Leitung angelegte **Kommandogruppe** ist im Organigramm komplett schreibgeschützt: kein Umbenennen, Entfernen, Leiter-Zuweisen oder Hinzufügen von Stellvertreter/Ensign; ihre Mitglieder werden ausschließlich dort verwaltet.
 

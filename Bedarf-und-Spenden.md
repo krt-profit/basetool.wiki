@@ -1,6 +1,6 @@
 # Bedarf & Spenden
 
-Sidebar → *Beschaffung* → **Bedarf** und **Meine Spenden** — hier melden Einheiten, was ihnen fehlt, und Mitglieder sagen Materialspenden zu. Solange der Bereich **ausgeschaltet** ist, erscheint die Gruppe *Beschaffung* nicht in der Sidebar.
+Menü → *Handel* → **Beschaffung** → Reiter **Bedarf** und **Meine Spenden** — hier melden Einheiten, was ihnen fehlt, und Mitglieder sagen Materialspenden zu. Solange der Bereich **ausgeschaltet** ist, erscheint der Eintrag *Beschaffung* nicht im Menü.
 
 Es geht um **Material, nicht um Geld**. Eine Spende bucht Bestand ins Lager der empfangenden Einheit, mehr nicht.
 

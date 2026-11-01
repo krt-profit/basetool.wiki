@@ -1,6 +1,6 @@
 # Warenaufträge (Aufträge)
 
-Sidebar → *Flotte & Logistik* → **Auftragsverwaltung** — Warenaufträge bilden die Material- und Item-Beschaffung ab. Es gibt zwei Auftragsarten:
+Menü → *Logistik* → **Aufträge** (Reiter **Aufträge**, **Materialbedarf**, **Blueprint-Verfügbarkeit**) — Warenaufträge bilden die Material- und Item-Beschaffung ab. Es gibt zwei Auftragsarten:
 
 - **Material-Auftrag** — konkrete Materialien mit Menge und Mindestqualität.
 - **Item-Auftrag** — fertige Items (Waffen, Fahrzeug-Items, Rüstung u. a.); das System leitet aus deren Bauplänen automatisch die benötigten Materialien ab.
@@ -11,7 +11,8 @@ Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. 
 
 Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, sieht die allgemeine Auftrags-Warteschlange **nicht** — darf aber die **eigenen** (von der eigenen Einheit gestellten) Aufträge einsehen und eingeschränkt bearbeiten (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)). Für Aufträge **fremder** Einheiten und die bearbeitende Seite gilt weiterhin:
 
-- In der Sidebar steht statt „Auftragsverwaltung" der Punkt **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Punkt „Materialbedarf" gibt es für sie nicht.
+- Im Menü steht statt der vollen Auftragsliste der Abschnitt **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Reiter „Materialbedarf" gibt es für sie nicht.
+- **Ausnahme Bearbeiter:** Bist du bei mindestens einem Auftrag als **Bearbeiter** eingetragen, hast du auch ohne Auftragsrechte den Eintrag **Aufträge** mit dem einen Abschnitt **„Ich bearbeite"** (siehe unten).
 - Die Auftragsliste zeigt dann nur die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags wird abgewiesen.
 - Bearbeiten, Eintragen und die übrigen Aktionen der bearbeitenden Seite stehen ihnen nicht offen.
 
@@ -93,7 +94,7 @@ Logistiker (und höher) können Zeilen neu sortieren — das schreibt die Priori
 
 ## Auftrag anlegen
 
-Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"** in der Auftragsliste (bzw. über **„Neuen Auftrag anlegen"** in der Sidebar, falls du die Liste nicht sehen darfst). Oben wählst du die **Auftragsart**.
+Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"** in der Auftragsliste (bzw. über **„Neuen Auftrag anlegen"** im Menü, falls du die Liste nicht sehen darfst). Oben wählst du die **Auftragsart**.
 
 **Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
@@ -163,6 +164,20 @@ Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Än
 
 > Der **Auftraggeber** in seiner reduzierten Ansicht (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)) sieht den Bearbeiter-Bereich **nicht**.
 
+### „Ich bearbeite" und Bearbeiter von außerhalb der Einheit
+
+Über der Auftragsliste wählst du mit dem Umschalter **„Meine · Ich bearbeite · Zu bearbeiten · Alle"**, welche Aufträge du siehst. **„Ich bearbeite"** zeigt genau die Aufträge, bei denen du als Bearbeiter eingetragen bist (mit Fortschritt). Welche Auswahlpunkte du bekommst, hängt von deinen Rechten ab: Wer die Warteschlange sehen darf, hat alle vier (ohne „Meine", wenn er keine eigenen Aufträge stellen kann). Wer sie nicht sehen darf, aber irgendwo Bearbeiter ist, bekommt **nur „Ich bearbeite"** (und „Meine", falls er eigene Aufträge hat). Dieselbe Liste zeigt auch die Dashboard-Kachel [Ich bearbeite](Startseite-und-Dashboard).
+
+Ein Logistiker darf **jedes aktive Konto** als Bearbeiter eintragen, auch aus einer Einheit, die den Auftrag nicht bearbeitet. Die Auswahl nennt zuerst die Mitglieder der bearbeitenden Einheit, bei allen anderen steht ihre Einheit dabei.
+
+Wer so als **externer Bearbeiter** eingetragen ist:
+
+- sieht **diesen einen Auftrag vollständig** (Material, Fortschritt, Bearbeiter, Notizen), aber ohne die Auftraggeber-Felder, und findet ihn unter „Alle" und „Ich bearbeite",
+- darf **seine eigene Notiz** pflegen und **sich selbst austragen** — sonst nichts; Status, Positionen, Eintragungen und Übergaben bleiben bei der bearbeitenden Einheit,
+- behält den Zugriff, **solange der Eintrag besteht** — auch wenn der Auftrag abgeschlossen ist oder er die Einheit verlässt. Der Zugriff endet, wenn der Eintrag entfernt wird.
+
+Kollegen derselben Einheit, die nicht eingetragen sind, sehen den Auftrag dadurch nicht. Das Eintragen und Entfernen externer Bearbeiter wird im Protokoll gesondert festgehalten.
+
 ### Reiter „Hersteller": Blaupausen-Abdeckung (nur Item-Auftrag)
 
 Bei einem **Item-Auftrag** zeigt der Reiter **Hersteller** die **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils.
@@ -218,7 +233,7 @@ Lagerbestand lässt sich nur einem Auftrag zuordnen, der das Material **wirklich
 ## Materialbedarf (auftragsübergreifend)
 
 Die Auftrags-Detailseite beantwortet „was braucht **dieser** Auftrag". Die Seite **Materialbedarf**
-(Sidebar → *Flotte & Logistik* → **Materialbedarf**, nur für Mitglieder, die auch die Auftragsverwaltung sehen) beantwortet die Frage davor:
+(Menü → *Logistik* → *Aufträge* → Reiter **Materialbedarf**, nur für Mitglieder, die auch die Auftragsverwaltung sehen) beantwortet die Frage davor:
 **was muss meine Einheit über alle laufenden Aufträge hinweg insgesamt noch beschaffen?**
 
 Berücksichtigt werden alle Aufträge, die du sehen darfst und die **offen** oder **in Bearbeitung**

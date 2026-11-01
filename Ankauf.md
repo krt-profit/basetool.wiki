@@ -1,6 +1,6 @@
 # Ankauf
 
-Sidebar → *Beschaffung* → **Ankauf** — hier kaufen die **Handelsbeauftragten** (HB) Material für einen Bedarf bei **externen Partnern** ein. Solange der Bereich **ausgeschaltet** ist, erscheint der Eintrag nicht in der Sidebar. Er setzt [Bedarf & Spenden](Bedarf-und-Spenden) voraus: gekauft wird nur für einen Bedarf, dessen Einheit den **Zukauf** freigegeben hat.
+Menü → *Handel* → **Beschaffung** → Reiter **Ankauf** — hier kaufen die **Handelsbeauftragten** (HB) Material für einen Bedarf bei **externen Partnern** ein. Solange der Bereich **ausgeschaltet** ist, erscheint der Reiter nicht im Menü. Er setzt [Bedarf & Spenden](Bedarf-und-Spenden) voraus: gekauft wird nur für einen Bedarf, dessen Einheit den **Zukauf** freigegeben hat.
 
 Das Geld kommt von der [Kartellbank](Kartellbank): Jede Zahlung ist ein ganz normaler **Auszahlungsantrag** vom Finanzierungskonto an den HB. Die Ware geht nach der Übergabe über die annehmende Einheit ins **Einheitenlager**.
 

@@ -22,7 +22,7 @@ Die Hierarchie ist genau drei Stufen tief: OL → Bereich → (Staffel | SK). So
 
 Du kannst in **mehreren** Org-Einheiten gleichzeitig sein. Welche Einheit gerade aktiv ist, steht im **Anwendungstitel** — als Zusatz im Markentext der Kopfzeile und im Browser-Tab (das Kürzel der aktiven Einheit, sonst „Profit Basetool“).
 
-Hast du mehr als eine Mitgliedschaft, erscheint in der Sidebar das Auswahlfeld **„Aktive Org-Einheit“**:
+Hast du mehr als eine Mitgliedschaft, erscheint im Menü das Auswahlfeld **„Aktive Org-Einheit“**:
 
 - Wähle eine Org-Einheit, um nur deren Daten zu sehen.
 - Mit **„Alle meine Org-Einheiten“** (Standard) siehst du die Daten aller eigenen Mitgliedschaften zusammen.

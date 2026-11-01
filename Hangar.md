@@ -1,6 +1,6 @@
 # Hangar
 
-Sidebar → *Flotte & Logistik* → **Hangar** — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status) und die Flotte aller für dich sichtbaren Org-Einheiten. Schiffe gehören immer dir persönlich und sind auf eine Org-Einheit (Staffel oder SK) gebucht.
+Menü → *Einsatz & Flotte* → **Hangar** (Reiter **Hangar** und **Schiffskatalog**) — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status) und die Flotte aller für dich sichtbaren Org-Einheiten. Schiffe gehören immer dir persönlich und sind auf eine Org-Einheit (Staffel oder SK) gebucht.
 
 ## Zwei Tabs
 
@@ -34,7 +34,7 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten.
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
-- **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus der Sidebar ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
+- **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus dem Menü ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
 
@@ -104,7 +104,7 @@ Die Browser-Erweiterung exportiert deinen RSI-Hangar als JSON und als CSV. Impor
 - Beim CSV ordnet der Import ein Schiff zuerst über die **Pledge-ID** zu, sonst einem Schiff desselben Typs ohne Pledge-ID (bevorzugt mit derselben Versicherung). Name, Ort, Fitted-Status und Einheit deiner Schiffe bleiben dabei unverändert.
 - Hast du einen Pledge geschmolzen oder verschenkt, bleibt sein Schiff im Hangar, bis du es selbst löschst.
 
-Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die in der Seitenleiste gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
+Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die im Menü gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Bereits im Hangar** und **Nicht erkannt**, dazu die Liste „Nicht erkannte Schiffe".
 
@@ -122,7 +122,7 @@ Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbare
 - Als **Bereichsleitung** zusätzlich die der untergeordneten Org-Einheiten deines Bereichs.
 - Als **Organisationsleitung** jedes Schiff im System — auch die Schiffe von Mitgliedern, die keiner Org-Einheit angehören.
 
-Wählst du in der Sidebar unter **„Aktive Org-Einheit"** eine einzelne Org-Einheit, schränkt sich die Übersicht wieder auf genau diese ein.
+Wählst du im Menü unter **„Aktive Org-Einheit"** eine einzelne Org-Einheit, schränkt sich die Übersicht wieder auf genau diese ein.
 
 Die Übersicht aktualisiert sich von selbst: Legt jemand ein Schiff in einer der angezeigten Org-Einheiten an, ändert oder löscht es oder verschiebt es in eine andere Einheit, erscheint das ohne Neuladen – auch wenn eine [verbundene Anwendung](Verbundene-Anwendungen) die Änderung geschrieben hat.
 

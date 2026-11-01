@@ -16,7 +16,7 @@ Auf **jeder** Seite sitzt oben rechts ein Glocken-Symbol. Solange du ungelesene 
 
 ## Die Übersichtsseite „Benachrichtigungen"
 
-Über **„Alle anzeigen"** in der Glocke oder den Sidebar-Eintrag **„Benachrichtigungen"** erreichst du die vollständige Liste **deiner** Benachrichtigungen.
+Über **„Alle anzeigen"** in der Glocke oder die Glocke selbst (am Handy der Tab **„Meldungen"**) erreichst du die vollständige Liste **deiner** Benachrichtigungen.
 
 - **Ungelesen · Alle** — der Schalter über der Liste. Standard ist **„Ungelesen"**: gelesene Benachrichtigungen sind ausgeblendet. Deine Wahl merkt sich der Browser. Sind alle bisher geladenen gelesen, steht das dort — mit „Weitere laden" kannst du ältere nachholen.
 - **Direkt zur Sache:** Auch hier öffnet ein Klick auf eine Benachrichtigung die betroffene Stelle und markiert sie als gelesen (siehe [Benachrichtigung öffnen](#benachrichtigung-öffnen)).
@@ -92,6 +92,7 @@ Diese Auslöser sind aktuell eingebaut:
 | **Auftrag abgeschlossen, abgelehnt oder gelöscht** | Die **Offiziere, Leads und Logistiker der anfragenden Einheit** — mit dem neuen Zustand. |
 | **Einem Auftrag zugewiesen** | Das **Mitglied**, das jemand als Bearbeiter eines Auftrags eingetragen hat. Wird die Zuweisung entfernt, verschwindet die Meldung. |
 | **Zusage automatisch zurückgezogen** | Das **Mitglied**, dessen Material-Zusage entfällt, weil der Auftrag geändert oder an eine Staffel zurückgestuft wurde — mit Material und Grund. |
+| **Mindestbestand unterschritten** | Die **Logistiker und die Leitung** der Einheit, deren Mindestbestand im [Lager](Lager#mindestbestände) unterschritten wurde (nur diese Einheit, nicht die Ebenen darüber) — einmal, bis der Bestand sein Ziel wieder erreicht hat. Die Meldung führt zum Reiter „Mindestbestände". |
 | **Raffinerieauftrag abholbereit** | Der **Besitzer** des Auftrags, sobald die Laufzeit abgelaufen ist — mit Raffinerie und Ausbeute. Wird die Laufzeit geändert, der Auftrag eingelagert oder storniert, verschwindet die Meldung. |
 | **Raffinerieauftrag von jemand anderem geändert** | Der **Besitzer**, wenn jemand anderes seinen Auftrag ändert, storniert oder einlagert, und das **Mitglied**, auf dessen Lager die Ausbeute gebucht wurde. |
 | **Angebot nicht mehr verfügbar** | Jedes **Mitglied, das Interesse angemeldet hat** — wenn der Anbieter das Angebot zurückzieht oder der Bestand dahinter aufgebraucht ist. Beim Anbieter verschwinden die Interesse-Meldungen. |

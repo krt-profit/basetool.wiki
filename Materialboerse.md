@@ -1,6 +1,6 @@
 # Materialbörse
 
-Sidebar → *Flotte & Logistik* → **Materialbörse** — ein zentraler, für **alle Mitglieder** sichtbarer Marktplatz für Materialien, die jemand zum Tausch freigibt. Die Börse zeigt nur, **wer welches Material in welcher Qualität und Menge** anbietet. Verhandlung und Übergabe laufen anschließend **direkt zwischen den Spielern** — die Börse bringt nur Angebot und Interesse zusammen.
+Menü → *Handel* → **Materialbörse** — ein zentraler, für **alle Mitglieder** sichtbarer Marktplatz für Materialien, die jemand zum Tausch freigibt. Die Börse zeigt nur, **wer welches Material in welcher Qualität und Menge** anbietet. Verhandlung und Übergabe laufen anschließend **direkt zwischen den Spielern** — die Börse bringt nur Angebot und Interesse zusammen.
 
 Anders als das [Lager](Lager) ist die Börse **organisationsweit**: du siehst Angebote und Gesuche aus allen Staffeln und Spezialkommandos, nicht nur aus deiner eigenen Org-Einheit.
 

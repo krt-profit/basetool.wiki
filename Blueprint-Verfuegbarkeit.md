@@ -10,7 +10,7 @@ Eine **Führungs-Übersicht**: welche Crafting-Baupläne sind innerhalb deiner b
 
 ## Wer sieht die Seite?
 
-Der Menüpunkt erscheint nur für Leitungsrollen; einfache Mitglieder, reine Logistiker und Einsatz-Manager sehen ihn **nicht**.
+Der Reiter **Blueprint-Verfügbarkeit** (Menü → *Logistik* → *Aufträge*) erscheint nur für Leitungsrollen; einfache Mitglieder, reine Logistiker und Einsatz-Manager sehen ihn **nicht**.
 
 | Rolle | Sichtbarkeit |
 |:------|:-------------|

@@ -33,7 +33,8 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 
 ## Was die App kann (Überblick)
 
-- **Startseite** — nach dem Login: Ankündigungen und die Einsätze der nächsten 7 Tage (siehe [Erste Schritte](Erste-Schritte#die-startseite-nach-dem-login)).
+- **[Startseite & Dashboard](Startseite-und-Dashboard)** — nach dem Login ein Brett aus Kacheln, die du selbst zusammenstellst: nächste Einsätze, Hangar-Bereitschaft, Aufträge, die du bearbeitest, niedrige Bestände, Kontostände, Ankündigung, Favoriten und Benachrichtigungen.
+- **[Navigation](Navigation)** und **[Schnellzugriff](Schnellzugriff)** — das schlanke Menü mit Favoriten, Ausblenden und eigener Reihenfolge, drei Ansichten am Desktop, die Tab-Leiste am Handy, die Tastenkürzel Alt + 1 … 9 und die Suche mit Strg + K.
 - **[Einsätze](Einsätze)** — Einsätze planen, Teilnehmer verwalten (auch externe Personen ohne Konto, von Mitgliedern eingetragen), Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
 - **[Operationen](Operationen)** — mehrere Einsätze zu einer Kampagne bündeln und zentral abrechnen: Profit-Verteilung, Auszahlungen, Überweisungsgebühr.
 - **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen; dazu der auftragsübergreifende **Materialbedarf**.
@@ -50,7 +51,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
 - **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit. Über die **Org-Einheits-Bank** sieht jedes Mitglied die für es freigegebenen Konten und stellt Anträge.
 - **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht; kontogebundene Sitze spiegeln die auf der Seite [Leitung](Leitung) vergebenen Führungsränge.
-- **[Star-Citizen-Links](Star-Citizen-Links)** — hilfreiche Websites rund um Star Citizen (UEX, Erkul, SCMDB, FleetYards, KRT OpSec und mehr) mit Logo und kurzer Beschreibung, unter *Ressourcen* in der Sidebar.
+- **[Star-Citizen-Links](Star-Citizen-Links)** — hilfreiche Websites rund um Star Citizen (UEX, Erkul, SCMDB, FleetYards, KRT OpSec und mehr) mit Logo und kurzer Beschreibung, als Link in der Fußleiste.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Übersichtsseite „Benachrichtigungen".
 - **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Beförderung, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.
 - **[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)** — eine vollständige Kopie deiner Daten als PDF oder JSON herunterladen, die Löschung des Kontos beantragen und nachsehen, wie lange welche Daten gespeichert bleiben.
@@ -73,4 +74,4 @@ Unten im Menü, in deiner Nutzerzeile, findest du den **DE/EN-Switcher**. Die Ap
 
 ---
 
-Navigation: links in der Sidebar.
+Navigation: links in der Seitenleiste des Wikis.

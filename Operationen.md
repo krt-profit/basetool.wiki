@@ -1,8 +1,8 @@
 # Operationen
 
-Sidebar → *Einsatzplanung* → **Operationen** — Operationen sind die **Klammer über mehrere [Einsätze](Einsätze)** (z. B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative) **und der Ort für die gemeinsame Abrechnung**: Profit-Verteilung und Auszahlungen laufen auf Operations-Ebene.
+Menü → *Einsatz & Flotte* → **Missionen** → Reiter **Operationen** — Operationen sind die **Klammer über mehrere [Einsätze](Einsätze)** (z. B. eine Kampagne, ein Verteidigungseinsatz, eine Industrie-Initiative) **und der Ort für die gemeinsame Abrechnung**: Profit-Verteilung und Auszahlungen laufen auf Operations-Ebene.
 
-Eine Operation gehört einer Org-Einheit (Staffel oder Spezialkommando) — wer welche Operation sieht, klärt der Abschnitt [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation). Die aktive Org-Einheit schaltest du in der Sidebar unter „Aktive Org-Einheit" um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
+Eine Operation gehört einer Org-Einheit (Staffel oder Spezialkommando) — wer welche Operation sieht, klärt der Abschnitt [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation). Die aktive Org-Einheit schaltest du im Menü unter „Aktive Org-Einheit" um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
 ## Liste
 
@@ -55,6 +55,8 @@ Die letzte Zeile **„Summe"** zeigt den gesamten Auszahlungsbetrag, darunter **
 
 ### Finanzen
 Je verknüpftem Einsatz eine aufklappbare Zeile mit seinem Ergebnis; aufgeklappt zeigt sie dessen Einnahmen/Ausgaben, auch verknüpfte [Raffinerieaufträge](Raffinerie) als Ausgabe. Die Summen (Gesamtergebnis, Davon gespendet) stehen in den Kennzahlen oben. Den Finanzen-Tab sieht nur, wer die Operation über die eigene Org-Einheit (oder als Leitungs-Operation ohne Org-Einheit) sieht — nicht, wer sie nur über eine Teilnahme sieht (siehe [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation)).
+
+**Interne Einsätze fremder Einheiten:** Gehört ein verknüpfter Einsatz einer anderen Einheit und ist **intern**, darfst du ihn selbst nicht sehen. In **Finanzen** und **Auszahlung** erscheint seine Zeile trotzdem, damit die Summen nachvollziehbar bleiben, aber **anonymisiert**: mit dem Betrag, doch statt Name und Details steht dort **„Interne Mission einer anderen Einheit"**, ohne Link, Einträge oder Raffinerieaufträge. In der Übersicht sortieren solche Zeilen hinter die benannten.
 
 ### Bearbeiten
 **„Bearbeiten"** öffnet den Dialog **„Operation bearbeiten"** mit Name, Status und Beschreibung — für Einsatz-Manager und Offiziere. Die **Beschreibung** bearbeitest du mit einem **Markdown-Editor**: ein Eingabefeld mit einer Formatierungs-Leiste (**Fett**, *Kursiv*, Überschrift, Liste, Link) und zwei Umschaltern **Bearbeiten** / **Vorschau**. Die **Vorschau** entspricht exakt der Darstellung, wie sie später in der Übersicht erscheint. **„Änderungen speichern"** speichert ohne Neuladen und schließt den Dialog; schließt du ihn ohne zu speichern, werden deine Eingaben verworfen.

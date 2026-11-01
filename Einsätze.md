@@ -1,14 +1,14 @@
 # Einsätze
 
-Einsätze sind das Herz der App: gemeinsame Operationen planen, briefen, durchführen und abrechnen. Du erreichst sie über Sidebar → *Einsatzplanung* → **Einsätze**; die Liste heißt **„Einsatzverwaltung"**. Jeder Einsatz gehört zu einer **Org-Einheit** — einer Staffel oder einem Spezialkommando (SK). Alle Zeiten werden in UTC gespeichert und in deiner Lokalzeit angezeigt.
+Einsätze sind das Herz der App: gemeinsame Operationen planen, briefen, durchführen und abrechnen. Du erreichst sie über Menü → *Einsatz & Flotte* → **Missionen** (Reiter **Missionen** und **Operationen**); die Liste heißt **„Einsatzverwaltung"**. Jeder Einsatz gehört zu einer **Org-Einheit** — einer Staffel oder einem Spezialkommando (SK). Alle Zeiten werden in UTC gespeichert und in deiner Lokalzeit angezeigt.
 
 ## Liste
 
 Die Liste zeigt alle Einsätze, die du sehen darfst:
 
-- **Eigene Org-Einheit** — alle Einsätze deiner Staffel / deines SK.
+- **Eigene Org-Einheit** — alle Einsätze deiner Staffel / deines SK, intern wie organisationsweit.
 - **Organisationsweite Einsätze** (nicht intern) — staffelübergreifend für **jedes Mitglied** sichtbar, auch aus anderen Org-Einheiten.
-- **Interne Einsätze** — nur für die eigene Org-Einheit.
+- **Interne Einsätze** — nur für die **Mitglieder der Einheit des Einsatzes** (siehe [Sichtbarkeit: intern](#sichtbarkeit-intern)).
 
 Einsätze gibt es nur nach der Anmeldung zu sehen (seit 06.09.2026). Was für Mitglieder untereinander ausgeblendet wird, steht unter [Was Mitglieder voneinander sehen](#was-mitglieder-voneinander-sehen).
 
@@ -20,7 +20,7 @@ Einsätze gibt es nur nach der Anmeldung zu sehen (seit 06.09.2026). Was für Mi
 
 Aktive Filter stehen als Chips unter der Werkzeugleiste; ein Klick auf einen Chip entfernt diesen Filter, **„Alle zurücksetzen"** entfernt alle. Jede Zeile ist ein Link zum Einsatz und zeigt Name, Treffpunkt, Status, geplanten Start mit „in 5 Tagen"/„heute"/„läuft" und die Zahl der Anmeldungen; auf dem Smartphone wird jede Zeile zu einem zweizeiligen Eintrag. Unter der Liste steht „1–20 von 54" mit der Seiten-Navigation, die Zahl im Seitenkopf zeigt alle Treffer.
 
-Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Die aktive Org-Einheit schaltest du in der Sidebar unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
+Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Die aktive Org-Einheit schaltest du im Menü unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
 ## Einsatz anlegen
 
@@ -28,7 +28,7 @@ Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die S
 
 1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
 2. **Zeitplan** — Treffen Teamspeak, geplanter Start und geplantes Ende.
-3. **Sichtbarkeit** — der Schalter **Intern**.
+3. **Sichtbarkeit** — der Schalter **Intern**. Er ist nur wählbar, wenn der Einsatz eine verantwortliche Einheit hat (siehe [Sichtbarkeit: intern](#sichtbarkeit-intern)).
 4. **Ziele** · optional — einzelne Ziele mit Klassifizierung Haupt-/Neben-/Nicht-Ziel.
 5. **Ablauf** · optional — Ablauf-Schritte mit optionaler Zeit/Ort-Angabe.
 
@@ -38,8 +38,7 @@ Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modu
 
 Ein Nutzer **ohne** Staffel-/SK-Mitgliedschaft (z. B. die Bereichsleitung oder Organisationsleitung) kann trotzdem einen Einsatz anlegen. Statt einer Ablehnung entsteht ein Einsatz **ohne verantwortliche Einheit** („Keine"), der weiterhin über den Ersteller zurechenbar bleibt:
 
-- **nicht intern → für jedes Mitglied der Organisation sichtbar**,
-- **intern → nur für die eigene Einheit**.
+Ein Einsatz ohne Einheit ist **immer organisationsweit**: Der Schalter **Intern** ist gesperrt, solange keine Einheit gewählt ist, und das System lehnt einen internen Einsatz ohne Einheit ab. Wählst du bei einem Einsatz mit „Intern" die Einheit „Keine", bekommst du dazu eine eigene Fehlermeldung.
 
 Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manager/Offizier) — ohne Einschränkung auf eine Staffel.
 
@@ -105,17 +104,24 @@ Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Na
 
 ## Was Mitglieder voneinander sehen
 
-**Ein Mitglied unterhalb der Rolle „Logistiker"** sieht den Einsatz mit bereinigten Personendaten:
+**Jedes Mitglied** sieht die anderen Personen eines Einsatzes in derselben bereinigten Form — auch Logistiker, Einsatz-Manager und Leitung; mehr sieht nur die Administration:
 
-- **Entfernt:** von allen Teilnehmern und Schiffsbesitzern alles außer dem Callsign (Benutzername, Anzeigename, Rang) — also z. B. E-Mail, Beschreibung, Rollen und Mitgliedschaften. Ebenfalls entfernt: Besitzer und Co-Manager — es sei denn, du darfst den Einsatz selbst verwalten.
+- **Sichtbar sind** Anzeigename, Rang, Staffeln und die Profilbeschreibung; der Benutzername nur, wenn die Person keinen Anzeigenamen hat. Auch der **Besitzer** und die **Einsatz-Manager** des Einsatzes stehen mit ihrem Namen da, sobald du den Einsatz sehen darfst.
+- **Entfernt:** von Teilnehmern und Schiffsbesitzern alles andere — z. B. E-Mail, Rollen und Berechtigungen, Logistiker-/Einsatz-Manager-Kennzeichen, Beitrittsdatum und ob ein Discord-Konto verknüpft ist.
 - **Sichtbar bleiben:** Organisation, Teilnehmerliste, Einheiten und Schiff-Zuweisung, Funkfrequenzen, Ablauf, Ziele, Treffpunkt, dazu Name, Beschreibung, Zeitplan, Status, Kalenderlink, Teilnehmerzähler, Partyleiter — und die Auszahlungsart und Bemerkung der Teilnehmer.
 - **Welche Einsätze du überhaupt siehst,** entscheidet die Einheit: die eigene komplett, fremde nur mit ihren organisationsweiten (nicht internen) Einsätzen.
 
+### Sichtbarkeit: intern
+
+**Ein interner Einsatz ist nur für die Mitglieder der Einheit sichtbar, der er gehört.** Das gilt überall: in der Liste, der Suche und dem [Schnellzugriff](Schnellzugriff), im Kalender, auf der Startseite (Kachel „Nächster Einsatz", „Nächste Tage") und in den Finanzansichten einer [Operation](Operationen). Auch wenn du keiner Einheit angehörst, siehst du nur organisationsweite Einsätze. Ausgenommen sind die **Leitung**, die über die Einheit Zuständigkeit hat (Bereichs- und Organisationsleitung für die Einheiten darunter), die Einsatz-Manager mit Reichweite dort und die Administration.
+
+Außerdem sehen **alle, die einen Einsatz sehen dürfen,** dessen Besitzer und die Liste der Einsatz-Manager (nur Namen); Rollen, Beitrittsdaten und Ähnliches bleiben dagegen verborgen (siehe [Rollen & Berechtigungen](Rollen-und-Berechtigungen#was-andere-mitglieder-von-dir-sehen)).
+
 ## Einsätze der nächsten 7 Tage (Startseite)
 
-Auf der [Startseite](Erste-Schritte#die-startseite-nach-dem-login) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** in der Liste **„Nächste 7 Tage"** — der **nächstgelegene Start zuerst**, danach aufsteigend.
+Auf der [Startseite](Startseite-und-Dashboard) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** in der Kachel **„Nächste 7 Tage"** (Zeitraum, Einheit und Zeilen stellst du an der Kachel ein; die Kachel **„Nächster Einsatz"** führt zusätzlich die Einsätze zusammen, für die du angemeldet bist) — der **nächstgelegene Start zuerst**, danach aufsteigend.
 
-- **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Interne Einsätze fremder Einheiten bleiben verborgen.
+- **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Interne Einsätze fremder Einheiten bleiben verborgen — auch dann, wenn du keiner Einheit angehörst.
 - **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Zeile die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
 - **Deine Anmeldungen markiert:** Hast du dich für einen Einsatz angemeldet, trägt seine Zeile unter dem Status die Markierung **„Angemeldet"**.
 

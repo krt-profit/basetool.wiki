@@ -1,6 +1,6 @@
 # Leitung: Führungsränge vergeben
 
-Die Seite **Leitung** (Sidebar → *Organisation* → **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
+Die Seite **Leitung** (Menü → *Staffel* → **Organisation** → Reiter **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
 Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darunter liegt**:
 
@@ -11,7 +11,7 @@ Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darun
 
 Sehen heißt nicht ändern: Was du bearbeiten darfst, richtet sich weiter nach der Delegationskette unten. Ränge, die du nicht vergeben darfst, werden nur als Markierung angezeigt (z. B. „Staffelleiter“), ohne Auswahlfeld. Leitest du gerade keine Einheit, erscheint stattdessen der Hinweis „Du verwaltest derzeit keine Einheiten.“
 
-**Wer hat Zugriff?** Die Leitung-Seite ist **Offizieren** vorbehalten. Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — tragen die Offizier-Rolle und kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (in der Seitenleiste taucht der Punkt „Leitung“ für sie gar nicht auf).
+**Wer hat Zugriff?** Die Leitung-Seite ist der **Leitung** vorbehalten: Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (der Reiter „Leitung“ taucht für sie gar nicht auf). Du siehst und änderst dort **nur die Einheiten, in denen du Leitungsrechte hast** — auch ohne festgelegte Einheit zeigt die Seite nie mehr als diese.
 
 ## Wer darf wen ernennen?
 

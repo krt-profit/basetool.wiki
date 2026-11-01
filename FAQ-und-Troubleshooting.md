@@ -51,7 +51,7 @@ Diese Meldung kommt nicht von einem Absturz, sondern von der Begrenzung gleichze
 
 ### Warum sehe ich Daten X nicht?
 
-Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte in der Sidebar unter **„Aktive Org-Einheit"** um.
+Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Bereich / aktiver Kontext](Erste-Schritte#bereich--aktiver-kontext). Welche Org-Einheit gerade aktiv ist, steht im **App-Titel** (Kopfzeile + Browser-Tab). Bist du in mehreren Org-Einheiten, schalte im Menü unter **„Aktive Org-Einheit"** um.
 
 Ausnahmen von der Org-Trennung:
 
@@ -67,7 +67,7 @@ Ohne Org-Einheit-Mitgliedschaft kannst du **persönliche** Schiffe, Raffinerieau
 
 Du gehörst mehr als einer Org-Einheit an (z. B. zwei Staffeln, oder Staffel plus Spezialkommando). Die App legt einen neuen Eintrag immer **einer** Einheit zu und kann in dem Fall nicht raten, welcher. Im Formular gibt es dafür oben das Feld **„Zuordnen zu"** — wähle dort die Einheit aus und speichere erneut. Es betrifft alle Stellen, an denen etwas neu entsteht: Lager-Einbuchung, Hangar, Einsatz, Operation und Raffinerieauftrag.
 
-Du kannst dir die Rückfrage sparen, indem du in der Sidebar unter **„Aktive Org-Einheit"** eine Einheit auswählst. Ist eine gesetzt, wird sie automatisch verwendet und das Feld muss nicht mehr angefasst werden.
+Du kannst dir die Rückfrage sparen, indem du im Menü unter **„Aktive Org-Einheit"** eine Einheit auswählst. Ist eine gesetzt, wird sie automatisch verwendet und das Feld muss nicht mehr angefasst werden.
 
 Wer nur einer Einheit angehört, sieht das Feld gar nicht erst — dort ist die Zuordnung eindeutig.
 
