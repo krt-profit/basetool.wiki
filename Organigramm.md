@@ -9,7 +9,7 @@ Das Organigramm ist rein **beschreibend**: Es hält fest, wer welchen Funktionsr
 - **Organisationsleitung (OL)** als oberste Ebene. Ganz oben — direkt unter der OL-Kachel — steht der **Grand Admiral** (falls besetzt), darunter fächern die übrigen **OL-Mitglieder** nebeneinander auf.
 - Darunter fächern die **Bereiche** nebeneinander auf, jeweils mit Verbindungslinien zur OL. Jeder Bereich hat seine eigene Bereichsleitung: ganz oben der **Bereichsleiter**, darunter die **Bereichskoordinatoren** nebeneinander in einer Reihe, darunter die **Bereichsoperatoren** — ebenfalls nebeneinander. Gleichrangige stehen also immer auf einer Höhe; eine Reihe ohne Besetzung wird gar nicht erst gezeichnet.
 - Unter jedem Bereich hängen seine **Staffeln** und **Spezialkommandos**. Jede Staffel erscheint als eigene **Einheitsbox** (Kürzel + Name), darunter ihr **Staffelleiter**.
-- Unter einem Staffelleiter können **Kommandogruppen** hängen — jede mit ihrem **Kommandoleiter**, darunter ggf. ein **Stellvertretender Kommandoleiter** und mehrere **Ensigns**. Eine Kommandogruppe trägt entweder einen eigenen Namen oder ist mit **„Ohne Namen"** gekennzeichnet. Ensigns können auch **direkt** an der Staffel hängen, also ohne Kommandogruppe.
+- Unter einem Staffelleiter können **Kommandogruppen** hängen — jede mit ihrem **Kommandoleiter**, darunter ggf. ein **Stellvertretender Kommandoleiter** und mehrere **Ensigns**. Eine Kommandogruppe trägt entweder einen eigenen Namen oder ist mit **„Ohne Namen"** gekennzeichnet. Ensigns und Stellvertretende Kommandoleiter können auch **direkt** an der Staffel hängen, also ohne Kommandogruppe. Ein Kommandoleiter ohne Kommandogruppe erscheint mit einem eigenen Kommando „Ohne Namen".
 - Ein **Spezialkommando (SK)** erscheint ebenfalls als Einheitsbox, darunter sein bzw. seine **SK-Leiter** (bis zu zwei nebeneinander).
 - Jeder Bereich ist in seiner **Bereichsfarbe** akzentuiert (als Rahmen-/Markierungsfarbe; der Text bleibt gut lesbar).
 - **Nicht zugeordnete Einheiten** (Staffeln/SKs, die noch keinem Bereich zugewiesen sind) erscheinen in einem eigenen Abschnitt unten. Sobald alles unter Bereichen hängt, verschwindet dieser Abschnitt.
@@ -22,7 +22,7 @@ Pro Eintrag steht der **Funktionsrang** und der **Name** der Person — oder, we
 | --- | --- |
 | Organisationsleitung | Grand Admiral (höchstens einer, ganz oben), OL-Mitglied |
 | Bereich | Bereichsleiter, Bereichskoordinator, Bereichsoperator |
-| Staffel | Staffelleiter; darunter Kommandogruppe(n) mit Kommandoleiter, Stellvertretender Kommandoleiter und Ensigns; zusätzlich direkte Ensigns an der Staffel |
+| Staffel | Staffelleiter; darunter Kommandogruppe(n) mit Kommandoleiter, Stellvertretender Kommandoleiter und Ensigns; zusätzlich direkte Stellvertreter und Ensigns an der Staffel |
 | Spezialkommando | ein oder zwei SK-Leiter |
 
 Ob ein Name zu einem Account gehört oder als Freitext ohne Account eingetragen ist, zeigt die Ansicht nicht an, damit sie ruhig bleibt.

@@ -70,7 +70,7 @@ Im Tab **„Kommandogruppen"** einer Staffel pflegst du ihre Gruppen. Jede Staff
 - **Umbenennen** — ändere den Namen direkt im Feld der Gruppe; gespeichert wird, sobald du das Feld verlässt.
 - **Löschen** — über das Papierkorb-Symbol, nach Rückfrage.
 
-Kommandoleiter und ihre Stellvertreter gehören jeweils zu einer Kommandogruppe; Ensigns können einer Gruppe zugeordnet werden oder allgemein der Staffelleitung unterstehen.
+Kommandoleiter, Stellvertreter und Ensigns können einer Gruppe zugeordnet werden oder allgemein der Staffelleitung unterstehen — eine Kommandogruppe ist für keinen dieser Ränge Pflicht. Du kannst also erst ernennen und die Gruppen später bilden. Je Staffel gibt es höchstens vier Kommandoleiter, vier Stellvertreter und vier Ensigns; innerhalb einer Gruppe höchstens einen Kommandoleiter und einen Stellvertreter.
 
 ## Spezialkommandos: Mitglieder und SK-Leiter
 

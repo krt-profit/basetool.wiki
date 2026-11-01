@@ -89,8 +89,8 @@ Die Seite zeigt jeweils nur die Einheiten, die man selbst verwalten darf. Wie di
 
 Innerhalb einer Staffel haben die Ränge unterhalb des Staffelleiters folgende Bedeutung:
 
-- **Kommandoleiter** — führt eine **Kommandogruppe** (je Staffel sind bis zu vier Kommandogruppen möglich).
-- **Stellvertretender Kommandoleiter** — die Vertretung eines Kommandoleiters in seiner Kommandogruppe.
+- **Kommandoleiter** — führt eine **Kommandogruppe** oder untersteht ohne Gruppe allgemein der Staffelleitung (je Staffel bis zu vier Kommandoleiter und vier Kommandogruppen).
+- **Stellvertretender Kommandoleiter** — die Vertretung eines Kommandoleiters in seiner Kommandogruppe, oder ohne Gruppe allgemein der Staffelleitung zugeordnet (bis zu vier je Staffel).
 - **Ensign** — einfaches Kommando- bzw. Staffelmitglied unterhalb der Kommandoleitung; entweder einer Kommandogruppe zugeordnet oder allgemein der Staffelleitung.
 
 ## Wer darf was?
