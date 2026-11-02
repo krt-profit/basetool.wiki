@@ -72,6 +72,7 @@ Das **Crew-Board**: Mitglieder melden sich hier an und werden Einheiten zugeordn
   einzugrenzen…"** — dann den Suchbegriff verfeinern.
 - **Anmeldung:** Für Mitglieder werden die Org-Einheiten automatisch aus den Mitgliedschaften abgeleitet — die Auswahl entfällt. Wer einen **externen Teilnehmer** einträgt (freier Name, kein Konto), wählt dessen Org-Einheit(en) selbst; die Zeile eines anderen ändern oder entfernen darf danach nur, wer den Einsatz verwaltet. Im Bearbeiten-Dialog erscheint die Org-Einheiten-**Auswahl deshalb nur bei externen Zeilen**; bei Mitgliedern werden **alle** ihre Einheiten aus dem Account **schreibgeschützt angezeigt**.
 - Je Teilnehmer: **Aufgabenwunsch** und vom Manager **zugewiesener Job**, **zugeordnete Einheit** (Schiff), **Check-In/Check-Out** (nur während der Einsatz läuft), errechneter **Teilnahme-Anteil (%)** und die **Auszahlungsart** (`Auszahlen` oder `Spenden`).
+- **Alle ein- oder auschecken:** Wer den Einsatz verwaltet, findet im Kopf des Crew-Boards, solange der Einsatz läuft, die Knöpfe **„Alle einchecken"** und **„Alle auschecken"**. „Alle einchecken" checkt jeden ein, der noch nicht eingecheckt ist; wer schon eingecheckt ist, behält seine Ankunftszeit. „Alle auschecken" checkt jeden aus, der eingecheckt und noch nicht ausgecheckt ist; wer nie eingecheckt hat oder schon eine Endzeit hat, bleibt unverändert. Jeder Knopf erscheint nur, wenn es jemanden gibt, für den er etwas tut.
 - **Bemerkung (Kommentar):** Beim Anmelden und im Bearbeiten-Dialog lässt sich je Teilnehmer eine freie Bemerkung eintragen. Sie erscheint an der Crew-Zeile als kleine **Notiz-Markierung (Stift-Symbol)**; der Text steht im Tooltip, wenn du darauf zeigst. Sie ist für jedes Mitglied sichtbar, das den Einsatz sehen darf.
 - **Funktion an Bord:** Drei Felder sind hier streng getrennt: der **Aufgabenwunsch** (was sich die Person wünscht), der vom Manager **zugewiesene Job** und die **Funktion an Bord**. Letztere setzt du als Bearbeiter direkt auf dem Crew-Board über einen **Schnellauswahl-Chip** an der Einheiten-Zeile — eine Funktion ist mit einem Klick gewählt. Über den Eintrag **„Funktionen bearbeiten…"** öffnet sich ein **Dialog mit Mehrfachauswahl**, falls eine Person an Bord mehrere Funktionen übernimmt (z. B. Pilot und Gunner); sind mehrere gesetzt, zeigt der Chip sie als zusammengefasste Liste.
 - **Auszahlungsart-Vorbelegung:** Beim Anmelden ist die Auszahlungsart aus deiner Profil-Einstellung **„Standard-Auszahlungsart"** (im [Profil](Erste-Schritte#dein-profil) gesetzt) vorbelegt — pro Einsatz aber weiter frei änderbar. Wer nie etwas einstellt, wird wie bisher als `Auszahlen` angemeldet; eine spätere Änderung der Profil-Vorgabe wirkt nur **vorwärts** und ändert bestehende Teilnahmen nicht. Externe Teilnehmer haben kein Profil und werden immer als `Auszahlen` eingetragen.
@@ -149,6 +150,7 @@ Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unte
 | Eigene Auszahlungsart wählen | x | x | x |
 | Externen Teilnehmer eintragen | x | x | x |
 | Fremde Teilnehmerzeile ändern oder entfernen | | x | x |
+| Alle Teilnehmer auf einmal ein-/auschecken | x⁴ | x | x |
 | Finanz-Ledger sehen | x | x | x |
 | Finanz-Eintrag anlegen | x² | x³ | x³ |
 | Eigenen Einsatz anlegen & verwalten | x | x | x |
@@ -162,6 +164,8 @@ Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unte
 ² Nur auf den **eigenen** Namen und nur, solange man am Einsatz angemeldet ist.
 
 ³ Für jeden Beteiligten, aber nur an Einsätzen der **eigenen** Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur sehen zu dürfen, genügt zum Buchen nicht.
+
+⁴ Nur am **eigenen** Einsatz (als Besitzer oder Co-Manager) und nur, solange der Einsatz läuft.
 
 Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
