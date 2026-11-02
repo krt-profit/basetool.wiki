@@ -33,7 +33,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 
 ## Was die App kann (Überblick)
 
-- **[Startseite & Dashboard](Startseite-und-Dashboard)** — nach dem Login ein Brett aus Kacheln, die du selbst zusammenstellst: nächste Einsätze, Hangar-Bereitschaft, Aufträge, die du bearbeitest, niedrige Bestände, Kontostände, Ankündigung, Favoriten und Benachrichtigungen.
+- **[Startseite & Dashboard](Startseite-und-Dashboard)** — nach dem Login ein Brett aus Kacheln, die du selbst zusammenstellst: nächste Einsätze, Hangar-Bereitschaft, Aufträge, die du bearbeitest, niedrige Bestände, Materialbedarf, abholbereite Raffinerie-Aufträge, Materialbörse, Bedarf & Spenden, Kontostände, deine Bankanträge, Ankündigung, Favoriten und Benachrichtigungen.
 - **[Navigation](Navigation)** und **[Schnellzugriff](Schnellzugriff)** — das schlanke Menü mit Favoriten, Ausblenden und eigener Reihenfolge, drei Ansichten am Desktop, die Tab-Leiste am Handy, die Tastenkürzel Alt + 1 … 9 und die Suche mit Strg + K.
 - **[Einsätze](Einsätze)** — Einsätze planen, Teilnehmer verwalten (auch externe Personen ohne Konto, von Mitgliedern eingetragen), Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
 - **[Operationen](Operationen)** — mehrere Einsätze zu einer Kampagne bündeln und zentral abrechnen: Profit-Verteilung, Auszahlungen, Überweisungsgebühr.

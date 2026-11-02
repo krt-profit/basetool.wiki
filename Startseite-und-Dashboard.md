@@ -30,11 +30,17 @@ Die Optionen im Dialog sind je Kachel fest vorgegeben. **Zeilen** heißt, wie vi
 | Kachel | Zeigt | Optionen |
 |---|---|---|
 | **Nächste Tage** | die [Einsätze](Einsätze) der kommenden Tage | Einheit; Zeitraum **3 / 7 / 14 Tage** (Standard 7); Zeilen |
-| **Nächster Einsatz** | die nächsten Einsätze **deiner Einheiten** und die Einsätze, für die **du angemeldet** bist, zusammengeführt, ohne Doppelungen, der früheste zuerst | Zeilen |
+| **Nächster Einsatz** | die nächsten Einsätze **deiner Einheiten** und die Einsätze, für die **du angemeldet** bist, zusammengeführt, ohne Doppelungen, der früheste zuerst | Zeilen **3 / 5 / 10** |
 | **Hangar-Bereitschaft** | wie viele deiner Schiffe einsatzbereit sind („x von y Schiffen einsatzbereit") | — |
 | **Ich bearbeite** | [Aufträge](Warenauftraege), bei denen **du als Bearbeiter** eingetragen bist, nach Priorität; „Alle anzeigen" öffnet den Aufträge-Abschnitt „Ich bearbeite" | Status **Offen + In Bearbeitung** (Standard) / Offen / In Bearbeitung; Zeilen |
 | **Bestand niedrig** | die unterschrittenen [Mindestbestände](Lager#mindestbestände), der leerste zuerst; „Alle anzeigen" öffnet den Reiter „Mindestbestände" | Einheit; Zeilen |
 | **Bank** | die Kontostände der Org-Einheits-Konten, die du ohnehin sehen darfst — erst das KRT-Konto, dann die Konten deines aktiven Kontexts, danach nach Kontonummer; „Alle anzeigen" öffnet die [Org-Einheits-Bank](Kartellbank) | Zeilen (Standard **3**); **keine** Einheit-Option; nicht Teil der Standardansicht |
+| **Aufträge zu bearbeiten** | [Aufträge](Warenauftraege), die eine deiner Einheiten bearbeitet; nur mit Zugriff auf den Bereich Aufträge; nicht Teil der Standardansicht | Einheit (folgt dem Kontext oder fest); Status **Offen + In Bearbeitung** / Offen / In Bearbeitung; Zeilen |
+| **Materialbedarf** | die Materialien mit offenem Bedarf; nur mit Zugriff auf den Bereich Aufträge; nicht Teil der Standardansicht | Einheit; Zeilen |
+| **Raffinerie: fertig** | die abholbereiten [Raffinerie](Raffinerie)-Aufträge, so wie sie auf der Raffinerie-Seite für dich sichtbar sind; nicht Teil der Standardansicht | Zeilen |
+| **Materialbörse** | die offenen Angebote und Gesuche der [Materialbörse](Materialboerse), die neuesten zuerst; nicht Teil der Standardansicht | **Angebote + Gesuche** / Angebote / Gesuche; Zeilen |
+| **Bedarf & Spenden** | die offenen Bedarfe mit Deckungsbalken; nur sichtbar, solange die Funktion [Bedarf & Spenden](Bedarf-und-Spenden) aktiv ist; nicht Teil der Standardansicht | Einheit: eine gewählte Einheit, sonst deine angeheftete Einheit, sonst alle deine Einheiten (jede Zeile mit ihrer Einheit); Offen: **Alle offenen** / Ungedeckt / Teilweise gedeckt; Zeilen |
+| **Meine Bankanträge** | nur deine **eigenen** [Bankanträge](Kartellbank#anträge-stellen); „Alle anzeigen“ öffnet die Bankseite der Einheit; nicht Teil der Standardansicht | **Offen** / Entschieden (inkl. zurückgezogene) / Alle; Zeilen (Standard **3**) |
 | **Information** | die aktuelle Ankündigung der Administration | — |
 | **Favoriten** | deine [Favoriten](Navigation#favoriten); ohne Favoriten steht dort, wie du einen setzt | — |
 | **Benachrichtigungen** | deine [Benachrichtigungen](Benachrichtigungen) | Status **Ungelesen** / Alle; Zeilen |
@@ -43,7 +49,8 @@ Hinweise zu einzelnen Kacheln:
 
 - **Nächster Einsatz** zeigt Einsätze, die **intern** für eine Einheit sind, nur Mitgliedern dieser Einheit (und ihrer Leitung). Mitglieder ohne Einheit sehen nur organisationsweite (nicht interne) Einsätze. Siehe [Einsätze](Einsätze#sichtbarkeit-intern).
 - **Ich bearbeite** gibt es auch für Personen, die in keiner Einheit mit Auftragsrechten sind: Es genügt, bei einem Auftrag als Bearbeiter eingetragen zu sein.
-- **Bestand niedrig** und **Bank** führen keine Aktionen aus; die Kachel zeigt, die Seite dahinter handelt.
+- **Bestand niedrig**, **Bank** und die anderen Katalog-Kacheln führen keine Aktionen aus; die Kachel zeigt, die Seite dahinter handelt.
+- **Aufträge zu bearbeiten**, **Materialbedarf**, **Raffinerie: fertig**, **Materialbörse**, **Bedarf & Spenden** und **Meine Bankanträge** sind nicht in der Standardansicht; du fügst sie über **„Anpassen“** → **„Widget hinzufügen“** hinzu. Sie laufen live mit und fallen einzeln aus: Schlägt eine fehl, zeigt nur sie ihre eigene Fehlermeldung mit „Erneut versuchen“.
 - Kacheln tragen **keine Aktionsknöpfe**: Ein Klick auf eine Zeile öffnet den Eintrag, **„Alle anzeigen →"** die Seite.
 
 ## Wie aktuell die Kacheln sind
