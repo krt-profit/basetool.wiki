@@ -34,7 +34,8 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 - Du kannst **höchstens 12** Favoriten haben. Ist die Grenze erreicht, ist der Stern gesperrt und weist darauf hin; entferne zuerst einen. **„Alle Favoriten entfernen"** leert die Liste.
 - Die Gruppe „Favoriten" erscheint nur, wenn du mindestens einen Favoriten hast.
 - Ist ein Favorit in der gerade aktiven Org-Einheit nicht verfügbar, bleibt er gespeichert, steht ausgegraut an seinem Platz und sagt **„In <Einheit> nicht verfügbar"**. Wechselst du die Einheit, ist er wieder aktiv.
-- Ein Favorit, den du gar nicht mehr sehen darfst (etwa nach einem Rollenverlust), wird beim nächsten Laden entfernt. Bekommst du die Rolle zurück, kommt er **nicht** von allein wieder.
+- Hast du das nötige Recht in **keiner** deiner Einheiten mehr (etwa nach einem Rollenverlust), werden gespeicherte Favoriten, ausgeblendete Seiten und Startseiten beim nächsten Laden entfernt. Fehlt das Recht nur in der gerade angehefteten Einheit, bleiben sie und erscheinen ausgegraut. Bekommst du das Recht später zurück, kommen entfernte Einträge **nicht** von allein wieder.
+- Favoriten lassen sich wie Gruppen und Links umsortieren, siehe [Anpassen](#anpassen-ausblenden-mehr-und-reihenfolge).
 
 ## Anpassen: Ausblenden, Mehr und Reihenfolge
 
@@ -43,6 +44,7 @@ Oben im Menü schaltet **„Anpassen"** den Bearbeitungsmodus ein, **„Fertig"*
 - **Stern** — Favorit setzen oder entfernen.
 - **Auge** — die Seite **ausblenden**. Sie wandert in den eingeklappten Bereich **„Mehr"** am Ende des Menüs und verschwindet samt ihren Reitern aus dem [Schnellzugriff](Schnellzugriff). Aus „Mehr" holst du eine Seite jederzeit zurück, oder mit **„Alle wieder einblenden"** alle auf einmal. Persönliche Seiten (Profil, Mein Inventar, Meine Blueprints, Verbundene Anwendungen) lassen sich nicht ausblenden. Sind alle Einträge einer Gruppe ausgeblendet, verschwindet die Gruppe; im Bearbeitungsmodus ist sie wieder da.
 - **Pfeile hoch/runter** — den Eintrag in seiner Gruppe verschieben; ebenso die ganze Gruppe unter ihrer Überschrift. Mit der Tastatur geht es mit **Alt + Pfeil hoch/runter**; der Fokus bleibt auf dem verschobenen Eintrag, und eine Ansage nennt die neue Position. Ziehen mit der Maus ist nicht nötig. Ein Eintrag wechselt dabei nie die Gruppe.
+- **Favoriten umsortieren** — in „Anpassen" mit den Hoch/Runter-Knöpfen am Favoriten oder mit **Alt + Pfeil hoch/runter** auf dem fokussierten Favoriten. Die Reihenfolge wird sofort gespeichert und gilt auch für die Icon-Leiste und die Tastenkürzel **Alt + 1 … Alt + 9**, die die Favoriten von oben öffnen.
 - **„Standardreihenfolge"** setzt die Reihenfolge zurück.
 
 Ein Eintrag ist entweder Favorit **oder** ausgeblendet: Einen ausgeblendeten Eintrag zum Favoriten zu machen blendet ihn wieder ein, einen Favoriten auszublenden entfernt den Favoriten.

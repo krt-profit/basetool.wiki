@@ -21,7 +21,7 @@ Im Seitenkopf schaltet **„Anpassen"** den Bearbeitungsmodus ein, **„Fertig"*
 
 **„Widget hinzufügen"** öffnet den Katalog. Eine Kachel darfst du **mehrfach** hinzufügen, etwa „Nächste Tage" einmal für 7 Tage und einmal für eine andere Einheit; insgesamt sind **12 Kacheln** möglich. **„Standard wiederherstellen"** ersetzt alle Kacheln und ihre Optionen durch die Standardansicht (nach einer Rückfrage).
 
-Jede Kachel erscheint nur, wenn du die Daten dahinter sehen darfst. Verlierst du das nötige Recht, verschwindet die Kachel beim nächsten Laden. Deine Anordnung gilt auf allen deinen Geräten und ist nur für dich.
+Jede Kachel erscheint nur, wenn du die Daten dahinter sehen darfst. Verlierst du das nötige Recht in allen deinen Einheiten, wird die Kachel beim nächsten Laden entfernt. Deine Anordnung gilt auf allen deinen Geräten und ist nur für dich.
 
 ## Die Kacheln
 
@@ -37,13 +37,13 @@ Die Optionen im Dialog sind je Kachel fest vorgegeben. **Zeilen** heißt, wie vi
 | **Bank** | die Kontostände der Org-Einheits-Konten, die du ohnehin sehen darfst — erst das KRT-Konto, dann die Konten deines aktiven Kontexts, danach nach Kontonummer; „Alle anzeigen" öffnet die [Org-Einheits-Bank](Kartellbank) | Zeilen (Standard **3**); **keine** Einheit-Option; nicht Teil der Standardansicht |
 | **Aufträge zu bearbeiten** | [Aufträge](Warenauftraege), die eine deiner Einheiten bearbeitet; nur mit Zugriff auf den Bereich Aufträge; nicht Teil der Standardansicht | Einheit (folgt dem Kontext oder fest); Status **Offen + In Bearbeitung** / Offen / In Bearbeitung; Zeilen |
 | **Materialbedarf** | die Materialien mit offenem Bedarf; nur mit Zugriff auf den Bereich Aufträge; nicht Teil der Standardansicht | Einheit; Zeilen |
-| **Raffinerie: fertig** | die abholbereiten [Raffinerie](Raffinerie)-Aufträge, so wie sie auf der Raffinerie-Seite für dich sichtbar sind; nicht Teil der Standardansicht | Zeilen |
+| **Raffinerie: fertig** | die abholbereiten [Raffinerie](Raffinerie)-Aufträge, so wie sie auf der Raffinerie-Seite für dich sichtbar sind; aktualisiert sich von selbst, sobald ein Auftrag fertig wird; nicht Teil der Standardansicht | Zeilen |
 | **Materialbörse** | die offenen Angebote und Gesuche der [Materialbörse](Materialboerse), die neuesten zuerst; nicht Teil der Standardansicht | **Angebote + Gesuche** / Angebote / Gesuche; Zeilen |
 | **Bedarf & Spenden** | die offenen Bedarfe mit Deckungsbalken; nur sichtbar, solange die Funktion [Bedarf & Spenden](Bedarf-und-Spenden) aktiv ist; nicht Teil der Standardansicht | Einheit: eine gewählte Einheit, sonst deine angeheftete Einheit, sonst alle deine Einheiten (jede Zeile mit ihrer Einheit); Offen: **Alle offenen** / Ungedeckt / Teilweise gedeckt; Zeilen |
 | **Meine Bankanträge** | nur deine **eigenen** [Bankanträge](Kartellbank#anträge-stellen); „Alle anzeigen“ öffnet die Bankseite der Einheit; nicht Teil der Standardansicht | **Offen** / Entschieden (inkl. zurückgezogene) / Alle; Zeilen (Standard **3**) |
 | **Information** | die aktuelle Ankündigung der Administration | — |
 | **Favoriten** | deine [Favoriten](Navigation#favoriten); ohne Favoriten steht dort, wie du einen setzt | — |
-| **Benachrichtigungen** | deine [Benachrichtigungen](Benachrichtigungen) | Status **Ungelesen** / Alle; Zeilen |
+| **Benachrichtigungen** | deine [Benachrichtigungen](Benachrichtigungen) | Status **Ungelesen** (zeigt auch ältere ungelesene Benachrichtigungen) / Alle; Zeilen |
 
 Hinweise zu einzelnen Kacheln:
 

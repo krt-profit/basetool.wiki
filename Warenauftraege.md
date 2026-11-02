@@ -166,7 +166,7 @@ Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Än
 
 ### „Ich bearbeite" und Bearbeiter von außerhalb der Einheit
 
-Über der Auftragsliste wählst du mit dem Umschalter **„Meine · Ich bearbeite · Zu bearbeiten · Alle"**, welche Aufträge du siehst. **„Ich bearbeite"** zeigt genau die Aufträge, bei denen du als Bearbeiter eingetragen bist (mit Fortschritt). Welche Auswahlpunkte du bekommst, hängt von deinen Rechten ab: Wer die Warteschlange sehen darf, hat alle vier (ohne „Meine", wenn er keine eigenen Aufträge stellen kann). Wer sie nicht sehen darf, aber irgendwo Bearbeiter ist, bekommt **nur „Ich bearbeite"** (und „Meine", falls er eigene Aufträge hat). Dieselbe Liste zeigt auch die Dashboard-Kachel [Ich bearbeite](Startseite-und-Dashboard).
+Über der Auftragsliste wählst du mit dem Umschalter **„Meine · Ich bearbeite · Zu bearbeiten · Alle"**, welche Aufträge du siehst. **„Ich bearbeite"** zeigt genau die Aufträge, bei denen du als Bearbeiter eingetragen bist (mit Fortschritt). Welche Auswahlpunkte du bekommst, hängt von deinen Rechten ab: Wer die Warteschlange sehen darf, hat alle vier (ohne „Meine", wenn er keine eigenen Aufträge stellen kann). Wer sie nicht sehen darf, aber irgendwo Bearbeiter ist, bekommt **nur „Ich bearbeite"** (und „Meine", falls er eigene Aufträge hat). Einen Auftrag, dem du als Bearbeiter zugewiesen bist, siehst du auch unter „Alle", selbst ohne Zugang zur normalen Auftragsliste. Dieselbe Liste zeigt auch die Dashboard-Kachel [Ich bearbeite](Startseite-und-Dashboard).
 
 Ein Logistiker darf **jedes aktive Konto** als Bearbeiter eintragen, auch aus einer Einheit, die den Auftrag nicht bearbeitet. Die Auswahl nennt zuerst die Mitglieder der bearbeitenden Einheit, bei allen anderen steht ihre Einheit dabei.
 
@@ -225,6 +225,8 @@ Braucht der Auftrag ein Material in **mehreren** [Qualitätsstufen](#qualitätss
 Im Reiter **Übergaben** eines Material-Auftrags verlinkt (Knopf **„Materialsammelübersicht"**). Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload).
 
 Das Gegenstück für die Items eines Item-Auftrags ist die **„Itemsammelübersicht"** (Knopf im Reiter **Übergaben** eines Item-Auftrags, für Logistiker+): alle dem Auftrag zugeordneten Item-Bestände mit **Item** (bei einer Schiffskomponente mit Typ, Größe, Grad und Klasse wie im Lager), **Besitzer**, **Standort**, **Menge** (samt „von … im Bestand") und dem Haken **Geliefert**. Besitzer, Standort und Lieferstatus änderst du direkt in der Zeile, ohne Neuladen; **„Zurück zum Auftrag"** führt zurück.
+
+Im Lagerbestand eines Auftrags erscheinen Einsätze, die du nicht sehen darfst, ohne Namen.
 
 ### Lagerbestand zuordnen — nur an passende Aufträge
 
