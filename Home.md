@@ -10,8 +10,8 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **KRT-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, [Raffinerie](Raffinerie) und [Lager](Lager) nutzen. Du kannst in **bis zu zwei Staffeln** und beliebig vielen Spezialkommandos sein.
 - **Einsatz-Manager** — [Einsätze](Einsätze) planen, durchführen und über [Operationen](Operationen) abrechnen (Finanzen & Auszahlungen).
 - **Logistiker** — [Warenaufträge](Warenauftraege) (inkl. Item-Aufträge und Material-Eintragungen), [Raffinerie](Raffinerie), [Lager](Lager).
-- **Offizier** — alles oben plus staffelinterne Einsatz-Verwaltung. Führungsränge der eigenen Staffel (Kommandoleiter/Stellvertreter/Ensigns, Kommandogruppen) ernennen Staffelleiter auf der Seite [Leitung](Leitung) (Organisation → Leitung).
-- **Bereichsleitung / Organisationsleitung** — offiziersgleiche Sicht auf alle untergeordneten Einheiten (Bereich bzw. alles), eigene Daten, Ebenen-Bankkonto. Sie vergeben die ihnen zustehenden Führungsränge ebenfalls auf der Seite [Leitung](Leitung). Siehe [Organisation](Organisation) und das [Organigramm](Organigramm).
+- **Offizier** — alles oben plus staffelinterne Einsatz-Verwaltung. Führungsränge der eigenen Staffel (Kommandoleiter/Stellvertreter/Ensigns, Kommandogruppen) ernennen Staffelleiter auf der Seite [Leitung](Leitung) (Menü *Staffel* → *Org-Einheits-Bank* → Reiter *Leitung*).
+- **Bereichsleitung / Organisationsleitung** — offiziersgleiche Sicht auf alle untergeordneten Einheiten (Bereich bzw. alles), eigene Daten, Ebenen-Bankkonto. Sie vergeben die ihnen zustehenden Führungsränge ebenfalls auf der Seite [Leitung](Leitung). Siehe [Organisation](Organisation).
 - **Bankpersonal** — Konten, Buchungen und Anträge in der [Kartellbank](Kartellbank).
 
 ---
@@ -49,7 +49,6 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
 - **[Verbundene Anwendungen](Verbundene-Anwendungen)** — Anwendungen wie VerseKit oder der SC Extractor, die du mit deinem Konto verbunden hast: was sie dürfen, ihre Installationen, und jederzeit trennen.
 - **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit. Über die **Org-Einheits-Bank** sieht jedes Mitglied die für es freigegebenen Konten und stellt Anträge.
-- **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht; kontogebundene Sitze spiegeln die auf der Seite [Leitung](Leitung) vergebenen Führungsränge.
 - **[Star-Citizen-Links](Star-Citizen-Links)** — hilfreiche Websites rund um Star Citizen (UEX, Erkul, SCMDB, FleetYards, KRT OpSec und mehr) mit Logo und kurzer Beschreibung, als Link in der Fußleiste.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Übersichtsseite „Benachrichtigungen".
 - **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.

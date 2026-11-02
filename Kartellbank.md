@@ -135,7 +135,7 @@ Ein Star-Citizen-Wipe löscht die In-Game-Währung. Deshalb setzt ein Wipe-Reset
 
 ## Org-Einheits-Bank — Zugang für Mitglieder, Verantwortliche und Leitungen
 
-Außerhalb des Bankbereichs gibt es — **ohne Bankrolle** — im Menü *Staffel* → *Organisation* den Reiter **„Staffel-Bank"** (die **Org-Einheits-Bank**, Seite „Bank meiner Org-Einheit"). Sie steht **jedem KRT-Mitglied** offen (das KRT-/Kartell-Konto ist für alle sichtbar, einzelne Konten können zusätzlich freigeschaltet sein); an den Bankrechten ändert sie nichts. Welche Konten man hier sieht, entscheidet sich pro Konto und Person.
+Außerhalb des Bankbereichs gibt es — **ohne Bankrolle** — im Menü *Staffel* den Eintrag **„Org-Einheits-Bank"** (Reiter **„Staffel-Bank"**, Seite „Bank meiner Org-Einheit"). Sie steht **jedem KRT-Mitglied** offen (das KRT-/Kartell-Konto ist für alle sichtbar, einzelne Konten können zusätzlich freigeschaltet sein); an den Bankrechten ändert sie nichts. Welche Konten man hier sieht, entscheidet sich pro Konto und Person.
 
 Oben rechts steht **„Antrag stellen"** (siehe [Anträge stellen](#anträge-stellen)). Die Seite hat die Reiter **Konten** (die für dich sichtbaren Konten), **Meine Anträge** (deine eigenen Anträge mit Status) und — wenn du für ein Konto verantwortlich bist — **Anträge an unsere Konten** (bis Oktober 2026 hieß dieser Reiter „Fremde Anträge"); jeder Reiter zeigt seine Anzahl. In **Meine Anträge** kannst du eine Zeile über den **Pfeil am Zeilenanfang aufklappen** und siehst dann Begründung, Notiz und Empfänger des Antrags — genauso wie in der Antragsliste der Bank und bei den Anträgen an eure Konten. Die „Notiz Bankmitarbeiter" steht dort bewusst **nicht**: sie ist eine bankinterne Anmerkung.
 

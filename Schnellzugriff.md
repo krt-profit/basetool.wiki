@@ -28,11 +28,9 @@ Du tippst, und eine gemeinsame Liste **„Treffer"** füllt sich:
 | Material | Name | das Material |
 | Blueprint | Name | den Blueprint |
 | Schiff | Schiffstyp | den Hangar, auf diesen Typ gefiltert |
-| Org-Einheit | Name | das [Organigramm](Organigramm) mit der Einheit hervorgehoben |
 | Auftrag | Nummer (genau oder Anfang) | den Auftrag |
-| Mitglied | Name | das Organigramm mit der Person hervorgehoben |
 
-  Du findest nur Mitglieder, die auch das Organigramm dir zeigt, und zwar unter dem Namen, den es zeigt (Anzeigename; der Benutzername nur, wenn keiner gesetzt ist), mit dem Rang, den du dort siehst. Ein Auftrag erscheint nur mit Nummer (`#12`), Status und Datum. Ein Einsatz einer anderen Einheit, der **intern** ist, taucht nicht auf.
+  Ein Auftrag erscheint nur mit Nummer (`#12`), Status und Datum. Ein Einsatz einer anderen Einheit, der **intern** ist, taucht nicht auf.
 - **Aktionen** — folgen in eigener Gruppe: **„Neuen Auftrag anlegen"**, **„Neue Mission anlegen"**, **„Neuen Raffinerieauftrag anlegen"**, **„In mein Lager einbuchen"**, als Logistiker **„Ins globale Lager einbuchen"**, **„Org-Einheit wechseln"** (mit mehreren Einheiten), **„Handbuch öffnen"**, der Sprachwechsel, **„Tastenkürzel anzeigen"** und **„Abmelden"**. Je nach Seite kommen Aktionen dieser Seite dazu, etwa ein Knopf, den sie ohnehin hat. Dazu gibt es Aktionen zur Navigation: die aktuelle Seite zum Favoriten machen oder entfernen, sie ausblenden und **„Anpassen"** öffnen — jeweils nur dort, wo das Menü den passenden Knopf hat. Aktionen **ändern nie selbst etwas**: Sie öffnen nur die Seite, den Dialog oder das Formular, in dem du bestätigst.
 
 Dinge kommen etwas später als Seiten; die Liste sortiert sich neu, aber der markierte Treffer bleibt markiert, und **Enter** öffnet genau ihn. Kommt nichts, steht dort „Keine Treffer. Signal verloren."
@@ -46,15 +44,13 @@ Mit einem Präfix am Anfang suchst du nur eine Art. Symbol und Wort sind gleichw
 | Aktionen | `>` | `aktion:` / `action:` |
 | Seiten und Reiter | `/` | `seite:` / `page:` |
 | Aufträge | `#` | `auftrag:` / `order:` |
-| Mitglieder | `@` | `mitglied:` / `member:` |
 | Einsätze | — | `mission:` |
 | Operationen | — | `operation:` |
 | Materialien | — | `material:` |
 | Blueprints | — | `blueprint:` |
 | Schiffe | — | `schiff:` / `ship:` |
-| Org-Einheiten | — | `einheit:` / `unit:` |
 
-Beispiele: `#12` findet Auftrag 12, `@meier` ein Mitglied, `mission:wing` Einsätze mit „wing" im Namen. Ein einzelnes **`?`** zeigt alle Präfixe als Liste; ein Klick auf eine Zeile setzt das Präfix ins Feld.
+Beispiele: `#12` findet Auftrag 12, `schiff:cutlass` Schiffe vom Typ Cutlass, `mission:wing` Einsätze mit „wing" im Namen. Ein einzelnes **`?`** zeigt alle Präfixe als Liste; ein Klick auf eine Zeile setzt das Präfix ins Feld.
 
 ## Tasten im Schnellzugriff
 

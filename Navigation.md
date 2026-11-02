@@ -16,7 +16,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 | **Handel** | Material | Liste · Übersicht · Profitberechnung |
 | | Materialbörse | — |
 | | Beschaffung | Bedarf · Meine Spenden · Ankauf |
-| **Staffel** | Organisation | Organigramm · Staffel-Bank · Leitung |
+| **Staffel** | Org-Einheits-Bank | Staffel-Bank · Leitung |
 | **Kartellbank** (nur Bankpersonal) | Kartellbank | Übersicht · Verwaltung · Berechtigungen · Anträge |
 
 - Was du nicht sehen darfst oder was ausgeschaltet ist, erscheint weder als Eintrag noch als Reiter. So fehlt **Beschaffung** ganz, solange der Bereich ausgeschaltet ist, und der Reiter **Leitung** zeigt sich nur, wenn du in mindestens einer Einheit Leitungsrechte hast. Hat eine Seite danach weniger als zwei Reiter, zeigt sie keine Reiterleiste.

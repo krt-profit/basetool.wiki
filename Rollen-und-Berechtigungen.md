@@ -69,7 +69,7 @@ Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK auto
 
 - **Bereichsleitung** (Bereichsleiter / -koordinator / -operator) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln + SKs ihres Bereichs** und über die eigenen Bereichsdaten.
 - **Organisationsleitung (OL)** hat dieselbe Zuständigkeit über **alles**.
-- Der **Grand Admiral** ist ein OL-Mitglied mit einem **Titel** — er hat **exakt die Rechte eines OL-Mitglieds**, keine zusätzlichen (kein eigenes Rechtemodell). Er wird nur im Organigramm ganz oben angezeigt; es gibt höchstens einen.
+- Der **Grand Admiral** ist ein OL-Mitglied mit einem **Titel** — er hat **exakt die Rechte eines OL-Mitglieds**, keine zusätzlichen (kein eigenes Rechtemodell). Es gibt höchstens einen; er ist auf der Seite [Leitung](Leitung) gekennzeichnet.
 - **Strikte Trennung:** Eine Bereichsleitung sieht/bearbeitet **nur** den eigenen Bereich; **nur** die OL übergreift Bereiche.
 - **Eigene Daten + im Auftrag anlegen:** Bereich/OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können stellvertretend für eine untergeordnete Einheit anlegen.
 - Ein **SK-Leiter** sitzt zwar organisatorisch in der Bereichsleitung seines Bereichs, das erweitert seine Rechte aber **nicht** auf den Bereich (er bleibt SK-only).
@@ -83,7 +83,7 @@ Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter,
 - Eine **Staffel-Führungsposition** (Staffelleiter, Kommandoleiter, stellvertretende Kommandoleiter, Ensign) und ein **SK-Leiter** wirken in der **eigenen Einheit**.
 - Die drei **Bereichs-Ränge** (Bereichsleiter, -koordinator, -operator) wirken im **Bereich und in seinen direkten Untereinheiten** (Staffeln und Spezialkommandos).
 - Ein Mitglied der **Organisationsleitung** wirkt in **jeder** Einheit.
-- Jede Leitungsposition setzt die Rolle **KRT-Mitglied** voraus. Eine Ernennung ohne sie wird abgelehnt; verliert der Inhaber sie später, bleibt der Posten im Organigramm stehen, gibt aber keine Rechte mehr.
+- Jede Leitungsposition setzt die Rolle **KRT-Mitglied** voraus. Eine Ernennung ohne sie wird abgelehnt; verliert der Inhaber sie später, bleibt der Posten bestehen, gibt aber keine Rechte mehr.
 - Die **Bankleitung** hat keine Offiziersreichweite durch die Bankrolle; ihre Rechte sind rein die der Bank.
 - Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
 - Der Posten steuert auch, wer **Mitglied-Ränge 1–12** tragen darf (siehe unten).
@@ -105,12 +105,12 @@ Die beiden hängen **nicht** voneinander ab: Ein hoher numerischer Rang macht ni
 
 ### Führungsränge & delegierte Ernennung (Seite „Leitung")
 
-Die Führung ist in **abgestufte Ränge** gegliedert, die **niemand sich selbst** verleihen kann — jeder Rang wird von einer **höheren** Ebene ernannt, entlang einer festen Leiter. Vergeben werden sie auf der Seite **Organisation → Leitung**, die jedem nur die Einheiten zeigt, die er selbst verwalten darf:
+Die Führung ist in **abgestufte Ränge** gegliedert, die **niemand sich selbst** verleihen kann — jeder Rang wird von einer **höheren** Ebene ernannt, entlang einer festen Leiter. Vergeben werden sie auf der Seite **[Leitung](Leitung)**, die jedem nur die Einheiten zeigt, die er selbst verwalten darf:
 
 - Die **Organisationsleitung (OL)** ernennt die **Bereichsleiter**.
 - **Bereichsleiter** ernennen die **Staffelleiter**, **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** ihres eigenen Bereichs.
 - **Staffelleiter** verwalten innerhalb ihrer Staffel die **Kommandoleiter**, deren **Stellvertreter** und die **Ensigns** sowie bis zu **vier Kommandogruppen** (anlegen, umbenennen, löschen).
-Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** und **OL** haben **offiziersgleiche** Reichweite über ihre untergeordneten Einheiten (siehe oben). Jede Vergabe, Änderung und Entziehung steht im Audit-Log und spiegelt sich automatisch ins [Organigramm](Organigramm). Mehr: [Organisation](Organisation).
+Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** und **OL** haben **offiziersgleiche** Reichweite über ihre untergeordneten Einheiten (siehe oben). Jede Vergabe, Änderung und Entziehung steht im Audit-Log. Mehr: [Organisation](Organisation).
 
 ## Profit-Fähigkeit steuert den Auftrags-Workflow
 
@@ -180,7 +180,7 @@ Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den
 | Einzahlen / Auszahlen / Überweisen | | x (je Konto-Flag) | x |
 | Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x |
 
-Ohne Bankrolle sieht jedes Mitglied über die **Org-Einheits-Bank** (Menü → *Staffel* → *Organisation* → Reiter *Staffel-Bank*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
+Ohne Bankrolle sieht jedes Mitglied über die **Org-Einheits-Bank** (Menü → *Staffel* → *Org-Einheits-Bank*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
 
 **Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Org-Einheits-Bank kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Das **KRT-/Kartell-Konto** hat dabei eine Sonderregel: Auszahlungen/Transfers werden je nach Betrag freigegeben — bis zur ersten Schwelle durch einen **Bankmitarbeiter**, darüber durch die **Bankleitung**, über der zweiten Schwelle durch die **Organisationsleitung**; die Schwellen pflegt allein die Bankleitung. Bucht ein Bankmitarbeiter direkt über seiner Stufe, wird die Buchung automatisch als Freigabeantrag angelegt statt abgewiesen. Die **Organisationsleitung** ist als Kontoverantwortliche des KRT-Kontos von dieser Staffel **ausgenommen** und braucht für eigene Anträge keine Freigabe. Allgemein gilt: **wer für ein Konto verantwortlich ist** (Staffelleiter, SK-Leiter, Bereichsleiter, OL beim KRT-Konto), **unterliegt auf diesem Konto keinem Genehmigungslimit** — gebucht wird der Antrag aber weiterhin durch einen Bankmitarbeiter. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
 

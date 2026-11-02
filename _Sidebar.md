@@ -31,7 +31,6 @@
 
 **Organisation**
 - [Organisation](Organisation)
-- [Organigramm](Organigramm)
 - [Leitung](Leitung)
 
 **Ressourcen**

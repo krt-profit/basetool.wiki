@@ -1,6 +1,6 @@
 # Leitung: Führungsränge vergeben
 
-Die Seite **Leitung** (Menü → *Staffel* → **Organisation** → Reiter **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
+Die Seite **Leitung** (Menü → *Staffel* → **Org-Einheits-Bank** → Reiter **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
 Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darunter liegt**:
 
@@ -47,9 +47,9 @@ Eine Staffel hat diesen Knopf nicht: Wer zu einer Staffel gehört, ergibt sich a
 
 ## Grand Admiral ernennen
 
-In der Organisationsleitung trägt jede OL-Mitglied-Zeile im Menü **„⋯"** die Aktion **„Zum Grand Admiral ernennen"**. Sie macht dieses Mitglied zum **Grand Admiral** — dem einzelnen Posten, der im [Organigramm](Organigramm) ganz oben über den übrigen OL-Mitgliedern steht. Der aktuelle Grand Admiral ist mit dem Abzeichen **„Grand Admiral"** gekennzeichnet; sein Menü trägt **„Grand Admiral entfernen"** (danach ist er wieder ein normales OL-Mitglied).
+In der Organisationsleitung trägt jede OL-Mitglied-Zeile im Menü **„⋯"** die Aktion **„Zum Grand Admiral ernennen"**. Sie macht dieses Mitglied zum **Grand Admiral** — einem Titel, den immer nur ein OL-Mitglied trägt. Der aktuelle Grand Admiral ist mit dem Abzeichen **„Grand Admiral"** gekennzeichnet; sein Menü trägt **„Grand Admiral entfernen"** (danach ist er wieder ein normales OL-Mitglied).
 
-Es gibt immer **höchstens einen** Grand Admiral; ernennst du ein anderes Mitglied, wechselt der Posten. Zusätzliche Rechte bekommt er dadurch nicht — es sind exakt die eines OL-Mitglieds. Ein **Freitext-Grand-Admiral** für ein Mitglied ohne Account wird stattdessen direkt im [Organigramm](Organigramm) gepflegt.
+Es gibt immer **höchstens einen** Grand Admiral; ernennst du ein anderes Mitglied, wechselt der Posten. Zusätzliche Rechte bekommt er dadurch nicht — es sind exakt die eines OL-Mitglieds. Grand Admiral kann nur ein Mitglied mit Account werden.
 
 ## Rang-Auswahl in der Staffel
 
@@ -89,11 +89,9 @@ Scheidet ein Mitglied aus, erfährt es die Leitung seiner Einheiten. Diese Benac
 
 - **Keine Selbstbeförderung.** Auf keiner Ebene kannst du deinen eigenen Rang setzen, ändern oder entfernen — die Vergabe greift immer nur eine Stufe nach unten und immer nur für andere.
 - **Alles wird protokolliert.** Jede Vergabe, Änderung oder Entfernung eines Rangs wird protokolliert.
-- **Automatische Spiegelung ins Organigramm.** Kontogebundene Sitze, die hier vergeben werden, erscheinen automatisch im [Organigramm](Organigramm) — dort werden sie nur noch **lesend** gespiegelt; frei eingetragene Halter ohne Account bleiben im Organigramm weiterhin pflegbar.
 - **Freitext-Einträge werden übernommen, nicht dupliziert.** Wird ein Posten hier mit einem Account besetzt und existiert dort bereits ein **gleichnamiger Freitext-Eintrag** (ein Platzhalter für dieselbe Person, bevor sie einen Account hatte), wird dieser automatisch in den kontogebundenen Sitz umgewandelt — es bleibt keine Dublette stehen, die man von Hand löschen müsste.
 
 ## Siehe auch
 
 - [Organisation](Organisation) — Org-Einheiten, Leitungsebenen und Mitgliedschaftsregeln im Überblick
-- [Organigramm](Organigramm) — die gespiegelte Darstellung der Sitze
 - [Rollen & Berechtigungen](Rollen-und-Berechtigungen) — die vollständige Rechte-Matrix

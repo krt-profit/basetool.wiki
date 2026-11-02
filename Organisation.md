@@ -64,7 +64,7 @@ Wichtige Eigenschaften:
 - **Eigene Daten + im Auftrag anlegen.** Bereich und OL besitzen eigene Aggregate (Lager, Einsätze, Operationen, Aufträge, Raffinerieaufträge) und können für untergeordnete Einheiten anlegen — z. B. einen Auftrag für eine Staffel ihres Bereichs. Maßgeblich ist das Bearbeitungsrecht an der Zieleinheit.
 - **Auswahlfelder.** In Auswahlfeldern können Bereichsleitung/OL eine Einheit wählen, aber nur **untergeordnete** Einheiten (Bereichsleitung: Staffeln/SKs ihres Bereichs; OL: alles).
 - **Bank-Zugang.** Die **Ansicht** kaskadiert (eigenes Ebenen-Konto **und** untergeordnete Konten); Ein-/Auszahlungs**anträge** gehen aber **nur auf dem eigenen Ebenen-Konto** (Bereich → Bereichskonto, OL → KRT-/Kartell-Konto). Untergeordnete Konten sind nur einsehbar. Siehe [Kartellbank](Kartellbank).
-- **SK-Lead bleibt SK-only.** Ein SK-Leiter sitzt zwar organisatorisch in der Bereichsleitung des Bereichs seines SK (Sitz im [Organigramm](Organigramm)), aber das **erweitert seine Rechte nicht** auf den Bereich — er bleibt auf sein SK beschränkt.
+- **SK-Lead bleibt SK-only.** Ein SK-Leiter sitzt zwar organisatorisch in der Bereichsleitung des Bereichs seines SK, aber das **erweitert seine Rechte nicht** auf den Bereich — er bleibt auf sein SK beschränkt.
 
 ### Mitgliedschaftsregeln
 
@@ -76,13 +76,13 @@ Wichtige Eigenschaften:
 
 ### Wer ernennt die Leitung?
 
-Führungsränge werden auf der Seite **[Leitung](Leitung)** (Organisation → Leitung) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:
+Führungsränge werden auf der Seite **[Leitung](Leitung)** (Menü *Staffel* → *Org-Einheits-Bank* → Reiter *Leitung*) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:
 
 - Die **Organisationsleitung** ernennt die **Bereichsleiter**.
 - Ein **Bereichsleiter** ernennt die **Staffel-** und **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** seines Bereichs.
 - Ein **Staffelleiter** ernennt die **Kommandoleiter**, **Stellvertreter** und **Ensigns** seiner Staffel und verwaltet deren **Kommandogruppen** (höchstens vier je Staffel).
 
-Die Seite zeigt jeweils nur die Einheiten, die man selbst verwalten darf. Wie die Leitung-Seite im Detail aussieht und bedient wird, steht auf der eigenen Seite [Leitung](Leitung). Das [Organigramm](Organigramm) **spiegelt** diese kontogebundenen Sitze nur noch **lesend** — es vergibt keine Ränge mehr; frei eingetragene Halter ohne Account bleiben dort weiterhin pflegbar.
+Die Seite zeigt jeweils nur die Einheiten, die man selbst verwalten darf. Wie die Leitung-Seite im Detail aussieht und bedient wird, steht auf der eigenen Seite [Leitung](Leitung).
 
 #### Was bedeuten die Staffel-Ränge?
 
@@ -118,8 +118,8 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 | Aufgabe | Ort | Wer |
 |---|---|---|
 | SK-Mitglieder verwalten | Seite „Leitung“, Tab „Mitglieder“ des SK | SK-Lead (eigenes SK) |
-| Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Organisation → Leitung) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) |
+| Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Reiter neben der Org-Einheits-Bank) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) |
 
 ---
 
-Verwandte Seiten: [Organigramm](Organigramm) · [Rollen & Berechtigungen](Rollen-und-Berechtigungen) · [Warenaufträge](Warenauftraege) · [Kartellbank](Kartellbank)
+Verwandte Seiten: [Leitung](Leitung) · [Rollen & Berechtigungen](Rollen-und-Berechtigungen) · [Warenaufträge](Warenauftraege) · [Kartellbank](Kartellbank)
