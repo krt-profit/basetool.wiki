@@ -33,7 +33,6 @@
 - [Organisation](Organisation)
 - [Organigramm](Organigramm)
 - [Leitung](Leitung)
-- [Beförderungssystem](Befoerderungssystem)
 
 **Ressourcen**
 - [Star-Citizen-Links](Star-Citizen-Links)

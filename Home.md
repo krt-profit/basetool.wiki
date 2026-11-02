@@ -7,10 +7,10 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 ## Schnelleinstieg nach Rolle
 
 - **Du bist neu hier?** Lies zuerst [Erste Schritte](Erste-Schritte), [Rollen & Berechtigungen](Rollen-und-Berechtigungen) und [Organisation](Organisation). Wer sich mit Discord anmelden will: [Discord-Anmeldung](Discord-Anmeldung).
-- **KRT-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, eigene [Bewertungen](Befoerderungssystem) prüfen, [Raffinerie](Raffinerie) und [Lager](Lager) nutzen. Du kannst in **bis zu zwei Staffeln** und beliebig vielen Spezialkommandos sein.
+- **KRT-Mitglied** — täglicher Ablauf: [Einsätze](Einsätze) ansehen und beitreten, [Hangar](Hangar) pflegen, [Persönliches Inventar](Persoenliches-Inventar) und Baupläne führen, [Raffinerie](Raffinerie) und [Lager](Lager) nutzen. Du kannst in **bis zu zwei Staffeln** und beliebig vielen Spezialkommandos sein.
 - **Einsatz-Manager** — [Einsätze](Einsätze) planen, durchführen und über [Operationen](Operationen) abrechnen (Finanzen & Auszahlungen).
 - **Logistiker** — [Warenaufträge](Warenauftraege) (inkl. Item-Aufträge und Material-Eintragungen), [Raffinerie](Raffinerie), [Lager](Lager).
-- **Offizier** — alles oben plus staffelinterne Einsatz-Verwaltung und das [Beförderungssystem](Befoerderungssystem) der eigenen Staffel. Führungsränge der eigenen Staffel (Kommandoleiter/Stellvertreter/Ensigns, Kommandogruppen) ernennen Staffelleiter auf der Seite [Leitung](Leitung) (Organisation → Leitung).
+- **Offizier** — alles oben plus staffelinterne Einsatz-Verwaltung. Führungsränge der eigenen Staffel (Kommandoleiter/Stellvertreter/Ensigns, Kommandogruppen) ernennen Staffelleiter auf der Seite [Leitung](Leitung) (Organisation → Leitung).
 - **Bereichsleitung / Organisationsleitung** — offiziersgleiche Sicht auf alle untergeordneten Einheiten (Bereich bzw. alles), eigene Daten, Ebenen-Bankkonto. Sie vergeben die ihnen zustehenden Führungsränge ebenfalls auf der Seite [Leitung](Leitung). Siehe [Organisation](Organisation) und das [Organigramm](Organigramm).
 - **Bankpersonal** — Konten, Buchungen und Anträge in der [Kartellbank](Kartellbank).
 
@@ -48,12 +48,11 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Hangar](Hangar)** — eine Seite mit den Tabs **„Meine Schiffe"** (eigene Flotte, serverseitig durchsuch- und seitenweise ladbar, Filter nach Einsatzbereitschaft) und **„Org-Einheit"** (die Flotte aller sichtbaren Org-Einheiten); Import aus den gängigen Flotten-Exporten.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
 - **[Verbundene Anwendungen](Verbundene-Anwendungen)** — Anwendungen wie VerseKit oder der SC Extractor, die du mit deinem Konto verbunden hast: was sie dürfen, ihre Installationen, und jederzeit trennen.
-- **[Beförderungssystem](Befoerderungssystem)** — Themenbereiche, Bewertungen und Rangvoraussetzungen (pro Staffel ab-/zuschaltbar).
 - **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit. Über die **Org-Einheits-Bank** sieht jedes Mitglied die für es freigegebenen Konten und stellt Anträge.
 - **[Organigramm](Organigramm)** — die echte Organisationsstruktur (OL → Bereiche → Staffeln/SKs) als interaktive Ansicht; kontogebundene Sitze spiegeln die auf der Seite [Leitung](Leitung) vergebenen Führungsränge.
 - **[Star-Citizen-Links](Star-Citizen-Links)** — hilfreiche Websites rund um Star Citizen (UEX, Erkul, SCMDB, FleetYards, KRT OpSec und mehr) mit Logo und kurzer Beschreibung, als Link in der Fußleiste.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Übersichtsseite „Benachrichtigungen".
-- **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Beförderung, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.
+- **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.
 - **[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)** — eine vollständige Kopie deiner Daten als PDF oder JSON herunterladen, die Löschung des Kontos beantragen und nachsehen, wie lange welche Daten gespeichert bleiben.
 - **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
 - **[Web-App installieren](Web-App-installieren)** — das Basetool als App auf dem Startbildschirm, auf jedem Gerät: eigenes Symbol, eigenes Fenster, voller Funktionsumfang.

@@ -54,7 +54,6 @@ Auf der Profilseite, Karte **„Konto löschen"** → **„Löschung beantragen"
 - dein persönliches Inventar samt Freitext-Notizen,
 - deine Baupläne,
 - deine Benachrichtigungen,
-- deine Bewertungs- und Beförderungsstufen,
 - deine Angebote und Interessensbekundungen in der [Materialbörse](Materialboerse),
 - erteilte Kontoberechtigungen.
 

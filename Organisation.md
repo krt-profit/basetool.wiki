@@ -36,7 +36,6 @@ Die Auswahl bleibt für deine Sitzung gespeichert und wird gegen deine echten Mi
 | **Sichtbarkeit der Daten** | privat für die Staffel | hängt vom Kontext ab — die SK-**Warenauftrags**-Warteschlange ist für alle profit-berechtigten Staffeln sichtbar |
 | **Lead** | — | ein **SK-Lead** je SK ist dort automatisch Logistiker **und** Einsatz-Manager (flach + kontextuell) |
 | **Mitglieder verwalten** | — | der SK-Lead des eigenen SK (Seite „Leitung“, Tab „Mitglieder“ des SK) |
-| **Beförderungssystem** | unterstützt (pro Staffel ab-/zuschaltbar) | **nie** — SKs sind dauerhaft ausgeschlossen |
 | **Profit-fähig** | möglich | möglich |
 
 **Profit-Fähigkeit:** Nur als profit-berechtigt markierte Einheiten sind Teil des Auftrags-Workflows — nur ihre Mitglieder dürfen die Auftragswarteschlange **sehen**, Aufträge **bearbeiten** und **Material-Claims** setzen. Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge anlegen und die von der eigenen Einheit gestellten Aufträge eingeschränkt einsehen und bearbeiten (siehe [Warenaufträge](Warenauftraege#eigene-aufträge-des-auftraggebers)). Bereiche und die OL sind nie profit-fähig: Sie können Auftraggeber sein, aber niemals bearbeitende Einheit.

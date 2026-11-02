@@ -7,7 +7,7 @@
 Auf Handy und Tablet nimmst du das Basetool jetzt als **Web-App** (PWA): Einmal auf den
 Startbildschirm gelegt, hat es dort ein eigenes Symbol und ein eigenes Fenster ohne Adressleiste.
 Es ist dieselbe Anwendung wie im Browser und kann deshalb alles, was der Browser kann — auch das,
-was die Android-App nie konnte: Einsätze anlegen, das Beförderungssystem, die Leitung, dein Profil
+was die Android-App nie konnte: Einsätze anlegen, die Leitung, dein Profil
 und die verbundenen Anwendungen.
 
 ## So geht es auf Android

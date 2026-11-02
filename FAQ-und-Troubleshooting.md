@@ -131,16 +131,6 @@ CCU Game Fleetview, HangarXPLOR, Fleetyards und StarJump FleetViewer („Hangar 
 
 Die Import-Vorschau zeigt nicht zugeordnete Zeilen separat; ordne sie manuell zu. Die Zuordnung wird als Alias gelernt und beim nächsten Import automatisch getroffen. Siehe [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints).
 
-## Beförderung
-
-### Warum sehe ich das Menü „Beförderung" nicht?
-
-Entweder ist das Beförderungssystem für deine Staffel deaktiviert, oder du bist in einem **Spezialkommando** unterwegs — SKs haben kein Beförderungssystem. Siehe [Beförderungssystem](Befoerderungssystem).
-
-### Warum ist eine Stufe bei „Meine Bewertungen" orange markiert?
-
-Deine Stufe in diesem Themenbereich liegt unter der höchsten Mindeststufe, die eine der Rangvoraussetzungen für diesen Themenbereich verlangt — hier ist also noch Luft nach oben. Sieh dir das [Beförderungssystem](Befoerderungssystem) an und sprich mit deinem Offizier.
-
 ## Technisch
 
 ### Wo melde ich einen Bug?

@@ -16,7 +16,7 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
 |---|---|---|---|
 | **Admin** | `ADMIN` | Administration | Ihre Funktionen sind nicht Teil dieses Wikis; bei Fragen wende dich an die Administration. |
-| **Offizier** (Offiziersreichweite) | keine Keycloak-Rolle | Führungsebene einer Einheit | Verwaltung **in den Einheiten ihrer Reichweite**: Einsätze leiten, Operationen/Auszahlungen; Beförderungssystem; Seite **Leitung**. Ergibt sich aus der Leitungsposition (siehe unten). Schließt Logistiker + Einsatz-Manager in dieser Reichweite ein. |
+| **Offizier** (Offiziersreichweite) | keine Keycloak-Rolle | Führungsebene einer Einheit | Verwaltung **in den Einheiten ihrer Reichweite**: Einsätze leiten, Operationen/Auszahlungen; Seite **Leitung**. Ergibt sich aus der Leitungsposition (siehe unten). Schließt Logistiker + Einsatz-Manager in dieser Reichweite ein. |
 | **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Immer je Einheit** vergeben, nicht global. |
 | **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Immer je Einheit** vergeben. |
 | **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
@@ -85,7 +85,7 @@ Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter,
 - Ein Mitglied der **Organisationsleitung** wirkt in **jeder** Einheit.
 - Jede Leitungsposition setzt die Rolle **KRT-Mitglied** voraus. Eine Ernennung ohne sie wird abgelehnt; verliert der Inhaber sie später, bleibt der Posten im Organigramm stehen, gibt aber keine Rechte mehr.
 - Die **Bankleitung** hat keine Offiziersreichweite durch die Bankrolle; ihre Rechte sind rein die der Bank.
-- Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Beförderung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
+- Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
 - Der Posten steuert auch, wer **Mitglied-Ränge 1–12** tragen darf (siehe unten).
 
 Bankmitarbeiter sind mindestens **KRT-Mitglied**, aber **nicht** automatisch Offizier — die Bank-Tore hängen ausschließlich an den Bank-Rollen, nie an „Offizier".
@@ -99,7 +99,7 @@ Eine Sonderregel gilt für **persönliche Einträge**: Das eigene **Schiff**, de
 Nicht verwechseln: Es gibt **zwei** voneinander unabhängige „Rang"-Achsen.
 
 - Der **Führungsrang** (z. B. Staffelleiter, Kommandoleiter, Bereichsleiter, SK-Leiter) regelt **Zuständigkeit und Ernennungsrechte** — siehe unten „Führungsränge & delegierte Ernennung".
-- Der **numerische Rang 1–20** ist reine **Anzeige-Ordnung** (Sortierung in Listen, Anforderungen im [Beförderungssystem](Befoerderungssystem)) — siehe unten „Ränge (Ranks)".
+- Der **numerische Rang 1–20** ist reine **Anzeige-Ordnung** (Sortierung in Listen) — siehe unten „Ränge (Ranks)".
 
 Die beiden hängen **nicht** voneinander ab: Ein hoher numerischer Rang macht niemanden zur Führungskraft, und ein Führungsrang verändert die numerische Rang-Nummer nicht.
 
@@ -148,7 +148,6 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Besitzer im Hangar-Tab „Org-Einheit" aufklappen | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | x | x | x | x |
 | Blueprint-Verfügbarkeit der Org-Einheit ansehen | | x⁴ | | x |
-| Beförderungssystem pflegen (eigene Staffel) | | | | x |
 | SK-Mitglieder verwalten | | | | x⁵ |
 | Aktive Org-Einheit umschalten (bei mehreren Mitgliedschaften) | x | x | x | x |
 | Eigene [verbundene Anwendungen](Verbundene-Anwendungen) ansehen, trennen und ihre Änderungen zurücknehmen ⁹ | x | x | x | x |
@@ -207,7 +206,7 @@ Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passe
 
 ## Ränge (Ranks)
 
-Ränge **1–12** tragen Mitglieder mit einer Leitungsposition (Offiziersreichweite in mindestens einer Einheit), die übrigen KRT-Mitglieder tragen **13–20**; die Administration kann jedem Mitglied jeden Rang 1–20 geben. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen und die Anforderungen im [Beförderungssystem](Befoerderungssystem). Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
+Ränge **1–12** tragen Mitglieder mit einer Leitungsposition (Offiziersreichweite in mindestens einer Einheit), die übrigen KRT-Mitglieder tragen **13–20**; die Administration kann jedem Mitglied jeden Rang 1–20 geben. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen. Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
 
 ---
 
