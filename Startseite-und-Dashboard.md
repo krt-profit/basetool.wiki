@@ -47,7 +47,7 @@ Die Optionen im Dialog sind je Kachel fest vorgegeben. **Zeilen** heißt, wie vi
 
 Hinweise zu einzelnen Kacheln:
 
-- **Nächster Einsatz** zeigt Einsätze, die **intern** für eine Einheit sind, nur Mitgliedern dieser Einheit (und ihrer Leitung). Mitglieder ohne Einheit sehen nur organisationsweite (nicht interne) Einsätze. Siehe [Einsätze](Einsätze#sichtbarkeit-intern).
+- **Nächster Einsatz** zeigt Einsätze, die **intern** für eine Einheit sind, nur Mitgliedern dieser Einheit, der Leitung darüber und den Einsatz-Managern mit Reichweite dort. Das gilt auch für Einsätze, für die du angemeldet bist: Ein interner Einsatz einer anderen Einheit, den du nicht sehen darfst, erscheint nicht. Mitglieder ohne Einheit sehen nur organisationsweite (nicht interne) Einsätze. Siehe [Einsätze](Einsätze#sichtbarkeit-intern).
 - **Ich bearbeite** gibt es auch für Personen, die in keiner Einheit mit Auftragsrechten sind: Es genügt, bei einem Auftrag als Bearbeiter eingetragen zu sein.
 - **Bestand niedrig**, **Bank** und die anderen Katalog-Kacheln führen keine Aktionen aus; die Kachel zeigt, die Seite dahinter handelt.
 - **Aufträge zu bearbeiten**, **Materialbedarf**, **Raffinerie: fertig**, **Materialbörse**, **Bedarf & Spenden** und **Meine Bankanträge** sind nicht in der Standardansicht; du fügst sie über **„Anpassen“** → **„Widget hinzufügen“** hinzu. Sie laufen live mit und fallen einzeln aus: Schlägt eine fehl, zeigt nur sie ihre eigene Fehlermeldung mit „Erneut versuchen“.

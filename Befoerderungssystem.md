@@ -4,7 +4,7 @@ Menü → *Staffel* → **Beförderung** (Reiter **Übersicht**, **Meine Bewertu
 
 > **Nur Staffeln:** Das Beförderungssystem gibt es ausschließlich für Staffeln. **Spezialkommandos sind dauerhaft ausgeschlossen.**
 
-> **Pro Staffel ab-/zuschaltbar:** Das Feature kann je Staffel deaktiviert sein. Ist es für deine Staffel aus, fehlt der Eintrag **Beförderung** im Menü.
+> **Nur in Einheiten mit Beförderungssystem:** Die Seiten und Aktionen gibt es nur in Einheiten, in denen das Beförderungssystem genutzt wird. Wird es in keiner deiner Einheiten genutzt, fehlt der Eintrag **Beförderung** im Menü. Bewerten und Pflegen gelingt nur in einer solchen Staffel; hast du eine Einheit festgelegt, muss genau diese Staffel das Beförderungssystem nutzen.
 
 ## Streng staffel-bezogen
 

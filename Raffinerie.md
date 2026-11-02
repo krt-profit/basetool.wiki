@@ -40,7 +40,7 @@ Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Jede Zeile zeig
 - **Raffinerie** — Ort und Raffiniermethode;
 - **Fertig** — bei laufenden Aufträgen „in 3 h 20 min · 03.10. 18:00", bei abholbereiten „abholbereit seit …", dazu ein Fortschrittsbalken (grün, sobald abholbereit);
 - **Besitzer**;
-- **Einlagern** — nur bei abholbereiten Aufträgen; öffnet den Auftrag direkt mit dem Einlagern-Dialog.
+- **Einlagern** — nur bei abholbereiten Aufträgen, die du bearbeiten darfst; öffnet den Auftrag direkt mit dem Einlagern-Dialog.
 
 Abholbereite Zeilen haben links eine grüne Kante. Ein Klick auf die Zeile öffnet den Auftrag. Der verknüpfte Einsatz steht nicht mehr in der Liste, sondern im Auftrag selbst.
 

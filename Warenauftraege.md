@@ -11,8 +11,8 @@ Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. 
 
 Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, sieht die allgemeine Auftrags-Warteschlange **nicht** — darf aber die **eigenen** (von der eigenen Einheit gestellten) Aufträge einsehen und eingeschränkt bearbeiten (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)). Für Aufträge **fremder** Einheiten und die bearbeitende Seite gilt weiterhin:
 
-- Im Menü steht statt der vollen Auftragsliste der Abschnitt **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Reiter „Materialbedarf" gibt es für sie nicht.
-- **Ausnahme Bearbeiter:** Bist du bei mindestens einem Auftrag als **Bearbeiter** eingetragen, hast du auch ohne Auftragsrechte den Eintrag **Aufträge** mit dem einen Abschnitt **„Ich bearbeite"** (siehe unten).
+- Im Menü steht statt der vollen Auftragsliste der Reiter **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Reiter „Materialbedarf" gibt es für sie nicht.
+- **Ausnahme Bearbeiter:** Bist du bei mindestens einem Auftrag als **Bearbeiter** eingetragen, hast du auch ohne Auftragsrechte den Eintrag **Aufträge** mit dem einen Reiter **„Zugewiesene Aufträge"**, der dir genau diese Aufträge zeigt (siehe unten).
 - Die Auftragsliste zeigt dann nur die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags wird abgewiesen.
 - Bearbeiten, Eintragen und die übrigen Aktionen der bearbeitenden Seite stehen ihnen nicht offen.
 

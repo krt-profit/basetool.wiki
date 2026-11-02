@@ -119,7 +119,7 @@ Außerdem sehen **alle, die einen Einsatz sehen dürfen,** dessen Besitzer und d
 
 ## Einsätze der nächsten 7 Tage (Startseite)
 
-Auf der [Startseite](Startseite-und-Dashboard) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** in der Kachel **„Nächste 7 Tage"** (Zeitraum, Einheit und Zeilen stellst du an der Kachel ein; die Kachel **„Nächster Einsatz"** führt zusätzlich die Einsätze zusammen, für die du angemeldet bist) — der **nächstgelegene Start zuerst**, danach aufsteigend.
+Auf der [Startseite](Startseite-und-Dashboard) erscheinen alle Einsätze mit geplantem Start in den **nächsten 7 Tagen** in der Kachel **„Nächste 7 Tage"** (Zeitraum, Einheit und Zeilen stellst du an der Kachel ein; die Kachel **„Nächster Einsatz"** führt zusätzlich die Einsätze zusammen, für die du angemeldet bist — ein interner Einsatz einer Einheit, die du nicht sehen darfst, bleibt auch dort verborgen) — der **nächstgelegene Start zuerst**, danach aufsteigend.
 
 - **Was angezeigt wird:** Einsätze deiner **eigenen Org-Einheit(en)** — intern **und** organisationsweit — **sowie alle organisationsweiten Einsätze** anderer Einheiten. Interne Einsätze fremder Einheiten bleiben verborgen — auch dann, wenn du keiner Einheit angehörst.
 - **Eigene Einheit hervorgehoben:** Gehört die verantwortliche Einheit eines Einsatzes zu einer Einheit, der du **direkt zugeordnet** bist — Staffel, Spezialkommando, Bereich oder Organisationsleitung —, trägt die Zeile die Markierung **„Meine Einheit"**. Die Kaskade der Führungsebenen zählt hier nicht: untergeordnete Einheiten einer Bereichs- oder OL-Leitung werden nicht automatisch markiert.
