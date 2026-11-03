@@ -20,6 +20,8 @@ Die Tabelle **„Preise und Terminals"** zeigt je Handelsterminal **Terminal**, 
 
 Die Spalte **„UEX-Stand"** zeigt je Terminal, wann dieser Preis zuletzt auf UEX gemeldet wurde — als Abstand („vor 3 Std", „vor 19 Tagen") und darunter mit Datum und Uhrzeit. Das ist etwas anderes als die Kachel „Aktualisiert": Das Basetool holt die Preise zwar regelmäßig von UEX ab, aber ein einzelner Terminal-Preis kann dort schon seit Wochen niemand mehr aktualisiert haben. Ist ein Preis **älter als sieben Tage**, steht der Abstand gelb mit einem Warnsymbol da — dann lohnt es sich, den Preis vor einer Handelsfahrt im Spiel zu prüfen. Kennt UEX keinen Zeitpunkt, steht dort „–".
 
+Unter dem Verkaufs- und dem Einkaufspreis steht klein der **UEX-Durchschnittspreis** („Ø 3.750“), sofern UEX einen kennt. Fährst du mit der Maus über einen Preis, zeigt der Tooltip die durchschnittlichen Mengen in SCU — beim Verkauf, wie viel das Terminal im Schnitt abnimmt und auf Lager hat, beim Einkauf, wie viel es im Schnitt anbietet. Die Spalte **„Container (SCU)“** zeigt, welche Containergrößen das Terminal für diese Ware annimmt, als Spanne („1–32“); der Tooltip listet alle Größen einzeln auf. Kennt UEX keine, steht dort „–“.
+
 ## Preis-Übersicht
 
 Die große **Material-×-Terminals-Matrix** mit den UEX-Preisen (Buy/Sell) je Material und Handelsterminal. Damit der Browser bei zehntausenden Zellen nicht einfriert, lädt die Seite die Matrix als kompaktes JSON und zeichnet per virtuellem Scrollen nur die sichtbaren Zeilen.
