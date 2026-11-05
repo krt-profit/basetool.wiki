@@ -86,7 +86,6 @@ Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter,
 - Jede Leitungsposition setzt die Rolle **KRT-Mitglied** voraus. Eine Ernennung ohne sie wird abgelehnt; verliert der Inhaber sie später, bleibt der Posten bestehen, gibt aber keine Rechte mehr.
 - Die **Bankleitung** hat keine Offiziersreichweite durch die Bankrolle; ihre Rechte sind rein die der Bank.
 - Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
-- Der Posten steuert auch, wer **Mitglied-Ränge 1–12** tragen darf (siehe unten).
 
 Bankmitarbeiter sind mindestens **KRT-Mitglied**, aber **nicht** automatisch Offizier — die Bank-Tore hängen ausschließlich an den Bank-Rollen, nie an „Offizier".
 
@@ -206,7 +205,7 @@ Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passe
 
 ## Ränge (Ranks)
 
-Ränge **1–12** tragen Mitglieder mit einer Leitungsposition (Offiziersreichweite in mindestens einer Einheit), die übrigen KRT-Mitglieder tragen **13–20**; die Administration kann jedem Mitglied jeden Rang 1–20 geben. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen. Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
+Jedes Mitglied hat einen Rang von **1 bis 20**. Die Administration vergibt ihn frei – unabhängig davon, ob jemand eine Leitungsposition hat. Dieser **numerische Rang** ist eine reine Anzeige-Ordnung: er beeinflusst die Sortierung in Listen. Er ist **unabhängig** vom Führungsrang (Staffelleiter, Bereichsleiter, SK-Leiter …) — siehe oben „Zwei verschiedene Achsen: Führungsrang und numerischer Rang".
 
 ---
 
