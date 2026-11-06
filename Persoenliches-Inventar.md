@@ -122,3 +122,11 @@ Die verfügbaren Orte (Städte / Stationen) für Items kommen aus den UEX-Stammd
 ## Hinweis zu parallelen Änderungen
 
 Jeder Schreibvorgang trägt eine Version mit. Bearbeitet jemand denselben Eintrag gleichzeitig, erscheint der Hinweis **„Konflikt: Jemand war schneller"** — lade über **„Aktuelle Werte laden"** den aktuellen Stand und versuche es erneut.
+
+## Wiki-Angaben zu Bauplänen
+
+Die Rezeptansicht zeigt verfügbare Angaben zur Freischaltung durch Missionen,
+zu alternativen Zutaten und Qualitätsstufen mit Quelle und Spielstand.
+Fehlende oder nicht geladene Angaben werden von bestätigten leeren Abschnitten unterschieden.
+Nach einem Katalogabgleich wird ein geöffnetes Rezept aktualisiert; deine gespeicherten
+Baupläne und Notizen bleiben erhalten.

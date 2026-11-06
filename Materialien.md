@@ -76,3 +76,10 @@ Nicht hier, sondern beim einzelnen Warenauftrag findest du die **Materialsammel�
 Die UEX-Preise werden automatisch einmal täglich abgeglichen. Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 
 Verwandte Seiten: [Persönliches Inventar](Persoenliches-Inventar) · [Warenaufträge](Warenauftraege). Die vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+
+## Zusätzliche Katalogangaben
+
+Die Material-Detailseite zeigt verfügbare Wiki-Angaben zu Abbau, Instabilität, Widerstand,
+Ladungsgrößen, Beschaffungsarten und Fundorten. Die Angaben tragen ihre Quelle; fehlende Werte
+bleiben unbekannt. Handels- und Preisangaben stammen weiterhin aus dem UEX-Abgleich.
+Aktualisierte Katalogangaben erscheinen ohne manuelles Neuladen.

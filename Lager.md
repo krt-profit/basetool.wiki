@@ -337,3 +337,14 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 - Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 - Jede Änderung trägt eine Version. Bearbeitet jemand parallel denselben Eintrag, erscheint der Hinweis „Konflikt: Jemand war schneller" — über **„Aktuelle Werte laden"** holst du den aktuellen Stand.
 - Ist [Bedarf & Spenden](Bedarf-und-Spenden) eingeschaltet, hat jede Zeile das Symbol **Spenden**. Eine zugesagte Menge zeigt der Chip **Zugesagt** und ist bis zum Empfang, zur Ablehnung oder zum Zurückziehen reserviert: Sie lässt sich nicht verkaufen, ausbuchen, umbuchen oder erneut zusagen.
+
+## Katalogdetails und zusammengeführte Artikel
+
+Die Artikeldetails zeigen verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
+Kompatibilität mit Quelle und Spielstand. Physische Maße, Frachtbox und Anzeigegröße werden
+getrennt ausgewiesen; eine nicht geladene Beziehung gilt nicht als bestätigte leere Liste.
+
+Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
+Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte
+Mindestbestandsregeln derselben Einheit behalten den jeweils höheren Mindest- und Zielwert.
+Die betroffenen Ansichten aktualisieren sich ohne manuelles Neuladen.

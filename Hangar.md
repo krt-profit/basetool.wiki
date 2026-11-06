@@ -159,3 +159,10 @@ Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zie
 Logistiker und Einsatz-Manager sind Mitglieder mit Zusatzrechten in anderen Bereichen; im Hangar haben sie keine über das Mitglied hinausgehenden Rechte. Maßgeblich ist immer der Code — die vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
+
+## Zusätzliche Schiffsdaten
+
+Bei den Schiffstypen werden verfügbare Wiki-Werte für Inneninventar, Erzkapazität,
+medizinische Stufe sowie Rumpf- und Schildstärke mit Quelle und Spielstand angezeigt.
+Inneninventar und Frachtkapazität sind getrennte Angaben; Kapazitäten stehen in SCU.
+Ein Katalogabgleich aktualisiert diese Angaben auch in einer geöffneten Hangaransicht.
