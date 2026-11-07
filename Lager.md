@@ -356,6 +356,13 @@ getrennt ausgewiesen; eine nicht geladene Beziehung gilt nicht als bestätigte l
 
 Ist ein Gegenstand nicht mehr in den Spieldateien enthalten, verschwindet er aus allen
 Auswahllisten; bestehende Lagereinträge bleiben und tragen den Hinweis **„Nicht mehr im Spiel"**.
+Neu einbuchen, als Mindestbestand festlegen, als Bedarf anfordern, spenden oder einkaufen lässt er
+sich nicht mehr. Ein bestehender Eintrag mit ihm lässt sich auch nicht mehr bearbeiten, nur noch
+entfernen oder zurückziehen. Begleit-Apps können ihn ebenfalls nicht mehr einbuchen.
+
+Als Lagerort wählst du einen der angebotenen Lagerorte. Einen Ort, den die Administration
+ausgeblendet hat, kannst du nicht neu wählen; ein bestehender Eintrag behält ihn, solange du den
+Ort nicht änderst. Das gilt genauso für Raffinerie-Aufträge und Schiffe im Hangar.
 
 Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
 Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte

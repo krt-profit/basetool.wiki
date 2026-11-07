@@ -134,3 +134,7 @@ zu alternativen Zutaten und Qualitätsstufen mit Quelle und Spielstand.
 Fehlende oder nicht geladene Angaben werden von bestätigten leeren Abschnitten unterschieden.
 Nach einem Katalogabgleich wird ein geöffnetes Rezept aktualisiert; deine gespeicherten
 Baupläne und Notizen bleiben erhalten.
+
+Manche Baupläne haben Werte, die für das **ganze Rezept** gelten statt für einen einzelnen Slot.
+Die Rezeptansicht zeigt sie im Block **„Ganzes Rezept"**; sie ändern nicht, welche Qualität ein
+einzelner Slot braucht.
