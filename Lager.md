@@ -26,7 +26,7 @@ Für Items gilt:
 
 - **Keine Qualität** — Items haben keine Qualitätsdimension; gezählt wird immer in **ganzen Stück**.
 - **Typ, Größe und Grad auf einen Blick** — Eine Schiffskomponente zeigt neben ihrem Namen ihren **Typ** (z. B. „Schild", „Kühler", „Quantenantrieb") statt der allgemeinen Kategorie „Schiffskomponente" und daneben **Größe und Grad**, z. B. `FR-66 [SCHILD] [S1 · A]`. So unterscheidest du ein S1-Schild Grad A von einem S2-Schild Grad C, ohne etwas aufzuklappen. Das gilt in „Mein Lager", im globalen Lager und in der Item-Übersicht der Lagerverwaltung. Lackierungen, Flair und andere Gegenstände, die keine Komponente sind, zeigen weiter nur ihre Kategorie. Fehlt die Größe oder der Grad, steht nur der bekannte Wert da. Auf dem Smartphone rutschen die Kennzeichen unter den Namen.
-- **Klasse als farbiger Chip** — Hinter Größe und Grad steht die **Klasse** der Komponente: **Militär**, **Zivil**, **Industrie**, **Stealth** oder **Wettkampf**, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`. Jede Klasse hat ihre eigene Farbe, der Name steht aber immer dabei — du musst die Farben nicht auswendig kennen. Die Klasse stammt aus dem Star-Citizen-Wiki; kennt das Wiki die Klasse einer Komponente nicht oder nennt es eine neue, die das Basetool noch nicht kennt, fehlt der Chip einfach.
+- **Klasse als farbiger Chip** — Hinter Größe und Grad steht die **Klasse** der Komponente: **Militär**, **Zivil**, **Industrie**, **Stealth** oder **Wettkampf**, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`. Jede Klasse hat ihre eigene Farbe, der Name steht aber immer dabei — du musst die Farben nicht auswendig kennen. Die Klasse stammt aus den Spieldateien (P4K-Katalog), fehlt sie dort, aus dem Star-Citizen-Wiki; kennt keine der beiden Quellen die Klasse einer Komponente oder nennt eine neue, die das Basetool noch nicht kennt, fehlt der Chip einfach.
 - **Einbuchen** über dieselbe Seite („Lagereintrag einbuchen"): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan); du suchst nach dem Namen, eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär", damit du gleichnamige Varianten auseinanderhältst. Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge. **Auch hier steht an jedem Auftrag, wie viele Stück er noch braucht** — gezählt wird, was noch nicht übergeben wurde und wofür dem Auftrag auch noch nichts zugeordnet ist. Übergibst du bereits zugeordnete Stücke, ändert sich die Zahl deshalb nicht: Die Stücke wechseln nur von „zugeordnet“ zu „übergeben“. Eine Qualitätsangabe gibt es hier nicht, weil Item-Bestände keine Qualität tragen.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
@@ -92,7 +92,7 @@ In der **Items-Ansicht** beider Lager-Seiten schränkst du den Bestand nach Art 
 - **Grad** — `A` bis `D`.
 - **Klasse** — **Militär**, **Zivil**, **Industrie**, **Stealth** oder **Wettkampf**, wie auf dem farbigen Chip.
 
-Wie beim Standort stehen **nur Werte zur Auswahl, die in deinem sichtbaren Bestand vorkommen**, und eine aktive Auswahl nimmt die übrigen Werte nicht aus der Liste. Größe, Grad und Klasse gelten nur für Schiffskomponenten: Ein Gegenstand ohne Größe, Grad oder Klasse — etwa eine Lackierung oder eine Komponente, deren Klasse das Wiki nicht kennt — fällt bei einem solchen Filter heraus. Die Filter lassen sich mit allen anderen kombinieren, zählen am „Filter"-Knopf mit, stehen als Chips unter der Werkzeugleiste, und **„Alle markieren"** erfasst genau den gefilterten Bestand.
+Wie beim Standort stehen **nur Werte zur Auswahl, die in deinem sichtbaren Bestand vorkommen**, und eine aktive Auswahl nimmt die übrigen Werte nicht aus der Liste. Größe, Grad und Klasse gelten nur für Schiffskomponenten: Ein Gegenstand ohne Größe, Grad oder Klasse — etwa eine Lackierung oder eine Komponente, deren Klasse keine Quelle kennt — fällt bei einem solchen Filter heraus. Die Filter lassen sich mit allen anderen kombinieren, zählen am „Filter"-Knopf mit, stehen als Chips unter der Werkzeugleiste, und **„Alle markieren"** erfasst genau den gefilterten Bestand.
 
 ### Was gemerkt wird
 
@@ -340,9 +340,22 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 
 ## Katalogdetails und zusammengeführte Artikel
 
-Die Artikeldetails zeigen verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
+Name, Hersteller, Typ, Größe, Klasse und Masse eines Gegenstands kommen in erster Linie aus den
+Spieldateien (P4K-Katalog); das SC Wiki füllt nur Lücken. Auf deutschen Seiten steht der
+deutsche Name aus dem Spiel, wo es einen gibt, sonst der englische; gesucht wird weiter über den
+englischen Namen.
+
+Die Item-Detailansicht zeigt den **Hersteller** mit seinem Logo (ohne hinterlegtes Logo sein
+Kürzel). Der Abschnitt **„Erhältlich bei"** nennt die Shops, deren Artikelliste in den Spieldateien
+den Gegenstand führt, jeweils mit Ort. Kennt keine Shop-Liste ihn, steht dort „Unbekannt" — das
+heißt nicht, dass er nirgends zu kaufen ist. Preise und Bestand kommen weiter von UEX.
+
+Die Artikeldetails zeigen außerdem verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
 Kompatibilität mit Quelle und Spielstand. Physische Maße, Frachtbox und Anzeigegröße werden
 getrennt ausgewiesen; eine nicht geladene Beziehung gilt nicht als bestätigte leere Liste.
+
+Ist ein Gegenstand nicht mehr in den Spieldateien enthalten, verschwindet er aus allen
+Auswahllisten; bestehende Lagereinträge bleiben und tragen den Hinweis **„Nicht mehr im Spiel"**.
 
 Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
 Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte

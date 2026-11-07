@@ -6,8 +6,8 @@ Menü → deine Nutzerzeile → *Persönlich* → **Mein Inventar** — deine **
 
 Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
-- **Spalten:** Bezeichnung, Standort (mit Stadt-/Stations-Marker), Menge, Notiz, rechts die Symbole zum Bearbeiten und Löschen.
-- **Anlegen / Bearbeiten** — über **„Eintrag anlegen"** oben rechts im Seitenkopf bzw. das Stift-Symbol **„Bearbeiten"** einer Zeile öffnet sich ein Fenster mit **Bezeichnung**, **Standort** (Tippsuche „Stadt oder Raumstation suchen..."; Pflichtfeld), **Menge** und optionaler **Notiz**.
+- **Spalten:** Bezeichnung, Standort (bei einer Stadt oder Raumstation mit Stadt-/Stations-Marker), Menge, Notiz, rechts die Symbole zum Bearbeiten und Löschen.
+- **Anlegen / Bearbeiten** — über **„Eintrag anlegen"** oben rechts im Seitenkopf bzw. das Stift-Symbol **„Bearbeiten"** einer Zeile öffnet sich ein Fenster mit **Bezeichnung**, **Standort** (Tippsuche „Stadt oder Raumstation suchen..."; Pflichtfeld beim Anlegen), **Menge** und optionaler **Notiz**. Als Standort wählst du einen der **Lagerorte** des Basetools oder einen Ort, an dem du schon Einträge hast.
 - **Löschen** — über das Papierkorb-Symbol der Zeile; eine Sicherheitsabfrage nennt den Eintrag.
 - **Suchen** — das Suchfeld über der Liste („In meinem Inventar suchen …", über Name und Notiz) filtert schon beim Tippen; einen „Filtern"-Knopf gibt es nicht mehr. Ist nichts (mehr) da, zeigt die Seite einen Leerzustand statt einer leeren Tabelle.
 
@@ -24,6 +24,8 @@ Darunter liegt die Werkzeugleiste:
 - rechts der Schalter **„Raffinerie einrechnen"** (Erklärung über das „?" daneben) — siehe [Craftbarkeit](#craftbarkeit-aus-dem-eigenen-lager).
 
 Die Seite ist eine **Master-Detail-Ansicht**: links die Liste deiner Baupläne, rechts ein Detailbereich. Jede Listenzeile zeigt einen farbigen **Status-Punkt**, den Namen, ein Stift-Symbol, wenn du eine Notiz hinterlegt hast, und rechts, **wie oft** du den Bauplan craften kannst (z. B. **„3×"**). Die Liste ist **nicht** begrenzt — es werden alle deine Baupläne geladen, sodass die Anzahl stimmt und die Suche den vollständigen Bestand durchsucht. Passen Suche und Schalter auf keinen Bauplan, steht „Keine Treffer" in der Liste. Der ausgewählte Bauplan steht in der Adresse, du kannst den Link also teilen oder als Lesezeichen ablegen; ohne Link ist der erste Bauplan ausgewählt. Mit ↑/↓/Pos1/Ende wechselst du die Auswahl. Auf Tablets und Smartphones klappt die Ansicht auf Liste → Detail mit dem Knopf **„Zurück zur Liste"** um.
+
+Ein Bauplan hängt am **hergestellten Gegenstand** (seiner Kennung aus den Spieldateien), nicht an seinem Namen; du führst jedes Produkt also genau einmal. Lag ein Produkt bei dir doppelt vor, bleibt ein Eintrag mit dem frühesten Erhalten-Datum und deiner Notiz.
 
 ### Baupläne hinzufügen
 
@@ -55,7 +57,7 @@ Die **„Import-Vorschau"** ordnet jeden Namen einer von vier Gruppen zu:
 
 **Häkchen = tatsächlicher Import.** Jede importierbare Zeile trägt ein Häkchen, und ein angehaktes Häkchen ist immer schon dem **besten Treffer** zugeordnet — genau dem Produkt, das in der Zeile angezeigt wird. Automatisch zugeordnete und über Alias erkannte Zeilen sind von vornherein angehakt; bei einem Vorschlag wird der oberste (beste) Treffer vorausgewählt und die Zeile angehakt. So entspricht das Häkchen immer dem, was beim Anwenden wirklich übernommen wird: ist es gesetzt, gibt es einen aufgelösten Treffer. Willst du einen anderen Treffer übernehmen, wähle ihn über die Vorschläge oder die Tippsuche der Zeile aus (das Häkchen bleibt gesetzt und zeigt nun auf das neue Produkt); willst du die Zeile überspringen, entferne einfach das Häkchen. Nicht zugeordnete Zeilen bleiben so lange unangehakt, bis du selbst ein Produkt zuweist.
 
-Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe besser treffen. In der Vorschau kannst du je Zeile suchen/Notizen setzen und mit **„Alle auswählen"**, **„Auswahl aufheben"** und **„Anwenden"** steuern, was übernommen wird („Alle auswählen" hakt nur Zeilen an, die wirklich einen aufgelösten Treffer haben). Nach dem Import meldet ein Hinweis, wie viele Einträge hinzugefügt, aktualisiert oder übersprungen und wie viele Aliase gelernt wurden.
+Passt ein Name auf mehrere Produkte, schlägt die Vorschau alle vor, und du wählst das richtige. Bestätigte Zuordnungen werden als **Alias gelernt**, sodass künftige Importe besser treffen. In der Vorschau kannst du je Zeile suchen/Notizen setzen und mit **„Alle auswählen"**, **„Auswahl aufheben"** und **„Anwenden"** steuern, was übernommen wird („Alle auswählen" hakt nur Zeilen an, die wirklich einen aufgelösten Treffer haben). Nach dem Import meldet ein Hinweis, wie viele Einträge hinzugefügt, aktualisiert oder übersprungen und wie viele Aliase gelernt wurden.
 
 ### Detailbereich
 
@@ -66,7 +68,7 @@ Der Detailbereich zeigt oben den Produktnamen mit zwei Chips:
 
 Rechts daneben die Symbole **„Notiz bearbeiten"** (Stift) und **„Entfernen"** (Papierkorb; fehlt bei Standard-Bauplänen). Darunter folgen der Craftbarkeits-Block (siehe unten), unter **„Stat-Beitrag nach Zutat-Qualität"** die Zutaten mit einem Qualitäts-Regler je Zutatengruppe (nur Anzeige, wird nicht gespeichert; er steht anfangs auf der Qualität deines eigenen Materials) und — falls vorhanden — deine **Notiz**.
 
-**Stat-Werte.** Neben dem Regler stehen die Werte, die die Zutatengruppe beeinflusst. Ist der Grundwert des gecrafteten Gegenstands bekannt, siehst du ihn zusammen mit dem Wert bei der eingestellten Qualität, etwa **„Integrity 550 → 605"**, und grau dahinter, um wie viel die Qualität den Wert ändert („+10 %"); der Wert folgt dem Regler. Einheiten stehen am Ende, z. B. „Min Temp -61 → -67,1 °C" oder „Damage Mitigation 30 → 36 %". Bei einer niedrigsten Temperatur heißt ein größerer Faktor also: Die Rüstung hält noch tiefere Temperaturen aus. Die Grundwerte stammen aus dem SC Wiki. Fehlt einer — etwa bei den drei Rückstoß-Werten einer Handwaffe, die keine Quelle liefert —, steht nur diese Änderung da.
+**Stat-Werte.** Neben dem Regler stehen die Werte, die die Zutatengruppe beeinflusst. Ist der Grundwert des gecrafteten Gegenstands bekannt, siehst du ihn zusammen mit dem Wert bei der eingestellten Qualität, etwa **„Integrity 550 → 605"**, und grau dahinter, um wie viel die Qualität den Wert ändert („+10 %"); der Wert folgt dem Regler. Einheiten stehen am Ende, z. B. „Min Temp -61 → -67,1 °C" oder „Damage Mitigation 30 → 36 %". Bei einer niedrigsten Temperatur heißt ein größerer Faktor also: Die Rüstung hält noch tiefere Temperaturen aus. Manche Werte ändern sich nicht um einen Prozentsatz, sondern um einen festen Betrag; dann steht etwa „3 → 4" mit **„+1"** dahinter. Die Grundwerte stammen aus den Spieldateien (P4K-Katalog), fehlt dort einer, aus dem SC Wiki; der Tooltip nennt die Quelle („Quelle: P4K" bzw. „Quelle: SC Wiki"). Fehlt ein Grundwert ganz — etwa bei den drei Rückstoß-Werten einer Handwaffe, die keine Quelle liefert —, steht nur diese Änderung da.
 
 ### Alle Baupläne entfernen
 
@@ -83,6 +85,8 @@ Zu jedem Bauplan zeigt die Seite, ob und **wie oft** du ihn gerade aus deinem ei
 - **grauer Punkt, „–“** — **Nicht craftbar** (mindestens ein Material reicht nicht) oder **Nicht bewertbar** (kein Rezept oder keine bewertbaren Material-Zutaten, z. B. ein Bauplan aus craftbaren Unterbaugruppen).
 
 **Im Detailbereich** steht oben eine **Kennzahl**: die Anzahl („3×“) mit „Craftbar“ bzw. „Nicht craftbar“, darunter **„limitiert durch <Material>“** — alle Materialien, die deine craftbare Stückzahl gerade nach oben begrenzen, durch Komma getrennt — und, wenn zutreffend, „Raffinerie eingerechnet“, „nur dank Raffinerie“ oder „Enthält ITEM-Zutaten (nicht bewertet).“. Die Kennzahl hat einen grünen Rand, wenn du craften kannst, einen Rand in der Akzentfarbe bei einer Einschränkung und einen grauen sonst. Darunter folgt die Tabelle **„Zutaten“** mit **Material · Bedarf · Vorrat · Qualität**: der Bedarf für **ein** Craften, dein passender Vorrat (knappe und limitierende Materialien sind hervorgehoben; ist ein Material zu knapp, steht darunter, wie viel fehlt — „fehlt 2 SCU“) und die Qualität deines Vorrats als Balken von 0 bis 1000 mit Zahl. Mengen stehen in SCU oder, bei Stück-Materialien, in Stück.
+
+Musst du nur einen Teil der Zutatengruppen füllen (etwa zwei von drei), zählen die Gruppen, die dein Lager am besten abdeckt; Kennzahl, Tabelle und Fehlmengen nennen dann nur deren Materialien. Optionale Zutaten zählen nie mit.
 
 Bewertet werden Material-Zutaten sowie handabgebaute **Stück-Zutaten** (z. B. Hadanite oder Beradom): Sie werden an das passende Material gekoppelt und in ganzen Stück mitgezählt, gegebenenfalls als limitierendes Material. Craftbare Unterbaugruppen bleiben **„nicht bewertet“**. Die Berechnung läuft im Hintergrund, sodass auch große Sammlungen flüssig laden, und sie greift ausschließlich auf **deine eigenen** Daten zu.
 
@@ -117,7 +121,7 @@ Die maßgebliche Rechte-Übersicht steht in [Rollen und Berechtigungen](Rollen-u
 
 ## Stammdaten
 
-Die verfügbaren Orte (Städte / Stationen) für Items kommen aus den UEX-Stammdaten.
+Die verfügbaren Orte für Items sind die aktiven **Lagerorte** des Basetools, dazu jeder Ort, an dem du schon einen Eintrag hast. Ein bestehender Eintrag bleibt daher bearbeitbar, auch wenn sein Ort sonst nicht mehr angeboten wird.
 
 ## Hinweis zu parallelen Änderungen
 

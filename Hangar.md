@@ -29,7 +29,7 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
 - **Hersteller** — filtert die Schiffstyp-Auswahl.
-- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration.
+- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus den Spieldateien (P4K-Katalog) und der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten.
@@ -166,3 +166,8 @@ Bei den Schiffstypen werden verfügbare Wiki-Werte für Inneninventar, Erzkapazi
 medizinische Stufe sowie Rumpf- und Schildstärke mit Quelle und Spielstand angezeigt.
 Inneninventar und Frachtkapazität sind getrennte Angaben; Kapazitäten stehen in SCU.
 Ein Katalogabgleich aktualisiert diese Angaben auch in einer geöffneten Hangaransicht.
+
+Schiffstypen und Hersteller tragen auf deutschen Seiten ihren deutschen Namen aus den
+Spieldateien, wo es einen gibt, sonst den englischen. In der Liste steht beim Schiff das Logo des
+Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
+dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**.
