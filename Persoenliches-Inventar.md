@@ -15,7 +15,7 @@ Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
 Hier führst du deine **ingame freigeschalteten Crafting-Baupläne**: Tab **Blueprints** bzw. Menü → deine Nutzerzeile → *Persönlich* → **Meine Blueprints**.
 
-Oben im Seitenkopf stehen **„Importieren"** (JSON-Import), der Hauptknopf **„Blueprints hinzufügen"** und das Drei-Punkte-Menü (⋯ „Weitere Aktionen") mit **„SC Extractor laden"** und **„Alle löschen …"**.
+Oben im Seitenkopf stehen **„Importieren"** (JSON-Import), der Hauptknopf **„Blueprints hinzufügen"** und das Drei-Punkte-Menü (⋯ „Weitere Aktionen") mit **„VerseKit laden"** und **„Alle löschen …"**.
 
 Darunter liegt die Werkzeugleiste:
 
@@ -32,7 +32,7 @@ Ein Bauplan hängt am **hergestellten Gegenstand** (seiner Kennung aus den Spiel
 - **„Blueprints hinzufügen"** öffnet ein Fenster mit einer **Tippsuche mit Mehrfachauswahl** — rund 1600 Produkte, daher kein einfaches Dropdown. Über **„Im Katalog suchen"** gefundene Baupläne sammelst du als Chips unter **„Auswahl"** und fügst sie gebündelt über **„Hinzufügen"** hinzu (der Button bleibt deaktiviert, bis etwas vorgemerkt ist); danach schließt sich das Fenster. Bereits vorhandene Baupläne sind in der Suche als **„Bereits vorhanden"** markiert.
 - **„Importieren"** — du kannst einen JSON-Export importieren. Es werden fünf Quellen akzeptiert:
   - der **SCMDB-Log-Watcher**,
-  - der **Basetool SC Extractor** (Desktop-Tool, siehe [Desktop-Extractor](Desktop-Extractor) und das Repo <https://github.com/krt-profit/basetool-sc-extractor>),
+  - der **Basetool SC Extractor** (Desktop-Tool, nicht mehr weiterentwickelt; siehe [Desktop-Extractor](Desktop-Extractor)),
   - der **Profil-/Tracking-Export von scmdb.net** (nur freigeschaltete Baupläne werden übernommen; über den mitgelieferten Bauplan-Schlüssel/Tag werden Produkte auch dann zuverlässig erkannt, wenn der angezeigte Name abweicht),
   - ein blankes JSON-Array von Einträgen,
   - das **Austauschformat verbundener Anwendungen** (`basetool.blueprints`), in dem VerseKit und der SC Extractor mit Version 2.10.0 ihre Dateien speichern. Gelesen wird die Formatversion 1.x; eine Datei einer neueren Hauptversion (etwa 2.0) lehnt der Import mit einer Fehlermeldung ab.
@@ -44,7 +44,7 @@ Ein Bauplan hängt am **hergestellten Gegenstand** (seiner Kennung aus den Spiel
   **Deutscher Spielclient:** Der Name wird genau so übernommen, wie das Spiel ihn schreibt — ein deutscher Client benennt Munition abweichend, etwa „S71 Rifle Magazine (30 Schuss)“ statt „(30 cap)“. Diese Schreibweisen sind hinterlegt und werden direkt erkannt. Taucht doch einmal eine unbekannte Variante auf (z. B. bei brandneuer Munition), landet sie nicht als Fehler, sondern als **Vorschlag mit dem richtigen Produkt an erster Stelle** — einmal bestätigen genügt, danach ist die Zuordnung dauerhaft gelernt.
   **Sprachpakete mit Klassen-Kürzeln:** Pakete wie StarStrings oder das deutsche Sprachpaket schreiben Klasse, Größe und Grad in den Namen, etwa „Sth/2/C Cirrus“, „[STH-S2-C] Cirrus“ oder „Cirrus (S2 C Stealth)“, wo das Spiel selbst nur „Cirrus“ sagt. Der Import erkennt diese Kürzel und ordnet solche Zeilen dem Produkt ohne Kürzel direkt zu.
 
-- **„SC Extractor laden“** — im Drei-Punkte-Menü (⋯) direkt neben „Importieren“ führt dich dieser Eintrag zum **neuesten Release** des Basetool SC Extractor auf GitHub. Wenn du das Desktop-Tool noch nicht hast, musst du also nicht danach suchen. Der Link öffnet sich in einem neuen Tab — deine Bauplan-Liste bleibt stehen.
+- **„VerseKit laden“** — im Drei-Punkte-Menü (⋯) direkt neben „Importieren“ führt dich dieser Eintrag zu [VerseKit](https://versekit.xharig.com/). VerseKit bietet die Funktionen des eingestellten Basetool SC Extractor an und gleicht deine Blueprints mit dem Basetool ab. Der Link öffnet sich in einem neuen Tab — deine Bauplan-Liste bleibt stehen.
 
 ### Import-Vorschau
 

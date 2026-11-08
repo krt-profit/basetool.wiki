@@ -110,7 +110,7 @@ Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus ein
 So läuft es ab:
 
 1. Du erstellst mit dem [Desktop-Extractor](Desktop-Extractor) die JSON-Datei (Setup-Panel des Raffinerie-Bildschirms, nach „GET QUOTE").
-2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Extract importieren"** oben rechts, er öffnet die Dateiauswahl) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Das Download-Symbol neben dem Import-Knopf (**„SC Extractor laden“**) führt dich zum neuesten Release des Desktop-Tools, falls du es noch nicht hast.
+2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Extract importieren"** oben rechts, er öffnet die Dateiauswahl) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Das Symbol neben dem Import-Knopf (**„VerseKit laden“**) führt dich zu [VerseKit](https://versekit.xharig.com/), das die Funktionen des eingestellten Extractors anbietet.
 3. Das Basetool gleicht **Materialien, Ort und Methode** gegen die Stammdaten ab und füllt das Formular vor. Du bekommst einen **ungespeicherten Entwurf** zur Kontrolle — nichts wird automatisch gespeichert.
 4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **„Auftrag anlegen"**.
 

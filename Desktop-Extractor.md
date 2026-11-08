@@ -1,5 +1,7 @@
 # Desktop-Extractor & Importe
 
+> **Der Basetool SC Extractor wird nicht mehr weiterentwickelt.** Version 2.14.0 ist seine letzte; das Repo ist archiviert. Künftig bietet **[VerseKit](https://versekit.xharig.com/)** seine Funktionen an und synchronisiert deine Daten auch mit dem Basetool. Bitte steig auf VerseKit um. Die letzte Extractor-Version funktioniert vorerst weiter; diese Seite beschreibt sie, solange du sie noch nutzt.
+
 Daten ins Basetool bekommst du nicht nur über die Web-Oberfläche. Zwei Wege füttern das Basetool aus dem Spiel heraus: der **Refinery-Screenshot-Import** (aus deinen Raffinerie-Screenshots wird ein vorausgefüllter [Raffinerie](Raffinerie)-Auftrag) und der **Blueprint-Import** (deine freigeschalteten Baupläne landen im [Persönlichen Inventar](Persoenliches-Inventar)). Beides erzeugt ein Desktop-Tool auf deinem eigenen Rechner — der **Basetool SC Extractor**.
 
 Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.** Egal über welchen Weg die Daten ins Basetool kommen — du landest immer auf einem vorausgefüllten Formular und musst die Daten prüfen und selbst speichern. Es gibt keinen Weg, der unter Umgehung der Prüfung etwas anlegt. Die einzige Ausnahme ist der direkte Blueprint-Abgleich, der mit Version 2.10.0 kommt und den du selbst einschaltest (siehe [Der Extractor als verbundene Anwendung](#der-extractor-als-verbundene-anwendung)).
@@ -8,7 +10,7 @@ Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.**
 
 Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner und erzeugt JSON-Dateien für zwei Zwecke — aus **zwei verschiedenen Quellen**: Raffinerie-Aufträge liest er aus deinen **Screenshots** des SETUP-Bildschirms, Baupläne dagegen aus den **`Game.log`-Dateien** deiner Star-Citizen-Installation (dafür braucht er keine Screenshots).
 
-- Repo & Downloads: <https://github.com/krt-profit/basetool-sc-extractor> — den gleichen Weg zum neuesten Release nimmt der Eintrag **„SC Extractor laden“** im Drei-Punkte-Menü (⋯) der Seite [Meine Blueprints](Persoenliches-Inventar#blueprints).
+- Repo & Downloads (archiviert): <https://github.com/krt-profit/basetool-sc-extractor>. Der Eintrag **„VerseKit laden“** im Drei-Punkte-Menü (⋯) der Seite [Meine Blueprints](Persoenliches-Inventar#blueprints) führt zum Nachfolger VerseKit.
 - Die Bildverarbeitung passiert **vollständig auf deinem Rechner**. Screenshots bzw. Bilddaten verlassen deine Maschine nie — nur das fertige JSON wird (wenn du es willst) übertragen.
 - **Eigenes Handbuch:** Installation, beide Workflows, Ollama-Einrichtung, Datenschutz und Fehlerbehebung stehen im [Handbuch des SC Extractors](https://github.com/krt-profit/basetool-sc-extractor/wiki). Warnt Windows Defender beim Download, erklärt dort die Seite [Virenwarnung & Echtheit prüfen](https://github.com/krt-profit/basetool-sc-extractor/wiki/Virenwarnung-und-Echtheit), warum das ein Fehlalarm ist und wie du deine Datei selbst überprüfst.
 
@@ -28,7 +30,7 @@ Du dokumentierst Raffinerie-Aufträge ohnehin per Screenshot? Daraus macht der E
 
 Auf der Seite **„Neuer Raffinerieauftrag"** gibt es den Knopf **„Aus Screenshot-Extract importieren (JSON)"**: Du wählst die vom Extractor erzeugte JSON-Datei aus, und das Formular wird direkt im Seitenkontext mit dem Entwurf gefüllt (kein Neuladen nötig). Was du vorher schon ins Formular getippt hattest, wird dabei **verworfen** — der Import ersetzt den Formularinhalt komplett.
 
-Direkt daneben steht der Knopf **„SC Extractor laden“**, der dich zum neuesten Release des Desktop-Tools auf GitHub führt — falls du es noch nicht hast. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Link gibt es auf [Meine Blueprints](Persoenliches-Inventar#blueprints), dort im Drei-Punkte-Menü (⋯) neben „Importieren".
+Direkt daneben steht der Knopf **„VerseKit laden“**, der dich zu [VerseKit](https://versekit.xharig.com/) führt, dem Nachfolger des Extractors. Er öffnet sich in einem neuen Tab, ein bereits vorausgefülltes Formular bleibt also stehen. Denselben Link gibt es auf [Meine Blueprints](Persoenliches-Inventar#blueprints), dort im Drei-Punkte-Menü (⋯) neben „Importieren".
 
 ### Prüfen vor dem Speichern
 
