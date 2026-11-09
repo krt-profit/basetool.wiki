@@ -76,7 +76,7 @@ Wichtige Eigenschaften:
 
 ### Wer ernennt die Leitung?
 
-Führungsränge werden auf der Seite **[Leitung](Leitung)** (Menü *Staffel* → *Org-Einheits-Bank* → Reiter *Leitung*) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:
+Führungsränge werden auf der Seite **[Leitung](Leitung)** (Menü *Staffel* → *Meine Einheit* → Reiter *Leitung*) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:
 
 - Die **Organisationsleitung** ernennt die **Bereichsleiter**.
 - Ein **Bereichsleiter** ernennt die **Staffel-** und **SK-Leiter** sowie die **Bereichskoordinatoren** und **-operatoren** seines Bereichs.
@@ -118,7 +118,7 @@ Die ausführliche, gegen den Code geprüfte Rechte-Matrix steht in [Rollen & Ber
 | Aufgabe | Ort | Wer |
 |---|---|---|
 | SK-Mitglieder verwalten | Seite „Leitung“, Tab „Mitglieder“ des SK | SK-Lead (eigenes SK) |
-| Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Reiter neben der Org-Einheits-Bank) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) |
+| Führungsränge vergeben (Bereichs-/Staffel-/SK-/Kommando-Leitung) | Seite „Leitung“ (Reiter neben der Bank meiner Einheit) | OL / Bereichsleiter / Staffelleiter (je Delegationsstufe) |
 
 ---
 

@@ -1,6 +1,6 @@
 # Leitung: Führungsränge vergeben
 
-Die Seite **Leitung** (Menü → *Staffel* → **Org-Einheits-Bank** → Reiter **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
+Die Seite **Leitung** (Menü → *Staffel* → **Meine Einheit** → Reiter **Leitung**) ist der zentrale Ort, an dem **Führungsränge vergeben** werden. Die Vergabe läuft entlang einer festen, nach unten delegierten Kette: Jede Leitungsebene darf genau die Stufe unter sich ernennen, und **niemand kann sich selbst befördern**.
 
 Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darunter liegt**:
 
