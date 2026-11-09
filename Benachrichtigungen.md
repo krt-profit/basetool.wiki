@@ -1,5 +1,7 @@
 # Benachrichtigungen
 
+> **Geplant, noch nicht verfügbar:** Für die abgestimmten Auftragsänderungen sind gezielte, zusammengefasste Hinweise vorgesehen; die vorhandenen Kanäle und Stummschaltungen bleiben maßgeblich. Die [freigegebene Auftrags-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-core.md) beschreibt die künftigen Anlässe. Diese Seite erklärt weiterhin das bisherige Benachrichtigungsverhalten.
+
 Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, Interesse an einem deiner Materialbörse-Angebote — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab: Es gibt **keine** Discord- und **keine** Browser-/Push-Benachrichtigungen, und zu Aufträgen, Einsätzen, Bank oder Materialbörse verschickt das Tool auch keine E-Mails. Eine kontobezogene E-Mail ist technisch eingebaut — die Freigabe bzw. Ablehnung deiner Registrierung —, sie ist derzeit aber **abgeschaltet**. Davon unabhängig kann dir die Anmeldung selbst (Keycloak) weiterhin E-Mails zur **E-Mail-Bestätigung** oder zum **Passwort-Zurücksetzen** schicken.
 
 Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).

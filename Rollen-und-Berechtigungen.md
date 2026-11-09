@@ -1,5 +1,7 @@
 # Rollen & Berechtigungen
 
+> **Geplant, noch nicht verfügbar:** Der abgestimmte gemeinsame Auftragszugriff und die aUEC-Rollen stehen in der [freigegebene Auftrags-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-core.md) und der [aUEC-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-auec.md). Lesesicht, Einheitsverantwortung und persönliche Geldaktionen bleiben unterschiedliche Rechte. Die folgende Übersicht beschreibt den bisherigen Funktionsstand, nicht bereits umgesetzte neue Berechtigungen.
+
 Das Basetool trennt Zugriffe sehr genau. Dieses Dokument erklärt das **Rollen- und Rechtekonzept** vollständig: die globalen Rollen, die kontextuellen Zusatz-Flags, die Bank-Rollen, die kaskadierende Bereichs-/Organisationsleitung und die Sonderfälle (SK-Lead, Discord-Wartezustand). Die in der Codebase verifizierte Vollmatrix mit allen Endpunkten liegt im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). **Bei Abweichungen zählt immer der Code.**
 
 ## Zwei Durchsetzungsebenen

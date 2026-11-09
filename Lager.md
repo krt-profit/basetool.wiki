@@ -1,5 +1,7 @@
 # Lager
 
+> **Geplant, noch nicht verfügbar:** Die [freigegebene Auftrags-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-core.md) und die [Spezifikation der Materialbeiträge](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-material-claims.md) beschreiben eine ausdrückliche Staffelzuordnung bei der normalen Auftrags-Bereitstellung und getrennte Kürzungen offener Zusagen. Daraus entsteht kein zweiter Liefer- oder Freigabeprozess. Die nachfolgenden Schritte beschreiben das bestehende Lager.
+
 Menü → *Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: du siehst die Bestände deiner Staffel oder deines Spezialkommandos (SK). Wer keiner Org-Einheit angehört, führt rein **persönliche** Einträge, die nur er selbst sieht.
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 50 Treffer (bei Orten 200); einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.

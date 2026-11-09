@@ -1,5 +1,7 @@
 # Warenaufträge (Aufträge)
 
+> **Geplant, noch nicht verfügbar:** Eine dritte Auftragsart für aUEC sowie gemeinsame Änderungen an Verantwortung, Staffel-Unterstützung und Auftraggebersicht sind abgestimmt. Maßgeblich sind die [freigegebene Auftrags-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-core.md), die [aUEC-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-auec.md) und die [Spezifikation der optionalen Bankanbindung](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-auec-bank.md). Die folgenden Bedienhinweise beschreiben den bisherigen Funktionsstand; sie bedeuten nicht, dass die geplanten Funktionen schon nutzbar sind.
+
 Menü → *Logistik* → **Aufträge** (Reiter **Aufträge**, **Materialbedarf**, **Blueprint-Verfügbarkeit**) — Warenaufträge bilden die Material- und Item-Beschaffung ab. Es gibt zwei Auftragsarten:
 
 - **Material-Auftrag** — konkrete Materialien mit Menge und Mindestqualität.

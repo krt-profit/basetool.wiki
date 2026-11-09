@@ -1,5 +1,7 @@
 # Blueprint-Verfügbarkeit
 
+> **Geplant, noch nicht verfügbar:** Die [freigegebene Auftrags-Spezifikation](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-core.md) erweitert den Kreis möglicher Auftragsverantwortlicher und die passende Bereichs-Auswertung. Die gesonderte Sicht auf persönliche Bauplan-Eigentümer bleibt geschützt; bloße Unterstützung ist keine Freigabe privater Baupläne. Die folgende Anleitung beschreibt den bisherigen Funktionsstand.
+
 Eine **Führungs-Übersicht**: welche Crafting-Baupläne sind innerhalb deiner beaufsichtigten Org-Einheiten verfügbar, und **wer** hat sie? Gedacht für die Planung („Wer kann das bauen?"), nicht als persönliche Liste — die führst du unter [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints). In der Sidebar liegt der Eintrag **„Blueprint-Verfügbarkeit"** in der Gruppe *Flotte & Logistik* — nur für die Rollen, die die Seite öffnen dürfen (siehe unten).
 
 ## So liest du die Übersicht

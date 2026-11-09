@@ -1,5 +1,7 @@
 # Kartellbank
 
+> **Geplant, noch nicht verfügbar:** aUEC-Aufträge sollen vollständig ohne Kartellbank funktionieren und passende Vorgänge optional mit der Bank verbinden. Bestehende Bankrechte und Freigaben werden dadurch nicht ersetzt. Die abgestimmte Grenze steht in der [Spezifikation der optionalen Bankanbindung](https://github.com/krt-profit/basetool/blob/main/docs/specs/orders-auec-bank.md); diese Seite beschreibt weiterhin den bisherigen Bankablauf.
+
 Die Kartellbank ist das interne Bankwesen des Basetools: ein eigener Bereich, in dem ein dediziertes Bankpersonal die Konten der Organisation verwaltet — für Staffeln, Spezialkommandos, Bereiche, das Kartell als Ganzes und die Bank selbst. Sie ist ein eigenständiges Hauptbuch und bewusst **unabhängig** von Saisons, Preislinien und den Profit-Flüssen aus Einsätzen, Operationen und Aufträgen.
 
 Es gibt **keine Konten für einzelne Spieler**. Weil aUEC in Star Citizen nur auf Spielerkonten existiert, führt die Bank zusätzlich eine **Halterverwahrung**: welcher Spieler wie viel Geld der Bank physisch hält. Der Bestand eines Halters ist eine **bankweite Gesamtgröße** und bewusst **von den einzelnen Konten entkoppelt** — das auf einem Konto verbuchte Geld und das, was ein Spieler physisch hält, werden parallel geführt und müssen pro Konto nicht übereinstimmen. Ein Halterbestand **darf ins Minus gehen**: ein Halter streckt notfalls eigenes Geld für eine Auszahlung vor und wird später per Umbuchung wieder ausgeglichen.
