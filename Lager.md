@@ -341,9 +341,8 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 ## Katalogdetails und zusammengeführte Artikel
 
 Name, Hersteller, Typ, Größe, Klasse und Masse eines Gegenstands kommen in erster Linie aus den
-Spieldateien (P4K-Katalog); das SC Wiki füllt nur Lücken. Auf deutschen Seiten steht der
-deutsche Name aus dem Spiel, wo es einen gibt, sonst der englische; gesucht wird weiter über den
-englischen Namen.
+Spieldateien (P4K-Katalog); das SC Wiki füllt nur Lücken. Angezeigt und gesucht wird der
+englische Name aus dem Spiel, auch auf deutschen Seiten.
 
 Die Item-Detailansicht zeigt den **Hersteller** mit seinem Logo (ohne hinterlegtes Logo sein
 Kürzel). Der Abschnitt **„Erhältlich bei"** nennt die Shops, deren Artikelliste in den Spieldateien

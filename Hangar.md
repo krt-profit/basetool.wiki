@@ -167,7 +167,7 @@ medizinische Stufe sowie Rumpf- und Schildstärke mit Quelle und Spielstand ange
 Inneninventar und Frachtkapazität sind getrennte Angaben; Kapazitäten stehen in SCU.
 Ein Katalogabgleich aktualisiert diese Angaben auch in einer geöffneten Hangaransicht.
 
-Schiffstypen und Hersteller tragen auf deutschen Seiten ihren deutschen Namen aus den
-Spieldateien, wo es einen gibt, sonst den englischen. In der Liste steht beim Schiff das Logo des
+Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus den Spieldateien,
+auch auf deutschen Seiten; die Schiffsbeschreibung steht ebenfalls auf Englisch. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
 dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**.

@@ -80,9 +80,9 @@ Verwandte Seiten: [Persönliches Inventar](Persoenliches-Inventar) · [Warenauft
 ## Zusätzliche Katalogangaben
 
 Name und Kategorie eines Rohstoffs kommen aus den Spieldateien (P4K-Katalog); die
-**Material-Kategorien** sind die Ressourcengruppen des Spiels. Auf deutschen Seiten zeigen Karten
-und Detailseite den deutschen Namen aus dem Spiel, wo es einen gibt, sonst den englischen; das
-Suchfeld „Material suchen..." sucht weiter über den englischen Namen.
+**Material-Kategorien** sind die Ressourcengruppen des Spiels. Karten und Detailseite zeigen auch
+auf deutschen Seiten den englischen Namen aus dem Spiel; das Suchfeld „Material suchen..." sucht
+ebenfalls über den englischen Namen.
 
 Die Material-Detailseite zeigt verfügbare Wiki-Angaben zu Abbau, Instabilität, Widerstand,
 Ladungsgrößen, Beschaffungsarten und Fundorten. Die Angaben tragen ihre Quelle; fehlende Werte
