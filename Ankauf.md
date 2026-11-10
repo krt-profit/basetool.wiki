@@ -55,6 +55,11 @@ Die Leitung einer Einheit sowie die Bereichs- und die Organisationsleitung könn
 
 ## Bericht
 
+Die CSV-Datei bewahrt auch Semikolons, Anführungszeichen und Zeilenumbrüche in Material- und
+Itemnamen. Importiere sie in deiner Tabellenkalkulation mit **UTF-8** und **Semikolon** als
+Trennzeichen; die Spalte **Eintrag** muss als **Text** eingelesen werden. Schalte die automatische
+Formelauswertung beim Import aus, damit etwa ein Name mit `=` am Anfang als Text erscheint.
+
 Unter **Bericht** siehst du für einen Zeitraum bis zu 36 Monaten je Monat, je Material und je Bedarf: Geschäfte, gekaufte Menge, bewilligtes Geld, Rückfluss, netto Ausgegebenes, Verluste und überfällige Abrechnungen, dazu den durchschnittlichen Preis gegenüber der UEX-Referenz. Als **CSV** (eine Zeile je Geschäft) und als **Forumtext** zum Kopieren. Es kommen weder Mitglieds- noch Partnernamen vor.
 
 ## Benachrichtigungen

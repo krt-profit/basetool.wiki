@@ -13,6 +13,10 @@ Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
 ## Blueprints
 
+Schlägt das gebündelte Hinzufügen fehl, bleiben das Fenster und deine vorgemerkte Auswahl offen.
+Du kannst die Auswahl prüfen und erneut hinzufügen. Die Tippsuche zeigt immer das Ergebnis der
+neuesten Suchanfrage, auch wenn eine ältere Antwort später eintrifft.
+
 Hier führst du deine **ingame freigeschalteten Crafting-Baupläne**: Tab **Blueprints** bzw. Menü → deine Nutzerzeile → *Persönlich* → **Meine Blueprints**.
 
 Oben im Seitenkopf stehen **„Importieren"** (JSON-Import), der Hauptknopf **„Blueprints hinzufügen"** und das Drei-Punkte-Menü (⋯ „Weitere Aktionen") mit **„VerseKit laden"** und **„Alle löschen …"**.
