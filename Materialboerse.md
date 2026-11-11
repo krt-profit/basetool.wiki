@@ -28,10 +28,10 @@ Du kannst also auch nur einen **Teil** des Bestands anbieten. Die angebotene Men
 
 ## Items anbieten
 
-Neben Materialien lassen sich auch **Items** (herstellbare Gegenstände, für die ein Bauplan existiert) anbieten — in zwei Varianten:
+Neben Materialien lassen sich auch **Items** anbieten — alles, was das [Lager](Lager) als Item bucht: Items mit Bauplan ebenso wie Waffen, Rüstung, Schiffskomponenten oder Loot ohne Bauplan. Kleinkram wie Magazine, Munition, Pens, Essen und Trinken gibt es nur, wenn ein Bauplan ihn herstellt. Es gibt zwei Varianten:
 
 - **Aus Item-Lagerbestand** (analog zu Material): Hast du das Item als [Item-Bestand im Lager](Lager#materialien--items-zwei-ansichten), gibst du eine Item-Lagerzeile genauso frei wie eine Materialzeile — über den Haken „Für Börse freigeben" im Lager oder über **„Angebot erstellen" → „Material anbieten"** mit dem Umschalter auf **Item**. Die angebotene **Stückzahl** ist an den Lagerbestand gekoppelt: höchstens so viel, wie die Zeile führt, und sie **schrumpft automatisch mit**, wenn du den Bestand ausbuchst oder umbuchst. Pro Item-Lagerzeile kann höchstens **ein** aktives Angebot laufen. Keine Qualität, kein Standort.
-- **Frei angeboten** (auf Zuruf herstellbar): Über **„Angebot erstellen" → „Item anbieten"** (Dialog „Item für die Börse freigeben") wählst du ein herstellbares Item aus dem Katalog und gibst eine **Menge (Stück)** frei an — ohne Lagerbezug, für „das kann ich dir craften". Hier sind mehrere Angebote desselben Items möglich.
+- **Frei angeboten** (ohne Lagerbezug): Über **„Angebot erstellen" → „Item anbieten"** (Dialog „Item für die Börse freigeben") wählst du ein Item aus dem Katalog und gibst eine **Menge (Stück)** frei an — etwa für „das kann ich dir craften" oder „das besorge ich dir". Die Auswahl zeigt alle Items, die das Lager bucht, alphabetisch. Hier sind mehrere Angebote desselben Items möglich.
 
 Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-weit sichtbar und verschieben keinen Bestand.
 
@@ -91,8 +91,8 @@ Ein **Gesuch** ist das Gegenstück zum Angebot: statt eigenen Bestand freizugebe
 ### Ein Gesuch einstellen
 
 1. Öffne den Tab **„Gesuche"**. Die Schaltfläche oben heißt jetzt **„Gesuch erstellen"**.
-2. Klick auf **„Gesuch erstellen"** und wähle **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein herstellbares Item). Es öffnet sich der Gesuch-Dialog.
-3. Wähle unter **„Was suchst du?"** mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten wählst du hier aus dem **gesamten Katalog** — nicht aus deinem Lager.
+2. Klick auf **„Gesuch erstellen"** und wähle **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein Item). Es öffnet sich der Gesuch-Dialog.
+3. Wähle unter **„Was suchst du?"** mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten aus dem Lager wählst du hier aus dem **Katalog** — nicht aus deinem Lager; bei Items stehen alle zur Wahl, die das Lager bucht.
 4. Gib die gewünschte **Menge** an — in **SCU** bzw. **Stück**, je nach Material- bzw. Item-Typ.
 5. Optional: eine **Mindestqualität** (0–1000). Diese kannst du sowohl bei Material- als auch bei Item-Gesuchen angeben — bei Items ist sie ein reiner Wunsch, da Items selbst keine Qualität tragen.
 6. Schreibe eine **Beschreibung** in **Markdown** (max. 20.000 Zeichen) — z. B. was du im Gegenzug bietest.
