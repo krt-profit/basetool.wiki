@@ -20,21 +20,35 @@ Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**
 
 ## Materialien & Items: zwei Ansichten
 
-Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Schiffskomponenten oder Waffen, die über einen **Bauplan herstellbar** sind. Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt).
+Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Waffen, Rüstung, Schiffskomponenten oder Loot, egal ob hergestellt, gekauft oder gefunden (welche genau, steht unter [Welche Items das Lager kennt](#welche-items-das-lager-kennt)). Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt).
 
 Für Items gilt:
 
 - **Keine Qualität** — Items haben keine Qualitätsdimension; gezählt wird immer in **ganzen Stück**.
 - **Typ, Größe und Grad auf einen Blick** — Eine Schiffskomponente zeigt neben ihrem Namen ihren **Typ** (z. B. „Schild", „Kühler", „Quantenantrieb") statt der allgemeinen Kategorie „Schiffskomponente" und daneben **Größe und Grad**, z. B. `FR-66 [SCHILD] [S1 · A]`. So unterscheidest du ein S1-Schild Grad A von einem S2-Schild Grad C, ohne etwas aufzuklappen. Das gilt in „Mein Lager", im globalen Lager und in der Item-Übersicht der Lagerverwaltung. Lackierungen, Flair und andere Gegenstände, die keine Komponente sind, zeigen weiter nur ihre Kategorie. Fehlt die Größe oder der Grad, steht nur der bekannte Wert da. Auf dem Smartphone rutschen die Kennzeichen unter den Namen.
 - **Klasse als farbiger Chip** — Hinter Größe und Grad steht die **Klasse** der Komponente: **Militär**, **Zivil**, **Industrie**, **Stealth** oder **Wettkampf**, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`. Jede Klasse hat ihre eigene Farbe, der Name steht aber immer dabei — du musst die Farben nicht auswendig kennen. Die Klasse stammt aus den Spieldateien (P4K-Katalog), fehlt sie dort, aus dem Star-Citizen-Wiki; kennt keine der beiden Quellen die Klasse einer Komponente oder nennt eine neue, die das Basetool noch nicht kennt, fehlt der Chip einfach.
-- **Einbuchen** über dieselbe Seite („Lagereintrag einbuchen"): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle herstellbaren Items (Katalog mit Bauplan); du suchst nach dem Namen, eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär", damit du gleichnamige Varianten auseinanderhältst. Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
+- **Einbuchen** über dieselbe Seite („Lagereintrag einbuchen"): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle Items, die das Lager kennt; du suchst nach dem Namen, eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär", damit du gleichnamige Varianten auseinanderhältst. Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge. **Auch hier steht an jedem Auftrag, wie viele Stück er noch braucht** — gezählt wird, was noch nicht übergeben wurde und wofür dem Auftrag auch noch nichts zugeordnet ist. Übergibst du bereits zugeordnete Stücke, ändert sich die Zahl deshalb nicht: Die Stücke wechseln nur von „zugeordnet“ zu „übergeben“. Eine Qualitätsangabe gibt es hier nicht, weil Item-Bestände keine Qualität tragen.
 - **Ausbuchen & Umbuchen** funktionieren wie bei Material (Verbrauch/Verkauf bzw. Ort/Nutzer/persönlich, inklusive „Herkunft der Menge" für Auftrags-Marken) — immer in ganzen Stück.
-- **Für Börse freigeben**: Wie Materialzeilen tragen Item-Bestandszeilen in „Mein Lager" den Haken **„Für Börse freigeben"** — er stellt den Eintrag als **bestandsgedecktes Item-Angebot** auf die [Materialbörse](Materialboerse) (Stückzahl an den Bestand gekoppelt, ohne Qualität, ohne Standort). Details unter [Items anbieten](Materialboerse#items-anbieten).
+- **Für Börse freigeben**: Wie Materialzeilen tragen Item-Bestandszeilen in „Mein Lager" den Haken **„Für Börse freigeben"** — er stellt den Eintrag als **bestandsgedecktes Item-Angebot** auf die [Materialbörse](Materialboerse) (Stückzahl an den Bestand gekoppelt, ohne Qualität, ohne Standort). Details unter [Items anbieten](Materialboerse#items-anbieten). Das geht vorerst nur für Items mit Bauplan; bei einem Item ohne Bauplan lehnt die Börse die Freigabe ab.
 - **Aus der Herstellung**: Beim Buchen einer [Herstellung](Warenauftraege#herstellung-erfassen-nur-item-auftrag) landen die produzierten Items direkt als Bestand im Lager (mit wählbarem Ort und Eigentümer) und sind standardmäßig dem Auftrag zugeordnet.
 - **Item-Detail**: Detailansicht pro Item — wer hat wie viele, an welchem Ort. Wie die Material-Detailseite blättert sie serverseitig durch alle Bestandszeilen (Seitengröße 50 / 100 / 200), sodass auch ein Item mit sehr vielen Einträgen vollständig erreichbar bleibt.
 
 Der Item-Filter der Items-Ansicht listet nur Items, die aktuell Bestand in deinem Sichtbereich haben — nicht den ganzen Katalog.
+
+### Welche Items das Lager kennt
+
+Einbuchen kannst du jedes Item, für das es einen **Bauplan** gibt — also alles, was ein [Warenauftrag](Warenauftraege) herstellen kann. Dazu kommen diese Items, auch ohne Bauplan, egal ob gekauft, gelootet oder geschenkt:
+
+- **FPS-Waffen** inklusive schwerer Waffen wie Railguns und Raketenwerfer, Messer und Multi-Tools
+- **Waffenaufsätze** wie Visiere, Schalldämpfer, Lampen und Laser
+- **Rüstung** — Helme, Torso, Arme, Beine, Rucksäcke und Undersuits — sowie **Jetpacks**
+- **Schiffskomponenten und Schiffswaffen**: Schilde, Kühler, Power Plants, Quantum- und Sprungantriebe, Radar, Kanonen, Raketenkapseln, Raketen- und Bombenschächte, Raketen, Torpedos, Bomben, Mining-Laser, Traktorstrahlen und Salvage-Köpfe
+- **Mining- und Salvage-Module** sowie **Mining-Gadgets**
+- **Lagerbehälter** wie die Stor\*All-Boxen
+- **Loot und Sammelobjekte** wie Artefakte, Orden, Barren oder Kreaturenteile
+
+Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile wie **Türme**. Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
 
 > **Abgrenzung zum [Persönlichen Inventar](Persoenliches-Inventar):** Lager-Items sind katalog-gebundener Bestand deiner Org-Einheit (mit Zuordnungen und Buchungsflüssen); das Persönliche Inventar bleibt deine private Freitext-Liste. Ein als „persönlich" markierter Lager-Item-Eintrag ist trotzdem ein Lager-Eintrag.
 

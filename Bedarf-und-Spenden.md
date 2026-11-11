@@ -20,6 +20,8 @@ Ein Bedarf nennt **ein Material oder ein Item**, die **Menge** (bei Stückware u
 
 Bei einem **Item** zeigen **Bedarf**, **Meine Spenden** und **Eingehende Spenden** neben dem Namen dieselben Chips wie das [Lager](Lager): eine Schiffskomponente ihren Typ, Größe und Grad sowie ihre Klasse, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`, jedes andere Item seine Kategorie. So ist klar, welche Variante gebraucht oder gespendet wird.
 
+Das **Item** wählst du beim Bedarf, beim Anmelden und beim Erfassen einer Spende über ein Suchfeld: Tippe den Namen, und die Liste zeigt die passenden Items — dieselben, die auch das [Lager](Lager#welche-items-das-lager-kennt) kennt. Mit dem Item-Feld leer wird nichts gespeichert; du bekommst den Hinweis „Wähle ein Item aus."
+
 Den **Auftrag** wählst du beim Anlegen oder Bearbeiten aus einer Liste der offenen und laufenden Aufträge deiner Einheit. Ist ein verknüpfter Auftrag inzwischen abgeschlossen, bleibt die Verknüpfung beim Bearbeiten erhalten.
 
 Ist ein Bedarf mit einem Auftrag verknüpft, sehen die Leitung und die Logistiker der Einheit unter dem Fortschritt, wie viel der Auftrag von diesem Material in dieser Qualität schon im Bestand hat, z. B. „Auftrag #42: 12,4 von 12,4 SCU im Bestand“. Reicht der Bestand für den Auftrag, erscheint **Auftrag gedeckt**. Das ist nur ein Hinweis: Bestand, der dem Auftrag per Umbuchung zugebucht wurde, zählt **nicht** als Spende und erhöht den Fortschritt des Bedarfs nicht. Ist das Material über den Auftrag schon da, senkst du die Menge des Bedarfs oder ziehst ihn zurück. Trage dafür keine Spende nach, sonst wird die Ware doppelt eingebucht.
