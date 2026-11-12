@@ -20,7 +20,7 @@ Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**
 
 ## Materialien & Items: zwei Ansichten
 
-Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Waffen, Rüstung, Schiffskomponenten oder Loot, egal ob hergestellt, gekauft oder gefunden (welche genau, steht unter [Welche Items das Lager kennt](#welche-items-das-lager-kennt)). Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt).
+Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Waffen, Rüstung, Schiffskomponenten oder Loot, egal ob hergestellt, gekauft oder gefunden (welche genau, steht unter [Welche Items das Lager kennt](#welche-items-das-lager-kennt)). Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt). Eine Gruppe oder einen Stapel klappst du per Klick auf die Zeile oder auf den Pfeil vor dem Namen auf und zu; mit der Tastatur erreichst du den Pfeil per Tab und klappst mit Enter oder der Leertaste.
 
 Für Items gilt:
 
@@ -194,7 +194,7 @@ In „Mein Lager" kannst du mehrere Einträge auf einmal bearbeiten, statt jeden
 
 So markierst du:
 
-1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material- bzw. Item-Zeile markierst du alle **aktuell geladenen** Einträge dieser Gruppe auf einmal.
+1. Setze die **Auswahlhaken** an den gewünschten Einträgen. Über den Haken in einer Material- bzw. Item-Zeile markierst du **alle** Einträge dieser Gruppe in der aktuellen (gefilterten) Ansicht auf einmal — auch in Stapeln, die du noch nicht geöffnet hast. Die Gruppe bleibt dabei zugeklappt; öffnest du sie später, sind ihre Einträge schon angehakt.
 2. Willst du die **gesamte Ansicht** erfassen, nutze **„Alle markieren"** in der Werkzeugleiste (in der Material- wie in der Items-Ansicht). Es markiert **jeden** Eintrag der aktuellen (gefilterten) Ansicht — auch in noch zugeklappten Stapeln und über die Seitenblätterung hinweg —, sodass du nicht erst jeden Stapel aufklappen und jeden Eintrag einzeln anhaken musst. Ein erneuter Klick (**„Auswahl aufheben"**) hebt die Auswahl wieder auf; änderst du danach einen Filter, wird die Auswahl zurückgesetzt.
 
 ### Sammel-Ausbuchung
