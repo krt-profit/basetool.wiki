@@ -38,7 +38,7 @@ Daneben die Karte **Auszahlung**: wie viele Teilnehmende schon ausgezahlt sind (
 Die **Beschreibung** steht darunter, nur lesend, hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt).
 
 ### Einsätze
-Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus, und zwar nur von jemandem, der die Operation bearbeiten darf; die Auswahl im Einsatz zeigt deshalb nur bearbeitbare Operationen ohne bestätigte Auszahlung. Eine bestehende Zuordnung bleibt beim Speichern anderer Einsatzdaten erhalten. Solange eine Auszahlung als bezahlt markiert ist, lässt sich die Zuordnung weder hinzufügen noch lösen.
+Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus, und zwar nur von jemandem, der die Operation bearbeiten darf; die Auswahl im Einsatz zeigt deshalb nur bearbeitbare Operationen ohne bestätigte Auszahlung. Eine bestehende Zuordnung bleibt beim Speichern anderer Einsatzdaten erhalten. Solange eine Auszahlung als bezahlt markiert ist, lässt sich die Zuordnung weder hinzufügen noch lösen. Außerhalb der Auszahlungsphase öffnet **„Einsatz hinzufügen"** die Einsatz-Erstellseite mit dieser Operation vorausgewählt, sofern du die Operation bearbeiten darfst.
 
 ### Auszahlung
 Die zentrale Abrechnungstabelle. Pro Teilnehmer:
