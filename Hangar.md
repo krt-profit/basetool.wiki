@@ -40,7 +40,7 @@ Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkop
 
 ## Einheit ändern
 
-Über das Personen-Symbol **„Einheit ändern"** einer Zeile buchst du ein eigenes Schiff nachträglich auf eine andere Org-Einheit um. Zur Wahl stehen **„Keine Einheit"** und alle Org-Einheiten, in denen du **direkt** Mitglied bist (Staffel, Spezialkommando, Bereich, Organisationsleitung). Nach dem Speichern zeigt die Zeile sofort die neue Einheit, und das Schiff erscheint im Tab „Org-Einheit" dieser Einheit; mit „Keine Einheit" verschwindet es dort wieder. Das ist z. B. nötig, wenn eine [verbundene Anwendung](Verbundene-Anwendungen) ein Schiff ohne Einheit angelegt hat, weil du mehreren Einheiten angehörst und sie keine gewählt hat.
+Über das Personen-Symbol **„Einheit ändern"** einer Zeile buchst du ein eigenes Schiff nachträglich auf eine andere Org-Einheit um. Zur Wahl steht **„Keine Einheit"**. Mit der Rolle `KRT Member` kannst du auch jede aktive Org-Einheit wählen, in der du direkt Mitglied bist (Staffel, Spezialkommando, Bereich, Organisationsleitung). Nach dem Speichern zeigt die Zeile sofort die neue Einheit, und das Schiff erscheint im Tab „Org-Einheit" dieser Einheit; mit „Keine Einheit" verschwindet es dort wieder. Das ist z. B. nötig, wenn eine [verbundene Anwendung](Verbundene-Anwendungen) ein Schiff ohne Einheit angelegt hat, weil du mehreren Einheiten angehörst und sie keine gewählt hat.
 
 Die Einheit wird getrennt vom übrigen Schiff gespeichert: Ändert jemand parallel Name, Ort oder Fitted-Status desselben Schiffs, gibt es **keinen** Konflikt. Nur zwei gleichzeitige Einheiten-Änderungen am selben Schiff melden einen Konflikt. Deine anderen geöffneten Hangar-Seiten aktualisieren sich ohne Reload.
 

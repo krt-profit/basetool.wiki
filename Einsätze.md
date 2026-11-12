@@ -10,6 +10,8 @@ Die Liste zeigt alle Einsätze, die du sehen darfst:
 - **Organisationsweite Einsätze** (nicht intern) — staffelübergreifend für **jedes Mitglied** sichtbar, auch aus anderen Org-Einheiten.
 - **Interne Einsätze** — nur für die **Mitglieder der Einheit des Einsatzes** (siehe [Sichtbarkeit: intern](#sichtbarkeit-intern)).
 
+Ein untergeordneter Einsatz erscheint in der Liste, Suche und Auswahl nur, wenn du auch alle übergeordneten Einsätze öffnen darfst. Das gilt auch für einen organisationsweiten Einsatz unter einem internen Einsatz.
+
 Einsätze gibt es nur nach der Anmeldung zu sehen (seit 06.09.2026). Was für Mitglieder untereinander ausgeblendet wird, steht unter [Was Mitglieder voneinander sehen](#was-mitglieder-voneinander-sehen).
 
 ### Filtern
@@ -26,7 +28,7 @@ Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **
 
 Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
 
-1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen) (die Auswahl zeigt nur Operationen, die du bearbeiten darfst; eine bestehende Zuordnung bleibt beim Speichern erhalten), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
+1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen) (die Auswahl zeigt bearbeitbare Operationen ohne bestätigte Auszahlung; eine bestehende Zuordnung bleibt beim Speichern anderer Einsatzdaten erhalten), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
 2. **Zeitplan** — Treffen Teamspeak, geplanter Start und geplantes Ende.
 3. **Sichtbarkeit** — der Schalter **Intern**. Er ist nur wählbar, wenn der Einsatz eine verantwortliche Einheit hat (siehe [Sichtbarkeit: intern](#sichtbarkeit-intern)).
 4. **Ziele** · optional — einzelne Ziele mit Klassifizierung Haupt-/Neben-/Nicht-Ziel.
@@ -98,7 +100,7 @@ Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Na
 - **Partyleiter** — ein bestehendes Mitglied **oder** ein freier Name (eine Person ohne Konto). Eindeutige Eingaben werden auf das Mitglied aufgelöst, unbekannte bleiben Freitext.
 - **Tatsächlicher Start / tatsächliches Ende** — neben den geplanten Zeiten trägst du im Stammdaten-Formular die **tatsächlichen** Start- und Endzeiten ein. Je Feld gibt es einen **„Jetzt"-Knopf**, der die aktuelle Uhrzeit übernimmt (er wird sofort gespeichert). Sobald ein **tatsächlicher Start** gesetzt ist, schaltet sich auf dem Crew-Board das **Ein-/Auschecken** frei; mit gesetztem **tatsächlichem Ende** werden die **Teilnahme-Anteile** für die Auszahlung endgültig.
 
-> Mehrere Einsätze klammert man über eine [Operation](Operationen) — dort läuft auch die gemeinsame **Auszahlung**.
+> Mehrere Einsätze klammert man über eine [Operation](Operationen). Dort läuft die gemeinsame **Auszahlung**. Eine bestätigte Auszahlung schützt die Zuordnung, die tatsächlichen Zeiten, die Teilnehmerdaten für die Berechnung und die Finanzen. Die Abrechnung lässt sich korrigieren, nachdem berechtigte Offiziere alle aktuellen Bezahlt-Markierungen zurückgenommen haben.
 
 ### Live-Aktualisierung
 Änderungen anderer Nutzer an einem Einsatz erscheinen **live, ohne die Seite neu zu laden**. Tritt jemand bei, wird die Crew umgestellt, ein Finanzeintrag erfasst oder eine Kern-/Termin-/Status-/Einsatzleiter-/Funk-/Ablauf-Änderung gemacht, aktualisiert sich die Ansicht auf allen anderen geöffneten Einsatz-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.

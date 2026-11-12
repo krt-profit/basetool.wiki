@@ -10,8 +10,9 @@ Das Geld kommt von der [Kartellbank](Kartellbank): Jede Zahlung ist ein ganz nor
 | --- | --- |
 | **Handelsbeauftragter** (bestellt, nicht abgelaufen) | Partner anlegen und pflegen, Geschäfte anlegen, Mittel anfordern, Lieferungen erfassen und abschließen, abrechnen — jeweils nur für deine **eigenen** Geschäfte |
 | **Ehemaliger HB** | deine laufenden Geschäfte lesen, zu Ende liefern und **abrechnen**; neue Geschäfte oder Mittel nicht |
-| **Leiter oder Logistiker der Einheit** | Geschäfte deiner Einheit lesen, **Lieferungen annehmen oder ablehnen**, den Ankauf für deine Einheit pausieren |
-| **Bereichsleiter oder Bereichskoordinator eines Ankauf-Bereichs, Organisationsleitung** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, global pausieren — **Bereichsoperatoren nicht** |
+| **Leiter oder Logistiker der Einheit** | Geschäfte deiner Einheit lesen, **Lieferungen annehmen oder ablehnen** |
+| **Leitung der Einheit** | Den Ankauf für deine Einheit pausieren und fortsetzen |
+| **Bereichsleiter oder Bereichskoordinator eines Ankauf-Bereichs, Organisationsleitung** | alle Geschäfte lesen, HB bestellen und widerrufen, Limits setzen, Partner pflegen, Geschäfte stornieren, den Ankauf global oder für einzelne Einheiten pausieren und fortsetzen — **Bereichsoperatoren nicht** |
 | **Bankmitarbeiter** | Geschäfte lesen (ohne Partner-Notizen) und die Anträge wie gewohnt bestätigen |
 
 ## Handelsbeauftragte
@@ -51,7 +52,7 @@ Die Abrechnung ist nach der eingestellten Frist **fällig**. Danach erscheint da
 
 ## Pause
 
-Die Leitung einer Einheit sowie die Bereichs- und die Organisationsleitung können den Ankauf **pausieren** — für die ganze Organisation oder eine Einheit, mit einem Grund (Vertrauensbedenken, Budget, Zwischenfall, sonstiges). Solange er pausiert ist, können keine Mittel angefordert werden; Lieferungen, Annahme und Abrechnung laufen weiter, damit kein Geld hängen bleibt. Die HB werden benachrichtigt, und die Geschäfte-Seite zeigt ein Banner.
+Die Leitung einer Einheit kann den Ankauf ihrer Einheit **pausieren und fortsetzen**. Die zuständigen Bereichsleiter und Bereichskoordinatoren sowie die Organisationsleitung können den Ankauf für einzelne Einheiten oder die ganze Organisation pausieren und fortsetzen. Beim Pausieren gibst du einen Grund an (Vertrauensbedenken, Budget, Zwischenfall, sonstiges). Solange er pausiert ist, können keine Mittel angefordert werden; Lieferungen, Annahme und Abrechnung laufen weiter, damit kein Geld hängen bleibt. Die HB werden benachrichtigt, und die Geschäfte-Seite zeigt ein Banner.
 
 ## Bericht
 

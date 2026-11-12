@@ -87,6 +87,10 @@ Wichtige Eigenschaften:
 - **OL-Mitglieder** dürfen einem Bereich angehören.
 - Ein Nutzer kann in **mehr als einem** Bereich Leitungsfunktion haben (die Reichweiten vereinigen sich).
 
+Wenn du als `KRT Member` deine erste aktive Mitgliedschaft erhältst, übernimmt diese Einheit
+deine gemeinsamen Lagereinträge ohne Einheit. Mitgliedschaften in deaktivierten Einheiten
+verhindern die Übernahme nicht.
+
 ### Wer ernennt die Leitung?
 
 Führungsränge werden auf der Seite **[Leitung](Leitung)** (Menü *Staffel* → *Meine Einheit* → Reiter *Leitung*) vergeben, entlang einer festen, nach unten delegierten Kette — niemand kann sich selbst befördern:

@@ -147,7 +147,7 @@ Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du d
 - **Qualität** — Qualitätswert (0–1000).
 - **Lagerort** — wohin das Material gebucht wird.
 - **Mitglied** — auf wessen Inventar die Buchung läuft. Ein **anderes** Mitglied auswählen dürfen nur Logistiker (sowie Offiziere); allen anderen zeigt das Feld unveränderlich den eigenen Namen. Sonst ließen sich beliebige Mengen in fremde Bestände buchen.
-- **Org-Einheit** — in welche Org-Einheit (Staffel oder SK) eingelagert wird; vorbelegt mit der Org-Einheit des Auftrags.
+- **Org-Einheit** — in welche aktive Einheit des gewählten Mitglieds eingelagert wird. Zur Auswahl stehen seine direkten Mitgliedschaften, solange es die Rolle `KRT Member` hat. Passt die aktive Org-Einheit, ist sie vorausgewählt. Andernfalls ist die einzige zulässige Einheit vorausgewählt, oder du triffst bei mehreren Einheiten die Wahl selbst.
 - **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
 - **Als persönlichen Eintrag einlagern** — bucht diese Zeile direkt in den **privaten** Bestand des gewählten Mitglieds statt ins geteilte Staffellager (siehe unten).
 - **Notiz (Optional)** — freier Hinweis, Zustand oder Kontext zum Lagereintrag.

@@ -171,11 +171,13 @@ Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
 
 Beim Umbuchen eines Eintrags öffnet sich ein Dialog, der Bestand **innerhalb** des Lagers verschiebt (nichts wird verbraucht). Über **Zielbestand**/**Menge** legst du wie beim Ausbuchen fest, wie viel umgebucht wird; die **Umbuchungsart** bestimmt die Richtung:
 
-- **Ort / Nutzer** — die Menge wandert an einen anderen **Ort** und/oder zu einem anderen **Nutzer**. Über das Feld **Ziel-Org-Einheit** wählst du, in welche Einheit des Ziel-Nutzers gebucht wird — zur Auswahl stehen alle seine Einheiten über alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung). Das Feld ist auf die aktuelle Einheit der Zeile vorbelegt, sodass die Menge ohne Änderung in ihrer bisherigen Einheit bleibt; es entfällt nur, wenn der Ziel-Nutzer keiner Einheit angehört. **Ort** und **Nutzer** sind auf die bisherigen Werte des Eintrags vorbelegt — mindestens eins von beiden musst du ändern. Lässt du beide stehen, bucht der Dialog nicht um, sondern meldet „Wähle einen anderen Nutzer oder Ort als den aktuellen." und bleibt offen.
+- **Ort / Nutzer** — die Menge wandert an einen anderen **Ort** und/oder zu einem anderen **Nutzer**. Über das Feld **Ziel-Org-Einheit** wählst du, in welche Einheit des Ziel-Nutzers gebucht wird — zur Auswahl stehen die aktiven Einheiten, denen das Zielmitglied direkt angehört. Das gilt mit der Rolle `KRT Member` für alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung). **Ort** und **Nutzer** sind auf die bisherigen Werte des Eintrags vorbelegt — mindestens eins von beiden musst du ändern. Lässt du beide stehen, bucht der Dialog nicht um, sondern meldet „Wähle einen anderen Nutzer oder Ort als den aktuellen." und bleibt offen.
 - **Persönlich ↔ Lager** — schaltet die Markierung „persönlich" um (nur in „Mein Lager"). Die Richtung ergibt sich aus dem Eintrag:
-  - Ein **persönlicher** Eintrag wird **ins gemeinsame Lager** umgebucht — die persönliche Markierung entfällt, die umgebuchte Menge gehört fortan zum gemeinsamen Bestand der gewählten Einheit. Über die **Ziel-Org-Einheit** wählst du diese aus allen deinen Einheiten über alle vier Ebenen (Staffel, Spezialkommando, Bereich, Organisationsleitung); das Feld ist auf die aktuelle Einheit vorbelegt. Nur wenn du keiner Einheit angehörst, entfällt es und der Eintrag bleibt ohne Einheit.
+  - Ein **persönlicher** Eintrag wird **ins gemeinsame Lager** umgebucht — die persönliche Markierung entfällt, die umgebuchte Menge gehört fortan zum gemeinsamen Bestand der gewählten Einheit. Über die **Ziel-Org-Einheit** wählst du diese aus deinen aktiven Einheiten.
   - Ein **geteilter** Eintrag wird **als persönlich** umgebucht — die Menge ist danach nur für dich sichtbar. Einträge, die einem [Warenauftrag](Warenauftraege) oder [Einsatz](Einsätze) zugeordnet sind, lassen sich nicht als persönlich umbuchen.
 - **Als Spende für einen Bedarf** — bucht **nichts** um, sondern öffnet den Spendendialog für diesen Eintrag (nur in „Mein Lager", wenn [Bedarf & Spenden](Bedarf-und-Spenden) aktiv ist und der Eintrag nicht als gestohlen markiert ist). Unter **Für Bedarf** wählst du einen offenen Bedarf, zu dem Material und Qualität passen; die Einheit ergibt sich dann aus dem Bedarf. Die Menge wird für die Spende vorgemerkt. Umgebucht wird erst, wenn die Einheit die Spende annimmt, und erst dann zählt sie für den Bedarf.
+
+Beim Umbuchen einer oder mehrerer Zeilen ist die **aktive Org-Einheit** vorausgewählt, wenn sie als Ziel infrage kommt. Gibt es nur ein zulässiges Ziel, ist dieses vorausgewählt. Bei mehreren Zielen ohne passende aktive Einheit wählst du über **„Bitte wählen"** selbst. Gibt es kein zulässiges Ziel, bleibt das Feld ausgeblendet.
 
 Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **Einheitslager** bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
 
@@ -231,9 +233,9 @@ Bucht **jemand anderes** deinen Bestand auf ein anderes Mitglied um — etwa ein
 
 Einen **eigenen persönlichen** Eintrag kannst du nachträglich einer anderen Einheit zuordnen — oder
 gar keiner. Das geht in „Mein Lager" über **„Einheit ändern"** in der Zeile des Eintrags oder für
-mehrere auf einmal über **„Einheit ändern"** im **„⋯"**-Menü der [Auswahlleiste](#die-auswahlleiste). Zur Auswahl stehen alle Einheiten, denen du
-direkt angehörst (Staffel, Spezialkommando, Bereich, Organisationsleitung), und **„Keine Einheit"**;
-vorbelegt ist die aktuelle Einheit des Eintrags.
+mehrere auf einmal über **„Einheit ändern"** im **„⋯"**-Menü der [Auswahlleiste](#die-auswahlleiste). Zur Auswahl steht **„Keine Einheit"**. Mit der Rolle `KRT Member` kannst du außerdem jede aktive
+Einheit wählen, der du direkt angehörst (Staffel, Spezialkommando, Bereich, Organisationsleitung).
+Die aktuelle Einheit des Eintrags ist vorausgewählt, sofern sie zur Auswahl steht.
 
 Die Einheit entscheidet, wer den Eintrag außer dir sieht: Mitglieder mit Bearbeitungsrecht in dieser
 Einheit können ihn dann sehen und ändern, **ohne Einheit siehst nur du ihn**. Der Dialog weist vor dem
@@ -270,6 +272,10 @@ wechselt.
   Verschiebung steht im Audit-Log des Lagers.
 
 ### Bearbeiten je Eintrag
+
+Du kannst eine neue Einsatzreservierung nur für einen Einsatz anlegen, den du sehen darfst.
+Eine bestehende Reservierung kannst du weiter ändern, entfernen oder wiederherstellen, auch wenn
+ihr Einsatz inzwischen als „Unbekannter Einsatz“ erscheint.
 
 Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeile bearbeiten — ohne Umweg über ein eigenes Formular:
 

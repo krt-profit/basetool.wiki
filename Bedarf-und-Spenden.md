@@ -32,6 +32,10 @@ Ein Bedarf ist **offen**, **pausiert**, **erfüllt** oder **zurückgezogen**. Er
 
 Sieht die Einheit auch einen **Ankauf** vor, trägt der Bedarf zusätzlich einen Grund und einen **Höchstpreis pro Einheit**. Diese Felder sehen nur die Leitung und die Logistiker der meldenden Einheit sowie die Bereichs- und Organisationsleitung; allen anderen zeigt die Seite sie gar nicht.
 
+Wird die Verantwortung für einen verknüpften Auftrag übertragen, bleibt der Auftrag am Bedarf
+sichtbar. Die Bestandsmeldung nennt die Einheit, die zum Zeitpunkt der Meldung für den Auftrag
+zuständig ist.
+
 ## Eine Spende anmelden
 
 1. In **Bedarf** bei einem offenen Bedarf **Spende anmelden** wählen — oder in **Meine Spenden** ohne Bedarf eine Einheit, ein Material und eine Menge angeben.

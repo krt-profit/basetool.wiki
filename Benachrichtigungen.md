@@ -2,7 +2,7 @@
 
 Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, Interesse an einem deiner Materialbörse-Angebote — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab: Es gibt **keine** Discord- und **keine** Browser-/Push-Benachrichtigungen, und zu Aufträgen, Einsätzen, Bank oder Materialbörse verschickt das Tool auch keine E-Mails. Eine kontobezogene E-Mail ist technisch eingebaut — die Freigabe bzw. Ablehnung deiner Registrierung —, sie ist derzeit aber **abgeschaltet**. Davon unabhängig kann dir die Anmeldung selbst (Keycloak) weiterhin E-Mails zur **E-Mail-Bestätigung** oder zum **Passwort-Zurücksetzen** schicken.
 
-Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Er zeigt alle deine Benachrichtigungen, egal welche Einheit unter „Aktive Org-Einheit" gewählt ist. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
+Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Er zeigt deine Benachrichtigungen unabhängig von der unter „Aktive Org-Einheit" gewählten Einheit. Meldungen mit Einheitsbezug zeigen ihre Einheit in der Glocke, im Posteingang und im Dashboard. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
 
 ## Die Glocke oben rechts
 
@@ -40,7 +40,8 @@ Ein Klick auf eine Benachrichtigung – in der Glocke oder auf der Übersichtsse
 - **Einträge in Listen:** Gehört der Eintrag zu einer Liste – eine Spende, ein Bedarf, ein Bankantrag, eine verbundene Anwendung –, öffnet sich die Liste, springt zu diesem Eintrag und hebt ihn farbig hervor. Steht der Eintrag dort nicht (mehr), etwa auf einer späteren Seite oder weil er schon erledigt ist, siehst du einfach die Liste.
 - **Materialbörse:** Interesse an deinem Angebot oder eine Lieferzusage zu deinem Gesuch öffnet die Materialbörse mit genau diesem Eintrag.
 - **Neuer Tab:** Mit Strg-/Cmd-Klick oder mittlerer Maustaste öffnest du die Stelle in einem neuen Tab; die Benachrichtigung wird trotzdem als gelesen markiert. Nur „In neuem Tab öffnen" über das Rechtsklick-Menü lässt sie ungelesen.
-- **Ohne Link:** Manche Benachrichtigungen haben kein Ziel, etwa wenn ein Einsatz gelöscht wurde oder du die Seite dazu nicht öffnen darfst. Sie lassen sich wie bisher von Hand als gelesen markieren.
+- **Andere Einheit:** Zeigt eine Meldung auf einen Eintrag einer anderen Einheit, weist sie darauf hin, dass du bei Bedarf diese Einheit im Einheitenwechsler auswählen kannst.
+- **Ohne Link:** Manche Benachrichtigungen haben kein Ziel, etwa wenn ein Einsatz gelöscht wurde oder du die Seite dazu nicht öffnen darfst. Sie lassen sich von Hand als gelesen markieren.
 
 ### Automatisches Aufräumen
 
@@ -127,7 +128,9 @@ Manche Benachrichtigungen fordern zum Handeln auf. Ist die Sache erledigt, entfe
 - **Einsatz-Erinnerung, Check-in offen, Einsatz nie beendet** — sobald der Einsatz abgesagt, gelöscht oder (beim Check-in bzw. bei „nie beendet“) die Endzeit eingetragen ist; Hinweise zu einem Mitglied verschwinden, wenn es entfernt wird.
 - **Operation abgeschlossen** — sobald die letzte Auszahlung ausgezahlt ist.
 
-> **Hinweis zu Einheits-Meldungen:** Meldungen an die Leitung, die Leads, Logistiker und Einsatzleiter einer Einheit, an alle Inhaber eines Leitungspostens sowie an Kontoverantwortliche erreichen dich nur, solange du die Rolle „KRT Member“ hast; ein neuer Posten wirkt sofort. Meldungen an die berechtigten Bankmitarbeiter eines Kontos erreichen dich nur mit der Rolle „Bank Employee“.
+> **Hinweis zu Einheits-Meldungen:** Meldungen an die Leitung, die Leads, Logistiker und Einsatzleiter einer Einheit, an alle Inhaber eines Leitungspostens sowie an Kontoverantwortliche erhältst du über diese Funktion mit der Rolle „KRT Member“. Meldungen über eine Berechtigung auf ein Bankkonto setzen die Rolle „Bank Employee“ oder eine darüberliegende Bankberechtigung voraus. Verlierst du deine letzte Berechtigung für eine solche Meldung, verschwindet sie aus deinem Posteingang.
+
+Einsatzmeldungen für Teilnehmende erhältst du nur, solange du den Einsatz und alle übergeordneten Einsätze öffnen darfst. Wenn ein Einsatz intern wird oder die Einheit wechselt, gelten deine aktuellen Berechtigungen auch für Erinnerungen.
 
 ## Benachrichtigungen abbestellen
 

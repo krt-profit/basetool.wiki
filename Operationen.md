@@ -38,7 +38,7 @@ Daneben die Karte **Auszahlung**: wie viele Teilnehmende schon ausgezahlt sind (
 Die **Beschreibung** steht darunter, nur lesend, hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt).
 
 ### Einsätze
-Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus, und zwar nur von jemandem, der die Operation bearbeiten darf; die Auswahl im Einsatz zeigt deshalb nur solche Operationen. Eine bestehende Zuordnung bleibt beim Speichern erhalten, und lösen lässt sie sich immer. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
+Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus, und zwar nur von jemandem, der die Operation bearbeiten darf; die Auswahl im Einsatz zeigt deshalb nur bearbeitbare Operationen ohne bestätigte Auszahlung. Eine bestehende Zuordnung bleibt beim Speichern anderer Einsatzdaten erhalten. Solange eine Auszahlung als bezahlt markiert ist, lässt sich die Zuordnung weder hinzufügen noch lösen.
 
 ### Auszahlung
 Die zentrale Abrechnungstabelle. Pro Teilnehmer:
@@ -53,7 +53,7 @@ Die letzte Zeile **„Summe"** zeigt den gesamten Auszahlungsbetrag, darunter **
 
 > **Vorläufige Werte:** Solange nicht alle verknüpften Einsätze eine *tatsächliche* Start- und Endzeit haben, sind die Anteile vorläufig — ein Hinweis über der Tabelle sagt das.
 
-> **Asymmetrie beim „Bezahlt"-Status:** Jeder **Einsatz-Manager** darf eine Auszahlung als **bezahlt markieren** — aber ein bestätigtes „bezahlt" wieder **zurückzunehmen** dürfen nur **Offiziere**. Das verhindert versehentliches Zurücksetzen.
+> **Auszahlung korrigieren:** Sobald jemand die erste Auszahlung als **bezahlt** markiert, bleiben die Einsatzzuordnungen und die Daten für die Abrechnung fest. Dazu gehören tatsächliche Einsatz- und Teilnahmezeiten, Auszahlungsarten, Finanzeinträge und die Beträge verknüpfter Raffinerieaufträge. Die Überweisungsgebühr bleibt für diese Abrechnung gleich. Sind Korrekturen nötig, müssen berechtigte Offiziere zuerst alle aktuellen **Bezahlt**-Markierungen zurücknehmen. Einsatz-Manager können Auszahlungen als bezahlt markieren. Gibt es zu einer bestätigten Auszahlung keine aktuelle Teilnehmerzeile mehr, sehen berechtigte Offiziere die Markierung getrennt im Auszahlungstab. Sie können sie dort ohne Anzeige des früheren Teilnehmers zurücknehmen.
 
 ### Finanzen
 Je verknüpftem Einsatz eine aufklappbare Zeile mit seinem Ergebnis; aufgeklappt zeigt sie dessen Einnahmen/Ausgaben, auch verknüpfte [Raffinerieaufträge](Raffinerie) als Ausgabe. Die Summen (Gesamtergebnis, Davon gespendet) stehen in den Kennzahlen oben. Den Finanzen-Tab sieht nur, wer die Operation über die eigene Org-Einheit (oder als Leitungs-Operation ohne Org-Einheit) sieht — nicht, wer sie nur über eine Teilnahme sieht (siehe [Sichtbarkeit](#sichtbarkeit-wer-sieht-eine-operation)).
