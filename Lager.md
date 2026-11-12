@@ -46,6 +46,7 @@ Einbuchen kannst du jedes Item, für das es einen **Bauplan** gibt — also alle
 - **Schiffskomponenten und Schiffswaffen**: Schilde, Kühler, Power Plants, Quantum- und Sprungantriebe, Radar, Kanonen, Raketenkapseln, Raketen- und Bombenschächte, Raketen, Torpedos, Bomben, Mining-Laser, Traktorstrahlen und Salvage-Köpfe
 - **Mining- und Salvage-Module** sowie **Mining-Gadgets**
 - **Lagerbehälter** wie die Stor\*All-Boxen
+- **Comp-Boards und Zugangskarten** wie die Comp-Boards DCHS-01 bis DCHS-07, Server Blades, Passcode Disks, Keycards und Datenlaufwerke
 - **Loot und Sammelobjekte** wie Artefakte, Orden, Barren oder Kreaturenteile
 
 Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile wie **Türme**. Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
