@@ -8,15 +8,15 @@ Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); 
 
 ## Zwei Reiter und eine Umschaltung
 
-Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**](#mindestbestände). Im Reiter „Lager" schaltest du oben mit einem Umschalter zwischen drei Sichten um. „Mein Lager" und „Globales Lager" sind keine eigenen Seiten mehr; alte Lesezeichen (`/inventory/my`, `/inventory/all`) führen auf den Reiter mit der passenden Auswahl, und ein Filter in der Adresse bleibt erhalten. Auch der [Schnellzugriff](Schnellzugriff) öffnet sie so.
+Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**](#mindestbestände). Im Reiter „Lager" schaltest du oben mit einem Umschalter zwischen drei Sichten um. „Mein Lager" und „Einheitslager" sind keine eigenen Seiten mehr; alte Lesezeichen (`/inventory/my`, `/inventory/all`) führen auf den Reiter mit der passenden Auswahl, und ein Filter in der Adresse bleibt erhalten. Auch der [Schnellzugriff](Schnellzugriff) öffnet sie so.
 
 | Sicht | Auswahl im Umschalter | Was sie zeigt |
 |---|---|---|
 | **Aggregiertes Staffellager** | Übersicht (Standard) | Pro Material eine Zeile mit durchschnittlicher und maximaler Qualität sowie Gesamtmenge, gebündelt über alle Lager-Standorte der Org-Einheit. Die Spalte **„Max. Qualität"** zeigt die höchste für das Material vorhandene Qualität. |
 | **Mein Lager** | „Mein Lager" | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
-| **Globales Lager** | „Globales Lager" | Detail-Sicht aller Bestände der Org-Einheit — wer hat was, an welchem Ort, in welcher Menge und Qualität. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
+| **Einheitslager** | „Einheitslager" | Der gemeinsame (nicht persönliche) Bestand der Einheiten, in denen du Mitglied bist — bist du Logistiker einer übergeordneten Einheit, auch der Einheiten darunter: wer hat was, an welchem Ort, in welcher Menge und Qualität. Persönliche Einträge anderer Mitglieder und den Bestand fremder Einheiten siehst du hier nicht. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
 
-**So sind „Mein Lager" und „Globales Lager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im globalen Lager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
+**So sind „Mein Lager" und „Einheitslager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im Einheitslager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
 
 ## Materialien & Items: zwei Ansichten
 
@@ -25,7 +25,7 @@ Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in S
 Für Items gilt:
 
 - **Keine Qualität** — Items haben keine Qualitätsdimension; gezählt wird immer in **ganzen Stück**.
-- **Typ, Größe und Grad auf einen Blick** — Eine Schiffskomponente zeigt neben ihrem Namen ihren **Typ** (z. B. „Schild", „Kühler", „Quantenantrieb") statt der allgemeinen Kategorie „Schiffskomponente" und daneben **Größe und Grad**, z. B. `FR-66 [SCHILD] [S1 · A]`. So unterscheidest du ein S1-Schild Grad A von einem S2-Schild Grad C, ohne etwas aufzuklappen. Das gilt in „Mein Lager", im globalen Lager und in der Item-Übersicht der Lagerverwaltung. Lackierungen, Flair und andere Gegenstände, die keine Komponente sind, zeigen weiter nur ihre Kategorie. Fehlt die Größe oder der Grad, steht nur der bekannte Wert da. Auf dem Smartphone rutschen die Kennzeichen unter den Namen.
+- **Typ, Größe und Grad auf einen Blick** — Eine Schiffskomponente zeigt neben ihrem Namen ihren **Typ** (z. B. „Schild", „Kühler", „Quantenantrieb") statt der allgemeinen Kategorie „Schiffskomponente" und daneben **Größe und Grad**, z. B. `FR-66 [SCHILD] [S1 · A]`. So unterscheidest du ein S1-Schild Grad A von einem S2-Schild Grad C, ohne etwas aufzuklappen. Das gilt in „Mein Lager", im Einheitslager und in der Item-Übersicht der Lagerverwaltung. Lackierungen, Flair und andere Gegenstände, die keine Komponente sind, zeigen weiter nur ihre Kategorie. Fehlt die Größe oder der Grad, steht nur der bekannte Wert da. Auf dem Smartphone rutschen die Kennzeichen unter den Namen.
 - **Klasse als farbiger Chip** — Hinter Größe und Grad steht die **Klasse** der Komponente: **Militär**, **Zivil**, **Industrie**, **Stealth** oder **Wettkampf**, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`. Jede Klasse hat ihre eigene Farbe, der Name steht aber immer dabei — du musst die Farben nicht auswendig kennen. Die Klasse stammt aus den Spieldateien (P4K-Katalog), fehlt sie dort, aus dem Star-Citizen-Wiki; kennt keine der beiden Quellen die Klasse einer Komponente oder nennt eine neue, die das Basetool noch nicht kennt, fehlt der Chip einfach.
 - **Einbuchen** über dieselbe Seite („Lagereintrag einbuchen"): oben zwischen **Material** und **Item** umschalten. Die Item-Auswahl ist ein Suchfeld über alle Items, die das Lager kennt; du suchst nach dem Namen, eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär", damit du gleichnamige Varianten auseinanderhältst. Gleichartige Item-Bestände (gleiches Item, Ort, Besitzer) werden beim Buchen automatisch zusammengeführt — wie Stück-Materialien, ohne Merge-Option.
 - **Zuordnungen nur zu Item-Aufträgen**: Ein Item-Eintrag lässt sich ausschließlich [Warenaufträgen](Warenauftraege) vom Typ *Item* zuordnen, die genau dieses Item bestellen — nie Einsätzen. Der Auftrags-Picker zeigt entsprechend nur passende Aufträge. **Auch hier steht an jedem Auftrag, wie viele Stück er noch braucht** — gezählt wird, was noch nicht übergeben wurde und wofür dem Auftrag auch noch nichts zugeordnet ist. Übergibst du bereits zugeordnete Stücke, ändert sich die Zahl deshalb nicht: Die Stücke wechseln nur von „zugeordnet“ zu „übergeben“. Eine Qualitätsangabe gibt es hier nicht, weil Item-Bestände keine Qualität tragen.
@@ -55,7 +55,7 @@ Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-
 
 ### Stapel, Einträge & Zusammenführung
 
-In den Sichten „Mein Lager" und „Globales Lager" werden Einträge, die in Material, Ort, Qualität und Besitzer übereinstimmen, für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
+In den Sichten „Mein Lager" und „Einheitslager" werden Einträge, die in Material, Ort, Qualität und Besitzer übereinstimmen, für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
 
 **Zusammenführen (Merge):** Beim Einbuchen und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort, Besitzer, Org-Einheit, „persönlich" und „gestohlen" übereinstimmen — ihre Mengen werden summiert, ihre Notizen vereint, und ihre **Auftrags- und Einsatz-Zuordnungen** werden übernommen und je Auftrag bzw. Einsatz addiert. Die Zuordnungen müssen dafür also nicht gleich sein. Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Option **„Mit vorhandenem Bestand zusammenführen"** anhakst. Beim **Einbuchen** erscheint diese Option nur, wenn es so einen Eintrag schon gibt — sonst gäbe es nichts zusammenzuführen. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie zusammengeführt — sein Angebot soll unverändert bleiben.
 
@@ -91,9 +91,9 @@ In „Mein Lager" steht direkt in der Werkzeugleiste der Umschalter **„Alle ·
 
 ### Filter „Standort"
 
-Beide Lager-Seiten — „Mein Lager" und das globale Lager — lassen sich in **beiden** Ansichten (Material und Items) auf einzelne **Standorte** einschränken. Damit beantwortest du die Frage „was liegt eigentlich noch auf dieser Station, und lohnt der Weg?", ohne jede Material-Gruppe aufklappen zu müssen.
+Beide Lager-Seiten — „Mein Lager" und das Einheitslager — lassen sich in **beiden** Ansichten (Material und Items) auf einzelne **Standorte** einschränken. Damit beantwortest du die Frage „was liegt eigentlich noch auf dieser Station, und lohnt der Weg?", ohne jede Material-Gruppe aufklappen zu müssen.
 
-Zur Auswahl stehen **nur Standorte, an denen aktuell Bestand liegt** — in „Mein Lager" dein eigener, im globalen Lager der deiner Org-Einheit sichtbare. Der vollständige Standort-Katalog des Universums taucht hier bewusst nicht auf. Auch bei aktivem Standort-Filter bleiben die übrigen Standorte in der Auswahlliste stehen, du kommst also jederzeit wieder heraus.
+Zur Auswahl stehen **nur Standorte, an denen aktuell Bestand liegt** — in „Mein Lager" dein eigener, im Einheitslager der Bestand deiner Einheiten. Der vollständige Standort-Katalog des Universums taucht hier bewusst nicht auf. Auch bei aktivem Standort-Filter bleiben die übrigen Standorte in der Auswahlliste stehen, du kommst also jederzeit wieder heraus.
 
 Der Filter lässt sich mit allen anderen kombinieren, ist über die URL teilbar — und **„Alle markieren" erfasst genau den gefilterten Bestand**, also nur Einträge an den gewählten Standorten.
 
@@ -111,7 +111,7 @@ Wie beim Standort stehen **nur Werte zur Auswahl, die in deinem sichtbaren Besta
 
 ### Was gemerkt wird
 
-Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item, Kategorie, Komponententyp, Größe, Grad, Klasse, „Gestohlen" sowie „Alle · Persönlich · Gemeinsam") werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / globales Lager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
+Alle Lager-Filter (Material, Standort, Mindest-Qualität, Auftrag, Einsatz, Item, Kategorie, Komponententyp, Größe, Grad, Klasse, „Gestohlen" sowie „Alle · Persönlich · Gemeinsam") werden **pro Browser gemerkt** — getrennt je Ansicht (Material/Items) und je Seite („Mein Lager" / Einheitslager) — und beim nächsten Öffnen automatisch wiederhergestellt. Eine über die URL geteilte Filteransicht hat weiterhin Vorrang vor der gemerkten Auswahl.
 
 Bei den **Mehrfachfiltern** steht im Feld **„Alle"**, wenn keine oder alle Einträge angehakt sind,
 bei genau einem Eintrag dessen Name, sonst **„N ausgewählt"** — in „Mein Lager" und im globalen
@@ -123,7 +123,7 @@ Tiefe Material-Ansicht: alle einzelnen Bestandszeilen eines Materials in deinem 
 
 Die Liste **blättert serverseitig**: Über die Seitensteuerung am unteren Rand wechselst du die Seite und stellst die Seitengröße ein (50 / 100 / 200 Zeilen). So bleibt auch ein Material mit sehr vielen Einträgen vollständig durchblätterbar — keine Zeile wird stillschweigend abgeschnitten. Ändert jemand parallel den Bestand, aktualisiert sich die angezeigte Seite automatisch.
 
-> **Zuordnung von Beständen** zu [Warenaufträgen](Warenauftraege) und [Einsätzen](Einsätze) erfolgt nicht auf dieser Übersicht, sondern über die Mengen-Marken der Stapel-Einträge in **Mein Lager** bzw. **Globales Lager**.
+> **Zuordnung von Beständen** zu [Warenaufträgen](Warenauftraege) und [Einsätzen](Einsätze) erfolgt nicht auf dieser Übersicht, sondern über die Mengen-Marken der Stapel-Einträge in **Mein Lager** bzw. **Einheitslager**.
 
 ## Einträge anlegen / ein- & ausbuchen
 
@@ -138,15 +138,15 @@ Eigene Einträge bearbeitet ihr Besitzer selbst; fremde Einträge der Org-Einhei
 
 Je nach Weg ins Einbuchen-Formular hast du eine von zwei Zusatzoptionen:
 
-- **Nutzer zuordnen** — buchst du in das **globale Lager** ein, kannst du den Eintrag über das Feld „Nutzer zuordnen" gleich einem anderen Mitglied als Besitzer geben. Lässt du es auf **„Eigener Eintrag"**, gehört der Eintrag dir. Praktisch, wenn du für jemand anderen einlagerst.
-- **Persönlicher Eintrag** — buchst du über **„Mein Lager"** ein, kannst du den Eintrag über diesen Haken als persönlich kennzeichnen. Ein persönlicher Eintrag ist nur für dich sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken wird der Eintrag als geteilter Beitrag ins Staffellager geführt.
+- **Nutzer zuordnen** — buchst du in das **Einheitslager** ein, kannst du den Eintrag über das Feld „Nutzer zuordnen" gleich einem anderen Mitglied als Besitzer geben. Lässt du es auf **„Eigener Eintrag"**, gehört der Eintrag dir. Praktisch, wenn du für jemand anderen einlagerst.
+- **Persönlicher Eintrag** — buchst du über **„Mein Lager"** ein, kannst du den Eintrag über diesen Haken als persönlich kennzeichnen. Ein persönlicher Eintrag ist nur für dich sichtbar und taucht **nicht** im Einheitslager auf. Ohne den Haken wird der Eintrag als geteilter Beitrag ins Staffellager geführt.
 
 Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint genau die, die zum gewählten Weg passt.
 
 ### Beim Einbuchen: was gilt, wenn du nichts auswählst
 
 - **Nutzer zuordnen** leer („Eigener Eintrag") — der Eintrag gehört dir.
-- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus dem Menü darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Globalen Lager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
+- **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus dem Menü darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Einheitslager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
 - **Aufträge / Einsätze** leer — der Bestand ist frei und keinem Auftrag oder Einsatz vorgemerkt. Bei **genau einer** Zeile ohne Menge geht die ganze Menge an diesen Auftrag bzw. Einsatz. Bei **mehreren** Zeilen braucht jede eine Menge: Fehlt eine, markiert das Formular das Feld rot, zeigt „Bei mehreren Zuordnungen braucht jede eine Menge." und bucht erst, wenn du sie einträgst. Eine Zeile auf „Kein Auftrag" bzw. „Kein Einsatz" wird nicht gespeichert. Was nicht verteilt ist, bleibt frei.
 - **Zu viel verteilt** — übersteigt die Summe einer Spalte die Menge, zeigt das Formular „Zuordnung übersteigt die Menge", und das Tool lehnt die ganze Buchung ab. Derselbe Auftrag oder Einsatz darf je Buchung nur einmal vorkommen.
 - **Persönlich** — blendet beide Zuordnungsblöcke aus und leert sie; ein persönlicher Eintrag ist nie vorgemerkt.
@@ -177,7 +177,7 @@ Beim Umbuchen eines Eintrags öffnet sich ein Dialog, der Bestand **innerhalb** 
   - Ein **geteilter** Eintrag wird **als persönlich** umgebucht — die Menge ist danach nur für dich sichtbar. Einträge, die einem [Warenauftrag](Warenauftraege) oder [Einsatz](Einsätze) zugeordnet sind, lassen sich nicht als persönlich umbuchen.
 - **Als Spende für einen Bedarf** — bucht **nichts** um, sondern öffnet den Spendendialog für diesen Eintrag (nur in „Mein Lager", wenn [Bedarf & Spenden](Bedarf-und-Spenden) aktiv ist und der Eintrag nicht als gestohlen markiert ist). Unter **Für Bedarf** wählst du einen offenen Bedarf, zu dem Material und Qualität passen; die Einheit ergibt sich dann aus dem Bedarf. Die Menge wird für die Spende vorgemerkt. Umgebucht wird erst, wenn die Einheit die Spende annimmt, und erst dann zählt sie für den Bedarf.
 
-Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **globalen Lager** bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
+Bei einer Teilmenge bleibt der ursprüngliche Eintrag mit dem Rest erhalten, sonst wird er vollständig verschoben; die umgebuchte Menge entsteht immer als **neuer** Eintrag. Im **Einheitslager** bietet „Umbuchen" nur die Richtung **Ort / Nutzer** — die Persönlich↔Lager-Umbuchung gibt es nur in „Mein Lager".
 
 Auch beim Umbuchen an einen anderen **Ort / Nutzer** erscheint der **Herkunft**-Abschnitt (wie beim Ausbuchen): Du wählst, von welchen Auftrags- und Einsatz-Marken die verschobene Menge abgezogen wird — und die verschobene Menge **nimmt diese Marken mit**, d. h. der neue Eintrag bleibt für die abgezogene Menge denselben Aufträgen/Einsätzen zugeordnet. Weist du nichts zu, wird alles vom nicht zugewiesenen Rest verschoben (der neue Eintrag trägt dann keine Marken). Auch hier gilt die Vorbefüllung: Hängt der Eintrag an genau einem Einsatz bzw. genau einem Auftrag und bleibt kein Rest, steht die umzubuchende Menge bereits im Feld und du kannst direkt umbuchen.
 
@@ -252,7 +252,7 @@ Bestätigen darauf hin.
 
 Gehört ein Mitglied mehreren Einheiten an — etwa einer Staffel und einem Spezialkommando —, kann
 es in beiden gemeinsamen Lagern Bestand halten. Bist du **in beiden Einheiten Logistiker**, kannst
-du einen gemeinsamen Eintrag im Globalen Lager über **„Pool wechseln"** in der Zeile des Eintrags
+du einen gemeinsamen Eintrag im Einheitslager über **„Pool wechseln"** in der Zeile des Eintrags
 in das Lager der anderen Einheit verschieben. Inhaber und Ort bleiben gleich, nur die Einheit
 wechselt.
 
@@ -280,7 +280,7 @@ Klappst du einen Stapel auf, kannst du jeden Einzeleintrag direkt in seiner Zeil
 - **Einheit ändern** — nur bei deinen eigenen persönlichen Einträgen in „Mein Lager"; siehe [Einheit eines persönlichen Eintrags ändern](#einheit-eines-persönlichen-eintrags-ändern).
 - **Für Börse freigeben** — der Haken „Für Börse" stellt den Eintrag auf die [Materialbörse](Materialboerse) (öffnet den Bemerkung-Dialog); der Status daneben zeigt „Auf Börse" oder „privat". Der Haken sitzt an **Material- und Item-Einträgen**: bei einem Item entsteht ein bestandsgedecktes Item-Angebot (ohne Qualität), sonst ein Material-Angebot. Der **Standort** wird dabei nie an die Börse übertragen.
 
-Im **globalen Lager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
+Im **Einheitslager** sind Auftrags- und Einsatz-Zuordnung sowie Notiz und Ausbuchen für Mitglieder ohne Schreibrechte schreibgeschützt — sie sehen die Zuordnung nur als Text. Änderungen wirken sofort und werden live in der Liste übernommen.
 
 ## Mengen: SCU oder Stück
 

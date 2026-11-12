@@ -156,7 +156,7 @@ Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du d
 
 ### Persönlich einlagern
 
-Setzt du bei einer Zeile den Haken **„Als persönlichen Eintrag einlagern"**, landet diese Menge als **persönlicher** Lagereintrag beim gewählten Mitglied — genau wie beim Einbuchen über [Mein Lager](Lager). Der Eintrag ist nur für den Besitzer sichtbar und taucht **nicht** im globalen Lager der Org-Einheit auf. Ohne den Haken bleibt es wie bisher ein geteilter Beitrag ins Staffellager.
+Setzt du bei einer Zeile den Haken **„Als persönlichen Eintrag einlagern"**, landet diese Menge als **persönlicher** Lagereintrag beim gewählten Mitglied — genau wie beim Einbuchen über [Mein Lager](Lager). Der Eintrag ist nur für den Besitzer sichtbar und taucht **nicht** im Einheitslager auf. Ohne den Haken bleibt es wie bisher ein geteilter Beitrag ins Staffellager.
 
 Weil die Markierung pro Zeile gilt, kannst du eine Ausbeute über das **„+"** aufteilen: ein Teil geht ins gemeinsame Lager, der andere in den privaten Bestand.
 

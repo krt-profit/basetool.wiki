@@ -20,7 +20,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 | **Kartellbank** (nur Bankpersonal) | Kartellbank | Übersicht · Verwaltung · Berechtigungen · Anträge |
 
 - Was du nicht sehen darfst oder was ausgeschaltet ist, erscheint weder als Eintrag noch als Reiter. So fehlt **Beschaffung** ganz, solange der Bereich ausgeschaltet ist, und der Reiter **Leitung** zeigt sich nur, wenn du in mindestens einer Einheit Leitungsrechte hast. Hat eine Seite danach weniger als zwei Reiter, zeigt sie keine Reiterleiste.
-- **Mein Lager** und **Globales Lager** sind kein eigener Menüpunkt und kein eigener Reiter: Im Reiter **Lager** schaltest du mit einem Umschalter zwischen beiden um.
+- **Mein Lager** und **Einheitslager** sind kein eigener Menüpunkt und kein eigener Reiter: Im Reiter **Lager** schaltest du mit einem Umschalter zwischen beiden um.
 - **Wer sich nicht festlegt, bekommt für alle Rollen dieselbe Reihenfolge.** Deine Rollen und die aktive Org-Einheit entscheiden nur, **ob** ein Eintrag erscheint, nie, **wo**. Hast du keine Einheit gewählt („Alle meine Einheiten"), erscheint ein Eintrag, sobald er in mindestens einer deiner Einheiten verfügbar ist.
 - Die **Startseite** erreichst du über das **Logo**. Die **Benachrichtigungen** liegen in der **Glocke** neben dem Logo. Die **Star-Citizen-Links** stehen unten in der Fußleiste neben Handbuch und Impressum.
 - Deine **persönlichen Seiten** (Profil, Mein Inventar, Meine Blueprints, Verbundene Anwendungen) öffnest du über deine Nutzerzeile unten im Menü.

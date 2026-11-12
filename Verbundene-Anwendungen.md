@@ -95,7 +95,7 @@ Eine Anwendung mit der Berechtigung „Gemeinsamen Lagerbestand der eigenen Einh
 - Verlässt du eine Einheit, verschwindet ihr Bestand bei der nächsten Abfrage der Anwendung; trittst du einer bei, kommt ihr Bestand mit der nächsten Abfrage hinzu.
 - Die Anwendung darf diesen Bestand bis zu sieben Tage zwischenspeichern.
 
-Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, kann eine Anwendung mit der zusätzlichen Berechtigung „Einzelne Einträge mit Namen im gemeinsamen Lagerbestand der Einheiten lesen, in denen du Logistiker bist" dir für **diese Einheit** die einzelnen Einträge eines Postens zeigen – so wie das Globale Lager im Web:
+Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, kann eine Anwendung mit der zusätzlichen Berechtigung „Einzelne Einträge mit Namen im gemeinsamen Lagerbestand der Einheiten lesen, in denen du Logistiker bist" dir für **diese Einheit** die einzelnen Einträge eines Postens zeigen – so wie das Einheitslager im Web:
 
 - je Eintrag den **Namen** des Mitglieds, auf das er gebucht ist, die Menge, die **Notiz** und die Reservierungen für Aufträge (mit Auftragsnummer und ob geliefert) und Missionen (mit Missionsname);
 - statt der Nutzer-ID eine **Kennung**, die bei dieser Anwendung immer gleich ist und bei jeder anderen Anwendung anders, damit Anwendungen Mitglieder nicht untereinander abgleichen können;
@@ -104,15 +104,15 @@ Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, ka
 
 Ändert jemand seinen Namen, schaltet das Zurückhalten um oder wird eine Mission umbenannt, holt die Anwendung die betroffenen Posten mit der nächsten Abfrage neu ab.
 
-Mit der Berechtigung „Gemeinsamen Lagerbestand der Einheiten, in denen du Logistiker bist, ein- und ausbuchen, verkaufen, umbuchen und bearbeiten" kannst du als Logistiker einer Einheit den gemeinsamen Bestand **dieser Einheit** auch aus der Anwendung heraus pflegen – mit denselben Regeln wie im Globalen Lager:
+Mit der Berechtigung „Gemeinsamen Lagerbestand der Einheiten, in denen du Logistiker bist, ein- und ausbuchen, verkaufen, umbuchen und bearbeiten" kannst du als Logistiker einer Einheit den gemeinsamen Bestand **dieser Einheit** auch aus der Anwendung heraus pflegen – mit denselben Regeln wie im Einheitslager:
 
 - **Einbuchen** für dich oder ein anderes Mitglied der Einheit, mit Ort, Qualität, „gestohlen", Menge und auf Wunsch Notiz und Reservierungen für Aufträge und Missionen. Das Mitglied wählst du aus der Mitgliederliste der Einheit; wer seinen Namen zurückhält, steht dort nicht.
 - **Ausbuchen** aus einem Eintrag eines beliebigen Mitglieds der Einheit. Reservierte Mengen bleiben geschützt, solange du nicht ausdrücklich angibst, aus welcher Reservierung die Menge kommt; Angebote in der Materialbörse werden wie im Web verringert, und das Mitglied bekommt eine Benachrichtigung.
 - **Verkaufen** aus einem Eintrag, mit Terminal und Erlös. Nimmst du die Menge aus einer Missionsreservierung, bekommt die Mission ihren Anteil am Erlös – wie im Web nur, wenn du an der Mission teilnimmst. Das Mitglied wird benachrichtigt.
 - **Umbuchen** eines Eintrags an einen anderen Ort oder an ein Mitglied einer Einheit, in der du ebenfalls Logistiker bist – dann landet der Bestand im gemeinsamen Lager dieser Einheit. Das neue Mitglied wählst du aus deren Mitgliederliste; wer seinen Namen zurückhält, steht dort nicht. Bisheriger und neuer Inhaber werden benachrichtigt.
-- **Pool wechseln**: einen Eintrag in das Lager einer anderen Einheit verschieben, der der Inhaber angehört und in der du ebenfalls Logistiker bist – wie [im Globalen Lager](Lager#eintrag-in-ein-anderes-lager-verschieben).
+- **Pool wechseln**: einen Eintrag in das Lager einer anderen Einheit verschieben, der der Inhaber angehört und in der du ebenfalls Logistiker bist – wie [im Einheitslager](Lager#eintrag-in-ein-anderes-lager-verschieben).
 - **Notiz** eines Eintrags setzen oder löschen und **„gestohlen"** für den ganzen Eintrag oder einen Teil davon setzen oder entfernen.
-- **Reservierungen** eines Eintrags für Aufträge und Missionen anlegen, ändern und entfernen – wie mit „+ Zuordnen" im Globalen Lager. Die Anwendung bekommt dafür dieselben Aufträge und Missionen zur Auswahl, die dir das Web für die Einheit anbietet. Je Art lässt sich höchstens so viel reservieren, wie der Eintrag hält.
+- **Reservierungen** eines Eintrags für Aufträge und Missionen anlegen, ändern und entfernen – wie mit „+ Zuordnen" im Einheitslager. Die Anwendung bekommt dafür dieselben Aufträge und Missionen zur Auswahl, die dir das Web für die Einheit anbietet. Je Art lässt sich höchstens so viel reservieren, wie der Eintrag hält.
 - Nur in Einheiten, in denen du selbst Logistiker bist – persönliche Posten und andere Einheiten bleiben unberührt.
 - Jede Buchung steht im Lager-Protokoll mit deinem Namen und der Anwendung und zählt einzeln zum Tageskontingent der Anwendung.
 - Nimmt die Anwendung auf einmal viel aus dem Lager einer Einheit heraus – ausbuchen, verkaufen, an ein Mitglied einer anderen Einheit umbuchen oder in ein anderes Lager verschieben –, wartet die Änderung auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)). Gezählt wird je Einheit; Umbuchungen innerhalb der Einheit, Notizen, „gestohlen" und Reservierungen zählen nicht.
