@@ -22,6 +22,14 @@ Aktive Filter stehen als Chips unter der Werkzeugleiste; ein Klick auf einen Chi
 
 Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **live bei Änderungen anderer**: legt jemand einen Einsatz an, ändert Name, Status oder geplanten Start oder löscht einen Einsatz, aktualisiert sich deine offene Liste von selbst, mit deinem eigenen Filter und deiner eigenen Seite. Die aktive Org-Einheit schaltest du im Menü unter **„Aktive Org-Einheit"** um; sie steht im Anwendungstitel (Kopfzeile + Browser-Tab).
 
+## Missionsvorlagen
+
+Unter **Missionen → Missionsvorlagen** können Offiziere und Einsatz-Manager die Vorlagen der Org-Einheiten verwalten, für die sie zuständig sind. Eine Org-Einheit kann mehrere Vorlagen speichern. Jeder Name ist innerhalb der Org-Einheit eindeutig.
+
+Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speichern** wählen. Bei einem bestehenden Einsatz öffnet sich der Editor mit den übernommenen Planungsdaten. Wähle eine Org-Einheit, deren Vorlagen du verwalten darfst, und passe Name und Inhalt vor dem Speichern an.
+
+Eine Vorlage enthält Ziele, Ablaufschritte und die Planung der Einsatz-Einheiten. Pro Einsatz-Einheit kannst du Anzeigename, Schiffstyp, Notiz, HVU-Kennzeichen und Funkfrequenz hinterlegen. Konkrete Hangarschiffe und Personen weist du im jeweiligen Einsatz zu.
+
 ## Einsatz anlegen
 
 Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
@@ -35,6 +43,14 @@ Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die S
 Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modus pflegen. Unten bleibt eine Leiste mit **„Abbrechen"** und **„Einsatz anlegen"** stehen, während du scrollst. **Nach dem Anlegen landest du direkt im Bearbeiten-Modus** des neuen Einsatzes, um ihn weiter einzurichten.
 
 Ohne eigene Wahl unter **„Zuordnen zu"** (Abschnitt „Sichtbarkeit") gehört der neue Einsatz der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie dort selbst.
+
+### Vorlage übernehmen
+
+Beim Anlegen eines Einsatzes kannst du eine Vorlage der verantwortlichen Org-Einheit auswählen und übernehmen. Das geht mit und ohne Operation. Ziele, Ablauf und Einsatz-Einheiten erscheinen sofort im Formular und sind dort bearbeitbar. Sind dort schon Einträge vorhanden, fragt die App vor dem Ersetzen nach.
+
+Wechselst du die verantwortliche Org-Einheit, bleiben alle Eingaben als Entwurf erhalten. Die App setzt die Vorlagenauswahl zurück und zeigt die Vorlagen der neu gewählten Org-Einheit an. Wurde die angewandte Vorlage während der Bearbeitung geändert oder gelöscht, kannst du deinen Entwurf als eigene Einsatzdaten speichern. Eine weiterhin verfügbare Vorlage kannst du auch neu übernehmen.
+
+Jeder gespeicherte Einsatz hat seine eigenen Ziele, Ablaufschritte und Einheiten. Vorlagenänderungen wirken sich auf künftige Übernahmen aus.
 
 ### Einsatz ohne Org-Einheit (Bereichsleitung/OL)
 
