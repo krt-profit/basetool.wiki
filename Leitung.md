@@ -11,7 +11,7 @@ Die Seite zeigt dir **die Einheiten, die du selbst leitest, und alles, was darun
 
 Sehen heißt nicht ändern: Was du bearbeiten darfst, richtet sich weiter nach der Delegationskette unten. Ränge, die du nicht vergeben darfst, werden nur als Markierung angezeigt (z. B. „Staffelleiter“), ohne Auswahlfeld. Leitest du gerade keine Einheit, erscheint stattdessen der Hinweis „Du verwaltest derzeit keine Einheiten.“
 
-**Wer hat Zugriff?** Die Leitung-Seite ist der **Leitung** vorbehalten: Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (der Reiter „Leitung“ taucht für sie gar nicht auf). Du siehst und änderst dort **nur die Einheiten, in denen du Leitungsrechte hast** — auch ohne festgelegte Einheit zeigt die Seite nie mehr als diese.
+**Wer hat Zugriff?** Die Leitung-Seite ist der **Leitung** vorbehalten: Alle Führungsränge — Organisationsleitung, Bereichsleitung, SK-Leiter, Staffelleiter samt Kommandorängen — kommen hinein; **reine Mitglieder sowie Logistiker/Einsatz-Manager ohne Führungsrang** sehen die Seite nicht (der Reiter „Leitung“ taucht für sie gar nicht auf). Du siehst und änderst dort **nur die Einheiten, in denen du Leitungsrechte hast** — auch ohne festgelegte Einheit zeigt die Seite nie mehr als diese. Hast du unter „Aktive Org-Einheit“ eine Einheit gewählt, zeigt und ändert die Seite nur diese eine Einheit — ein gewählter Bereich oder die Organisationsleitung umfasst nur sich selbst. Ohne die Rolle „KRT Member“ gibt ein Führungsrang keine Rechte.
 
 ## Wer darf wen ernennen?
 
@@ -76,7 +76,7 @@ Kommandoleiter, Stellvertreter und Ensigns können einer Gruppe zugeordnet werde
 
 Wählst du links ein Spezialkommando, zeigt der Tab **„Mitglieder"** seine Mitgliederliste mit **Name**, den **Rollen** Logistiker und Einsatzleiter und der Spalte **Leiter**. Was du dort tun kannst, hängt davon ab, welche Rolle du für das SK hast:
 
-- **Als SK-Leiter** pflegst du die Mitglieder direkt hier: **„Mitglied hinzufügen"** oben, die Rollen **Logistiker** und **Einsatzleiter** per Klick an- und ausschalten und im Menü **„⋯"** **Entfernen**. Jede Änderung erscheint sofort, ohne dass die Seite neu lädt. Eine eigene Mitgliederseite musst du dafür nicht mehr öffnen.
+- **Als SK-Leiter** pflegst du die Mitglieder direkt hier: **„Mitglied hinzufügen"** oben, die Rollen **Logistiker** und **Einsatzleiter** per Klick an- und ausschalten und im Menü **„⋯"** **Entfernen**. Jede Änderung erscheint sofort, ohne dass die Seite neu lädt. Eine eigene Mitgliederseite musst du dafür nicht mehr öffnen. Deine eigene Zeile und die eines anderen SK-Leiters kannst du nicht ändern oder entfernen; ihre Rollen siehst du dort nur.
 - **Als Bereichsleiter** trägt das Menü **„⋯"** jeder Zeile **„Zum SK-Leiter ernennen"** bzw. **„SK-Leiter entfernen"**. Den SK-Lead-Rang vergibt die Bereichsleitung des Bereichs, zu dem das SK gehört. Als SK-Leiter hast du diese Aktion für dein eigenes SK nicht — ein Lead kann sich nicht selbst ernennen oder absetzen.
 
 Der SK-Lead macht den Nutzer innerhalb *dieses einen SK* automatisch zu Logistiker und Einsatz-Manager. Mehr dazu unter [Organisation](Organisation).

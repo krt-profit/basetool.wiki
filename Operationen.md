@@ -20,7 +20,9 @@ Die Liste aktualisiert sich ohne Neuladen der Seite.
 
 **„Operation anlegen"** und bearbeiten dürfen Einsatz-Manager und Offiziere. KRT-Mitglieder können Operationen ansehen, aber nicht selbst anlegen oder ändern. Beim Anlegen/Bearbeiten setzt du Name, Status und Beschreibung; bearbeitet wird auf der Detailseite über **„Bearbeiten"** (siehe [Bearbeiten](#bearbeiten)).
 
-> **Operation ohne Org-Einheit (Bereichsleitung).** Eine Leitung ohne Staffel-/SK-Mitgliedschaft kann eine Operation **ohne Org-Einheit** anlegen. Sie ist für alle Mitglieder sichtbar. Bearbeiten darf sie jeder Einsatz-Manager.
+Ohne eigene Wahl der Einheit gehört eine neue Operation der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie beim Anlegen selbst. Hast du eine Einheit gewählt, legst du Operationen nur für sie an und bearbeitest nur ihre Operationen.
+
+> **Operation ohne Org-Einheit (Bereichsleitung).** Eine Operation kann **ohne Org-Einheit** bestehen, etwa eine Leitungs-Operation. Sie ist für alle Mitglieder sichtbar. Bearbeiten – und Einsätze ihr zuordnen – darf ein Einsatz-Manager der Leitung (Organisationsleitung oder Bereich). Wer einem Bereich oder der Organisationsleitung angehört, legt eine neue Operation ohne eigene Wahl für diese Einheit an, nicht ohne Einheit.
 
 ## Operation-Detail
 
@@ -36,7 +38,7 @@ Daneben die Karte **Auszahlung**: wie viele Teilnehmende schon ausgezahlt sind (
 Die **Beschreibung** steht darunter, nur lesend, hinter dem Aufklapper „Detaillierte Beschreibung anzeigen" (formatiert dargestellt).
 
 ### Einsätze
-Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
+Seitenweise Liste der zur Operation gehörenden [Einsätze](Einsätze) mit Status und geplantem Start; ein Klick auf die Zeile öffnet den Einsatz. Ein Einsatz gehört höchstens zu einer Operation; eine Operation kann beliebig viele Einsätze klammern — zugeordnet wird ein Einsatz in seinem eigenen Bearbeiten-Modus, und zwar nur von jemandem, der die Operation bearbeiten darf; die Auswahl im Einsatz zeigt deshalb nur solche Operationen. Eine bestehende Zuordnung bleibt beim Speichern erhalten, und lösen lässt sie sich immer. Über **„Einsatz hinzufügen"** öffnet sich die Einsatz-Erstellseite mit dieser Operation bereits vorausgewählt.
 
 ### Auszahlung
 Die zentrale Abrechnungstabelle. Pro Teilnehmer:
@@ -70,7 +72,7 @@ Für Mitglieder gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
 
 1. **Eigene Org-Einheit** — die normale Sicht: du siehst die Operationen deiner eigenen Org-Einheit(en).
 2. **Leitungs-Operation ohne Org-Einheit** — eine Operation ohne Org-Einheit (von der Bereichsleitung angelegt) ist für **alle Mitglieder** sichtbar.
-3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und **nur seine eigene Zeile** der Auszahlung — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht: kein Bearbeiten, keine Finanzen, keine Auszahlungszeilen anderer.
+3. **Teilnahme** — wer an **einem der verknüpften Einsätze** teilgenommen hat, sieht die Operation und **nur seine eigene Zeile** der Auszahlung — auch staffelübergreifend. Diese Sicht ist reine Lese-Sicht: kein Bearbeiten, kein Zuordnen eigener Einsätze, keine Finanzen, keine Auszahlungszeilen anderer.
 
 ## Operation vs. Einsatz
 
@@ -88,6 +90,7 @@ Für Mitglieder gibt es **drei Sichtbarkeitspfade** — es genügt **einer**:
 |---|:-:|:-:|:-:|
 | Operationen ansehen (Liste/Detail/Finanzen/Auszahlung)¹ | x | x | x |
 | Operation anlegen / bearbeiten | | x | x |
+| Einsatz der Operation zuordnen | | x | x |
 | Auszahlung als „bezahlt" markieren | | x | x |
 | „bezahlt" zurücknehmen | | | x |
 

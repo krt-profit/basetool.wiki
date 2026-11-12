@@ -26,7 +26,7 @@ Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **
 
 Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
 
-1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
+1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen) (die Auswahl zeigt nur Operationen, die du bearbeiten darfst; eine bestehende Zuordnung bleibt beim Speichern erhalten), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
 2. **Zeitplan** — Treffen Teamspeak, geplanter Start und geplantes Ende.
 3. **Sichtbarkeit** — der Schalter **Intern**. Er ist nur wählbar, wenn der Einsatz eine verantwortliche Einheit hat (siehe [Sichtbarkeit: intern](#sichtbarkeit-intern)).
 4. **Ziele** · optional — einzelne Ziele mit Klassifizierung Haupt-/Neben-/Nicht-Ziel.
@@ -34,13 +34,15 @@ Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die S
 
 Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modus pflegen. Unten bleibt eine Leiste mit **„Abbrechen"** und **„Einsatz anlegen"** stehen, während du scrollst. **Nach dem Anlegen landest du direkt im Bearbeiten-Modus** des neuen Einsatzes, um ihn weiter einzurichten.
 
+Ohne eigene Wahl unter **„Zuordnen zu"** (Abschnitt „Sichtbarkeit") gehört der neue Einsatz der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie dort selbst.
+
 ### Einsatz ohne Org-Einheit (Bereichsleitung/OL)
 
-Ein Nutzer **ohne** Staffel-/SK-Mitgliedschaft (z. B. die Bereichsleitung oder Organisationsleitung) kann trotzdem einen Einsatz anlegen. Statt einer Ablehnung entsteht ein Einsatz **ohne verantwortliche Einheit** („Keine"), der weiterhin über den Ersteller zurechenbar bleibt:
+Ein Mitglied **ohne** Mitgliedschaft in einer Org-Einheit kann trotzdem einen Einsatz anlegen. Statt einer Ablehnung entsteht ein Einsatz **ohne verantwortliche Einheit** („Keine"), der weiterhin über den Ersteller zurechenbar bleibt. Wer nur einem Bereich oder der Organisationsleitung angehört, legt den Einsatz dagegen für diese Einheit an.
 
 Ein Einsatz ohne Einheit ist **immer organisationsweit**: Der Schalter **Intern** ist gesperrt, solange keine Einheit gewählt ist, und das System lehnt einen internen Einsatz ohne Einheit ab. Wählst du bei einem Einsatz mit „Intern" die Einheit „Keine", bekommst du dazu eine eigene Fehlermeldung.
 
-Bearbeiten dürfen die üblichen Verwalter (Besitzer, Co-Manager, Einsatz-Manager/Offizier) — ohne Einschränkung auf eine Staffel.
+Bearbeiten dürfen der Besitzer, die Co-Manager und ein Einsatz-Manager der Leitung (Organisationsleitung oder Bereich); ein Einsatz-Manager oder Offizier einer Staffel verwaltet ihn nicht.
 
 ## Einsatz-Status
 
@@ -167,6 +169,6 @@ Das Tool meldet sich, wenn ein Einsatz dich betrifft — du kannst jede Art unte
 
 ⁴ Nur am **eigenen** Einsatz (als Besitzer oder Co-Manager) und nur, solange der Einsatz läuft.
 
-Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope**; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Einsatz-Manager/Offiziere verwalten Einsätze **im eigenen Org-Einheit-Scope** — hast du unter „Aktive Org-Einheit" eine Einheit gewählt, nur deren Einsätze; Owner/Co-Manager verwalten ihren eigenen Einsatz unabhängig davon. Die vollständige, maßgebliche Rechte-Matrix steht in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 Mehr zu Rollen und Berechtigungen: [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen).

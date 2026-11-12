@@ -2,7 +2,7 @@
 
 Das Basetool hat einen eingebauten Benachrichtigungs-Posteingang. Wenn etwas passiert, das dich betrifft — ein neuer Auftrag in deiner Einheit, ein Bankantrag, Interesse an einem deiner Materialbörse-Angebote — bekommst du eine In-App-Benachrichtigung. Der Benachrichtigungs-Posteingang spielt sich komplett **im Tool** ab: Es gibt **keine** Discord- und **keine** Browser-/Push-Benachrichtigungen, und zu Aufträgen, Einsätzen, Bank oder Materialbörse verschickt das Tool auch keine E-Mails. Eine kontobezogene E-Mail ist technisch eingebaut — die Freigabe bzw. Ablehnung deiner Registrierung —, sie ist derzeit aber **abgeschaltet**. Davon unabhängig kann dir die Anmeldung selbst (Keycloak) weiterhin E-Mails zur **E-Mail-Bestätigung** oder zum **Passwort-Zurücksetzen** schicken.
 
-Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
+Jede Benachrichtigung gehört genau **dir**. Dein Posteingang ist privat — niemand sonst sieht deine Benachrichtigungen, und du siehst keine fremden. Er zeigt alle deine Benachrichtigungen, egal welche Einheit unter „Aktive Org-Einheit" gewählt ist. Wer eine Benachrichtigung erhält, entscheidet ein regelbasiertes System (siehe [Wann wirst du benachrichtigt?](#wann-wirst-du-benachrichtigt)).
 
 ## Die Glocke oben rechts
 
@@ -127,7 +127,7 @@ Manche Benachrichtigungen fordern zum Handeln auf. Ist die Sache erledigt, entfe
 - **Einsatz-Erinnerung, Check-in offen, Einsatz nie beendet** — sobald der Einsatz abgesagt, gelöscht oder (beim Check-in bzw. bei „nie beendet“) die Endzeit eingetragen ist; Hinweise zu einem Mitglied verschwinden, wenn es entfernt wird.
 - **Operation abgeschlossen** — sobald die letzte Auszahlung ausgezahlt ist.
 
-> **Hinweis für Offiziere:** Offiziersstatus stammt aus deiner Keycloak-Rolle und wird ins Tool gespiegelt. Wirst du frisch zum Offizier befördert, wirst du erst nach dem nächsten Rollen-Abgleich (bis zu 5 Minuten) zum Empfänger der entsprechenden Regeln.
+> **Hinweis zu Einheits-Meldungen:** Meldungen an die Leitung, die Leads, Logistiker und Einsatzleiter einer Einheit, an alle Inhaber eines Leitungspostens sowie an Kontoverantwortliche erreichen dich nur, solange du die Rolle „KRT Member“ hast; ein neuer Posten wirkt sofort. Meldungen an die berechtigten Bankmitarbeiter eines Kontos erreichen dich nur mit der Rolle „Bank Employee“.
 
 ## Benachrichtigungen abbestellen
 

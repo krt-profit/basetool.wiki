@@ -4,7 +4,7 @@ Menü → *Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: d
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 50 Treffer (bei Orten 200); einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie im Menü unter **„Aktive Org-Einheit"**.
+Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie im Menü unter **„Aktive Org-Einheit"**. Gehörst du mehreren Einheiten an und hast **„Alle meine Org-Einheiten"** gewählt, zeigt das Lager die Bestände all deiner Einheiten zusammen — ein Hinweis über der Liste sagt dir das. Wählst du eine Einheit, siehst du nur deren Bestände.
 
 ## Zwei Reiter und eine Umschaltung
 
@@ -313,6 +313,8 @@ Im Reiter **„Mindestbestände"** legen die **Logistiker einer Einheit** fest, 
 ## Cross-Org-Einheit-Schutz
 
 Mitglieder sehen **nie** Bestände fremder Org-Einheiten. Einzige Ausnahme: Materialien, die explizit einem [Warenauftrag](Warenauftraege) zugeordnet sind, tauchen im Auftrags-Workspace org-übergreifend auf — aber **nicht** in der regulären Lager-View einer fremden Org-Einheit.
+
+Ist Bestand einem Einsatz zugeordnet, den du nicht sehen darfst — etwa einem internen Einsatz einer anderen Einheit —, zeigt das Lager an der Zuordnung nur **„Unbekannter Einsatz"** mit der Menge, ohne Name und Startzeit.
 
 ## Eigentümer-Schutz (Owner-Escape)
 

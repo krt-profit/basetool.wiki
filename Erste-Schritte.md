@@ -74,17 +74,17 @@ Unten im Menü, in deiner Nutzerzeile, sitzt der **DE/EN-Umschalter**. Öffne ih
 
 Daten im Basetool gehören jeweils einer **Org-Einheit** — das ist entweder eine **Staffel** oder ein **Spezialkommando (SK)**. Über ihnen steht die Hierarchie **Organisationsleitung → Bereich → Staffeln/SKs**. Mehr dazu: [Organisation](Organisation).
 
-Welcher Bereich gerade **aktiv** ist, zeigt dir der **App-Titel** (die Marke oben im Header sowie der Browser-Tab) — er trägt das Kürzel deiner aktiven Org-Einheit. Einen separaten Chip oben rechts gibt es nicht mehr.
+Welcher Bereich gerade **aktiv** ist, zeigt dir der **App-Titel** (die Marke oben im Header sowie der Browser-Tab) — er trägt das Kürzel deiner gewählten Org-Einheit, oder **„Alle meine Org-Einheiten"**, wenn du die Daten all deiner Einheiten zusammen siehst. Einen separaten Chip oben rechts gibt es nicht mehr.
 
 | Wer | Was kann man umschalten? |
 |---|---|
-| **KRT-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos), erscheint oben im Menü das Auswahlfeld **„Aktive Org-Einheit"**, mit dem du zwischen ihnen wechselst. Mit **„Alle meine Org-Einheiten"** siehst du alle eigenen Mitgliedschaften zusammen. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
+| **KRT-Mitglieder / Offiziere / Logistiker** | Du siehst die Daten deiner eigenen Org-Einheit(en). Bist du Mitglied in mehreren (Staffel + Spezialkommandos) oder leitest du als Bereichs- oder Organisationsleitung Einheiten darunter, erscheint oben im Menü das Auswahlfeld **„Aktive Org-Einheit"**: Wählst du eine Einheit, siehst du nur deren Daten, und auch deine Rollen (etwa Logistiker, Einsatzleiter oder Leitung) wirken nur dort; mit **„Alle meine Org-Einheiten"** (Standard) siehst du die Daten aller deiner Einheiten zusammen. Die Auswahl wird gegen deine echten Mitgliedschaften geprüft — ein manipulierter Wechsel kann deine Sicht nicht erweitern. |
 **Über die eigene Org-Einheit hinaus sichtbar** sind außerdem:
 
 - **nicht als intern markierte [Einsätze](Einsätze)** — staffelübergreifend einsehbar,
 - **[Warenaufträge](Warenauftraege) eines Spezialkommandos** — die zentrale SK-Warteschlange ist ein gemeinsamer Arbeitsraum aller Profit-Staffeln (Aufträge einer *Staffel* bleiben dagegen privat).
 
-Die Auswahl bleibt für deine Sitzung gespeichert und übersteht auch ein Neuladen der Seite.
+Deine Auswahl wird gespeichert: Auch nach der nächsten Anmeldung startest du in der zuletzt gewählten Einheit. Hast du das Basetool in mehreren Tabs offen, laden die anderen Tabs nach einem Wechsel neu — hast du dort gerade ungespeicherte Eingaben, wirst du vorher gefragt.
 
 ## Dein Profil
 
