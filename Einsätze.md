@@ -32,6 +32,8 @@ Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speiche
 
 Eine Vorlage enthält Ziele, Ablaufschritte und die Planung der Einsatz-Einheiten. Pro Einsatz-Einheit kannst du Anzeigename, Schiffstyp, Notiz, HVU-Kennzeichen und Funkfrequenz hinterlegen. Konkrete Hangarschiffe und Personen weist du im jeweiligen Einsatz zu.
 
+Im Editor stehen auf breiten Bildschirmen die **Ziele** links und **Ablauf** sowie **Einheitenplanung** rechts. Auf schmalen Bildschirmen stehen die Abschnitte untereinander. Mit den Pfeilen neben den Feldern änderst du die Reihenfolge.
+
 ## Einsatz anlegen
 
 Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
