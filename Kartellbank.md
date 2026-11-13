@@ -143,6 +143,8 @@ Oben rechts steht **„Antrag stellen"** (siehe [Anträge stellen](#anträge-ste
 
 ### Wer welches Konto sieht
 
+Wenn du eine aktive Org-Einheit ausgewählt hast, siehst du in der Bank meiner Einheit die für dich sichtbaren Konten dieser Einheit sowie die für dich sichtbaren allgemeinen Konten. Für Auszahlungen und Transfers vom Einheitskonto gilt derselbe Kontext. Einzahlungs- und Transferziele folgen den Bankrechten. Das gilt auch bei Buchungsanträgen aus aUEC-Aufträgen.
+
 - **KRT-/Kartell-Konto:** für **alle** Mitglieder sichtbar.
 - **Beaufsichtigte Konten (kaskadierend, vgl. [Organisation](Organisation)):** wer in einer Staffel eine **Leitungsposition** hat, sieht das Konto dieser Staffel, ein **SK-Lead** das seines Spezialkommandos; eine **Bereichsleitung** zusätzlich kaskadierend die Konten der untergeordneten Staffeln/SKs; die **Organisationsleitung (OL)** das Kartell-Konto plus alle Bereichs- und Org-Einheits-Konten.
 - **Sonderkonten:** automatisch für OL-Mitglieder und Bereichsleiter (rein lesend).
