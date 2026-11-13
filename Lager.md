@@ -4,7 +4,7 @@ Menü → *Logistik* → **Lager** — die Lagerverwaltung deiner Org-Einheit: d
 
 > **Durchsuchbare Auswahlfelder:** Material- und Ortsauswahlen sind Suchfelder — beim Tippen wird der Katalog direkt auf dem Server durchsucht (wie bei der Nutzer- und Item-Suche). Angezeigt werden die ersten 50 Treffer (bei Orten 200); einfach weitertippen, um die Liste einzugrenzen. So bleibt jeder Eintrag auffindbar, egal wie groß der Katalog ist.
 
-Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie im Menü unter **„Aktive Org-Einheit"**. Gehörst du mehreren Einheiten an und hast **„Alle meine Org-Einheiten"** gewählt, zeigt das Lager die Bestände all deiner Einheiten zusammen — ein Hinweis über der Liste sagt dir das. Wählst du eine Einheit, siehst du nur deren Bestände.
+Welche Org-Einheit gerade gilt, steht im App-Titel (Kopfzeile und Browser-Tab); umgeschaltet wird sie im Menü unter **„Aktive Org-Einheit"**. Mit **„Alle meine Org-Einheiten"** fasst die Übersicht die Bestände der Org-Einheiten zusammen, auf deren Lager du Zugriff hast. Dazu können Staffeln, Spezialkommandos, Bereiche und die Organisationsleitung gehören. Wählst du eine einzelne Org-Einheit aus, siehst du deren Bestände.
 
 ## Zwei Reiter und eine Umschaltung
 
@@ -16,11 +16,11 @@ Die Seite **Lager** hat zwei Reiter: **„Lager"** und [**„Mindestbestände"**
 | **Mein Lager** | „Mein Lager" | Nur Materialien, die *du* besitzt — filterbar nach Material, Standort, Mindest-Qualität, verknüpftem Auftrag/Einsatz sowie nach **Alle · Persönlich · Gemeinsam** (siehe unten). |
 | **Einheitslager** | „Einheitslager" | Der gemeinsame (nicht persönliche) Bestand der Einheiten, in denen du Mitglied bist — bist du Logistiker einer übergeordneten Einheit, auch der Einheiten darunter: wer hat was, an welchem Ort, in welcher Menge und Qualität. Persönliche Einträge anderer Mitglieder und den Bestand fremder Einheiten siehst du hier nicht. Dieselben Filter wie „Mein Lager", ohne „Alle · Persönlich · Gemeinsam". |
 
-**So sind „Mein Lager" und „Einheitslager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im Einheitslager nur für Logistiker). Darunter wählst du über die Reiter **Material · Items** die Ansicht. Die Werkzeugleiste trägt die Filter (siehe [Filter](#filter)), in „Mein Lager" außerdem **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
+**So sind „Mein Lager" und „Einheitslager" aufgebaut:** Oben führt **„← Lagerverwaltung"** zur Übersicht zurück, rechts steht die Hauptaktion **„Einbuchen"** (im Einheitslager nur für Logistiker). Mit dem Umschalter **Material · Items** in der Werkzeugleiste wählst du die Ansicht. Dort stehen auch die [Filter](#filter) und in „Mein Lager" die Schaltfläche **„Alle markieren"**. Der Baum mit Stapeln und Einträgen bleibt wie gewohnt.
 
 ## Materialien & Items: zwei Ansichten
 
-Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Waffen, Rüstung, Schiffskomponenten oder Loot, egal ob hergestellt, gekauft oder gefunden (welche genau, steht unter [Welche Items das Lager kennt](#welche-items-das-lager-kennt)). Alle drei Sichten haben dafür oben einen Umschalter **„Material / Items"**; die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt). Eine Gruppe oder einen Stapel klappst du per Klick auf die Zeile oder auf den Pfeil vor dem Namen auf und zu; mit der Tastatur erreichst du den Pfeil per Tab und klappst mit Enter oder der Leertaste.
+Das Lager führt zwei Bestandsarten: **Materialien** (mit Qualität, Mengen in SCU oder Stück) und **Items** — Gegenstände wie Waffen, Rüstung, Schiffskomponenten oder Loot, egal ob hergestellt, gekauft oder gefunden (welche genau, steht unter [Welche Items das Lager kennt](#welche-items-das-lager-kennt)). In allen drei Sichten findest du den Umschalter **„Material / Items"** in der Werkzeugleiste. Die Items-Ansicht zeigt den Bestand als Baum *Item → Stapel → Einträge*, analog zur Material-Ansicht (auf- und zugeklappte Gruppen merkt sich jede Ansicht getrennt). Eine Gruppe oder einen Stapel klappst du per Klick auf die Zeile oder auf den Pfeil vor dem Namen auf und zu; mit der Tastatur erreichst du den Pfeil per Tab und klappst mit Enter oder der Leertaste.
 
 Für Items gilt:
 

@@ -9,7 +9,7 @@ Die Börse hat **zwei Richtungen**:
 - **Angebote** — du gibst eigenen Bestand zum Tausch frei („das biete ich an").
 - **Gesuche** — du stellst ein, was du **suchst** („das brauche ich"), und andere melden sich, wenn sie liefern können.
 
-Beide leben auf **derselben Seite**: über die Tabs **„Angebote"** und **„Gesuche"** wechselst du zwischen den beiden Richtungen. Oben rechts gibt es genau **eine** Schaltfläche zum Erstellen, die zum Tab passt: **„Angebot erstellen"** öffnet ein kleines Menü mit **„Material anbieten"** und **„Item anbieten"**, auf dem Tab Gesuche heißt sie **„Gesuch erstellen"** mit **„Material suchen"** und **„Item suchen"**.
+Mit dem Umschalter **„Angebote · Gesuche"** in der Werkzeugleiste wechselst du zwischen den beiden Ansichten. Oben rechts öffnet **„Angebot erstellen"** das Menü mit **„Material anbieten"** und **„Item anbieten"**. In der Gesuche-Ansicht findest du dort **„Gesuch erstellen"** mit **„Material suchen"** und **„Item suchen"**.
 
 > **Zwei bewusste Grenzen:** Der **Standort** eines Postens (und ein Übergabeort) wird **nie** an die Börse übertragen — das besprecht ihr selbst. Und die **Namen der Interessenten** (bei Angeboten) bzw. der **Lieferanten** (bei Gesuchen) sieht ausschließlich der jeweilige Ersteller; alle anderen sehen nur die Anzahl.
 
@@ -39,12 +39,12 @@ Beide Varianten tragen wie Material-Angebote eine Markdown-Bemerkung, sind org-w
 
 Die Börse ist eine **Master-Detail**-Ansicht: links eine schlanke, scanbare Liste der Angebote, rechts das vollständige Angebot mit Bemerkung und Interessenten. Auf schmalen Bildschirmen zeigt sie erst die Liste; ein Tippen öffnet das Detail mit einem **„Liste"**-Zurück-Knopf.
 
-### Tabs und „Alle · Meine"
+### Ansichten und „Alle · Meine"
 
 - **Angebote** — die Angebote der Organisation.
 - **Gesuche** — die Gesuche der Organisation.
 
-Die Zahl im Tab ist die jeweilige Gesamtanzahl (unabhängig von den Filtern). Darunter wählst du in der Werkzeugleiste mit dem Umschalter **„Alle · Meine"**, ob du alle Einträge oder nur deine eigenen siehst — ebenfalls mit Zahlen. „Meine" auf dem Tab Gesuche zeigt also deine eigenen Gesuche.
+Der Ansichtsumschalter zeigt die Gesamtanzahl für Angebote und Gesuche unabhängig von den Filtern. Mit **„Alle · Meine"** in derselben Werkzeugleiste wählst du, ob du alle Einträge oder nur deine eigenen siehst. In der Gesuche-Ansicht zeigt **„Meine"** deine eigenen Gesuche.
 
 Die gewählte Ansicht steht auch in der Adresszeile (z. B. `?view=requests&scope=mine` für deine eigenen Gesuche) — du kannst sie als Lesezeichen speichern oder verlinken. Ältere Links auf die Börse funktionieren weiter.
 
@@ -55,7 +55,7 @@ Die gewählte Ansicht steht auch in der Adresszeile (z. B. `?view=requests&scope
 - Jeder aktive Filter erscheint als **Chip** unter der Werkzeugleiste; ein Klick auf das ✕ des Chips entfernt ihn, **„Alle zurücksetzen"** entfernt alle.
 - **Sortieren** — das kleine Menü rechts: Qualität ↓ · Menge ↓ · Name A–Z · Neueste zuerst.
 
-Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Tab, „Alle · Meine" sowie Mindestqualität, Mindestmenge, „Ohne gestohlene" und Sortierung (für Angebote und Gesuche getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
+Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Die Ansicht, „Alle · Meine" sowie Mindestqualität, Mindestmenge, „Ohne gestohlene" und Sortierung (für Angebote und Gesuche getrennt) werden **pro Browser gemerkt** und beim nächsten Öffnen der Börse automatisch wiederhergestellt; das Suchfeld startet bewusst leer.
 
 ### Die Angebotsliste
 
@@ -90,7 +90,7 @@ Ein **Gesuch** ist das Gegenstück zum Angebot: statt eigenen Bestand freizugebe
 
 ### Ein Gesuch einstellen
 
-1. Öffne den Tab **„Gesuche"**. Die Schaltfläche oben heißt jetzt **„Gesuch erstellen"**.
+1. Wähle in der Werkzeugleiste **„Gesuche"**. Die Schaltfläche oben heißt jetzt **„Gesuch erstellen"**.
 2. Klick auf **„Gesuch erstellen"** und wähle **„Material suchen"** (für ein Material) oder **„Item suchen"** (für ein Item). Es öffnet sich der Gesuch-Dialog.
 3. Wähle unter **„Was suchst du?"** mit dem Umschalter **Material / Item**, was du suchst, und such im Katalog den passenden Eintrag heraus (die Auswahlliste klappt erst auf, wenn du in das Feld klickst oder tippst). Anders als beim Anbieten aus dem Lager wählst du hier aus dem **Katalog** — nicht aus deinem Lager; bei Items stehen alle zur Wahl, die das Lager bucht.
 4. Gib die gewünschte **Menge** an — in **SCU** bzw. **Stück**, je nach Material- bzw. Item-Typ.
@@ -128,7 +128,7 @@ Zieht der Anbieter ein Angebot zurück oder ist sein Bestand aufgebraucht, erfah
 
 ## Live-Aktualisierung
 
-Alles aktualisiert sich **ohne Neuladen**: Tab-Wechsel, „Alle · Meine", Filter, Sortierung, Auswahl eines Eintrags, Interesse/Lieferung an-/abmelden, Einstellen und Deaktivieren. Betrachten mehrere Mitglieder die Börse gleichzeitig, wird die jeweils sichtbare Liste bei einer Änderung eines anderen (neues Angebot oder Gesuch, deaktiviert, neues Interesse bzw. neuer Lieferant) automatisch nachgezogen.
+Alles aktualisiert sich **ohne Neuladen**: Ansichtswechsel, „Alle · Meine", Filter, Sortierung, Auswahl eines Eintrags, Interesse/Lieferung an-/abmelden, Einstellen und Deaktivieren. Betrachten mehrere Mitglieder die Börse gleichzeitig, wird die jeweils sichtbare Liste bei einer Änderung eines anderen (neues Angebot oder Gesuch, deaktiviert, neues Interesse bzw. neuer Lieferant) automatisch nachgezogen.
 
 ## Wer darf was?
 

@@ -1,9 +1,10 @@
 # Warenaufträge (Aufträge)
 
-Menü → *Logistik* → **Aufträge** (Reiter **Aufträge**, **Materialbedarf**, **Blueprint-Verfügbarkeit**) — Warenaufträge bilden die Material- und Item-Beschaffung ab. Es gibt zwei Auftragsarten:
+Menü → *Logistik* → **Aufträge** (Reiter **Aufträge**, **Materialbedarf**, **Blueprint-Verfügbarkeit**) — Aufträge decken die Beschaffung von Materialien, Items und aUEC ab. Es gibt drei Auftragsarten:
 
 - **Material-Auftrag** — konkrete Materialien mit Menge und Mindestqualität.
 - **Item-Auftrag** — fertige Items (Waffen, Fahrzeug-Items, Rüstung u. a.); das System leitet aus deren Bauplänen automatisch die benötigten Materialien ab.
+- **aUEC-Auftrag** — ein Zielbetrag in aUEC.
 
 ## Wer am Auftrags-Workflow teilnimmt (Profit-Berechtigung)
 
@@ -22,7 +23,7 @@ Jeder Auftrag trägt **zwei** Org-Einheiten — und nur die erste steuert die Si
 
 | Feld | Bedeutung | Wirkung |
 |---|---|---|
-| **Bearbeitende Einheit** (verantwortlich) | wer den Auftrag abarbeitet — nur **profit-fähige** Staffeln/SKs | **steuert die Sichtbarkeit** |
+| **Bearbeitende Einheit** (verantwortlich) | wer den Auftrag abarbeitet — der **Profit-Bereich** oder eine aktive Staffel bzw. ein aktives Spezialkommando unterhalb des Bereichs | **steuert die Sichtbarkeit** |
 | **Auftraggeber** | für wen der Auftrag ist (beliebige Org-Einheit) | gewährt **keine** Sichtbarkeit; frei editierbar |
 
 Daraus folgt die Sichtbarkeitsregel:
@@ -101,6 +102,8 @@ Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"
 - **Auftraggeber:** Der Auftraggeber kann eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein.
 - **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** — eine der [Qualitätsstufen](#qualitätsstufen), z. B. „Gut (650+)" oder „Keine", wenn keine bestimmte Qualität gefordert ist (Voreinstellung „Gut (650+)"). Dasselbe Material zweimal mit derselben Stufe wird beim Speichern zu einer Zeile zusammengefasst. Über **„Aus scmdb importieren"** im Kopf des Abschnitts Materialien lassen sich Materialien aus einem externen Export einlesen (öffnet ein Fenster). Jede Materialzeile hat rechts einen Papierkorb zum Entfernen; unten zeigt die Leiste laufend, was du gerade anlegst (z. B. „2 Materialien · 96 SCU · für ALPHA"), daneben **„Auftrag anlegen"**.
 - **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Die Item-Suche findet nach dem Namen; eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär" — ebenso beim Bearbeiten eines Item-Auftrags und bei den vorgeschlagenen Unterbaugruppen. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualitätsstufe und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
+- **aUEC-Auftrag:** Gib den Zielbetrag ein. Als bearbeitende Einheit ist der Profit-Bereich
+  vorausgewählt, wenn er zur Auswahl steht. Du kannst eine andere berechtigte Profit-Einheit wählen.
 
 > Bestand ab Qualität **650** erfüllt **„Gut (650+)"**; Bestand jeder Qualität erfüllt **„Keine"**.
 
