@@ -15,7 +15,7 @@ Ein Auftrag hat einen gespeicherten **Status**, den du im Formular setzt:
 | **Offen** | Angelegt, noch nicht eingelagert. |
 | **In Bearbeitung** | Wie „Offen" — der Auftrag läuft bzw. wartet aufs Einlagern. |
 | **Abgeschlossen** | Die Ausbeute ist eingelagert. |
-| **Abgebrochen** | Abgebrochen / verworfen. |
+| **Abgebrochen** | Abgebrochen / verworfen, auch durch einen [Patchwechsel](#nach-einem-patchwechsel). |
 
 Liste und Detailseite zeigen daraus, **wo der Auftrag gerade steht** — berechnet aus Startzeit und Dauer:
 
@@ -145,7 +145,7 @@ Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du d
 
 - **Menge** — die einzulagernde Menge. Die Einheit (Stück oder SCU) richtet sich nach dem Material; bei SCU bekommst du den passenden SCU-Hinweis eingeblendet.
 - **Qualität** — Qualitätswert (0–1000).
-- **Lagerort** — wohin das Material gebucht wird.
+- **Lagerort** — wohin das Material gebucht wird. Jede Zeile startet an deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location); hast du keine gewählt, an der Raffinerie des Auftrags.
 - **Mitglied** — auf wessen Inventar die Buchung läuft. Ein **anderes** Mitglied auswählen dürfen nur Logistiker (sowie Offiziere); allen anderen zeigt das Feld unveränderlich den eigenen Namen. Sonst ließen sich beliebige Mengen in fremde Bestände buchen.
 - **Org-Einheit** — in welche aktive Einheit des gewählten Mitglieds eingelagert wird. Zur Auswahl stehen seine direkten Mitgliedschaften, solange es die Rolle `KRT Member` hat. Passt die aktive Org-Einheit, ist sie vorausgewählt. Andernfalls ist die einzige zulässige Einheit vorausgewählt, oder du triffst bei mehreren Einheiten die Wahl selbst.
 - **Auftrag (Optional)** — verknüpft die Buchung mit einem passenden [Warenauftrag](Warenauftraege) (siehe unten).
@@ -176,6 +176,17 @@ Ein Klick auf eine Zeile der Liste öffnet den Auftrag (**„Auftrag #…"** mit
 Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), änderst du die Felder direkt auf der Seite. Sobald du etwas änderst, zeigt die Leiste unten **„Ungespeicherte Änderungen"**; **„Speichern"** schreibt die Änderungen, **„Verwerfen"** setzt das Formular zurück. Bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
 
 Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht im **„⋯"**-Menü der Statuskarte **„Auftrag Abbrechen"** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste unter **„Alle"** sichtbar. Ein Löschen von Raffinerieaufträgen gibt es in der Oberfläche nicht.
+
+## Nach einem Patchwechsel
+
+Beendet ein Star-Citizen-Patch die laufenden Raffinerieaufträge, folgt das Basetool dem Spiel. Sobald der [Patchwechsel](Patchwechsel) im Basetool erfasst ist, setzt es alle Aufträge, die noch **Offen** oder **In Bearbeitung** sind und **vor dem Live-Gang des Patches gestartet** wurden, auf **Abgebrochen**. Ein Auftrag ohne Startzeit zählt ab dem Zeitpunkt, an dem er angelegt wurde.
+
+- Aufträge, die du **nach** dem Live-Gang gestartet hast, bleiben unverändert.
+- **Abgeschlossene** und bereits abgebrochene Aufträge bleiben, wie sie sind.
+- **Gelöscht wird nichts**, eingelagert aber auch nicht: Was nicht eingelagert war, ist im Spiel verloren.
+- Die **Kosten** des Auftrags bleiben stehen und zählen weiter in den Einsatzfinanzen, genau wie der Verlust im Spiel.
+- In der Liste und im Auftrag siehst du nur den Status **Abgebrochen**; eine eigene Benachrichtigung gibt es nicht.
+- Eine [verbundene Anwendung](Verbundene-Anwendungen#nach-einem-patchwechsel) wie VerseKit bekommt den Auftrag als abgebrochen und erfährt, dass ein Patchwechsel ihn beendet hat.
 
 ## Rundungsverhalten (Units → SCU)
 

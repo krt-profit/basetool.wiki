@@ -53,7 +53,7 @@ Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann d
 - **Von „gestohlen" zu „nicht gestohlen"** (oder umgekehrt) bucht eine Anwendung nichts aus und wieder ein: der Bestand wird wie im Lager umgekennzeichnet, eine Teilmenge als eigener Posten abgespalten. Posten mit einem Angebot in der Materialbörse bleiben dabei unberührt.
 - **Leert eine Anwendung auf einmal viele Posten**, wartet die Änderung auf deine Bestätigung. Wandert Material nur von einem Ort zum anderen, zählt das nicht als Leeren – aber nur, soweit die Menge am neuen Ort den Abgang vollständig deckt.
 
-Eine Anwendung mit der Berechtigung „Schiffe im Hangar lesen" sieht deine **eigenen** Schiffe mit den Angaben aus dem Hangar, auch die Einheit, der ein Schiff zugeordnet ist (Name, Kürzel und Art). Ordnest du ein Schiff einer anderen Einheit zu oder wird seine Einheit umbenannt, bekommt die Anwendung das beim nächsten Abgleich mit. Kaufdaten sieht sie nie.
+Eine Anwendung mit der Berechtigung „Schiffe im Hangar lesen" sieht deine **eigenen** Schiffe mit den Angaben aus dem Hangar, auch die Einheit, der ein Schiff zugeordnet ist (Name, Kürzel und Art). Ordnest du ein Schiff einer anderen Einheit zu oder wird seine Einheit umbenannt, bekommt die Anwendung das beim nächsten Abgleich mit. Sie sieht auch die [Herkunft](Hangar#herkunft) jedes Schiffs (gepledged, ingame gekauft oder unbekannt); Pledge-ID, Kaufdatum und Preis sieht sie nie.
 
 Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine **eigenen** Schiffe ab:
 
@@ -61,6 +61,7 @@ Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine 
 - Ändern oder löschen darf sie ein Schiff nur mit dem Stand, den sie **zuletzt gesehen** hat. Hast du es inzwischen im Web geändert, muss sie neu abgleichen.
 - **Was du im Web gelöscht hast**, legt sie nur nach Rückfrage bei dir wieder an.
 - Sie kann ein Schiff **einer deiner Einheiten zuordnen** oder es aus seiner Einheit nehmen – aber nur einer Einheit, in der du direkt Mitglied bist. Hast du die Einheit des Schiffs inzwischen im Web geändert, muss sie erst neu abgleichen. Wählt sie keine Einheit, bleibt die Einheit des Schiffs, wie sie ist; ein neues Schiff bekommt dann deine Einheit, wenn du genau einer angehörst, sonst keine.
+- Sie kann die [Herkunft](Hangar#herkunft) eines Schiffs setzen. Ein Schiff, das durch einen Import oder eine Pledge-ID fest als gepledged gilt, bleibt gepledged.
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
 
@@ -118,6 +119,10 @@ Mit der Berechtigung „Gemeinsamen Lagerbestand der Einheiten, in denen du Logi
 - Nimmt die Anwendung auf einmal viel aus dem Lager einer Einheit heraus – ausbuchen, verkaufen, an ein Mitglied einer anderen Einheit umbuchen oder in ein anderes Lager verschieben –, wartet die Änderung auf deine Bestätigung im Browser (siehe [Große Änderungen bestätigen](#große-änderungen-bestätigen)). Gezählt wird je Einheit; Umbuchungen innerhalb der Einheit, Notizen, „gestohlen" und Reservierungen zählen nicht.
 - Diese Buchungen kannst du unter [Änderungen zurücknehmen](#änderungen-zurücknehmen) wieder zurücksetzen, solange du in der Einheit noch Logistiker bist. Das Mitglied, dem ein Eintrag gehört, kann deine Buchungen nicht zurücknehmen.
 
+Eine Anwendung mit der Berechtigung „Den letzten Patchwechsel mit seinen Optionen und deine Home-Location-Abfrage lesen" sieht, welcher [Patchwechsel](Patchwechsel) zuletzt eingetragen wurde, wann er live ging, welche Gruppen (z. B. Verbrauchsgüter) gelöscht wurden und welche einzelnen Items oder Materialien ausgenommen sind. Dazu sieht sie deinen eigenen Stand: ob du noch eine neue Home Location wählen musst, welche Orte zur Wahl stehen und was von welchem Ort umziehen würde. Daten anderer Mitglieder sieht sie nicht.
+
+Mit der zusätzlichen Berechtigung „Deine neue Home Location nach einem Patchwechsel wählen und den Umzug auslösen" (nur zusammen mit dem Lesen) trägt die Anwendung deine Wahl ein, genau wie die Seite [„Neue Home Location"](Patchwechsel#neue-home-location) im Basetool. Es gelten dieselben Regeln: nur die angebotenen Orte, nur einmal, endgültig. Dein Bestand und deine Schiffe von vor dem Live-Gang ziehen sofort um.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
@@ -154,6 +159,16 @@ Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung
 - Das Zurücknehmen steht im Audit-Protokoll.
 
 Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren Änderungen auch bei allen Mitgliedern auf einmal zurückgenommen werden, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
+
+## Nach einem Patchwechsel
+
+Nach einem [Patchwechsel](Patchwechsel) ist das Basetool die einzige Stelle, die deinen Bestand an die neue Home Location verschiebt. Eine verbundene Anwendung zieht nichts selbst um und muss auch sonst nichts selbst umbuchen oder stornieren: Was ein Patchwechsel ändert, kommt bei ihr als Änderung der Quelle „Patch" an, zusammen mit der Patch-Bezeichnung (zum Beispiel `4.4`).
+
+- **Home Location:** Entweder wählst du sie im Basetool, oder die Anwendung wählt sie mit deiner Erlaubnis für dich (siehe oben). Danach übernimmt die Anwendung den Umzug aus dem Basetool.
+- **Bis du gewählt hast,** lehnt das Basetool Änderungen der Anwendung an deinen Lagerposten und Schiffen von vor dem Live-Gang ab. Die Anwendung hält ihre Änderungen zurück und bittet dich, zuerst im Basetool deine neue Home Location zu wählen. Lesen und neuen Bestand einbuchen funktioniert weiter.
+- **Veralteter Stand:** Hat ein Patchwechsel einen Posten verschoben oder gelöscht, den die Anwendung noch ändern wollte, verwirft sie diese Änderung und holt sich den neuen Stand – du musst nichts bestätigen. Hat er einen Lagerposten nur zum Teil umgezogen oder ein Schiff verschoben, bekommt eine Anwendung, die noch den alten Stand kennt, einen Versionskonflikt mit dem Namen des Patchwechsels; sie lädt dann den neuen Stand, statt dich zu fragen.
+- **Raffinerie:** Einen Raffinerieauftrag, den ein Patchwechsel beendet hat, bekommt die Anwendung als abgebrochen, mit dem Hinweis auf den Patchwechsel.
+- Wurde ein Item oder Material, das ein Patchwechsel als Ausnahme behandelt hat, später aus dem Katalog entfernt, bekommt die Anwendung die Ausnahme weiter, nur ohne Namen.
 
 ## Trennen
 

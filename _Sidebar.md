@@ -23,6 +23,7 @@
 - [Raffinerie](Raffinerie)
 - [Warenaufträge](Warenauftraege)
 - [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
+- [Patchwechsel](Patchwechsel)
 
 **Handel & Persönlich**
 - [Handel](Materialien)

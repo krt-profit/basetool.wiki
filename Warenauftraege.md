@@ -311,6 +311,18 @@ So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
 - Über **„Eintragen"** (je Materialzeile — bei Item-Aufträgen in der Spalte *Eingetragen*, bei Material-Aufträgen in der Spalte *Offen*) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
 - **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel sowie der Logistiker bzw. Lead/Offizier des bearbeitenden SK.
 
+## aUEC-Aufträge nach einem Währungs-Wipe
+
+Löscht ein Star-Citizen-Patch das Geld im Spiel, folgen auch die aUEC-Aufträge dem Spiel, sobald der [Patchwechsel](Patchwechsel) im Basetool erfasst ist — egal, in welchem Status ein Auftrag ist. Maßgeblich ist die Live-Zeit des Patches:
+
+- **Gemeldete Bestände:** Was ein Geldhalter zur Live-Zeit für den Auftrag hielt und heute noch hält, wird als **Fehlbetrag** ausgebucht. In der Geldhistorie des Auftrags steht dafür ein eigener Eintrag „… aUEC als Fehlbetrag erfasst“ mit dem Hinweis „Patchwechsel 4.4“ (die Bezeichnung des Patches). Geld, das nach der Live-Zeit gemeldet wurde, bleibt.
+- **Bereitstellung und Anrechnung von Zusagen bleiben bestehen:** Was bereitgestellt wurde, zählt weiter als bereitgestellt. Ziel, Übergabe an den Auftraggeber und Status des Auftrags ändern sich nicht. Bei einem abgeschlossenen oder stornierten Auftrag fällt damit das Restgeld von vor dem Patch weg.
+- **Bankvorgänge:** Wartet ein Bankvorgang des Auftrags seit vor der Live-Zeit auf die Bank, wird er zusammen mit seinem Bankantrag storniert; unter den Bankvorgängen steht dann „Durch Patchwechsel 4.4 storniert“. Wurde dafür im Spiel schon gezahlt, bleibt das Geld wie nach jeder Stornierung gebunden, bis es korrigiert oder neu eingereicht ist.
+- **Zusagen:** Offene Zusagen von Einheiten, die vor der Live-Zeit gegeben wurden, enden mit dem Vermerk „Zusage durch den Währungs-Wipe eines Patchwechsels beendet“. Bereits angerechnete Teile bleiben in der Historie. Wer weiter beitragen will, gibt eine neue Zusage.
+- Eine Benachrichtigung gibt es dafür nicht; offene Seiten aktualisieren sich von selbst.
+
+Was derselbe Wipe in der Bank auslöst, steht unter [Kartellbank](Kartellbank#nach-einem-währungs-wipe).
+
 ## Benachrichtigungen zum Auftrag
 
 Neben der Meldung über einen neuen Auftrag (siehe [Benachrichtigungen](Benachrichtigungen)) meldet das Tool: wenn ein Auftrag an eine andere Einheit übergeben wird (an die neue Einheit), wenn ein Auftrag abgeschlossen, abgelehnt oder gelöscht wird (an die anfragende Einheit), wenn du einem Auftrag zugewiesen wirst und wenn eine Material-Zusage von dir automatisch zurückgezogen wird. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
@@ -359,3 +371,4 @@ Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag
 - [Lager](Lager) — die Lagereinträge, die einem Auftrag zugeordnet und übergeben werden.
 - [Handel](Materialien) — der Material-Katalog hinter den Auftragszeilen.
 - [Persönliches Inventar](Persoenliches-Inventar) — Bauplan-Besitzstände hinter der Blaupausen-Abdeckung.
+- [Patchwechsel](Patchwechsel) — was ein Star-Citizen-Patch im Basetool ändert.

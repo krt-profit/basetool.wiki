@@ -57,7 +57,7 @@ Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-
 
 In den Sichten „Mein Lager" und „Einheitslager" werden Einträge, die in Material, Ort, Qualität und Besitzer übereinstimmen, für die **Anzeige** zu einem **Stapel** zusammengeklappt: Der Stapel zeigt Gesamtmenge, mittlere und maximale Qualität sowie die Anzahl der Einträge. Klappst du einen Stapel auf, werden seine Einzeleinträge nachgeladen (älteste zuerst, seitenweise). Alle Aktionen wirken immer auf einen **einzelnen Eintrag**, nie auf den ganzen Stapel.
 
-**Zusammenführen (Merge):** Beim Einbuchen und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort, Besitzer, Org-Einheit, „persönlich" und „gestohlen" übereinstimmen — ihre Mengen werden summiert, ihre Notizen vereint, und ihre **Auftrags- und Einsatz-Zuordnungen** werden übernommen und je Auftrag bzw. Einsatz addiert. Die Zuordnungen müssen dafür also nicht gleich sein. Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Option **„Mit vorhandenem Bestand zusammenführen"** anhakst. Beim **Einbuchen** erscheint diese Option nur, wenn es so einen Eintrag schon gibt — sonst gäbe es nichts zusammenzuführen. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie zusammengeführt — sein Angebot soll unverändert bleiben.
+**Zusammenführen (Merge):** Beim Einbuchen und Umbuchen führt das Lager Einträge zusammen, die in Material, Qualität, Ort, Besitzer, Org-Einheit, „persönlich" und „gestohlen" übereinstimmen — ihre Mengen werden summiert, ihre Notizen vereint, und ihre **Auftrags- und Einsatz-Zuordnungen** werden übernommen und je Auftrag bzw. Einsatz addiert. Die Zuordnungen müssen dafür also nicht gleich sein. Für **Stück (PIECE)** geschieht das automatisch; für **SCU** nur, wenn du im jeweiligen Dialog die Option **„Mit vorhandenem Bestand zusammenführen"** anhakst. Beim **Einbuchen** erscheint diese Option nur, wenn es so einen Eintrag schon gibt — sonst gäbe es nichts zusammenzuführen. Ein Eintrag, der auf der [Materialbörse](Materialboerse) angeboten wird, wird nie zusammengeführt — sein Angebot soll unverändert bleiben. Solange nach einem Patchwechsel der [Umzug](#umzug-ausstehend) eines Mitglieds aussteht, werden neue Buchungen nicht mit seinen Einträgen von vor der Live-Zeit zusammengeführt: Es entsteht ein eigener Eintrag, im selben Stapel.
 
 ### Markierung „gestohlen"
 
@@ -147,6 +147,7 @@ Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint
 
 - **Nutzer zuordnen** leer („Eigener Eintrag") — der Eintrag gehört dir.
 - **Zuordnen zu** (Org-Einheit) — erscheint nur, wenn du mehreren Org-Einheiten angehörst. Ist die **aktive Org-Einheit** aus dem Menü darunter, ist sie schon ausgewählt. Sonst steht dort „Bitte wählen": Lässt du es so, landet der Eintrag bei deiner einzigen Mitgliedschaft; gehörst du mehreren Einheiten an — auch wenn in der Sidebar „Alle meine Org-Einheiten" gewählt ist —, lehnt das Tool die Buchung ab und bittet dich, eine Einheit auszuwählen. Gehörst du keiner Einheit an, bleibt der Eintrag ohne Einheit. Buchst du im Einheitslager für ein **anderes Mitglied** ein, zeigt das Feld dessen Einheiten; hat es mehrere, musst du eine wählen.
+- **Ort** — ist mit deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) vorbelegt, wenn du eine gewählt hast; du kannst ihn wie gewohnt ändern.
 - **Aufträge / Einsätze** leer — der Bestand ist frei und keinem Auftrag oder Einsatz vorgemerkt. Bei **genau einer** Zeile ohne Menge geht die ganze Menge an diesen Auftrag bzw. Einsatz. Bei **mehreren** Zeilen braucht jede eine Menge: Fehlt eine, markiert das Formular das Feld rot, zeigt „Bei mehreren Zuordnungen braucht jede eine Menge." und bucht erst, wenn du sie einträgst. Eine Zeile auf „Kein Auftrag" bzw. „Kein Einsatz" wird nicht gespeichert. Was nicht verteilt ist, bleibt frei.
 - **Zu viel verteilt** — übersteigt die Summe einer Spalte die Menge, zeigt das Formular „Zuordnung übersteigt die Menge", und das Tool lehnt die ganze Buchung ab. Derselbe Auftrag oder Einsatz darf je Buchung nur einmal vorkommen.
 - **Persönlich** — blendet beide Zuordnungsblöcke aus und leert sie; ein persönlicher Eintrag ist nie vorgemerkt.
@@ -352,6 +353,31 @@ Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlau
 - **Jedes Material behält die Qualität**, die die Anwendung schickt – auch Erze, Edelsteine und Metalle. Einträge, die eine Anwendung vor dem 2. Oktober 2026 gebucht hat, stehen noch mit Qualität 0 im Lager; buche sie bei Bedarf aus und mit der richtigen Qualität neu ein, oder lass die Anwendung sie neu abgleichen.
 - Wechselt Bestand zwischen „gestohlen" und „nicht gestohlen", wird er wie oben beschrieben **markiert**, nicht aus- und wieder eingebucht.
 - Jede dieser Änderungen steht im Audit-Protokoll des Lagers mit dem Namen der Anwendung und lässt sich unter „Verbundene Anwendungen" zurücknehmen.
+
+## Nach einem Patchwechsel
+
+Ein Star-Citizen-Patch kann Lagerbestand löschen oder an eine neue Home Location verlegen. Das Basetool folgt dem Spiel, sobald der Patchwechsel erfasst ist; was das allgemein heißt, steht unter [Patchwechsel](Patchwechsel).
+
+### Wipe
+
+Löscht ein Patch im Spiel Gegenstände oder Materialien, verschwinden die entsprechenden Lagerposten aller Mitglieder: deine eigenen, die Posten, die du für eine Einheit hältst, und deine persönlichen Posten, auch gestohlene.
+
+- **Was gelöscht wird, hängt vom Patch ab.** Ein LTP-Rebuild trifft meist nur Verbrauchsgüter (Essen, Trinken, Medpens, Magazine, Munition), ein Full Wipe alles. Einzelne Items oder Materialien können ausgenommen sein oder zusätzlich gelöscht werden.
+- **Nur Bestand von vor der Live-Zeit.** Gelöscht wird nur, was vor dem Live-Gang des Patches angelegt wurde. Was du danach eingebucht hast, bleibt.
+- **Aufträge:** Vormerkungen für Aufträge auf einem gelöschten Posten entfallen mit ihm. Was dir für einen Auftrag schon gutgeschrieben wurde, bleibt dir angerechnet; der offene Bedarf des Auftrags steigt.
+- **Materialbörse:** Steht ein gelöschter Posten in der [Materialbörse](Materialboerse), endet das Angebot. Wer Interesse angemeldet hat, erfährt wie gewohnt, dass es nicht mehr verfügbar ist.
+- **Spenden:** Eine Spendenzusage auf einem gelöschten Posten wird zurückgezogen, als hättest du sie selbst zurückgezogen (siehe [Bedarf & Spenden](Bedarf-und-Spenden#nach-einem-patchwechsel)).
+- **Nie betroffen** sind dein [persönliches Inventar](Persoenliches-Inventar) (die frei geschriebenen Einträge), deine Blaupausen und die [Kartellbank](Kartellbank). Für Geld gibt es den eigenen [Währungs-Wipe](Kartellbank#nach-einem-währungs-wipe).
+- Es gibt keine Liste der gelöschten Posten und kein Rückgängig. Hat das Spiel doch etwas behalten, buchst du es einfach wieder ein.
+
+### Umzug ausstehend
+
+Fragt ein Patchwechsel nach der [neuen Home Location](Patchwechsel#neue-home-location), sind die Lagerposten und Schiffe eines Mitglieds, die vor dem Live-Gang angelegt wurden, **gesperrt, bis es seine neue Home Location gewählt hat**. In dieser Zeit kann sie nur die Administration ändern.
+
+- Im Lager trägt ein solcher Posten das Kennzeichen **„Umzug ausstehend“**. Seine Aktionen (Ausbuchen, Umbuchen, Notiz, Zuordnungen) sind ausgegraut, und der Hinweis daran erklärt, warum.
+- Im [Hangar](Hangar#tab-org-einheit) sind die Schiffe des Mitglieds genauso gekennzeichnet.
+- **Neuen** Bestand darfst du dem Mitglied weiterhin übergeben oder für es einlagern. Posten, die nach dem Live-Gang angelegt wurden, bleiben normal bearbeitbar.
+- Neue Buchungen werden nicht mit den gesperrten Posten zusammengeführt (siehe [Stapel, Einträge & Zusammenführung](#stapel-einträge--zusammenführung)).
 
 ## Gut zu wissen
 

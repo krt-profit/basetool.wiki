@@ -133,6 +133,18 @@ Beide PDFs folgen dem DAS-KARTELL-Design (Lato, KRT-Orange) und werden mit deuts
 
 Ein Star-Citizen-Wipe löscht die In-Game-Währung. Deshalb setzt ein Wipe-Reset **beide** Dimensionen auf null zurück: jeden Kontostand **und** jeden bankweiten Halterbestand. Historie, Auszüge und Audit-Trail bleiben vollständig **erhalten** — nichts wird gelöscht.
 
+## Nach einem Währungs-Wipe
+
+Löscht ein Star-Citizen-Patch das Geld im Spiel, folgt die Kartellbank dem Spiel, sobald der [Patchwechsel](Patchwechsel) im Basetool erfasst ist. Anders als beim Wipe-Reset oben zählt dabei die **Live-Zeit des Patches**:
+
+- Eine Buchung **„Wipe-Reset“** bucht genau die Salden aus, die jedes Konto und jeder Halter **zur Live-Zeit** hatte.
+- Was **nach** der Live-Zeit gebucht wurde, bleibt stehen. Hast du nach dem Patch schon eingezahlt, siehst du diesen Betrag weiterhin auf dem Konto.
+- Wurde von einem Konto seit der Live-Zeit mehr ausgezahlt als eingezahlt, endet es bei 0 und nicht im Minus.
+- Offene Bankanträge, die **vor** der Live-Zeit gestellt wurden, werden storniert; unter **Meine Anträge** stehen sie dann als „Zurückgezogen“. Ein Antrag, den du nach der Live-Zeit gestellt hast, bleibt offen.
+- Gelöscht wird nichts: Kontoauszüge und Buchungshistorie zeigen weiterhin alles von vor dem Patch.
+
+Was ein Währungs-Wipe mit den aUEC-Aufträgen macht, steht unter [Warenaufträge](Warenauftraege#auec-aufträge-nach-einem-währungs-wipe).
+
 ## Bank meiner Einheit — Zugang für Mitglieder, Verantwortliche und Leitungen
 
 Außerhalb des Bankbereichs gibt es — **ohne Bankrolle** — im Menü *Staffel* den Eintrag **„Meine Einheit"** (Reiter **„Bank"**, Seite „Bank meiner Einheit"). Sie steht **jedem KRT-Mitglied** offen (das KRT-/Kartell-Konto ist für alle sichtbar, einzelne Konten können zusätzlich freigeschaltet sein); an den Bankrechten ändert sie nichts. Welche Konten man hier sieht, entscheidet sich pro Konto und Person.
@@ -234,4 +246,5 @@ Schreibvorgänge tragen eine Version. Bearbeitet jemand parallel denselben Daten
 
 - [Organisation](Organisation) — Staffeln, Spezialkommandos und die Hierarchie Bereich/OL
 - [Benachrichtigungen](Benachrichtigungen) — In-App-Hinweise zum Antrags-Lebenszyklus
+- [Patchwechsel](Patchwechsel) — was ein Star-Citizen-Patch im Basetool ändert
 - [Rollen-und-Berechtigungen](Rollen-und-Berechtigungen) — alle Rollen im Überblick

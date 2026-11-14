@@ -66,6 +66,10 @@ Unter **Statistik** siehst du je Monat und Einheit, wie viele Spenden eingegange
 
 Spenden und Bedarfe haben **keine Notizfelder**: Gründe und Dringlichkeiten sind feste Auswahlen. So kann in einem Eintrag nie ein Name stehen, den die Datenschutz-Suche finden müsste.
 
+## Nach einem Patchwechsel
+
+Löscht ein [Patchwechsel](Patchwechsel) den Lagerposten einer offenen Spendenzusage, wird die Zusage automatisch zurückgezogen. Die empfangende Einheit sieht sie danach nicht mehr als offen. Zieht dein Lager dagegen an eine [neue Home Location](Patchwechsel#neue-home-location) um, bleibt die Zusage bestehen.
+
 ## Datenschutz
 
 Deine Spenden stehen in deinem **Datenexport**. Löschst du dein Konto, bleibt die Spende für die Bücher der Einheit erhalten, ohne deinen Namen; eine noch nicht erhaltene Zusage wird vorher zurückgezogen.
@@ -75,4 +79,5 @@ Deine Spenden stehen in deinem **Datenexport**. Löschst du dein Konto, bleibt d
 - [Lager](Lager) — Bestand, Reservierungen
 - [Warenaufträge](Warenauftraege) — der optionale Auftrag eines Bedarfs
 - [Benachrichtigungen](Benachrichtigungen)
+- [Patchwechsel](Patchwechsel) — was ein Star-Citizen-Patch im Basetool ändert
 - [Rollen und Berechtigungen](Rollen-und-Berechtigungen)

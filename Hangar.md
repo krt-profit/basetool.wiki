@@ -32,7 +32,8 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 - **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus den Spieldateien (P4K-Katalog) und der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
-- **Ort** (optional) — eine Location aus den Stammdaten.
+- **Ort** (optional) — eine Location aus den Stammdaten. Beim Hinzufügen ist er mit deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) vorbelegt.
+- **Herkunft** — beim Hinzufügen Pflicht: **„Gepledged"** oder **„Ingame gekauft"** (siehe [Herkunft](#herkunft)).
 - **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
 - **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus dem Menü ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
 
@@ -46,7 +47,7 @@ Die Einheit wird getrennt vom übrigen Schiff gespeichert: Ändert jemand parall
 
 ### Mehrere Schiffe auf einmal
 
-Willst du viele Schiffe umbuchen – etwa nachdem eine verbundene Anwendung deine ganze Flotte ohne Einheit angelegt hat –, markierst du sie über die Kästchen links in den Zeilen. Das Kästchen im Tabellenkopf markiert alle Schiffe der angezeigten Seite. Sobald etwas markiert ist, erscheint unter der Liste eine Leiste mit der Anzahl, **„Auswahl aufheben"** und **„Einheit ändern"**.
+Willst du viele Schiffe umbuchen – etwa nachdem eine verbundene Anwendung deine ganze Flotte ohne Einheit angelegt hat –, markierst du sie über die Kästchen links in den Zeilen. Das Kästchen im Tabellenkopf markiert alle Schiffe der angezeigten Seite. Sobald etwas markiert ist, erscheint unter der Liste eine Leiste mit der Anzahl, **„Auswahl aufheben"** und **„Einheit ändern"**; dort setzt du auch die [Herkunft](#herkunft) mehrerer Schiffe auf einmal.
 
 „Einheit ändern" öffnet denselben Dialog wie die Zeilenaktion und nennt die Zahl der markierten Schiffe. Haben alle dieselbe Einheit, ist sie schon ausgewählt, sonst „Keine Einheit". Nach dem Speichern zeigen alle Zeilen sofort ihre neue Einheit, und eine Meldung sagt, wie viele Schiffe umgebucht wurden und wie viele schon in dieser Einheit waren (die werden übersprungen).
 
@@ -54,12 +55,39 @@ Willst du viele Schiffe umbuchen – etwa nachdem eine verbundene Anwendung dein
 - Gehört ein markiertes Schiff nicht (mehr) dir, wird die ganze Aktion abgelehnt und nichts geändert.
 - Hast du ein Schiff schon vorher im Einzel-Dialog geöffnet, meldet dieser nach einer Mehrfach-Änderung einen Konflikt – lade dann die aktuellen Werte.
 
+## Herkunft
+
+Jedes Schiff in „Meine Schiffe" hat eine **Herkunft**:
+
+- **Gepledged** – mit echtem Geld auf der RSI-Website gekauft.
+- **Ingame gekauft** – im Spiel mit aUEC gekauft.
+- **Herkunft unbekannt** – noch nicht gewählt.
+
+Das zählt bei einem Wipe: Nach einem [Patchwechsel](Patchwechsel) mit Full Wipe entfernt das Basetool nur Schiffe mit der Herkunft **„Ingame gekauft"**, und auch nur die, die **vor dem Live-Gang des Patches** angelegt wurden. Gepledgte Schiffe und Schiffe mit unbekannter Herkunft bleiben immer stehen. Ist ein gelöschtes Schiff einer Einsatz-Einheit zugeteilt, wird es dort entfernt, und die Einsatzleitung bekommt wie bei jedem gelöschten Schiff eine Nachricht. Prüfe deshalb vor einem großen Patch die Herkunft deiner Schiffe.
+
+Die Herkunft steht als Chip unter dem Schiffsnamen. Sie ist nur für dich (und die Administration) sichtbar, nicht im Tab „Org-Einheit" und nicht in Einsätzen.
+
+### Herkunft setzen
+
+- **Neues Schiff:** Beim Hinzufügen wählst du „Gepledged" oder „Ingame gekauft".
+- **Ein Schiff ändern:** im Bearbeiten-Dialog die Herkunft wählen und speichern.
+- **Mehrere Schiffe auf einmal:** die Schiffe in der Liste anhaken und in der Leiste unten **„Als gepledged markieren"** oder **„Als ingame gekauft markieren"** klicken.
+
+### Importierte Schiffe
+
+Schiffe aus einem [Datei-Import](#schiffs-import) (CCU Game Fleetview, HangarXPLOR, Fleetyards, StarJump, Hangar Extension) und Schiffe mit Pledge-ID sind **fest als gepledged**, denn diese Tools lesen nur gepledgte Schiffe. Ihre Herkunft lässt sich nicht ändern. Ein Import ordnet einer Zeile der Datei außerdem nie ein Schiff zu, das du als „Ingame gekauft" markiert hast.
+
+### Unbekannte Herkunft finden
+
+Über der Liste zeigt ein Hinweis, wie viele deiner Schiffe noch keine Herkunft haben. Mit dem Schalter **„Herkunft unbekannt"** in der Werkzeugleiste zeigt die Liste nur diese Schiffe. So kannst du sie anhaken und in einem Schritt markieren.
+
 ## Suchen, Filtern, Sortieren und Blättern
 
 „Meine Schiffe" lädt deine Schiffe **seitenweise** statt alle auf einmal. Die Werkzeugleiste über der Liste hat:
 
 - **Suchfeld** („Nach Schiffstyp suchen..."): filtert schon beim Tippen serverseitig über die **gesamte Flotte** (nicht nur die gerade angezeigte Seite) nach Hersteller oder Schiffstyp.
 - **Schalter „Alle · Bereit · Nicht bereit"**: zeigt alle Schiffe, nur einsatzbereite oder nur nicht einsatzbereite.
+- **Schalter „Herkunft unbekannt"**: zeigt nur Schiffe, deren [Herkunft](#herkunft) noch nicht gewählt ist.
 - rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche, nicht auf den Schalter.
 
 Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt Suche und Schalter auf. Darunter wählst du die **Seitengröße** 10 / 50 / 100 (Standard 50) und blätterst. Die **Sortierung** ist fest: Hersteller, Typ, Versicherung, Ort und Name.
@@ -91,7 +119,7 @@ Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die
 Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der Hangar sofort mit
 einem Hinweis ab, noch bevor sie hochgeladen werden.
 
-Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet, und nur was übrig bleibt, wird **neu angelegt**. Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
+Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet (nie einem, das du als „Ingame gekauft" markiert hast), und nur was übrig bleibt, wird **neu angelegt**. Importierte Schiffe sind fest als gepledged (siehe [Herkunft](#herkunft)). Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
 
 ### Star Citizen: Hangar Extension
 
@@ -110,11 +138,13 @@ Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importier
 
 ### Verbundene Anwendungen
 
-Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe im Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie.
+Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe im Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie. Die [Herkunft](#herkunft) deiner Schiffe kann sie lesen und setzen; Pledge-ID, Kaufdatum und Preis gibt das Basetool nicht heraus.
 
 ## Tab „Org-Einheit"
 
 Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
+
+Hat ein Besitzer nach einem [Patchwechsel](Patchwechsel#neue-home-location) seine neue Home Location noch nicht gewählt, tragen seine Schiffe von vor dem Live-Gang das Kennzeichen **„Umzug ausstehend"**. Sie sind bis dahin gesperrt (siehe [Umzug ausstehend](Lager#umzug-ausstehend)), und das Zurücksetzen der Einsatzbereitschaft lässt sie aus.
 
 Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbaren** Org-Einheiten:
 

@@ -96,12 +96,29 @@ Menü → deine Nutzerzeile → *Persönlich* → **Profil** (Seitentitel **„B
 - **Standard-Auszahlungsart** — **Auszahlen** oder **Spenden** wählen; sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,
 - **Blaupausen-Verfügbarkeit** — den Schalter **„Meine Blaupausen allen zur Verfügung stellen"** setzen; dann zählen deine Baupläne in der [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit) und bei der Verfügbarkeit in [Aufträgen](Warenauftraege) für jede Org-Einheit mit, nicht nur für deine eigene (Default aus),
 - **Verbundene Anwendungen** — den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** setzen; dann sehen Logistiker deiner Einheiten in ihren [verbundenen Anwendungen](Verbundene-Anwendungen#deinen-namen-zurückhalten) weder deinen Namen noch deine Notiz an euren gemeinsamen Lagerposten (Default aus),
+- **Meine Home Location** — wo du in Star Citizen zu Hause bist; sie füllt den Lagerort beim Einbuchen, beim Einlagern aus der Raffinerie und beim Anlegen eines Schiffs vor (siehe [unten](#meine-home-location)),
 - **RSI-Handle** — optional dein RSI-Handle (3 bis 60 Zeichen: Buchstaben, Ziffern, Unterstrich und Bindestrich). Andere Mitglieder sehen es nicht, und ein Handle gehört immer nur zu einem Konto. Verbundene Anwendungen können damit prüfen, ob ein Spiel-Log zu deinem Konto gehört — das Handle selbst erfahren sie dabei nie. Feld leeren und **„Speichern"** entfernt es wieder,
 - **Zugang & Sicherheit** — Passwort, E-Mail-Adresse und Zwei-Faktor-Anmeldung änderst du über die Schaltfläche **„Daten in Keycloak bearbeiten"** (öffnet die Keycloak-Kontoverwaltung). Dort verbindest du auch nachträglich einen [Discord-Account](Discord-Anmeldung#bestehenden-account-nachträglich-mit-discord-verknüpfen) mit deinem Account.
 - **Meine Daten exportieren** — eine vollständige Kopie aller Daten, die das Tool zu dir gespeichert hat, über **„Als PDF"** (lesbare Zusammenfassung) oder **„Als JSON"** (Vollauskunft),
 - **Konto löschen** — über **„Löschung beantragen"** die Löschung deines Kontos beantragen. Mit dem Absenden wird nichts gelöscht: ein Administrator entscheidet den Antrag, und du kannst ihn bis dahin zurückziehen.
 
 Was der Export enthält, was bei einer Löschung genau passiert und wie lange welche Daten gespeichert bleiben: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
+
+### Meine Home Location
+
+Unter **„6 · Meine Home Location“** legst du fest, wo du in Star Citizen zu Hause bist. Zur Wahl stehen nur die gepflegten Home Locations, nach Namen sortiert. Gespeichert wird wie bei den anderen Einstellungen über die Leiste **„Änderungen speichern“** am unteren Rand.
+
+Die Home Location ist nur eine **Vorbelegung**. Sie füllt den Lagerort vor,
+
+- wenn du Bestand ins [Lager](Lager) **einbuchst**,
+- wenn du die Ausbeute eines [Raffinerieauftrags](Raffinerie) **einlagerst** (ohne Home Location startet jede Zeile an der Raffinerie des Auftrags),
+- wenn du im [Hangar](Hangar) ein **Schiff hinzufügst**.
+
+Du kannst den Ort in jedem Formular wie gewohnt ändern. Die Einstellung **verschiebt nichts**: Bestehende Lagerposten und Schiffe bleiben, wo sie sind.
+
+**Nach einem Patchwechsel:** Wird nach einem [Patchwechsel](Patchwechsel#neue-home-location) deine neue Home Location gewählt, ob von dir oder für dich, übernimmt das Profil diese Wahl automatisch. Neue Mitglieder, die bei einem Patchwechsel noch nicht gefragt wurden, setzen ihre Home Location hier selbst.
+
+Hast du noch keine gewählt, steht im Feld „Home Location wählen“. Sind noch keine Home Locations gepflegt, sagt der Abschnitt das; wende dich dann an die Administration.
 
 ## Was du als Nächstes lesen solltest
 
