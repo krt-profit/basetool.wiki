@@ -25,9 +25,9 @@ Solange ein Patchwechsel eingetragen oder eine Abfrage beendet wird, lehnt das B
 
 ## Neue Home Location
 
-Liefert ein Patch alles an eine neue Residenz, fragt dich das Basetool beim **nächsten Aufruf** nach deiner neuen Home Location. Bis du gewählt hast, führt jede Seite des Basetools zu dieser Abfrage. Impressum, Datenschutz, Nutzungsbedingungen und die Open-Source-Lizenzen bleiben erreichbar.
+Liefert ein Patch alles an eine neue Residenz, fragt dich das Basetool beim **nächsten Aufruf** nach deiner neuen Home Location. Bis du gewählt hast, führt jede Seite des Basetools zu dieser Abfrage. Impressum, Datenschutz, Nutzungsbedingungen und die Open-Source-Lizenzen bleiben erreichbar: Von diesen Seiten leitet dich das Tool nicht weg, Seitenleiste und Navigation zeigen dort bis zur Wahl nur ihre Grundansicht.
 
-Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion oder Seite, die das Basetool ablehnt, sofort zur Abfrage – auch wenn nur ein einzelner Abschnitt der Seite betroffen ist. Offene Seiten, die sich live aktualisieren, führen dich ebenfalls dorthin.
+Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion oder Seite, die das Basetool ablehnt, sofort zur Abfrage – auch wenn nur ein einzelner Abschnitt der Seite betroffen ist. Offene Seiten, die sich live aktualisieren, führen dich ebenfalls dorthin. Wolltest du in diesem Moment etwas speichern, etwa eine Mission, einen Lagerposten oder einen Auftrag, ist es nicht gespeichert; wiederhole es nach der Wahl.
 
 ### Wer gefragt wird
 

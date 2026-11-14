@@ -32,9 +32,9 @@ Auf der Seite steht der vollständige Text in einem scrollbaren Feld, darunter z
 - **„Ich stimme zu"** — du landest direkt auf der Startseite und wirst nicht wieder gefragt.
 - **„Ablehnen und abmelden"** — du wirst abgemeldet. Es passiert sonst nichts: du kannst dich jederzeit erneut anmelden und dann zustimmen.
 
-Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung, das Impressum und die Open-Source-Lizenzen. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann.
+Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung, das Impressum und die Open-Source-Lizenzen. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann. Von diesen Seiten leitet dich das Tool nicht weg; Seitenleiste und Navigation zeigen dort bis zur Zustimmung nur ihre Grundansicht.
 
-**Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden.
+**Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden. Das gilt für jede Aktion: Wolltest du gerade etwas speichern, führt dich das Tool zur Zustimmung, statt eine Fehlermeldung zu zeigen. Was du speichern wolltest, ist dann nicht gespeichert; wiederhole es nach der Zustimmung.
 
 Was sich zuletzt geändert hat und was das für dich heißt, steht unter [Nutzungsbedingungen](Nutzungsbedingungen).
 
