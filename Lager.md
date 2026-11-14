@@ -372,7 +372,7 @@ Löscht ein Patch im Spiel Gegenstände oder Materialien, verschwinden die entsp
 
 ### Umzug ausstehend
 
-Fragt ein Patchwechsel nach der [neuen Home Location](Patchwechsel#neue-home-location), sind die Lagerposten und Schiffe eines Mitglieds, die vor dem Live-Gang angelegt wurden, **gesperrt, bis es seine neue Home Location gewählt hat**. In dieser Zeit kann sie nur die Administration ändern.
+Fragt ein Patchwechsel nach der [neuen Home Location](Patchwechsel#neue-home-location), sind die Lagerposten und Schiffe eines Mitglieds, die vor dem Live-Gang angelegt wurden, **gesperrt, bis es seine neue Home Location gewählt hat**. In dieser Zeit kann sie nur die Administration ändern. Das gilt auch für ihre Zuordnungen zu Aufträgen und Einsätzen und für Spendenzusagen darauf.
 
 - Im Lager trägt ein solcher Posten das Kennzeichen **„Umzug ausstehend“**. Seine Aktionen (Ausbuchen, Umbuchen, Notiz, Zuordnungen) sind ausgegraut, und der Hinweis daran erklärt, warum.
 - Im [Hangar](Hangar#tab-org-einheit) sind die Schiffe des Mitglieds genauso gekennzeichnet.

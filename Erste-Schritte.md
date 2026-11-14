@@ -116,6 +116,8 @@ Die Home Location ist nur eine **Vorbelegung**. Sie füllt den Lagerort vor,
 
 Du kannst den Ort in jedem Formular wie gewohnt ändern. Die Einstellung **verschiebt nichts**: Bestehende Lagerposten und Schiffe bleiben, wo sie sind.
 
+Kann das Tool deine gespeicherte Home Location oder die Liste der Home Locations gerade nicht laden, zeigt der Abschnitt statt der Auswahl den Hinweis „Deine Home Location konnte nicht geladen werden.“ Speichern ist dann nicht möglich; lade die Seite später neu.
+
 **Nach einem Patchwechsel:** Wird nach einem [Patchwechsel](Patchwechsel#neue-home-location) deine neue Home Location gewählt, ob von dir oder für dich, übernimmt das Profil diese Wahl automatisch. Neue Mitglieder, die bei einem Patchwechsel noch nicht gefragt wurden, setzen ihre Home Location hier selbst.
 
 Hast du noch keine gewählt, steht im Feld „Home Location wählen“. Sind noch keine Home Locations gepflegt, sagt der Abschnitt das; wende dich dann an die Administration.

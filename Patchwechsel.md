@@ -19,11 +19,15 @@ Ein Patch bringt meist nur einen Teil davon mit. Die Einzelheiten stehen auf den
 - **Neue Home Location** — du wählst deine neue Home Location, und dein Lager und deine Schiffe ziehen mit. → [unten](#neue-home-location)
 - **Verbundene Anwendungen** — Anwendungen wie VerseKit übernehmen die Änderungen aus dem Basetool. → [Verbundene Anwendungen](Verbundene-Anwendungen#nach-einem-patchwechsel)
 
+## Während ein Patchwechsel eingetragen wird
+
+Solange ein Patchwechsel eingetragen oder eine Abfrage beendet wird, lehnt das Basetool manche Änderungen im Lager und im Hangar für einen Moment ab, mit dem Hinweis „Gerade wird ein Patchwechsel eingetragen oder eine Abfrage beendet. Versuche es gleich noch einmal.“ Versuche es dann kurz danach erneut.
+
 ## Neue Home Location
 
 Liefert ein Patch alles an eine neue Residenz, fragt dich das Basetool beim **nächsten Aufruf** nach deiner neuen Home Location. Bis du gewählt hast, führt jede Seite des Basetools zu dieser Abfrage. Impressum, Datenschutz, Nutzungsbedingungen und die Open-Source-Lizenzen bleiben erreichbar.
 
-Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion oder Seite, die das Basetool ablehnt, sofort zur Abfrage – auch wenn nur ein einzelner Abschnitt der Seite betroffen ist.
+Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion oder Seite, die das Basetool ablehnt, sofort zur Abfrage – auch wenn nur ein einzelner Abschnitt der Seite betroffen ist. Offene Seiten, die sich live aktualisieren, führen dich ebenfalls dorthin.
 
 ### Wer gefragt wird
 
@@ -35,11 +39,15 @@ Gefragt wird jedes Mitglied, dessen Konto schon vor der Live-Zeit bestand, auch 
 2. Prüfe die Tabelle **„Was umzieht“**. Sie zeigt für jeden bisherigen Ort, wie viele Lagerposten dort liegen, wie viele davon du für eine Einheit hältst und wie viele Schiffe dort stehen. Was schon an der gewählten Home Location liegt, ist mit „Bleibt“ markiert.
 3. Bestätige mit **„Nach <Ort> umziehen“**.
 
+Steht noch keine Home Location zur Wahl, zeigt die Seite stattdessen den Hinweis, dass ein Admin zuerst Home Locations pflegen muss.
+
 Danach zeigt dir die Seite, wohin du umgezogen bist und was mitgekommen ist, zum Beispiel „Umgezogen nach Area18: 12 Posten, 2 Schiffe.“ Mit **„Weiter zum Basetool“** geht es zurück; von selbst springt die Seite nicht weg.
 
 **Die Wahl ist endgültig** und gilt einmal pro Patchwechsel. Spätere Korrekturen machst du wie gewohnt mit den normalen Umbuchungen im [Lager](Lager) und im [Hangar](Hangar).
 
 Du kannst die Wahl auch in einer [verbundenen Anwendung](Verbundene-Anwendungen#nach-einem-patchwechsel) wie VerseKit treffen, wenn du ihr das erlaubt hast. Es zählt die erste Wahl, egal wo.
+
+Deine Wahl gilt der Abfrage, die dir gerade angezeigt wird. Hat inzwischen ein neuer Patchwechsel erneut gefragt, wird sie nicht übernommen: Die Seite lädt neu, zeigt den Hinweis „Inzwischen läuft eine neue Abfrage. Deine Wahl wurde nicht übernommen; wähle bitte erneut.“ und die neue Abfrage. Das gilt auch für eine Wahl in einer verbundenen Anwendung.
 
 Deine Wahl wird zugleich deine Einstellung **„Meine Home Location“** im [Profil](Erste-Schritte#meine-home-location). Ab dann ist sie beim Einbuchen ins Lager, beim Einlagern aus der Raffinerie und beim Anlegen eines Schiffs als Ort vorbelegt.
 
