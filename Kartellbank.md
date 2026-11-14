@@ -140,7 +140,8 @@ Löscht ein Star-Citizen-Patch das Geld im Spiel, folgt die Kartellbank dem Spie
 - Eine Buchung **„Wipe-Reset“** bucht genau die Salden aus, die jedes Konto und jeder Halter **zur Live-Zeit** hatte.
 - Was **nach** der Live-Zeit gebucht wurde, bleibt stehen. Hast du nach dem Patch schon eingezahlt, siehst du diesen Betrag weiterhin auf dem Konto.
 - Wurde von einem Konto seit der Live-Zeit mehr ausgezahlt als eingezahlt, endet es bei 0 und nicht im Minus.
-- Offene Bankanträge, die **vor** der Live-Zeit gestellt wurden, werden storniert; unter **Meine Anträge** stehen sie dann als „Zurückgezogen“. Ein Antrag, den du nach der Live-Zeit gestellt hast, bleibt offen.
+- Offene Bankanträge, die **vor** der Live-Zeit gestellt wurden, werden storniert. Unter **Meine Anträge** stehen sie dann als „Zurückgezogen“, und darunter steht der Patchwechsel als Grund, zum Beispiel „Patchwechsel 4.4“. Ein Antrag, den du selbst zurückgezogen hast, zeigt nur den Status. Ein Antrag, den du nach der Live-Zeit gestellt hast, bleibt offen.
+- Den Patchwechsel als Grund siehst du überall, wo das Basetool den Status eines Bankantrags zeigt: in „Meine Anträge“, im Dashboard-Widget „Meine Bankanträge“ und auf der Seite des Antrags selbst (dort als „Grund“). Wer Anträge an seine Konten freigibt, sieht ihn in „Anträge an unsere Konten“, die Bankmitarbeiter im Antragseingang.
 - Gelöscht wird nichts: Kontoauszüge und Buchungshistorie zeigen weiterhin alles von vor dem Patch.
 
 Was ein Währungs-Wipe mit den aUEC-Aufträgen macht, steht unter [Warenaufträge](Warenauftraege#auec-aufträge-nach-einem-währungs-wipe).
