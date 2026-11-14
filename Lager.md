@@ -366,7 +366,7 @@ Löscht ein Patch im Spiel Gegenstände oder Materialien, verschwinden die entsp
 - **Nur Bestand von vor der Live-Zeit.** Gelöscht wird nur, was vor dem Live-Gang des Patches angelegt wurde. Was du danach eingebucht hast, bleibt.
 - **Aufträge:** Vormerkungen für Aufträge auf einem gelöschten Posten entfallen mit ihm. Was dir für einen Auftrag schon gutgeschrieben wurde, bleibt dir angerechnet; der offene Bedarf des Auftrags steigt.
 - **Materialbörse:** Steht ein gelöschter Posten in der [Materialbörse](Materialboerse), endet das Angebot. Wer Interesse angemeldet hat, erfährt wie gewohnt, dass es nicht mehr verfügbar ist.
-- **Spenden:** Eine Spendenzusage auf einem gelöschten Posten wird zurückgezogen, als hättest du sie selbst zurückgezogen (siehe [Bedarf & Spenden](Bedarf-und-Spenden#nach-einem-patchwechsel)).
+- **Spenden:** Eine Spendenzusage auf einem gelöschten Posten wird zurückgezogen, als hättest du sie selbst zurückgezogen. In „Meine Spenden“ steht der Patchwechsel als Grund darunter (siehe [Bedarf & Spenden](Bedarf-und-Spenden#nach-einem-patchwechsel)).
 - **Nie betroffen** sind dein [persönliches Inventar](Persoenliches-Inventar) (die frei geschriebenen Einträge), deine Blaupausen und die [Kartellbank](Kartellbank). Für Geld gibt es den eigenen [Währungs-Wipe](Kartellbank#nach-einem-währungs-wipe).
 - Es gibt keine Liste der gelöschten Posten und kein Rückgängig. Hat das Spiel doch etwas behalten, buchst du es einfach wieder ein.
 

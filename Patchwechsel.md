@@ -23,7 +23,7 @@ Ein Patch bringt meist nur einen Teil davon mit. Die Einzelheiten stehen auf den
 
 Liefert ein Patch alles an eine neue Residenz, fragt dich das Basetool beim **nächsten Aufruf** nach deiner neuen Home Location. Bis du gewählt hast, führt jede Seite des Basetools zu dieser Abfrage. Impressum, Datenschutz, Nutzungsbedingungen und die Open-Source-Lizenzen bleiben erreichbar.
 
-Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion, die das Basetool ablehnt, sofort zur Abfrage.
+Hast du das Basetool gerade offen, wenn die Abfrage beginnt, bringt dich die nächste Aktion oder Seite, die das Basetool ablehnt, sofort zur Abfrage – auch wenn nur ein einzelner Abschnitt der Seite betroffen ist.
 
 ### Wer gefragt wird
 
