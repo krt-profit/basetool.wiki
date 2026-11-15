@@ -14,7 +14,7 @@ Ein Auftrag hat einen gespeicherten **Status**, den du im Formular setzt:
 |---|---|
 | **Offen** | Angelegt, noch nicht eingelagert. |
 | **In Bearbeitung** | Wie „Offen" — der Auftrag läuft bzw. wartet aufs Einlagern. |
-| **Abgeschlossen** | Die Ausbeute ist eingelagert. |
+| **Abgeschlossen** | Der Auftrag ist beendet, etwa nach einer Lagerbuchung oder einer gemeldeten Abholung. |
 | **Abgebrochen** | Abgebrochen / verworfen, auch durch einen [Patchwechsel](#nach-einem-patchwechsel). |
 
 Liste und Detailseite zeigen daraus, **wo der Auftrag gerade steht** — berechnet aus Startzeit und Dauer:
@@ -23,7 +23,8 @@ Liste und Detailseite zeigen daraus, **wo der Auftrag gerade steht** — berechn
 |---|---|
 | **Läuft** | Offen oder in Bearbeitung, und „Fertig am" liegt noch in der Zukunft. |
 | **Abholbereit** | Offen oder in Bearbeitung, und die Laufzeit ist vorbei (oder es ist keine Laufzeit eingetragen) — die Ausbeute kann eingelagert werden. |
-| **Abgeschlossen** / **Eingelagert** | Die Ausbeute wurde eingelagert. |
+| **Abgeholt** | Eine verbundene Anwendung hat die Abholung im Spiel gemeldet. Dabei wurde keine Ausbeute ins Lager gebucht. |
+| **Abgeschlossen** / **Eingelagert** | Nach einer Lagerbuchung steht in der Liste „Abgeschlossen“ und im Ablauf „Eingelagert“. |
 | **Abgebrochen** | Der Auftrag wurde abgebrochen. |
 
 ## Liste
@@ -68,7 +69,7 @@ Rechts daneben zeigt eine Karte **„Gewinn / Verlust"** groß mit dem Rechenweg
 
 **Einsatz nur mit Teilnahme.** Ein verknüpfter Auftrag fließt in die Auszahlung der Operation ein: Sein Ergebnis landet im Topf, seine Kosten werden dem Besitzer gutgeschrieben. Deshalb lässt sich ein Auftrag nur mit einem Einsatz verknüpfen, an dem sein Besitzer als Teilnehmer eingetragen ist — das gilt auch, wenn ein Logistiker oder Einsatzleiter den Auftrag anlegt oder ändert. Andernfalls erscheint „Dieser Einsatz kann nicht verknüpft werden: Der Besitzer des Auftrags nimmt nicht an ihm teil." Trag den Besitzer zuerst beim Einsatz ein, oder lass das Feld leer. Eine bestehende Verknüpfung bleibt beim Bearbeiten erhalten, und das Feld zu leeren ist immer möglich.
 
-Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt. Jeder Auftrag trägt eine Version: Speichert jemand parallel, bekommst du den Hinweis „Konflikt: Jemand war schneller".
+Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt. Spieldaten wie Laufzeit oder Materialzeilen und die Finanzen werden getrennt auf parallele Änderungen geprüft. Wenn jemand denselben Bereich geändert hat, bekommst du den Hinweis „Konflikt: Jemand war schneller“.
 
 ### Raffiniermethode und Methoden-Bewertung
 
@@ -135,9 +136,17 @@ Solche Hinweise blockieren das Speichern nicht pauschal — leere Pflichtfelder 
 
 Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt die Seite **[Desktop-Extractor](Desktop-Extractor)**.
 
+## Aufträge über eine verbundene Anwendung
+
+Eine zugelassene [verbundene Anwendung](Verbundene-Anwendungen) wie VerseKit kann mit deiner Zustimmung deine eigenen Raffinerieaufträge direkt anlegen, lesen und bearbeiten. Je nach erteilter Berechtigung kann sie auch die Abholung melden, die Ausbeute einlagern sowie Aufträge abbrechen oder löschen. Löschen kann sie nur Aufträge, deren Ausbeute noch nicht eingelagert wurde. Direkt angelegte Aufträge erscheinen ohne Freigabe im Browser und bleiben dort bearbeitbar. Der Screenshot-Import als Entwurf steht dir weiterhin zur Verfügung.
+
+Hat eine Anwendung den Auftrag angelegt, steht ihr Name in der Liste neben der Kurz-ID und im Auftrag neben dem Status. In der Karte **„Zugeordnet“** siehst du, wer den Auftrag erstellt und wer ihn wann zuletzt geändert hat. Eine Bearbeitung im Web aktualisiert die letzte Änderung. Die ursprüngliche Herkunft bleibt am Auftrag sichtbar.
+
 ## Abschluss
 
 Ist die Laufzeit vorbei, zeigt der Auftrag **„Abholbereit"**. Dann buchst du die Ergebnis-Materialien ins [Lager](Lager): in der Liste über **„Einlagern"** in der Zeile oder im Auftrag über **„Ausbeute einlagern"**. Mit dem Einlagern wird der Auftrag automatisch **Abgeschlossen** — einen Status musst du dafür nicht selbst setzen.
+
+Meldet eine verbundene Anwendung die Abholung im Spiel ohne Lagerbuchung, siehst du in der Liste und im Ablauf **„Abgeholt“** mit dem Zusatz **„via VerseKit“** bzw. dem Namen der meldenden Anwendung. Der Auftrag ist abgeschlossen und bietet keine Einlageraktion an. Bucht die Anwendung die Ausbeute bei der Abholung gleich ins Lager, steht in der Liste **„Abgeschlossen“** und im Ablauf **„Eingelagert“**, ebenfalls mit dem Namen der Anwendung. Setzt du den Status wieder auf **„Offen“** oder **„In Bearbeitung“**, oder brichst du den Auftrag ab, verschwindet der Zusatz.
 
 ### Einlagern-Dialog
 
@@ -171,7 +180,7 @@ Beim Einlagern bietet dir die Auswahl **„Auftrag"** alle aktiven [Warenaufträ
 
 ## Auftrag bearbeiten oder abbrechen
 
-Ein Klick auf eine Zeile der Liste öffnet den Auftrag (**„Auftrag #…"** mit dem aktuellen Stand als Abzeichen). Er ist genauso aufgebaut wie das Anlege-Formular; der fünfte Abschnitt heißt hier **„Besitzer & Status"** und enthält zusätzlich den **Status**. Rechts zeigt die Karte die Schritte **Läuft → Abholbereit → Eingelagert** (erledigte Schritte abgehakt), den **Gewinn / Verlust** und — sobald der Auftrag abholbereit ist — die Hauptaktion **„Ausbeute einlagern"**. Darunter steht die Karte **„Zugeordnet"** mit dem verknüpften Einsatz (oder „Kein Einsatz verknüpft") und dem Besitzer.
+Ein Klick auf eine Zeile der Liste öffnet den Auftrag (**„Auftrag #…"** mit dem aktuellen Stand als Abzeichen). Er ist genauso aufgebaut wie das Anlege-Formular; der fünfte Abschnitt heißt hier **„Besitzer & Status"** und enthält zusätzlich den **Status**. Rechts zeigt die Karte die Schritte **Läuft → Abholbereit → Eingelagert** (erledigte Schritte abgehakt). Hat eine verbundene Anwendung die Abholung ohne Lagerbuchung gemeldet, lautet der letzte Schritt **„Abgeholt“**. Die Karte zeigt außerdem den **Gewinn / Verlust** und — sobald der Auftrag abholbereit ist — die Hauptaktion **„Ausbeute einlagern"**. Darunter steht die Karte **„Zugeordnet"** mit dem verknüpften Einsatz (oder „Kein Einsatz verknüpft") und dem Besitzer.
 
 Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), änderst du die Felder direkt auf der Seite. Sobald du etwas änderst, zeigt die Leiste unten **„Ungespeicherte Änderungen"**; **„Speichern"** schreibt die Änderungen, **„Verwerfen"** setzt das Formular zurück. Bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
 
