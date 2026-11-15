@@ -28,15 +28,24 @@ Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **
 
 Unter **Missionen → Missionsvorlagen** können Offiziere und Einsatz-Manager die Vorlagen der Org-Einheiten verwalten, für die sie zuständig sind. Eine Org-Einheit kann mehrere Vorlagen speichern. Jeder Name ist innerhalb der Org-Einheit eindeutig.
 
-Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speichern** wählen. Bei einem bestehenden Einsatz öffnet sich der Editor mit den übernommenen Planungsdaten. Wähle eine Org-Einheit, deren Vorlagen du verwalten darfst, und passe Name und Inhalt vor dem Speichern an.
+Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speichern** wählen. Bei einem bestehenden Einsatz öffnet sich der Editor mit den übernommenen Planungsdaten: Alles, was der Einsatz enthält, erscheint als Bestandteil, die Uhrzeiten so, wie du sie siehst. Wähle eine Org-Einheit, deren Vorlagen du verwalten darfst, entferne, was die Vorlage nicht vorgeben soll, und passe Name und Inhalt vor dem Speichern an.
 
-Eine Vorlage enthält Ziele, Ablaufschritte und die Planung der Einsatz-Einheiten. Pro Einsatz-Einheit kannst du Anzeigename, Schiffstyp, Notiz, HVU-Kennzeichen und Funkfrequenz hinterlegen. Konkrete Hangarschiffe und Personen weist du im jeweiligen Einsatz zu.
+Eine Vorlage gibt nur vor, was du ihr hinzufügst – jeder Bestandteil ist freiwillig. Über die Leiste **„Bestandteil hinzufügen"** wählst du aus:
 
-Im Editor stehen auf breiten Bildschirmen die **Ziele** links und **Ablauf** sowie **Einheitenplanung** rechts. Auf schmalen Bildschirmen stehen die Abschnitte untereinander. Mit den Pfeilen neben den Feldern änderst du die Reihenfolge.
+- **Beschreibung** (Markdown),
+- **Zeiten** – Treffen Teamspeak, geplanter Start und geplantes Ende, jeweils nur als Uhrzeit; das Datum wählst du beim Anlegen des Einsatzes,
+- **Treffpunkt**,
+- **Sichtbarkeit** – der Einsatz wird intern oder öffentlich angelegt,
+- **Frequenzen** – ein Frequenztyp oder eine eigene Bezeichnung, jeweils mit Wert; jeder Frequenztyp kommt nur einmal vor,
+- **Ziele**, **Ablauf** und **Einheiten**.
+
+Mit dem **×** an einem Bestandteil nimmst du ihn wieder heraus; enthält er schon Eingaben, fragt die App vorher nach. Was die Vorlage nicht vorgibt, bleibt beim Anlegen eines Einsatzes frei. Pro Einsatz-Einheit kannst du Anzeigename, Schiffstyp, Notiz, HVU-Kennzeichen und Funkfrequenz hinterlegen. Konkrete Hangarschiffe und Personen weist du im jeweiligen Einsatz zu.
+
+Im Editor stehen auf breiten Bildschirmen Beschreibung, Zeiten, Treffpunkt und Sichtbarkeit oben, darunter **Ziele** und **Frequenzen** links und **Ablauf** sowie **Einheitenplanung** rechts. Auf schmalen Bildschirmen stehen die Bestandteile untereinander. Mit den Pfeilen neben den Feldern änderst du die Reihenfolge.
 
 ## Einsatz anlegen
 
-Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
+Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"**. Ganz oben im Formular kannst du eine **Einsatzvorlage** wählen (siehe [Vorlage übernehmen](#vorlage-übernehmen)); danach folgen nummerierte Abschnitte:
 
 1. **Einsatz** — Name (Pflichtfeld), Status, optional die Zuordnung zu einer [Operation](Operationen) (die Auswahl zeigt bearbeitbare Operationen ohne bestätigte Auszahlung; eine bestehende Zuordnung bleibt beim Speichern anderer Einsatzdaten erhalten), **Treffpunkt** (Ort), Beschreibung (Markdown, bis zu 20.000 Zeichen) und Link zum Kalendereintrag.
 2. **Zeitplan** — Treffen Teamspeak, geplanter Start und geplantes Ende.
@@ -44,17 +53,21 @@ Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die S
 4. **Ziele** · optional — einzelne Ziele mit Klassifizierung Haupt-/Neben-/Nicht-Ziel.
 5. **Ablauf** · optional — Ablauf-Schritte mit optionaler Zeit/Ort-Angabe.
 
-Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modus pflegen. Unten bleibt eine Leiste mit **„Abbrechen"** und **„Einsatz anlegen"** stehen, während du scrollst. **Nach dem Anlegen landest du direkt im Bearbeiten-Modus** des neuen Einsatzes, um ihn weiter einzurichten.
+Danach folgen die **Einheitenplanung** und die **Frequenzen** · optional. Eine Frequenz trägst du als Frequenztyp oder mit eigener Bezeichnung ein; jeder Frequenztyp lässt sich nur einmal wählen.
+
+Ziele, Ablauf, Einheiten und Frequenzen sind freiwillig und lassen sich auch später im Bearbeiten-Modus pflegen. Unten bleibt eine Leiste mit **„Abbrechen"** und **„Einsatz anlegen"** stehen, während du scrollst. **Nach dem Anlegen landest du direkt im Bearbeiten-Modus** des neuen Einsatzes, um ihn weiter einzurichten.
 
 Ohne eigene Wahl unter **„Zuordnen zu"** (Abschnitt „Sichtbarkeit") gehört der neue Einsatz der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie dort selbst.
 
 ### Vorlage übernehmen
 
-Beim Anlegen eines Einsatzes kannst du eine Vorlage der verantwortlichen Org-Einheit auswählen und übernehmen. Das geht mit und ohne Operation. Ziele, Ablauf und Einsatz-Einheiten erscheinen sofort im Formular und sind dort bearbeitbar. Sind dort schon Einträge vorhanden, fragt die App vor dem Ersetzen nach.
+Beim Anlegen eines Einsatzes kannst du ganz oben eine Vorlage der verantwortlichen Org-Einheit wählen. Das geht mit und ohne Operation; gehörst du mehreren Einheiten an, wählst du zuerst unter „Sichtbarkeit" die Einheit. Nach der Auswahl öffnet sich der Dialog **„Vorlage übernehmen"**. Er zeigt die Bestandteile der Vorlage mit einer kurzen Vorschau, alle vorausgewählt. Nimm den Haken bei allem heraus, was du nicht übernehmen willst, und klicke **„Übernehmen"**. Nicht gewählte Teile bleiben, wie sie sind. Teile, die schon vorhandene Eingaben ersetzen würden, sind mit **„Ersetzt deine Eingaben"** markiert. **„Abbrechen"** lässt das Formular unverändert.
+
+Die Uhrzeiten der Vorlage landen in den Uhrzeitfeldern. Steht der geplante Start schon mit Datum, bekommen Treffen und Ende dasselbe Datum – ein Ende vor dem Start liegt am Folgetag, ein Treffen nach dem Start am Vortag. Wählst du das Startdatum erst danach, ziehen Treffen und Ende ihr Datum nach. Alle übernommenen Werte bleiben im Formular bearbeitbar.
 
 Wechselst du die verantwortliche Org-Einheit, bleiben alle Eingaben als Entwurf erhalten. Die App setzt die Vorlagenauswahl zurück und zeigt die Vorlagen der neu gewählten Org-Einheit an. Wurde die angewandte Vorlage während der Bearbeitung geändert oder gelöscht, kannst du deinen Entwurf als eigene Einsatzdaten speichern. Eine weiterhin verfügbare Vorlage kannst du auch neu übernehmen.
 
-Jeder gespeicherte Einsatz hat seine eigenen Ziele, Ablaufschritte und Einheiten. Vorlagenänderungen wirken sich auf künftige Übernahmen aus.
+Jeder gespeicherte Einsatz hat seine eigenen Ziele, Ablaufschritte, Einheiten und Frequenzen. Vorlagenänderungen wirken sich auf künftige Übernahmen aus.
 
 ### Einsatz ohne Org-Einheit (Bereichsleitung/OL)
 
