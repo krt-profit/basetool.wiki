@@ -198,6 +198,7 @@ Inneninventar und Frachtkapazität sind getrennte Angaben; Kapazitäten stehen i
 Ein Katalogabgleich aktualisiert diese Angaben auch in einer geöffneten Hangaransicht.
 
 Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus den Spieldateien,
-auch auf deutschen Seiten; die Schiffsbeschreibung steht ebenfalls auf Englisch. In der Liste steht beim Schiff das Logo des
+auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch. Fehlt die
+englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
 dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**.
