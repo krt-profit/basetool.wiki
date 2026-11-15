@@ -16,6 +16,8 @@ Welche Einheiten Bedarf melden und welche Spenden annehmen dürfen, ist je Einhe
 
 ## Bedarf
 
+Auch lange Material- und Itemnamen bleiben auf Tablets vollständig lesbar. Die Zeilenaktionen passen daneben.
+
 Ein Bedarf nennt **ein Material oder ein Item**, die **Menge** (bei Stückware und Items ganze Zahlen), bei Material die **Qualitätsstufe** (ohne Angabe die Basisstufe), eine **Dringlichkeit** und optional einen Auftrag der Einheit, den der Bedarf speist. Material und Stufe lassen sich nachträglich nicht ändern — dafür meldest du einen neuen Bedarf.
 
 Bei einem **Item** zeigen **Bedarf**, **Meine Spenden** und **Eingehende Spenden** neben dem Namen dieselben Chips wie das [Lager](Lager): eine Schiffskomponente ihren Typ, Größe und Grad sowie ihre Klasse, z. B. `FR-66 [SCHILD] [S1 · A] [MILITÄR]`, jedes andere Item seine Kategorie. So ist klar, welche Variante gebraucht oder gespendet wird.
