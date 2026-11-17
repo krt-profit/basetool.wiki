@@ -119,7 +119,7 @@ Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die
 Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der Hangar sofort mit
 einem Hinweis ab, noch bevor sie hochgeladen werden.
 
-Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Mehrdeutige Treffer werden bewusst nicht geraten, sondern bleiben unzugeordnet. Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet (nie einem, das du als „Ingame gekauft" markiert hast), und nur was übrig bleibt, wird **neu angelegt**. Importierte Schiffe sind fest als gepledged (siehe [Herkunft](#herkunft)). Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
+Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Beginnt ein Name im Katalog mit dem Hersteller („Esperia Talon", „RSI Zeus Mk II ES"), passt auch der Name ohne Hersteller („Talon"). Steht ein Schiff zweimal im Katalog, einmal mit und einmal ohne Hersteller, zählt es als ein Schiff; der Import nimmt den Eintrag, den dein Hangar schon nutzt. Mehrdeutige Treffer werden nicht geraten: Du wählst sie im Import-Ergebnis selbst (siehe unten). Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet (nie einem, das du als „Ingame gekauft" markiert hast), und nur was übrig bleibt, wird **neu angelegt**. Importierte Schiffe sind fest als gepledged (siehe [Herkunft](#herkunft)). Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
 
 ### Star Citizen: Hangar Extension
 
@@ -134,7 +134,9 @@ Die Browser-Erweiterung exportiert deinen RSI-Hangar als JSON und als CSV. Impor
 
 Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die im Menü gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
-Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Bereits im Hangar** und **Nicht erkannt**, dazu die Liste „Nicht erkannte Schiffe".
+Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Nicht erkannt**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte Schiffe".
+
+Passt ein Name auf mehrere Schiffe (zum Beispiel „F7C-M Super Hornet" auf Mk I und Mk II), steht er unter **„Nicht eindeutige Schiffe"** mit der Zahl seiner Einträge und einer Auswahl. Wähle das richtige Schiff und klicke **„Auswahl importieren"**: Der Import läuft mit derselben Datei noch einmal, legt alle Einträge dieses Namens als das gewählte Schiff an und zeigt das neue Ergebnis. Was du auf „Nicht importieren" lässt, bleibt offen; schon importierte Schiffe werden dabei nicht doppelt angelegt.
 
 ### Verbundene Anwendungen
 
