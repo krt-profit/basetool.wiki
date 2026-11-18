@@ -56,7 +56,7 @@ Du siehst per Default nur die Daten deiner eigenen Org-Einheit(en) — siehe [Be
 Ausnahmen von der Org-Trennung:
 
 - **Nicht als intern markierte Einsätze** sind staffelübergreifend sichtbar.
-- **Warenaufträge eines Spezialkommandos** sind für alle Staffeln sichtbar (die gemeinsame Warteschlange). Aufträge einer *Staffel* bleiben privat.
+- **Warenaufträge** sehen alle Mitglieder des Profit-Bereichs, egal, welche Einheit sie bearbeitet.
 - **Persönliches Inventar / Baupläne** sind nur für dich sichtbar.
 
 ### Ich gehöre (noch) keiner Staffel an — warum sehe ich fast nichts?
@@ -91,7 +91,7 @@ Die Mindestqualität gibt an, mit welchem Reinheits-/Qualitätswert das bestellt
 
 ### Was bedeuten die Spalten „Eingetragen" und „Offen" bei einem Auftrag?
 
-Die erscheinen nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird: Staffeln tragen sich per **Material-Eintragung** für Teilmengen ein. „Eingetragen" = wer welche Teilmenge übernommen hat, „Offen" = benötigt minus Eintragungen. Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).
+Bei Material- und Item-Aufträgen sagen unterstützende Staffeln per **Material-Eintragung** Teilmengen zu, egal, welche Einheit den Auftrag bearbeitet. „Eingetragen" = wer welche Teilmenge zugesagt hat, „Offen" = benötigt minus Eintragungen (nur bei Material-Aufträgen). Details: [Warenaufträge → Material-Eintragungen](Warenauftraege#material-eintragungen-material-claims).
 
 ### Wer bekommt bei einer Operation wie viel ausgezahlt?
 

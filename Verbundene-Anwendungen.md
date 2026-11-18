@@ -70,7 +70,7 @@ Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organis
 - Sie bekommt je Material die offene Menge, getrennt nach Mindestqualität, samt den Roherzen, aus denen es entsteht, und je Item die offene Stückzahl und ob du es selbst herstellen kannst.
 - Sie bekommt **keine Namen**: keine Auftraggeber, keine Zuständigen, keine Auftragstitel, keine Freitexte und keine Aufschlüsselung nach einzelnen Aufträgen – außer mit der Zusatzberechtigung für Logistiker (siehe unten).
 - Einheiten, die du nur leitest, ohne Mitglied zu sein, gehören nicht dazu.
-- Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also zu mindestens einer profit-berechtigten Einheit gehörst. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verliert deine Einheit die Profit-Berechtigung, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
+- Den Bedarf gibt es nur, wenn du im Basetool auch **Aufträge sehen darfst** – du also Mitglied des Profit-Bereichs oder einer seiner aktiven Staffeln bzw. SKs bist. Sonst bekommt die Anwendung leere Listen mit dem Hinweis, dass du dafür nicht berechtigt bist. Verlässt du Profit oder wird deine Einheit deaktiviert, verschwindet der Bedarf sofort, auch wenn ihre Aufträge noch offen sind.
 - Die Anwendung darf diese Übersicht bis zu sieben Tage zwischenspeichern.
 
 Bist du in einer Einheit **Logistiker** oder hast du dort einen Leitungsrang, kann eine Anwendung mit der zusätzlichen Berechtigung „Offene Aufträge mit Nummer, Auftraggeber und Kommentar der Einheiten lesen, in denen du Logistiker bist" dir die offenen und laufenden Aufträge, für die **diese Einheit** zuständig ist, einzeln zeigen:

@@ -208,6 +208,15 @@ Ist für eine Person — direkt oder über ihre Rolle (z. B. KL) bzw. über „A
 
 Braucht ein Antrag eine Freigabe — weil er das Limit übersteigt **oder** weil für die Person gar kein Limit gilt (und sie nicht selbst kontoverantwortlich ist) —, läuft sie **zweistufig**: Zuerst gibt die/der **Kontoverantwortliche** den Antrag im Reiter **„Anträge an unsere Konten"** (die Anträge auf den von ihr/ihm verantworteten Konten) frei; danach kann ein **Bankmitarbeiter** bestätigen, muss dabei aber das Pflichtfeld **„Freigabe durch Kontoverantwortlichen erfolgt"** ankreuzen. Ohne diese Freigabe lässt sich ein solcher Antrag nicht bestätigen; in der Anträge-Übersicht der Bank steht bei einem solchen Antrag „wartet auf Kontoverantwortliche", und der Weg über das Pflichtfeld liegt im Drei-Punkte-Menü der Zeile („Bestätigen, Freigabe liegt vor …"). Fehlt eine freigabeberechtigte Person, wartet der Antrag auf eine Freigabe. In diesem Fall kannst du dich an die Administration wenden. **Begründung und Notiz** eines Antrags lassen sich im Reiter „Anträge an unsere Konten" je Zeile **ausklappen** (Pfeil am Zeilenanfang); in der Anträge-Übersicht der Bank steht die Begründung direkt in der Zeile. Gerade bei KRT-Konto, Kartellbank und Sonderkonten, wo die Begründung Pflicht ist, sieht man so schon vor der Freigabe, wofür das Geld gedacht ist. Ist der Antrag bereits gebucht, steht dort zusätzlich die **Notiz Bankmitarbeiter** (siehe unten).
 
+### Anträge aus aUEC-Aufträgen
+
+Läuft ein Geldvorgang eines [aUEC-Auftrags](Warenauftraege#auec-aufträge) über die Kartellbank, entsteht ein ganz normaler Antrag mit dem Chip **Auftrag** — als Einzahlung, Auszahlung, Transfer, Halterumbuchung oder **Mittelautorisierung**. Es gelten dieselben Regeln wie für jeden Antrag: Kontorechte und Limits, die Freigabe durch die/den Kontoverantwortliche/n, das Vier-Augen-Prinzip und die Deckung des Kontos. Ein Auftrag selbst gibt kein Bankrecht.
+
+- Beim **Bestätigen einer Einzahlung** wählt der Bankmitarbeiter den **Halter**, der das Geld im Spiel erhalten hat.
+- Eine bestätigte **Mittelautorisierung** („Autorisiert") stellt bereits gedecktes Geld für den Auftrag bereit, ohne zu buchen: Kontostand und Halterbestand bleiben gleich.
+- Bestätigung oder Ablehnung wirken im selben Schritt auf den Auftrag.
+- Deinen eigenen Antrag siehst du unter „Meine Anträge". Betrag und Empfänger änderst du dort nicht, sondern im Auftrag über **„Bankantrag korrigieren"**.
+
 ### Notiz Bankmitarbeiter
 
 Zusätzlich zu **Notiz** und **Begründung**, die von der antragstellenden bzw. buchenden Person stammen, kann das **Bankpersonal** bei jeder Buchung eine eigene **Notiz Bankmitarbeiter** erfassen — beim Bestätigen eines Antrags ebenso wie bei einer direkten Einzahlung, Auszahlung oder einem Transfer. Sie ist immer freiwillig (auch bei Einzahlungen, wo es keine Begründung gibt) und dient internen Anmerkungen wie „in zwei Tranchen übergeben" oder „nach Rücksprache mit der SL".

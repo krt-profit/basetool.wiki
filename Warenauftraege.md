@@ -6,56 +6,73 @@ Menü → *Logistik* → **Aufträge** (Reiter **Aufträge**, **Materialbedarf**
 - **Item-Auftrag** — fertige Items (Waffen, Fahrzeug-Items, Rüstung u. a.); das System leitet aus deren Bauplänen automatisch die benötigten Materialien ab.
 - **aUEC-Auftrag** — ein Zielbetrag in aUEC.
 
-## Wer am Auftrags-Workflow teilnimmt (Profit-Berechtigung)
+## Wer Aufträge sieht und bearbeitet
 
-Der Auftrags-Workflow ist auf **profit-berechtigte** Org-Einheiten beschränkt. Nur wer Mitglied einer profit-berechtigten Staffel oder eines profit-berechtigten SK ist, darf Aufträge **sehen**, **bearbeiten** und sich für Material-Teilmengen **eintragen**.
+Aufträge arbeitet der **Profit-Bereich** ab: der Bereich selbst und seine aktiven Staffeln und Spezialkommandos (SK). Maßgeblich ist die tatsächliche Mitgliedschaft — direkt im Bereich, in einer seiner Staffeln oder SKs oder über eine Leitungsposition darüber. Mitgliedschaften in deaktivierten Einheiten oder ohne die Rolle KRT-Mitglied zählen nicht.
 
-Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, sieht die allgemeine Auftrags-Warteschlange **nicht** — darf aber die **eigenen** (von der eigenen Einheit gestellten) Aufträge einsehen und eingeschränkt bearbeiten (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)). Für Aufträge **fremder** Einheiten und die bearbeitende Seite gilt weiterhin:
+- **Profit-Mitglieder sehen alle Aufträge** aller drei Arten — Liste, Detail und [Materialbedarf](#materialbedarf-auftragsübergreifend) —, egal ob eine Staffel, ein SK oder der Bereich sie bearbeitet und egal, welche Org-Einheit gerade gewählt ist.
+- **Wer nicht zu Profit gehört**, sieht die Aufträge, bei denen eine seiner Einheiten (bzw. die gewählte) Auftraggeber oder bearbeitende Einheit ist oder war oder als Staffel beteiligt ist, dazu die Aufträge, bei denen er als [Bearbeiter](#bearbeiter-mit-notiz) eingetragen ist, und aUEC-Aufträge, bei denen er selbst Geldhalter oder Zahlungsempfänger ist.
+- **Wer einen Auftrag sehen darf, sieht ihn ganz**: Fortschritt, Bearbeiter und Notizen, Beiträge, Übergaben sowie Besitzer und Ort des zugeordneten Lagerbestands. Eigene Grenzen haben nur der Reiter [Hersteller](#reiter-hersteller-blaupausen-abdeckung-nur-item-auftrag), Einsätze, die du nicht sehen darfst (sie erscheinen ohne Namen), und Bankdaten.
 
-- Im Menü steht statt der vollen Auftragsliste der Reiter **„Meine Aufträge"** (bzw. **„Neuen Auftrag anlegen"**, wenn du weder die Warteschlange noch eigene Aufträge sehen darfst). Den Reiter „Materialbedarf" gibt es für sie nicht.
-- **Ausnahme Bearbeiter:** Bist du bei mindestens einem Auftrag als **Bearbeiter** eingetragen, hast du auch ohne Auftragsrechte den Eintrag **Aufträge** mit dem einen Reiter **„Zugewiesene Aufträge"**, der dir genau diese Aufträge zeigt (siehe unten).
-- Die Auftragsliste zeigt dann nur die **eigenen** gestellten Aufträge; das Detail eines **fremden** Auftrags wird abgewiesen.
-- Bearbeiten, Eintragen und die übrigen Aktionen der bearbeitenden Seite stehen ihnen nicht offen.
+Ändern darf, wer in einer beteiligten Einheit **Schreibrechte** hat: wer dort Logistiker ist oder eine Leitungsposition hat, auch über die Bereichs- oder Organisationsleitung. Ist im Menü eine Org-Einheit gewählt, gelten die Schreibrechte nur in ihr. Reine Mitglieder lesen. Was jede Seite darf, steht unter [Wer darf was?](#wer-darf-was).
 
-## Sichtbarkeit: bearbeitende Einheit vs. Auftraggeber
+Gehört die bearbeitende Einheit nicht mehr zur gültigen Profit-Hierarchie (etwa weil sie deaktiviert wurde), zeigt der Auftrag einen Hinweis darauf. Er lässt sich dann nur noch lesen und [umschreiben](#verantwortung-umschreiben).
 
-Jeder Auftrag trägt **zwei** Org-Einheiten — und nur die erste steuert die Sichtbarkeit:
+## Bearbeitende Einheit und Auftraggeber
 
-| Feld | Bedeutung | Wirkung |
-|---|---|---|
-| **Bearbeitende Einheit** (verantwortlich) | wer den Auftrag abarbeitet — der **Profit-Bereich** oder eine aktive Staffel bzw. ein aktives Spezialkommando unterhalb des Bereichs | **steuert die Sichtbarkeit** |
-| **Auftraggeber** | für wen der Auftrag ist (beliebige Org-Einheit) | gewährt **keine** Sichtbarkeit; frei editierbar |
+Jeder Auftrag trägt **zwei** Org-Einheiten:
 
-Daraus folgt die Sichtbarkeitsregel:
+| Feld | Bedeutung |
+|---|---|
+| **Bearbeitende Einheit** (verantwortlich) | wer den Auftrag abarbeitet — der **Profit-Bereich** oder eine seiner aktiven Staffeln bzw. SKs |
+| **Auftraggeber** | für wen der Auftrag ist — jede aktive Org-Einheit, auch ein Bereich oder die Organisationsleitung |
 
-- **Bearbeitende Einheit = Staffel** → Auftrag ist **privat** (nur diese Staffel).
-- **Bearbeitende Einheit = Spezialkommando** → Auftrag ist für **alle profit-berechtigten Mitglieder sichtbar** und bildet eine gemeinsame Warteschlange (siehe [Material-Eintragungen](#material-eintragungen-material-claims)).
-
-> Die bearbeitende Einheit wird beim Anlegen gewählt und ist danach **nicht** über das normale Bearbeiten-Formular änderbar, sondern nur über das gezielte **Umschreiben**: ein Staffel-Logistiker nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK (Staffel → SK).
+Die bearbeitende Einheit wählst du beim Anlegen; danach änderst du sie nur über **„Verantwortung umschreiben"**.
 
 > **Aufträge anlegen setzt ein Konto voraus.** Ein öffentliches Auftragsformular ohne Anmeldung gibt es seit dem 28.08.2026 nicht mehr.
 
+### Verantwortung umschreiben
+
+Schreibberechtigte der bearbeitenden Einheit geben einen Auftrag über das **„…"-Menü** im Seitenkopf → **„Verantwortung umschreiben"** an eine andere Einheit ab. Das Fenster zeigt die **aktuell verantwortliche** Einheit und bietet als **neue verantwortliche Einheit** den Profit-Bereich und seine aktiven Staffeln und SKs an. Das geht bei jeder Auftragsart und in jedem Status, auch nach Übergaben. Auftragsnummer, Auftraggeber und Verlauf bleiben; Lagerbestand und Geld bewegen sich nicht.
+
+- Wird eine unterstützende Staffel selbst verantwortlich, endet ihre Unterstützung; ihre Beiträge bleiben.
+- Bei einem aUEC-Auftrag endet die offene [Geldzusage](#geldzusagen) der bisherigen Einheit, wenn sie den Auftrag danach nicht weiter unterstützt („Zusage nach Abgabe der Verantwortung beendet").
+- Die Auftraggeber-Seite kann nicht umschreiben.
+
+### Staffelunterstützung
+
+Aktive Staffeln des Profit-Bereichs können einen Auftrag unterstützen, den eine andere Einheit bearbeitet — bei Material-, Item- und aUEC-Aufträgen. Der einklappbare Bereich **„Staffelunterstützung"** unter der Übersichtskarte zeigt zugeklappt die Kürzel der aktiv unterstützenden Staffeln; aufgeklappt listet er alle Beteiligungen mit **„Unterstützung beenden"** und darunter **„Staffel hinzufügen"**. Er startet zugeklappt, und ob er offen oder zu ist, merkt sich dein Browser. Du siehst ihn, sobald eine Staffel beteiligt ist oder du eine hinzufügen darfst.
+
+- Eine Staffel ist je Auftrag höchstens einmal beteiligt. SKs, der Bereich und die bearbeitende Staffel selbst unterstützen nicht.
+- **Hinzufügen und beenden** dürfen Schreibberechtigte einer Staffel für die eigene Staffel und Schreibberechtigte der bearbeitenden Einheit für jede passende Staffel, solange der Auftrag offen oder in Bearbeitung ist.
+- Die erste [Material-Eintragung](#material-eintragungen-material-claims) oder [Geldzusage](#geldzusagen) einer Staffel meldet sie automatisch als Unterstützer an.
+- Endet die Unterstützung, enden die offenen Zusagen der Staffel; erfasste Beiträge bleiben erhalten.
+
 ### Eigene Aufträge des Auftraggebers
 
-Auch wenn der Auftraggeber grundsätzlich **keine** Sichtbarkeit auf die allgemeine Warteschlange gewährt, darf ein **Mitglied der auftraggebenden Einheit** die von seiner Einheit **gestellten** Aufträge einsehen und — solange **noch nichts geliefert** wurde — eingeschränkt bearbeiten (auch dann, wenn die Einheit **nicht** profit-berechtigt ist). Das gilt für **jedes** Mitglied der anfordernden Einheit (auf Einheiten-Ebene, nicht pro Person).
+Schreibberechtigte der **auftraggebenden** Einheit — auch einer Einheit außerhalb von Profit — dürfen ihren Auftrag ändern:
 
-- **Ansehen** — unter **„Meine Aufträge"** und auf der Detailseite, in einer **reduzierten** Ansicht: **ohne** den Bearbeiter-Bereich, **ohne** die interne Materialübersicht/den Sammelfortschritt und ohne die Blaupausen-Abdeckung. Sichtbar bleiben die eigenen bestellten Positionen, der Kommentar und der Status.
-- **Bearbeiten** (nur solange **keine** Übergabe protokolliert ist) — Mengen ändern, **noch nicht gelieferte** Materialien/Items hinzufügen oder entfernen, die **Mindestqualität** anpassen (eine der [Qualitätsstufen](#qualitätsstufen)) und den **Kommentar** bearbeiten. Wird ein Material/Item entfernt, werden die zugeordneten **Lagerbestände** automatisch gelöst. Ab der **ersten Übergabe** ist der Auftrag für den Auftraggeber komplett **eingefroren**.
-- Der Auftraggeber kann **nicht** die bearbeitende oder auftraggebende Einheit, den Status, die Priorität oder das Handle ändern — das bleibt der bearbeitenden Seite vorbehalten.
-- Ändert der Auftraggeber einen Auftrag, werden die **Offiziere und Leads der bearbeitenden Einheit** benachrichtigt (siehe [Benachrichtigungen](Benachrichtigungen)).
+- bei Material-Aufträgen über **„Bearbeiten"** die Materialzeilen, ihre [Mindestqualität](#qualitätsstufen) und den Kommentar, bei Item-Aufträgen über **„Items bearbeiten"** die Item-Zeilen und den Kommentar — **auch nach einer Teillieferung**, aber nie unter die bereits hergestellte oder gelieferte Menge. Erfasste Herstellungen und Übergaben bleiben. Wird ein Material oder Item entfernt, werden die zugeordneten **Lagerbestände** gelöst.
+- bei aUEC-Aufträgen den Zielbetrag und den [Zahlungsempfänger](#zahlungsempfänger) und eigene Übergaben und Rückgaben erfassen,
+- den Auftrag [abbrechen und wieder öffnen](#lifecycle).
 
-> Hinweis: Derzeit kann der Auftraggeber in der Oberfläche nur **Material**-Aufträge bearbeiten; **Item-Aufträge** kann er ansehen, aber nicht ändern.
+Handle, Auftraggeber, Priorität, die übrigen Status und die Verantwortung bleiben der bearbeitenden Seite. Reine Mitglieder der auftraggebenden Einheit sehen den Auftrag, ändern ihn aber nicht. Ändert eine Seite den Auftrag, werden die Schreibberechtigten beider Seiten [benachrichtigt](#benachrichtigungen-zum-auftrag).
 
 ## Lifecycle
 
 | Status | Bedeutung |
 |---|---|
-| **Offen** | Frisch angelegt, noch nicht in Bearbeitung. |
-| **In Bearbeitung** | Material/Items werden beschafft und übergeben. |
+| **Offen** | Frisch angelegt oder wieder geöffnet, noch nicht in Bearbeitung. |
+| **In Bearbeitung** | Material, Items oder aUEC werden beschafft und übergeben. |
 | **Abgelehnt** | Wurde abgelehnt (z. B. nicht beschaffbar). |
 | **Abgeschlossen** | Erledigt — alles übergeben. |
+| **Storniert** | Über **„Auftrag abbrechen"** beendet. |
 
-Ein Statuswechsel auf *Abgeschlossen* oder *Abgelehnt* trennt alle verknüpften Lagereinträge vom Auftrag und friert die Eintragungen ein (Bestätigungsdialog).
+- Den Status setzen Schreibberechtigte der bearbeitenden Einheit über das Auswahlfeld in der Übersichtskarte; einen abgelehnten oder abgeschlossenen Auftrag können sie dort auch zurücksetzen. Material- und Item-Aufträge schließen mit der letzten vollständigen Übergabe von selbst ab.
+- **aUEC-Aufträge** schließt niemand von Hand ab: Sie werden **Abgeschlossen**, sobald der netto übergebene Betrag den Zielbetrag erreicht (siehe [aUEC-Aufträge](#auec-aufträge)). Das Auswahlfeld gibt es bei ihnen nur, solange sie offen sind.
+- **„Auftrag abbrechen"** (bei offenen und laufenden Aufträgen) und **„Auftrag wieder öffnen"** (bei stornierten) stehen Schreibberechtigten beider Seiten zur Verfügung. Ein wieder geöffneter Auftrag ist offen und steht am Ende der Warteschlange.
+- Jeder Wechsel auf **Abgelehnt**, **Abgeschlossen** oder **Storniert** fragt nach einer Bestätigung („Statuswechsel bestätigen"): Der Auftrag verlässt die Prioritätsreihenfolge, reservierte Lagerbestände werden freigegeben und offene Zusagen beendet. Der Bestand bleibt im Lager, erfasste Übergaben und Herstellungen bleiben erhalten. Wird der Auftrag wieder geöffnet, kommen Reservierungen und Zusagen nicht zurück.
+- Solange ein Auftrag storniert ist, lassen sich keine Übergaben erfassen und kein Bestand zuordnen.
 
 ## Liste
 
@@ -63,10 +80,10 @@ Die Liste zeigt eine verdichtete Tabelle:
 
 | Spalte | Inhalt |
 |---|---|
-| **ID** | Anzeige-ID + Art-Badge (Material / Item) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip) |
+| **ID** | Anzeige-ID + Art-Badge (Material / Item / aUEC) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip) |
 | **Prio / Status** | Priorität und Status untereinander |
 | **Auftraggeber** | Org-Einheit-Kürzel über dem Handle |
-| **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei **beiden** Auftragsarten. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler). |
+| **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei Material- und Item-Aufträgen. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler). |
 | **Aktionen** | Detail öffnen |
 
 Alte Aufträge werden nach Alter eingefärbt (gelb/rot ab bestimmten Altersschwellen).
@@ -75,13 +92,15 @@ Der Sammelfortschritt einer Materialzeile ist `angerechneter Lagerbestand / ben�
 
 ### Filter
 
-- **Meine · Zu bearbeiten · Alle** — wer die Warteschlange sehen darf, wählt mit diesem Schalter, welche Aufträge die Liste zeigt. Die Wahl merkt sich der Browser.
-  - **Meine** — die von der eigenen Einheit **gestellten** Aufträge (reduzierte Ansicht wie unter „Meine Aufträge", ohne Staffel-Filter).
-  - **Zu bearbeiten** — die Aufträge, für die **deine eigene Einheit** die **bearbeitende Einheit** ist: deine Staffel bzw. dein Spezialkommando, sofern es unter „Auftragsbearbeitung" freigeschaltet ist. Hast du im Einheiten-Umschalter eine Einheit gewählt, sind es nur deren Aufträge. Der Status-Filter gilt weiter (Standard: Offen + In Bearbeitung), der Staffel-Filter entfällt. Hier steht nie mehr als unter „Alle".
-  - **Alle** — die ganze Warteschlange, die du sehen darfst.
-- Status und Staffel liegen hinter dem Knopf **„Filter"**; die Zahl daran zeigt, wie viele gesetzt sind, aktive Filter stehen zusätzlich als Chips unter der Werkzeugleiste. Einen „Filtern"-Knopf gibt es nicht mehr — die Liste aktualisiert sich sofort.
-- **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
-- **Staffel** — ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter** — die tatsächliche Sichtbarkeit regelt weiterhin die bearbeitende Einheit (s. o.). Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
+- **Meine · Ich bearbeite · Zu bearbeiten · Alle** (Auftragsumfang) — wählt, welche Aufträge die Liste zeigt; Standard ist „Alle". Die Wahl merkt sich der Browser.
+  - **Meine** — die von der eigenen Einheit **gestellten** Aufträge.
+  - **Ich bearbeite** — die Aufträge, bei denen du als Bearbeiter eingetragen bist (siehe [unten](#ich-bearbeite-und-bearbeiter-von-außerhalb-der-einheit)).
+  - **Zu bearbeiten** — die Aufträge, bei denen eine deiner Einheiten **bearbeitende Einheit** oder **aktiv unterstützende Staffel** ist. Hast du im Einheiten-Umschalter eine Einheit gewählt, zählt nur sie. Aufträge, die der Bereich bearbeitet, stehen hier nur, wenn du direkt Mitglied des Bereichs bist. Hier steht nie mehr als unter „Alle".
+  - **Alle** — alle Aufträge, die du sehen darfst.
+- **Typ**, **Status** und **Staffel** liegen hinter dem Knopf **„Filter"**; die Zahl daran zeigt, wie viele gesetzt sind, aktive Filter stehen zusätzlich als Chips unter der Werkzeugleiste. Die Liste aktualisiert sich sofort.
+- **Typ** — Material, Item oder aUEC.
+- **Status** — Mehrfachauswahl (Offen / In Bearbeitung / Abgelehnt / Abgeschlossen / Storniert); Default Offen + In Bearbeitung. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
+- **Staffel** — nur unter „Alle" und nur für Profit-Mitglieder: ein Auswahl-Dropdown, in dem du die anzuzeigenden Staffeln **ankreuzst** (alle aktiven Staffeln, standardmäßig sind **alle ausgewählt**). Angezeigt werden dann nur Aufträge, deren **bearbeitende oder auftraggebende** Einheit eine der angehakten Staffeln ist. Das ist ein reiner **Anzeige-Filter**. Der Filterzustand wird **lokal im Browser** (pro Browser) gespeichert und bleibt über Neuladen erhalten.
 
 Die **Materialliste je Auftragszeile** ist **ein- und ausklappbar** (Umschalter je Zeile, **standardmäßig eingeklappt**); ob eine Zeile auf- oder zugeklappt ist, wird ebenfalls **lokal im Browser** (pro Browser) gemerkt und bleibt über Filterwechsel und Neuladen erhalten.
 
@@ -95,15 +114,19 @@ Logistiker (und höher) können Zeilen neu sortieren — das schreibt die Priori
 
 ## Auftrag anlegen
 
-Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"** in der Auftragsliste (bzw. über **„Neuen Auftrag anlegen"** im Menü, falls du die Liste nicht sehen darfst). Oben wählst du die **Auftragsart**.
+Anlegen dürfen Schreibberechtigte einer aktiven Einheit — der auftraggebenden oder der bearbeitenden Seite; reine Mitglieder legen keine Aufträge an. Die Seite **„Neuer Auftrag"** erreichst du über den Knopf **„Neuer Auftrag"** in der Auftragsliste oder über **„Neuen Auftrag anlegen"** im [Schnellzugriff](Schnellzugriff). Oben wählst du die **Auftragsart**.
 
-**Gemeinsam:** bearbeitende Einheit (nur profit-fähige), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
+**Gemeinsam:** bearbeitende Einheit (der Profit-Bereich oder eine seiner aktiven Staffeln bzw. SKs), Auftraggeber, **Handle** (ingame-Kontakt) und ein optionaler **Kommentar** (max. 1000 Zeichen).
 
 - **Auftraggeber:** Der Auftraggeber kann eine Staffel, ein SK, ein **Bereich** oder die **Organisationsleitung (OL)** sein.
 - **Material-Auftrag:** Materialzeilen mit Material, Menge und **Mindestqualität** — eine der [Qualitätsstufen](#qualitätsstufen), z. B. „Gut (650+)" oder „Keine", wenn keine bestimmte Qualität gefordert ist (Voreinstellung „Gut (650+)"). Dasselbe Material zweimal mit derselben Stufe wird beim Speichern zu einer Zeile zusammengefasst. Über **„Aus scmdb importieren"** im Kopf des Abschnitts Materialien lassen sich Materialien aus einem externen Export einlesen (öffnet ein Fenster). Jede Materialzeile hat rechts einen Papierkorb zum Entfernen; unten zeigt die Leiste laufend, was du gerade anlegst (z. B. „2 Materialien · 96 SCU · für ALPHA"), daneben **„Auftrag anlegen"**.
 - **Item-Auftrag:** Item-Zeilen mit Item, **Bauplan** (wird je Item geladen), Anzahl und Qualität je abgeleitetem Material. Die Item-Suche findet nach dem Namen; eine Schiffskomponente zeigt in der Liste zusätzlich Größe, Grad und Klasse, z. B. „FR-66 · S1 · A · Militär" — ebenso beim Bearbeiten eines Item-Auftrags und bei den vorgeschlagenen Unterbaugruppen. Das System leitet aus den Bauplänen die Materialien ab, aggregiert sie über den ganzen Auftrag — getrennt nach Qualitätsstufe und Mengentyp (SCU / Stück) — und zeigt sie in der Vorschau.
-- **aUEC-Auftrag:** Gib den Zielbetrag ein. Als bearbeitende Einheit ist der Profit-Bereich
-  vorausgewählt, wenn er zur Auswahl steht. Du kannst eine andere berechtigte Profit-Einheit wählen.
+- **aUEC-Auftrag:** Abschnitt **„1 · Auftrag"** mit bearbeitender Einheit, Auftraggeber, Handle und
+  **„Zielbetrag (aUEC)"**, Abschnitt **„2 · Kommentar"** (optional, mit Zähler „n / 1000"). Als
+  bearbeitende Einheit ist der Profit-Bereich vorausgewählt, wenn er zur Auswahl steht; du kannst eine
+  andere Profit-Einheit wählen. Die Leiste unten zeigt den Zielbetrag und den Auftraggeber.
+  Geldhalter, Empfänger und Bankangaben brauchst du zum Anlegen nicht — sie folgen im Auftrag (siehe
+  [aUEC-Aufträge](#auec-aufträge)).
 
 > Bestand ab Qualität **650** erfüllt **„Gut (650+)"**; Bestand jeder Qualität erfüllt **„Keine"**.
 
@@ -135,16 +158,18 @@ angerechnet werden, und bei geteilten Einträgen den Anteil („0,100 SCU von 2,
 
 Die Detailseite hat oben einen **Seitenkopf**, darunter eine Übersichtskarte und **Kennzahlen**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
 
-- **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item) und dem **Status**. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten).
+- **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item / aUEC) und dem **Status**. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten) und das **„…"-Menü** mit **„Verantwortung umschreiben"**, wenn du umschreiben darfst.
 - **Übersichtskarte** — eine kompakte **Fakten-Leiste** mit Erstellt am, vergangenen Tagen, Priorität, **Auftraggeber**, **bearbeitender Einheit** (nur via Umschreiben änderbar) und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
-- **Kennzahlen** — vorneweg **„Geliefert / benötigt"** mit Fortschrittsbalken und „… % geliefert": bei Item-Aufträgen gelieferte gegen bestellte Stück, bei Material-Aufträgen die über Übergaben gelieferte Menge gegen den Gesamtbedarf (SCU und Stück jeweils in einer eigenen Zeile). Danach bei **Material-Aufträgen** **Materialien erfüllt** und **Offene Menge**, bei **Item-Aufträgen** **Offene Materialmenge**, dazu **Eingetragen (Claims)** (nur bei SK-Aufträgen) und **Übergaben**.
+- **Staffelunterstützung** — der einklappbare Bereich unter der Übersichtskarte (siehe [Staffelunterstützung](#staffelunterstützung)); bei aUEC-Aufträgen folgt darunter die Karte [Geldzusagen](#geldzusagen).
+- **Auftragsgeld** (nur aUEC-Auftrag) — statt der Kennzahlen der Geldbereich des Auftrags, siehe [aUEC-Aufträge](#auec-aufträge).
+- **Kennzahlen** (Material- und Item-Auftrag) — vorneweg **„Geliefert / benötigt"** mit Fortschrittsbalken und „… % geliefert": bei Item-Aufträgen gelieferte gegen bestellte Stück, bei Material-Aufträgen die über Übergaben gelieferte Menge gegen den Gesamtbedarf (SCU und Stück jeweils in einer eigenen Zeile). Danach bei **Material-Aufträgen** **Materialien erfüllt** und **Offene Menge**, bei **Item-Aufträgen** **Offene Materialmenge**, dazu **Eingetragen (Claims)** und **Übergaben**.
 - **Reiter** — bei **Material-Aufträgen**: *Bedarf · Übergaben · Bearbeiter · Verknüpft*; bei **Item-Aufträgen**: *Items · Materialien · Hersteller · Übergaben · Bearbeiter · Verknüpft*. Ein Reiter erscheint nur, wenn er etwas zeigt: *Materialien* fehlt, solange kein Materialbedarf abgeleitet ist, *Übergaben*, solange es keine gibt und du keine erfassen darfst, *Verknüpft*, solange nichts falsch zugeordnet ist. Der Reiter **Herstellung** zeigt, wer die Items craften kann (Blaupausen-Abdeckung); **gebucht** wird die Herstellung im Reiter **Items** (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter steht in der Adresse und lässt sich mit den **Pfeiltasten** wechseln.
 
-- **Status** — Logistiker+ setzen ihn über ein Dropdown in der Übersichtskarte (mit Bestätigung).
-- **Bearbeiten** (Logistiker+) — bei Material-Aufträgen öffnet **„Bearbeiten"** ein Fenster (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen **eingefroren**.
+- **Status** — Schreibberechtigte der bearbeitenden Einheit setzen ihn über ein Auswahlfeld in der Übersichtskarte; dort stehen auch **„Auftrag abbrechen"** bzw. **„Auftrag wieder öffnen"** (siehe [Lifecycle](#lifecycle)).
+- **Bearbeiten** (bearbeitende Einheit) — bei Material-Aufträgen öffnet **„Bearbeiten"** ein Fenster (Auftraggeber, Handle, Kommentar, Materialzeilen). Bei **Item-Aufträgen** führt **„Items bearbeiten"** zum vorausgefüllten Anlegen-Formular; die Materialien werden aus den (ggf. geänderten) Bauplänen neu abgeleitet. Sobald eine Item-Übergabe protokolliert wurde, sind die Item-Zeilen für die bearbeitende Seite **eingefroren**.
   - **Bereits erfasste Herstellungen bleiben erhalten.** Eine bestehende Item-Zeile wird beim Speichern aktualisiert und nicht neu angelegt — die Spalte **Hergestellt** behält ihren Wert. Ist auf einer Zeile schon etwas hergestellt, gilt für sie: das **Item** lässt sich nicht mehr wechseln, die **Anzahl** nicht unter die bereits hergestellte Menge senken, und die Zeile lässt sich nicht mehr **entfernen** (der Entfernen-Knopf entfällt; stattdessen steht die hergestellte Menge unter der Zeile). Der **Bauplan** bleibt änderbar — genau darüber wird eine Zeile mit veraltetem Rezept repariert (siehe [Items](#items-nur-item-auftrag)).
   - **Nicht mehr im Spiel.** Ein Item oder Bauplan, der nicht mehr in den Spieldateien steht, lässt sich nicht speichern — weder neu noch auf einer bestehenden Zeile. Wähle vor dem Speichern einen anderen Bauplan; ist schon etwas hergestellt, lässt sich das Item nicht mehr wechseln, und der Auftrag bleibt dann so, wie er ist.
-- **Auftraggeber-Bearbeitung** (Mitglied der auftraggebenden Einheit, auch ohne Logistiker-Flag) — dasselbe Material-Modal in reduzierter Form (nur Materialzeilen, Mindestqualität und Kommentar), solange der Auftrag **noch keine Übergabe** hat; siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
+- **Auftraggeber-Bearbeitung** (Schreibberechtigte der auftraggebenden Einheit) — dieselben Knöpfe in eingeschränkter Form; siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
 ### Items (nur Item-Auftrag)
 
 Bei einem **Item-Auftrag** zeigt der Reiter **Items** die Tabelle mit den fertigen Items, der bestellten Anzahl sowie **Hergestellt** und **Geliefert** (jeweils mit **Fortschrittsbalken**) und **Ausstehend** (zählt mit jeder Item-Übergabe hoch). Für Logistiker+ enthält dieselbe Tabelle auch das Buchen der Herstellung (siehe [Herstellung erfassen](#herstellung-erfassen-nur-item-auftrag)): je Zeile ein **Pfeil**, der den **Bedarf je Stück** ausklappt, und als letzte Spalte die Aktion **„Herstellung erfassen"**.
@@ -156,27 +181,25 @@ Bei einem **Item-Auftrag** zeigt der Reiter **Items** die Tabelle mit den fertig
 
 ### Bearbeiter (mit Notiz)
 
-Der Reiter **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Jeder, der den Auftrag sieht, kann sich über **„Mich eintragen"** selbst ein- und wieder austragen; ein Logistiker+ kann beliebige Nutzer zuweisen und entfernen.
+Der Reiter **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Schreibberechtigte der bearbeitenden Einheit tragen Bearbeiter ein — sich selbst über **„Mich eintragen"** oder beliebige Nutzer — und entfernen sie. Jeder eingetragene Bearbeiter kann sich selbst wieder austragen.
 
 Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **500 Zeichen**) — z. B. „mache ich am Wochenende" oder welchen Teil jemand übernimmt. Die Notiz ist für **alle sichtbar, die den Auftrag sehen**.
 
-- Die **eigene** Notiz darf jeder pflegen, der sich selbst einträgt — auch ohne Logistiker-Flag.
-- **Fremde** Bearbeiter-Einträge und Notizen darf nur ein **Logistiker+** ändern (gleiche Selbst-oder-Logistiker-Regel wie beim Ein-/Austragen).
+- Die **eigene** Notiz pflegt jeder eingetragene Bearbeiter selbst — auch ohne Schreibrechte.
+- **Fremde** Bearbeiter-Einträge und Notizen ändern nur Schreibberechtigte der bearbeitenden Einheit.
 - Ein leerer Text löscht die Notiz. Das Bearbeiten einer Notiz kollidiert nie mit einer Auftrags-Änderung (eigene Version) — eine veraltete Notiz-Änderung wird als Konflikt abgewiesen.
 
 Der ganze Bearbeiter-Bereich aktualisiert sich beim Ein-/Austragen und Notiz-Ändern **ohne Seiten-Reload**.
 
-> Der **Auftraggeber** in seiner reduzierten Ansicht (siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers)) sieht den Bearbeiter-Bereich **nicht**.
-
 ### „Ich bearbeite" und Bearbeiter von außerhalb der Einheit
 
-Über der Auftragsliste wählst du mit dem Umschalter **„Meine · Ich bearbeite · Zu bearbeiten · Alle"**, welche Aufträge du siehst. **„Ich bearbeite"** zeigt genau die Aufträge, bei denen du als Bearbeiter eingetragen bist (mit Fortschritt). Welche Auswahlpunkte du bekommst, hängt von deinen Rechten ab: Wer die Warteschlange sehen darf, hat alle vier (ohne „Meine", wenn er keine eigenen Aufträge stellen kann). Wer sie nicht sehen darf, aber irgendwo Bearbeiter ist, bekommt **nur „Ich bearbeite"** (und „Meine", falls er eigene Aufträge hat). Einen Auftrag, dem du als Bearbeiter zugewiesen bist, siehst du auch unter „Alle", selbst ohne Zugang zur normalen Auftragsliste. Dieselbe Liste zeigt auch die Dashboard-Kachel [Ich bearbeite](Startseite-und-Dashboard).
+Über der Auftragsliste wählst du mit dem Umschalter **„Meine · Ich bearbeite · Zu bearbeiten · Alle"**, welche Aufträge du siehst. **„Ich bearbeite"** zeigt genau die Aufträge, bei denen du als Bearbeiter eingetragen bist (mit Fortschritt). Welche Auswahlpunkte du bekommst, hängt von deinen Rechten ab: Profit-Mitglieder haben alle vier. Wer nicht zu Profit gehört, bekommt „Meine" und „Alle" — mit den Aufträgen, die er sehen darf — und „Ich bearbeite", sobald er irgendwo Bearbeiter ist. Einen Auftrag, dem du als Bearbeiter zugewiesen bist, siehst du auch unter „Alle". Dieselbe Liste zeigt auch die Dashboard-Kachel [Ich bearbeite](Startseite-und-Dashboard).
 
-Ein Logistiker darf **jedes aktive Konto** als Bearbeiter eintragen, auch aus einer Einheit, die den Auftrag nicht bearbeitet. Die Auswahl nennt zuerst die Mitglieder der bearbeitenden Einheit, bei allen anderen steht ihre Einheit dabei.
+Schreibberechtigte der bearbeitenden Einheit dürfen **jedes aktive Konto** als Bearbeiter eintragen, auch aus einer Einheit, die den Auftrag nicht bearbeitet. Die Auswahl nennt zuerst die Mitglieder der bearbeitenden Einheit, bei allen anderen steht ihre Einheit dabei.
 
 Wer so als **externer Bearbeiter** eingetragen ist:
 
-- sieht **diesen einen Auftrag vollständig** (Material, Fortschritt, Bearbeiter, Notizen), aber ohne die Auftraggeber-Felder, und findet ihn unter „Alle" und „Ich bearbeite",
+- sieht **diesen einen Auftrag vollständig** (Material, Fortschritt, Bearbeiter, Notizen) und findet ihn unter „Alle" und „Ich bearbeite",
 - darf **seine eigene Notiz** pflegen und **sich selbst austragen** — sonst nichts; Status, Positionen, Eintragungen und Übergaben bleiben bei der bearbeitenden Einheit,
 - behält den Zugriff, **solange der Eintrag besteht** — auch wenn der Auftrag abgeschlossen ist oder er die Einheit verlässt. Der Zugriff endet, wenn der Eintrag entfernt wird.
 
@@ -184,7 +207,7 @@ Kollegen derselben Einheit, die nicht eingetragen sind, sehen den Auftrag dadurc
 
 ### Reiter „Hersteller": Blaupausen-Abdeckung (nur Item-Auftrag)
 
-Bei einem **Item-Auftrag** zeigt der Reiter **Hersteller** die **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils.
+Bei einem **Item-Auftrag** zeigt der Reiter **Hersteller** die **Blaupausen-Abdeckung**: welche Mitglieder der **bearbeitenden** Einheit die Baupläne der bestellten Items besitzen — und welchen konkreten Bauplan jeweils. Bearbeitet der Profit-Bereich den Auftrag, zählen die Mitglieder des Bereichs und aller seiner Staffeln und SKs.
 
 - Die Ansicht ist **personenzentriert** (eine Zeile je besitzendem Mitglied mit den tatsächlich gehaltenen Bauplänen) und ergänzt eine **Pro-Item-Übersicht** (je bestelltem Item die Anzahl der Mitglieder mit passendem Bauplan; Items, die **niemand** besitzt, sind als Lücke markiert).
 - Gezählt wird über die **Varianten-Familie**: Ein Basis-Item und seine kosmetischen Varianten zählen in **beide** Richtungen (z. B. `Fresnel Energy LMG` ↔ `Fresnel "Molten" Energy LMG`). **Magazine** zählen nie zur Waffe.
@@ -193,7 +216,7 @@ Bei einem **Item-Auftrag** zeigt der Reiter **Hersteller** die **Blaupausen-Abde
 - Das Panel ist einklappbar (Überschrift = Umschalter, startet aufgeklappt).
 - Über den Schalter **„Varianten mitzählen"** legen Bearbeiter (Logistiker+) fest, ob die Abdeckung kosmetische Varianten der bestellten Items mitzählt (Standard) oder **nur exakt die bestellte Variante** — hilfreich, wenn genau eine Variante gefordert ist und Mitglieder mit anderen Varianten die Zahl sonst verfälschen. Die Wahl wird **am Auftrag gespeichert**, gilt für **alle Betrachter** und das Panel aktualisiert sich ohne Neuladen. Nur Bearbeiter sehen den Schalter.
 
-> **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Die namentliche Abdeckung sehen **nur Mitglieder der bearbeitenden Einheit**. Ein SK-Auftrag ist zwar für alle profit-berechtigten Mitglieder lesbar — wer ihn aber nur über die gemeinsame SK-Warteschlange sieht, bekommt den Abschnitt gar nicht angezeigt. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
+> **Sichtbarkeit der Abdeckung ist strenger als der Auftrag selbst.** Den Reiter sehen **nur Mitglieder der bearbeitenden Einheit** und die Leitung darüber. Andere Profit-Mitglieder, der Auftraggeber, unterstützende Staffeln und Bearbeiter bekommen ihn nicht angezeigt; eine Staffelunterstützung gibt keine Baupläne preis. Die organisationsweite Bauplan-Freigabe ändert nur, *wessen* Baupläne gezählt werden, nicht, *wer* die Ansicht öffnen darf.
 
 Die Bauplan-Besitzstände werden im [Persönlichen Inventar](Persoenliches-Inventar) gepflegt; diese Ansicht ist nur lesend.
 
@@ -210,7 +233,7 @@ Beim Buchen (Dialog **„Herstellung erfassen"**):
 - **Einbuchen der produzierten Items**: Der Dialog fragt außerdem, **wo** und **bei wem** die hergestellten Items eingelagert werden — Lager-**Ort**, **Eigentümer** (Standard: du) und dessen **Org-Einheit**. Als Org-Einheit ist die gewählte Org-Einheit vorausgewählt, wenn der Eigentümer dort Mitglied ist, sonst seine einzige Einheit; passt nichts davon, steht dort „-- Bitte wählen --“, und die Herstellung lässt sich erst nach einer Auswahl buchen. Standardmäßig wird der neue Bestand **dem Auftrag zugeordnet**; als **persönlich** markierter Bestand wird nie zugeordnet (der Haken „dem Auftrag zuordnen" ist dann gesperrt und abgewählt). Ohne gewählten Ort lässt sich die Herstellung nicht buchen.
   Als **Eigentümer** kannst du nur Mitglieder wählen, deren Lager du auch sonst verwalten darfst (dieselbe Regel wie beim [Einbuchen im Lager](Lager)). **„Als persönlichen Eintrag einlagern"** ist nur möglich, wenn du selbst als Eigentümer eingetragen bist — für jemand anderen lehnt das Basetool eine persönliche Einlagerung ab.
 - Beim Buchen werden die zugewiesenen **Lagerbestände entsprechend reduziert** (ein vollständig aufgebrauchter Eintrag wird entfernt; als **„Nicht ausbuchen"** markierte Materialien bleiben unangetastet), der Hergestellt-Zähler des Items erhöht und die produzierten Items als **Item-Bestand ins Lager eingebucht** — sichtbar in der [Items-Ansicht des Lagers](Lager#materialien--items-zwei-ansichten), auch für andere gerade geöffnete Lager-Ansichten ohne Neuladen. Der verknüpfte Bestand und die Materialübersicht aktualisieren sich ebenfalls ohne Neuladen.
-- Der **aggregierte Materialbedarf** (Reiter *Materialien*) und die Kennzahl **„Offene Materialmenge"** zeigen nur noch den Bedarf für die **noch nicht hergestellten** Einheiten. Jede Herstellung verringert den aggregierten Bedarf anteilig — egal ob das Material ausgebucht oder als „Nicht ausbuchen" markiert wurde; eine vollständig hergestellte Position trägt 0 bei. Die Eintragungen-Zielmenge (bei öffentlichen SK-Aufträgen) bleibt hingegen auf dem vollen Auftragsbedarf.
+- Der **aggregierte Materialbedarf** (Reiter *Materialien*) und die Kennzahl **„Offene Materialmenge"** zeigen nur noch den Bedarf für die **noch nicht hergestellten** Einheiten. Jede Herstellung verringert den aggregierten Bedarf anteilig — egal ob das Material ausgebucht oder als „Nicht ausbuchen" markiert wurde; eine vollständig hergestellte Position trägt 0 bei. Die Zielmenge der [Eintragungen](#material-eintragungen-material-claims) bleibt hingegen auf dem vollen Auftragsbedarf.
 
 **Item-Bestand am Auftrag:** Unter der Items-Tabelle zeigt das Panel **„Item-Bestand"** den dem Auftrag zugeordneten Lagerbestand je bestelltem Item — mit Besitzer, Ort, zugeordneter Stückzahl sowie Bestellt/Hergestellt als Kontext. Je Eintrag lässt sich dort der **Geliefert**-Haken setzen (wie bei der Materialsammlung). Das Panel aktualisiert sich live: Herstellungs-Buchungen und Lager-Änderungen anderer Nutzer erscheinen ohne Neuladen.
 
@@ -243,19 +266,19 @@ Die Auftrags-Detailseite beantwortet „was braucht **dieser** Auftrag". Die Sei
 **was muss meine Einheit über alle laufenden Aufträge hinweg insgesamt noch beschaffen?**
 
 Berücksichtigt werden alle Aufträge, die du sehen darfst und die **offen** oder **in Bearbeitung**
-sind. Abgeschlossene und abgelehnte Aufträge zählen nie mit. Beide Auftragsarten fließen ein:
+sind. Abgeschlossene, abgelehnte und stornierte Aufträge zählen nie mit. Material- und Item-Aufträge fließen ein:
 Material-Aufträge über ihre Materialzeilen, Item-Aufträge über den aus den Bauplänen abgeleiteten
 Materialbedarf.
 
-Die Seite ist nach **bearbeitender Einheit** gegliedert — also nach der Staffel bzw. dem
-Spezialkommando, das den Auftrag abarbeitet und das Material folglich beschaffen muss. Innerhalb
+Die Seite ist nach **bearbeitender Einheit** gegliedert — also nach dem Bereich, der Staffel bzw.
+dem Spezialkommando, das den Auftrag abarbeitet und das Material folglich beschaffen muss. Innerhalb
 einer Einheit steht eine Zeile je Material und Qualitätsstufe mit vier Werten:
 
 | Spalte | Bedeutung |
 |---|---|
 | **Bedarf** | Was über alle Aufträge dieser Einheit zusammen noch gebraucht wird. Bereits übergebene bzw. hergestellte Anteile sind schon abgezogen. |
 | **Bestand** | Wie viel zugeordneter Lagerbestand dieser Qualitätsstufe **angerechnet** wird (siehe [Wie Bestand angerechnet wird](#wie-bestand-angerechnet-wird)) — dieselbe Zahl wie im jeweiligen Auftrag. |
-| **Eintragungen** | Wie viel Staffeln auf Spezialkommando-Aufträgen **zugesagt** haben. |
+| **Eintragungen** | Wie viel unterstützende Staffeln **zugesagt** haben. |
 | **Offen** | `Bedarf − Bestand` — was tatsächlich noch zu sammeln ist. |
 
 > **Eintragungen zählen nicht als Bestand.** Eine Eintragung ist eine Zusage, kein eingelagertes
@@ -297,19 +320,95 @@ Materialsammelübersicht des einzelnen Auftrags.
 
 ## Material-Eintragungen (Material-Claims)
 
-Nur bei einem Auftrag, der von einem **Spezialkommando** bearbeitet wird, erscheinen in der Materialtabelle zusätzliche Spalten:
+Bei jedem **Material- und Item-Auftrag**, der offen oder in Bearbeitung ist, können [unterstützende Staffeln](#staffelunterstützung) Teilmengen zusagen — egal, welche Einheit ihn bearbeitet. Die Materialtabelle zeigt dafür zusätzliche Spalten:
 
-- **Eingetragen** — welche Staffel welche Teilmenge übernommen hat. Gibt es bei beiden Auftragsarten.
+- **Eingetragen** — welche Staffel welche Teilmenge zugesagt hat. Gibt es bei beiden Auftragsarten.
 - **Offen** — benötigt minus Summe der Eintragungen. Gibt es **nur bei Material-Aufträgen**.
 
 Im Reiter *Materialien* eines **Item-Auftrags** fehlt die Spalte „Offen" bewusst: Eintragungen zielen dort auf den **vollen** Auftragsbedarf, während „Gesamtmenge" daneben nur den Bedarf der **noch nicht hergestellten** Einheiten zeigt. Sobald etwas hergestellt war, stand in derselben Zeile also mehr „offen" als überhaupt „gebraucht" — kein Fehler in den Zahlen, sondern zwei verschiedene Bezugsgrößen nebeneinander. Wie viel du höchstens eintragen kannst, nennt weiterhin der Eintragen-Dialog.
 
-So melden sich Staffeln für Teilmengen der gemeinsamen SK-Warteschlange:
+So funktionieren Eintragungen:
 
-- Pro Material-/Qualitäts-Eimer hat eine Staffel **genau eine** Eintragung (erneutes Eintragen aktualisiert sie); die Summe darf die benötigte Menge **nicht** überschreiten (kein Overclaim — schon im Browser geprüft).
-- Eintragungen sind reine **Signale** — sie verschieben kein Lager und sind für alle sichtbar.
-- Über **„Eintragen"** (je Materialzeile — bei Item-Aufträgen in der Spalte *Eingetragen*, bei Material-Aufträgen in der Spalte *Offen*) öffnet sich ein Modal (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
-- **Eintragen/Ändern/Zurückziehen** darf der Logistiker/Offizier der eigenen Staffel sowie der Logistiker bzw. Lead/Offizier des bearbeitenden SK.
+- Pro Material-/Qualitäts-Eimer hat eine Staffel **genau eine** Eintragung (erneutes Eintragen aktualisiert sie). Zusagen kann sie höchstens den noch nicht gedeckten Bedarf abzüglich der Zusagen anderer Staffeln (schon im Browser geprüft).
+- Die erste Eintragung meldet die Staffel automatisch als [Unterstützer](#staffelunterstützung) an.
+- Eine Eintragung ist eine **Zusage**, kein Lagerbestand. Wählt jemand beim Zuordnen von Lagerbestand zum Auftrag im Feld **„Optionaler geleisteter Beitrag"** eine Staffel, wird der Bestand einmal auf deren Zusage angerechnet; die Eintragung zeigt dann den noch offenen Rest. Der Verlauf **„Materialbeiträge"** hält Zusagen, Beiträge und Berichtigungen von Menge, Staffel oder gemeldeter Qualität fest.
+- Über **„Eintragen"** (je Materialzeile — bei Item-Aufträgen in der Spalte *Eingetragen*, bei Material-Aufträgen in der Spalte *Offen*) öffnet sich ein Fenster (Staffel + Menge); ein Stift-Symbol an einer bestehenden Eintragung öffnet sie zum **Bearbeiten** oder **Zurückziehen**.
+- **Eintragen, ändern und zurückziehen** dürfen Schreibberechtigte einer passenden Staffel (nicht der bearbeitenden) für die eigene Staffel und Schreibberechtigte der bearbeitenden Einheit. Alle, die den Auftrag sehen, sehen die Eintragungen und ihren Verlauf.
+
+## aUEC-Aufträge
+
+Ein aUEC-Auftrag beschafft dem Auftraggeber einen **Zielbetrag** in aUEC. Er funktioniert vollständig **ohne Kartellbank**; jeder Geldvorgang kann aber auch über die [Kartellbank](Kartellbank#anträge-aus-auec-aufträgen) laufen.
+
+### Auftragsgeld
+
+Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
+
+Neben allen, die den Auftrag [sehen dürfen](#wer-aufträge-sieht-und-bearbeitet), sieht ihn jede Person, die darin Geldhalter oder Zahlungsempfänger ist.
+
+### Zahlungsempfänger
+
+Unter **„Zahlungsempfänger"** → **„Empfänger benennen"** legen Schreibberechtigte beider Seiten fest, wohin das Geld geht: auf ein **Kartellbank-Konto** des Auftraggebers (seine Konten stehen oben in der Auswahl) oder an einen Spieler — einen vorhandenen Geldhalter oder einen **weiteren Spieler**, auch ohne Basetool-Konto.
+
+### Geld bereitstellen
+
+Über **„aUEC bereitstellen"** meldest du Geld für den Auftrag. Unter **„Zahlung erfassen"** ist **„Kartellbank nutzen"** vorausgewählt; **„Ohne Kartellbank erfassen"** wählst du bei jedem neuen Vorgang selbst. Mit der ersten Bereitstellung wechselt ein offener Auftrag auf **In Bearbeitung**.
+
+- **Ohne Kartellbank:** Unter **„Geldhalter"** gibst du an, wer das Geld hält, dazu den **Betrag (aUEC)**. Mitglieder melden ihr eigenes Geld; Schreibberechtigte der bearbeitenden Einheit können auch einen vorhandenen Geldhalter oder einen **weiteren Spieler** eintragen, auch jemanden ohne Basetool-Konto.
+- **Mit Kartellbank:** Zahle das Geld im Spiel an einen Bankhalter und wähle unter **„Bankvorgang"** **„Tatsächliche Einzahlung erfassen"**: **Bankkonto** (vorausgewählt ist das Konto der bearbeitenden Einheit), **Betrag (aUEC)**, **Einzahler** und der Haken **„Der Spieler hat diese Zahlung geleistet"**. Die Vorschau zeigt die Gebühr, die der Einzahler trägt. Unter **„Kartellbank-Vorgänge"** wartet der Vorgang auf die Bank; bestätigt das Bankpersonal, erfasst es dabei den Halter, der das Geld erhalten hat. Danach zeigt **„Auftragsmittel auf Kartellbank-Konten"** den Betrag als Sammelposition des Auftrags. Die Einzahlung einer anderen Person erfassen nur Schreibberechtigte der bearbeitenden Einheit.
+- **Vorhandene Bankmittel verwenden:** Schreibberechtigte der bearbeitenden Einheit, die vom Konto abbuchen dürfen, lassen bereits gedeckte Bankmittel für den Auftrag autorisieren. Kontostand und Halterbestand bleiben gleich; die Vorschau zeigt, ob die Bank direkt ausführen kann oder bestätigen muss.
+
+Ist im Menü eine Org-Einheit gewählt, bietet der Auftrag zum Abbuchen nur Konten aus deren Bankreichweite an; Einzahlungskonten und das Kartellbank-Konto des Empfängers bleiben einheitsübergreifend wählbar. Mit **„Alle meine Org-Einheiten"** gilt deine volle Bankreichweite.
+
+### Geldzusagen
+
+Die Karte **„Geldzusagen"** unter der [Staffelunterstützung](#staffelunterstützung) zeigt, welche Einheit noch wie viel beitragen will. Über **„Geldzusage eintragen"** sagen Schreibberechtigte der bearbeitenden Einheit für die eigene Einheit oder eine passende Profit-Staffel zu, Schreibberechtigte einer Staffel für die eigene Staffel — solange der Auftrag offen oder in Bearbeitung ist. Je Einheit gibt es eine Zusage; **„Zusage ändern"** und **„Zusage beenden"** passen sie an.
+
+Angerechnet wird eine Bereitstellung nur, wenn du sie ausdrücklich **„Auf Geldzusage anrechnen"** lässt; sie senkt die Zusage einmal, höchstens um den offenen Betrag. Eine Bereitstellung über die Kartellbank rechnet nur die bearbeitende Einheit an. Eine beendete Zusage zeigt **„Beendet"**, ihr **„Verlauf der Zusage"** bleibt sichtbar.
+
+### Geld bewegen
+
+**„Geld bewegen"** erfasst, was mit dem Geld passiert. Unter **„Zweck"** stehen nur die Zwecke, die gerade passen:
+
+| Zweck | Wirkung |
+|---|---|
+| **An Auftraggeber übergeben** | Ein Geldhalter zahlt den Zahlungsempfänger; „Netto übergeben" steigt. |
+| **Auf demselben Konto übergeben** | Übergabe ohne Spielzahlung und ohne Gebühr — etwa von der Sammelposition auf das hinterlegte Kartellbank-Konto des Auftraggebers. |
+| **Intern weitergeben** | Geld wandert zwischen Geldhaltern des Auftrags. |
+| **Rückgabe vom Auftraggeber erfassen** | Der Empfänger gibt Geld zurück; „Netto übergeben" sinkt. Ein abgeschlossener Auftrag geht dadurch wieder in Bearbeitung. |
+| **Auftragsgeld freigeben** | Restgeld verlässt den Auftrag, ohne Gebühr. |
+| **Tatsächlichen Fehlbetrag erfassen** | Hält einen echten Verlust fest, ohne Gebühr. |
+| **An Begünstigten auszahlen** | Zahlt einen Dritten; „Netto übergeben" bleibt, die Gebühr fällt an. |
+| **Geld einem anderen Auftrag zuordnen** | Verschiebt das Geld desselben Halters in einen anderen Auftrag, ohne Gebühr; dafür brauchst du Rechte an beiden Aufträgen. |
+
+Die Vorschau zeigt Gebühr, **Absenderbelastung** und den Halterbestand danach; reicht ein Bestand nicht, bietet sie **„Zusätzlich bereitstellen"** an. Auch hier ist **„Kartellbank nutzen"** vorausgewählt, ohne Bank wählst du bei jedem Vorgang erneut **„Ohne Kartellbank erfassen"**. Freigeben, Fehlbetrag und Zuordnen laufen nie über die Bank.
+
+Geld bewegen dürfen Schreibberechtigte beider Seiten sowie Geldhalter und Zahlungsempfänger für ihr eigenes Geld. Eine Rückgabe auf ein Kartellbank-Konto erfassen Schreibberechtigte des Auftraggebers; Freigabe und Fehlbetrag auf einer Bankposition nur die bearbeitende Einheit.
+
+Erreicht „Netto übergeben" den Zielbetrag, wird der Auftrag **automatisch abgeschlossen**; die Vorschau kündigt das an („Mit dieser Übergabe wird der Auftrag abgeschlossen.").
+
+### Zwei Abläufe
+
+**Ohne Kartellbank** — Beispiel mit einem Ziel von 10 Mio. aUEC und einem Gebührensatz von 0 %:
+
+1. Lege den aUEC-Auftrag an und benenne unter „Zahlungsempfänger" den Empfänger des Auftraggebers.
+2. Zwei Spieler melden über „aUEC bereitstellen" → „Ohne Kartellbank erfassen" 4 Mio. und 6 Mio. aUEC.
+3. Jeder zahlt seinen Betrag im Spiel an den Empfänger und erfasst das über „Geld bewegen" → „Ohne Kartellbank erfassen" → „An Auftraggeber übergeben". Nach der ersten Übergabe fehlen noch 6 Mio. aUEC; die zweite erreicht das Ziel und schließt den Auftrag ab.
+
+Bei einem echten Gebührensatz muss jeder Bestand auch die Gebühr decken; sonst stockst du mit „Zusätzlich bereitstellen" auf.
+
+**Mit Kartellbank:**
+
+1. Benenne unter „Zahlungsempfänger" ein **Kartellbank-Konto** des Auftraggebers.
+2. Zahle im Spiel an einen Bankhalter und erfasse die Einzahlung über „aUEC bereitstellen" (siehe oben). Nach der Bestätigung liegt das Geld als Sammelposition auf dem Bankkonto.
+3. Über „Geld bewegen" → „Auf demselben Konto übergeben" überweist du von der Sammelposition auf das Empfängerkonto. Sobald die Bank die Umbuchung ausgeführt hat, zählt sie als Übergabe — ohne Spielzahlung und ohne Gebühr.
+
+### Korrekturen und Bankprobleme
+
+- **„Geldvorgang korrigieren"** an einem Eintrag im Verlauf berichtigt einen falschen Betrag oder eine falsche Zusageanrechnung, auch mehrere zusammenhängende Vorgänge auf einmal (**„Weiteren betroffenen Vorgang aufnehmen"**). Die ursprünglichen Einträge bleiben. Das darf die bearbeitende Einheit, ein Geldhalter für seine eigenen Vorgänge. Buchungen auf Kartellbank-Positionen lassen sich so nicht korrigieren.
+- **„Geldhalter bearbeiten"** → **„Identität korrigieren"**: Schreibberechtigte der bearbeitenden Einheit korrigieren den Namen eines Geldhalters, verknüpfen ihn mit einem Basetool-Konto oder führen doppelte Geldhalter derselben Person zusammen.
+- **Ergebnis unbekannt:** Kommt nach dem Absenden kein Ergebnis an, zeigt der Auftrag „Der Geldvorgang wurde gesendet. Das Ergebnis ist noch unbekannt." mit **„Ergebnis prüfen"** — und, falls nichts angekommen ist, **„Denselben Geldvorgang erneut senden"**. Bis das geklärt ist, warten neue Gelddialoge.
+- **„Bankantrag korrigieren"** steht unter **„Kartellbank-Vorgänge"** an einem abgelehnten oder stornierten Bankvorgang. Du korrigierst Betrag, Grund und bei Einzahlungen und Spielerzahlungen das Bankkonto (etwa ein falsches Einzahlungskonto) und reichst denselben Geldvorgang erneut ein. Der alte Versuch gilt dann als „Abgelöst"; eine gemeldete Spielzahlung bleibt im Auftrag sichtbar. Wo es passt, kannst du dabei auf „Ohne Kartellbank erfassen" wechseln. Korrigieren darf die bearbeitende Einheit und, wer den Vorgang eingereicht hat.
+- Die **Notiz Bankmitarbeiter** bleibt im Bankbereich und erscheint nicht im Auftrag.
 
 ## aUEC-Aufträge nach einem Währungs-Wipe
 
@@ -325,7 +424,19 @@ Was derselbe Wipe in der Bank auslöst, steht unter [Kartellbank](Kartellbank#na
 
 ## Benachrichtigungen zum Auftrag
 
-Neben der Meldung über einen neuen Auftrag (siehe [Benachrichtigungen](Benachrichtigungen)) meldet das Tool: wenn ein Auftrag an eine andere Einheit übergeben wird (an die neue Einheit), wenn ein Auftrag abgeschlossen, abgelehnt oder gelöscht wird (an die anfragende Einheit), wenn du einem Auftrag zugewiesen wirst und wenn eine Material-Zusage von dir automatisch zurückgezogen wird. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
+Das Tool meldet Auftragsänderungen gezielt den Beteiligten, nie der Person, die selbst gehandelt hat:
+
+| Benachrichtigung | Wer sie bekommt |
+|---|---|
+| Neuer Auftrag für deine Einheit; Auftrag vom Auftraggeber bzw. von der zuständigen Einheit geändert | Schreibberechtigte beider Seiten |
+| Auftragszuständigkeit übertragen | die auftraggebende, die bisherige und die neue bearbeitende Einheit |
+| Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht; Auftrag wieder geöffnet; Zuständigkeit eines Auftrags muss geklärt werden | Schreibberechtigte beider Seiten und die Bearbeiter |
+| Einem Auftrag zugewiesen | der neue Bearbeiter |
+| Staffel-Unterstützung geändert; Materialzusagen und Beiträge geändert (eine Meldung je Änderung am Auftrag); Unterstützung oder Zusagen automatisch beendet | die Staffel und die Schreibberechtigten der bearbeitenden Einheit |
+| Geldzusage geändert | die Einheit und die Schreibberechtigten der bearbeitenden Einheit |
+| Gemeldete aUEC für deinen Auftragsbestand; eine aUEC-Bewegung betrifft dich | nur die betroffene Person |
+
+Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Live-Aktualisierung
 
@@ -339,25 +450,25 @@ Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Logistiker | Offizier |
-|---|:-:|:-:|:-:|
-| Auftrag anlegen (Material & Item) | x | x | x |
-| Liste / Detail ansehen (allgemeine Warteschlange) | x¹ | x¹ | x¹ |
-| Materialbedarf ansehen (auftragsübergreifend) | x¹ | x¹ | x¹ |
-| Eigene (von der eigenen Einheit gestellte) Aufträge ansehen — reduziert | x⁵ | x⁵ | x⁵ |
-| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe) | x⁵ | x⁵ | x⁵ |
-| Sich selbst als Bearbeiter ein-/austragen, eigene Notiz pflegen | x¹ | x¹ | x¹ |
-| Fremde Bearbeiter/Notizen ändern | | x¹ | x¹ |
-| Blaupausen-Abdeckung eines Item-Auftrags ansehen | x² | x² | x² |
-| Bearbeiten (Status, Material/Items, Priorität, Übergabe) | | x¹ | x¹ |
-| Herstellung erfassen (Item-Auftrag) | | x¹ | x¹ |
-| Material-Eintragung (SK-Auftrag) | | x¹ | x¹ |
-| Bearbeitende Einheit umschreiben | | x³ | x³ |
+„Schreibberechtigt" heißt: Logistiker oder Leitung der Einheit, auch über die Bereichs- oder Organisationsleitung (siehe [oben](#wer-aufträge-sieht-und-bearbeitet)).
 
-¹ Nur für Mitglieder einer **profit-berechtigten** Org-Einheit (s. o.); wer nur in nicht-profit-berechtigten Einheiten ist, kann anlegen **und** die eigenen gestellten Aufträge eingeschränkt einsehen/bearbeiten (Fußnote ⁵), aber die allgemeine Warteschlange nicht durchsuchen.
-² Nur für Mitglieder der **bearbeitenden** Einheit (strenger als die normale Auftrags-Sichtbarkeit).
-³ Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK.
-⁵ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-berechtigt) — reduzierte Ansicht **ohne** Bearbeiter und Materialübersicht; Bearbeitung nur solange der Auftrag **noch nicht geliefert** ist. Siehe [Eigene Aufträge des Auftraggebers](#eigene-aufträge-des-auftraggebers).
+| Aktion | Wer |
+|---|---|
+| Auftrag anlegen | Schreibberechtigte der auftraggebenden oder der bearbeitenden Seite |
+| Liste, Detail und Materialbedarf ansehen | Profit-Mitglieder: alle Aufträge; andere: die Aufträge ihrer Einheiten, als Bearbeiter oder als Geldhalter bzw. Empfänger |
+| Status, Priorität, Bearbeiten, Herstellung, Übergaben | Schreibberechtigte der bearbeitenden Einheit |
+| Bearbeiter eintragen und entfernen, fremde Notizen ändern | Schreibberechtigte der bearbeitenden Einheit |
+| Sich selbst austragen, eigene Bearbeiter-Notiz pflegen | jeder eingetragene Bearbeiter |
+| Zeilen, Kommentar, aUEC-Ziel und Zahlungsempfänger als Auftraggeber ändern | Schreibberechtigte der auftraggebenden Einheit |
+| Auftrag abbrechen und wieder öffnen | Schreibberechtigte beider Seiten |
+| Verantwortung umschreiben | Schreibberechtigte der bearbeitenden Einheit |
+| Staffel beteiligen, Material eintragen, Geld zusagen | Schreibberechtigte der Staffel (für sich) und der bearbeitenden Einheit |
+| Blaupausen-Abdeckung eines Item-Auftrags ansehen | Mitglieder der bearbeitenden Einheit und die Leitung darüber |
+| Eigenes Geld bereitstellen | alle, die den Auftrag sehen |
+| Geld für andere erfassen, Geldhalter verknüpfen oder zusammenführen, Bankmittel verwenden | Schreibberechtigte der bearbeitenden Einheit |
+| Geld bewegen | Schreibberechtigte beider Seiten; Geldhalter und Empfänger für ihr eigenes Geld |
+| Geldvorgang korrigieren | Schreibberechtigte der bearbeitenden Einheit; Geldhalter für ihre eigenen Vorgänge |
+| Bankanträge aus Aufträgen bestätigen | Bankpersonal (siehe [Kartellbank](Kartellbank#anträge-aus-auec-aufträgen)) |
 
 Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
@@ -367,7 +478,8 @@ Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag
 
 ## Verwandte Seiten
 
-- [Organisation](Organisation) — Staffeln, Spezialkommandos und Profit-Berechtigung.
+- [Organisation](Organisation) — Staffeln, Spezialkommandos und der Profit-Bereich.
+- [Kartellbank](Kartellbank#anträge-aus-auec-aufträgen) — Bankanträge aus aUEC-Aufträgen.
 - [Lager](Lager) — die Lagereinträge, die einem Auftrag zugeordnet und übergeben werden.
 - [Handel](Materialien) — der Material-Katalog hinter den Auftragszeilen.
 - [Persönliches Inventar](Persoenliches-Inventar) — Bauplan-Besitzstände hinter der Blaupausen-Abdeckung.

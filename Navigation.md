@@ -12,7 +12,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 | | Hangar | Hangar · Schiffskatalog |
 | **Logistik** | Lager | Lager · Mindestbestände |
 | | Raffinerie | — |
-| | Aufträge | Aufträge · Materialbedarf · Blueprint-Verfügbarkeit (ohne Auftragsrechte stattdessen **Meine Aufträge** bzw. **Zugewiesene Aufträge**) |
+| | Aufträge | Aufträge · Materialbedarf · Blueprint-Verfügbarkeit (**Meine Aufträge**, **Zugewiesene Aufträge** und **Neuen Auftrag anlegen** gibt es zusätzlich im [Schnellzugriff](Schnellzugriff)) |
 | **Handel** | Material | Liste · Übersicht · Profitberechnung |
 | | Materialbörse | — |
 | | Beschaffung | Bedarf · Meine Spenden · Ankauf |

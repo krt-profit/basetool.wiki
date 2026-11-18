@@ -57,8 +57,8 @@ Diese Auslöser sind aktuell eingebaut:
 
 | Auslöser | Wer wird benachrichtigt? |
 |:--|:--|
-| **Neuer Warenauftrag** angelegt | Offiziere der zuständigen Staffel bzw. Leads des zuständigen Spezialkommandos, die Logistiker dieser Einheit — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenauftraege](Warenauftraege). |
-| **Warenauftrag vom Auftraggeber geändert** | Die **Offiziere und Leads der bearbeitenden Einheit** — ohne die Person, die geändert hat. Ausgelöst, wenn ein Mitglied der auftraggebenden Einheit einen eigenen (noch nicht gelieferten) Auftrag bearbeitet. Siehe [Warenauftraege](Warenauftraege). |
+| **Neuer Auftrag für deine Einheit** | **Logistiker und Leitung** der auftraggebenden und der bearbeitenden Einheit — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenaufträge](Warenauftraege#benachrichtigungen-zum-auftrag). |
+| **Auftrag vom Auftraggeber geändert** / **von der zuständigen Einheit geändert** | **Logistiker und Leitung** beider Seiten — ohne die Person, die geändert hat. |
 | **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
 | **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
 | **Spende zugesagt** ([Bedarf & Spenden](Bedarf-und-Spenden)) | Die Leitung und die Logistiker der empfangenden Einheit — ohne den Spender. Verschwindet, sobald die Zusage erhalten, abgelehnt oder zurückgezogen ist |
@@ -89,10 +89,12 @@ Diese Auslöser sind aktuell eingebaut:
 | **Verantwortung übertragen** | Das **Mitglied**, das Besitzer, Co-Manager, Partyleiter oder Verantwortlicher einer Einheit eines Einsatzes geworden ist. Siehe [Einsätze](Einsätze). |
 | **Auszahlung ausgezahlt** | Das **Mitglied**, dessen Operation-Auszahlung jemand als ausgezahlt markiert hat — mit Betrag, Spende und Gebühr. Nimmt die Person die Markierung zurück, verschwindet die Meldung. Siehe [Operationen](Operationen). |
 | **Operation abgeschlossen, Auszahlung fällig** | Die **Einsatzmanager und Offiziere** der Einheit, der die Operation gehört (ohne Einheit: alle Offiziere) — mit Gesamt- und offenem Betrag. Die Meldung verschwindet, sobald die letzte Auszahlung ausgezahlt ist. |
-| **Auftrag an deine Einheit übergeben** | Die **Offiziere, Leads und Logistiker der neuen bearbeitenden Einheit** — mit Auftragsnummer, Kontakt und alter und neuer Einheit, ohne die Person, die ihn übergeben hat. Die frühere „Neuer Warenauftrag“-Meldung des Auftrags verschwindet. |
-| **Auftrag abgeschlossen, abgelehnt oder gelöscht** | Die **Offiziere, Leads und Logistiker der anfragenden Einheit** — mit dem neuen Zustand. |
+| **Auftragszuständigkeit übertragen** | Die auftraggebende, die bisherige und die neue bearbeitende Einheit — mit Auftragsnummer, Kontakt und alter und neuer Einheit, ohne die Person, die umgeschrieben hat. |
+| **Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht** / **wieder geöffnet** / **Zuständigkeit muss geklärt werden** | **Logistiker und Leitung** beider Seiten und die **Bearbeiter** des Auftrags — mit dem neuen Zustand. |
 | **Einem Auftrag zugewiesen** | Das **Mitglied**, das jemand als Bearbeiter eines Auftrags eingetragen hat. Wird die Zuweisung entfernt, verschwindet die Meldung. |
-| **Zusage automatisch zurückgezogen** | Das **Mitglied**, dessen Material-Zusage entfällt, weil der Auftrag geändert oder an eine Staffel zurückgestuft wurde — mit Material und Grund. |
+| **Staffel-Unterstützung geändert** / **Materialzusagen und Beiträge geändert** / **Unterstützung oder Zusagen automatisch beendet** | Die betroffene **Staffel** und **Logistiker und Leitung** der bearbeitenden Einheit; zu Zusagen und Beiträgen eine Meldung je Änderung am Auftrag. Siehe [Staffelunterstützung](Warenauftraege#staffelunterstützung). |
+| **Geldzusage geändert** | Die zusagende **Einheit** und **Logistiker und Leitung** der bearbeitenden Einheit. |
+| **Gemeldete aUEC für deinen Auftragsbestand** / **Eine aUEC-Bewegung betrifft dich** | Nur die **Person**, die in einem [aUEC-Auftrag](Warenauftraege#auec-aufträge) als Geldhalter oder Zahlungsempfänger beteiligt ist. |
 | **Mindestbestand unterschritten** | Die **Logistiker und die Leitung** der Einheit, deren Mindestbestand im [Lager](Lager#mindestbestände) unterschritten wurde (nur diese Einheit, nicht die Ebenen darüber) — einmal, bis der Bestand sein Ziel wieder erreicht hat. Die Meldung führt zum Reiter „Mindestbestände". |
 | **Raffinerieauftrag abholbereit** | Der **Besitzer** des Auftrags, sobald die Laufzeit abgelaufen ist — mit Raffinerie und Ausbeute. Wird die Laufzeit geändert, der Auftrag eingelagert oder storniert, verschwindet die Meldung. |
 | **Raffinerieauftrag von jemand anderem geändert** | Der **Besitzer**, wenn jemand anderes seinen Auftrag ändert, storniert oder einlagert, und das **Mitglied**, auf dessen Lager die Ausbeute gebucht wurde. |
@@ -123,7 +125,7 @@ Welche Auslöser konkret aktiv sind, hängt von den konfigurierten Regeln ab.
 
 Manche Benachrichtigungen fordern zum Handeln auf. Ist die Sache erledigt, entfernt das Tool sie aus **allen** Posteingängen, in denen sie noch liegen:
 
-- **Neuer Warenauftrag** und **Warenauftrag vom Auftraggeber geändert** — sobald der Auftrag abgeschlossen, abgelehnt oder gelöscht ist.
+- **Neuer Auftrag für deine Einheit** und **Auftrag vom Auftraggeber geändert** — sobald der Auftrag abgeschlossen, abgelehnt oder gelöscht ist.
 - **Bank-Buchungsantrag angelegt/geändert** — sobald der Antrag bestätigt, abgelehnt oder zurückgezogen ist.
 - **Einsatz-Erinnerung, Check-in offen, Einsatz nie beendet** — sobald der Einsatz abgesagt, gelöscht oder (beim Check-in bzw. bei „nie beendet“) die Endzeit eingetragen ist; Hinweise zu einem Mitglied verschwinden, wenn es entfernt wird.
 - **Operation abgeschlossen** — sobald die letzte Auszahlung ausgezahlt ist.

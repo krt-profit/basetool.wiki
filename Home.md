@@ -37,7 +37,7 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Navigation](Navigation)** und **[Schnellzugriff](Schnellzugriff)** — das schlanke Menü mit Favoriten, Ausblenden und eigener Reihenfolge, drei Ansichten am Desktop, die Tab-Leiste am Handy, die Tastenkürzel Alt + 1 … 9 und die Suche mit Strg + K.
 - **[Einsätze](Einsätze)** — Einsätze planen, Teilnehmer verwalten (auch externe Personen ohne Konto, von Mitgliedern eingetragen), Schiffe/Crew/Frequenzen zuordnen, Finanzen erfassen.
 - **[Operationen](Operationen)** — mehrere Einsätze zu einer Kampagne bündeln und zentral abrechnen: Profit-Verteilung, Auszahlungen, Überweisungsgebühr.
-- **[Warenaufträge](Warenauftraege)** — Material- und Item-Beschaffung; Spezialkommando-Aufträge als gemeinsame Warteschlange, an der sich Staffeln per Eintragung beteiligen; dazu der auftragsübergreifende **Materialbedarf**.
+- **[Warenaufträge](Warenauftraege)** — Material-, Item- und aUEC-Beschaffung durch den Profit-Bereich, an der sich Staffeln per Unterstützung, Eintragung und Geldzusage beteiligen; dazu der auftragsübergreifende **Materialbedarf**.
 - **[Raffinerie](Raffinerie)** — Refining-Jobs planen, per Screenshot-Import vorausfüllen und das Ergebnis ins Lager buchen.
 - **[Lager](Lager)** — Bestände der Org-Einheit und eigene Bestände führen, ein-, aus- und umbuchen.
 - **[Handel](Materialien)** — Material-Übersicht, Preis-Übersicht und Profitberechnung über UEX-Daten.

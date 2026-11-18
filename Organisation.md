@@ -46,12 +46,13 @@ Wird eine Einheit deaktiviert, ruht deine Mitgliedschaft dort: Du siehst ihre Da
 
 | Aspekt | Staffel | Spezialkommando (SK) |
 |---|---|---|
-| **Sichtbarkeit der Daten** | privat für die Staffel | hängt vom Kontext ab — die SK-**Warenauftrags**-Warteschlange ist für alle profit-berechtigten Staffeln sichtbar |
+| **Sichtbarkeit der Daten** | privat für die Staffel — außer [Warenaufträgen](Warenauftraege), die alle Profit-Mitglieder sehen | hängt vom Kontext ab — [Warenaufträge](Warenauftraege) sehen alle Profit-Mitglieder |
 | **Lead** | — | ein **SK-Lead** je SK ist dort automatisch Logistiker **und** Einsatz-Manager (flach + kontextuell) |
 | **Mitglieder verwalten** | — | der SK-Lead des eigenen SK (Seite „Leitung“, Tab „Mitglieder“ des SK) |
-| **Profit-fähig** | möglich | möglich |
+| **Aufträge bearbeiten** | als Staffel des Profit-Bereichs | als SK des Profit-Bereichs |
+| **Aufträge anderer unterstützen** | als aktive Staffel des Profit-Bereichs | nein |
 
-**Profit-Fähigkeit:** Nur als profit-berechtigt markierte Einheiten sind Teil des Auftrags-Workflows — nur ihre Mitglieder dürfen die Auftragswarteschlange **sehen**, Aufträge **bearbeiten** und **Material-Claims** setzen. Wer ausschließlich in nicht-profit-berechtigten Einheiten ist, kann Aufträge anlegen und die von der eigenen Einheit gestellten Aufträge eingeschränkt einsehen und bearbeiten (siehe [Warenaufträge](Warenauftraege#eigene-aufträge-des-auftraggebers)). Bereiche und die OL sind nie profit-fähig: Sie können Auftraggeber sein, aber niemals bearbeitende Einheit.
+**Profit-Bereich:** Am Auftrags-Workflow nimmt der **Profit-Bereich** teil — der Bereich selbst und seine aktiven Staffeln und SKs. Maßgeblich ist die tatsächliche Mitgliedschaft: Profit-Mitglieder sehen alle Aufträge; ändern darf, wer in der bearbeitenden Einheit Logistiker ist oder eine Leitungsposition hat. Jede aktive Org-Einheit kann Auftraggeber sein; deren Logistiker und Leitung legen Aufträge an und ändern ihre eigenen (siehe [Warenaufträge](Warenauftraege#wer-aufträge-sieht-und-bearbeitet)).
 
 ### Der SK-Lead
 
@@ -59,10 +60,10 @@ Der Rang **SK-Lead** (SK-Leiter, nur auf SK-Mitgliedschaften möglich) macht den
 
 ## Spezialkommandos & Warenaufträge
 
-Der wichtigste sichtbare Effekt eines SK zeigt sich bei den [Warenaufträgen](Warenauftraege):
+Bei den [Warenaufträgen](Warenauftraege) zählt der **Profit-Bereich**:
 
-- Ist ein **SK** die **bearbeitende Einheit** eines Auftrags, ist der Auftrag für **alle profit-berechtigten Staffeln sichtbar** und bildet eine gemeinsame Warteschlange. Jede Staffel kann sich per **Material-Claim** für Teilmengen melden.
-- Ist eine **Staffel** die bearbeitende Einheit, bleibt der Auftrag **privat** (nur diese Staffel).
+- **Bearbeitende Einheit** eines Auftrags kann der Profit-Bereich selbst oder eine seiner aktiven Staffeln bzw. SKs sein. **Alle Profit-Mitglieder sehen alle Aufträge**, egal, wer sie bearbeitet.
+- Jede aktive Staffel des Bereichs kann einen Auftrag einer anderen Einheit **unterstützen** — über „Staffel hinzufügen", eine Material-Eintragung oder eine Geldzusage ([Staffelunterstützung](Warenauftraege#staffelunterstützung)). SKs und der Bereich bearbeiten Aufträge, unterstützen aber keine.
 
 ## Bereichsleitung & Organisationsleitung
 

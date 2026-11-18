@@ -82,7 +82,7 @@ Welcher Bereich gerade **aktiv** ist, zeigt dir der **App-Titel** (die Marke obe
 **Über die eigene Org-Einheit hinaus sichtbar** sind außerdem:
 
 - **nicht als intern markierte [Einsätze](Einsätze)** — staffelübergreifend einsehbar,
-- **[Warenaufträge](Warenauftraege) eines Spezialkommandos** — die zentrale SK-Warteschlange ist ein gemeinsamer Arbeitsraum aller Profit-Staffeln (Aufträge einer *Staffel* bleiben dagegen privat).
+- **[Warenaufträge](Warenauftraege)** — alle Mitglieder des Profit-Bereichs sehen alle Aufträge, egal, ob eine Staffel, ein SK oder der Bereich sie bearbeitet.
 
 Deine Auswahl wird gespeichert: Auch nach der nächsten Anmeldung startest du in der zuletzt gewählten Einheit. Hast du das Basetool in mehreren Tabs offen, laden die anderen Tabs nach einem Wechsel neu — hast du dort gerade ungespeicherte Eingaben, wirst du vorher gefragt.
 

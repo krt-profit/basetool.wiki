@@ -4,7 +4,7 @@ Der Menüeintrag **Material** (Gruppe *Handel*) bündelt drei Werkzeuge rund um 
 
 ## Material-Übersicht
 
-Katalogliste aller bekannten Materialien (Erze, Komponenten, Trade Goods, …) als Karten. Je Material: Name und die Eckpreise **„Min. Einkaufspreis"** / **„Max. Verkaufspreis"**; ein Warnsymbol markiert illegale bzw. flüchtige Materialien (Tooltip beim Überfahren). Das Suchfeld **„Material suchen..."** filtert die Karten sofort. Klick auf ein Material öffnet die **Material-Detailseite** mit allen Preisen je Terminal.
+Die Kartenliste zeigt Materialien, für die mindestens ein sichtbares Terminal einen positiven Einkaufs- oder Verkaufspreis hat. Je Material: Name und die Eckpreise **„Min. Einkaufspreis"** / **„Max. Verkaufspreis"**; ein Warnsymbol markiert illegale bzw. flüchtige Materialien (Tooltip beim Überfahren). Das Suchfeld **„Material suchen..."** filtert die Karten sofort. Klick auf ein Material öffnet die **Material-Detailseite** mit allen Preisen je Terminal.
 
 Standardmäßig sind die Einträge nach den **Material-Kategorien** gruppiert (unsortierte Einträge unter "Unsortiert"). Über den Schalter **„Nach Kategorie gruppieren"** kannst du die Gruppierung abschalten und stattdessen eine flache, alphabetisch nach Materialname sortierte Liste sehen. Die Wahl wird pro Browser gemerkt und nur lokal angewendet — sie ändert keine Daten.
 ### Material-Detailseite

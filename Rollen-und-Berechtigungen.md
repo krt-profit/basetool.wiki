@@ -111,9 +111,9 @@ Die Führung ist in **abgestufte Ränge** gegliedert, die **niemand sich selbst*
 - **Staffelleiter** verwalten innerhalb ihrer Staffel die **Kommandoleiter**, deren **Stellvertreter** und die **Ensigns** sowie bis zu **vier Kommandogruppen** (anlegen, umbenennen, löschen).
 Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** und **OL** haben **offiziersgleiche** Reichweite über ihre untergeordneten Einheiten (siehe oben). Jede Vergabe, Änderung und Entziehung steht im Audit-Log. Mehr: [Organisation](Organisation).
 
-## Profit-Fähigkeit steuert den Auftrags-Workflow
+## Der Profit-Bereich steuert den Auftrags-Workflow
 
-Am [Warenauftrags](Warenauftraege)-Workflow nehmen für die **allgemeine Warteschlange** **nur Mitglieder einer profit-fähigen Org-Einheit** teil. Nur sie dürfen die Warteschlange sehen, fremde Aufträge **bearbeiten** und **Material-Eintragungen** setzen. Wer ausschließlich in nicht-profit-fähigen Einheiten ist, kann Aufträge anlegen **und** die von der eigenen Einheit **gestellten** Aufträge einsehen und — solange noch nichts geliefert wurde — eingeschränkt bearbeiten (reduzierte Ansicht ohne Bearbeiter/Materialübersicht; siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)), aber die allgemeine Warteschlange nicht durchsuchen. Die Sidebar zeigt dann „Meine Aufträge" (bzw. „Neuen Auftrag anlegen").
+Am [Warenauftrags](Warenauftraege)-Workflow nimmt der **Profit-Bereich** teil: der Bereich selbst und seine aktiven Staffeln und SKs, über die tatsächliche Mitgliedschaft oder eine Leitungsposition darüber. **Profit-Mitglieder sehen alle Aufträge.** Ändern darf, wer in der bearbeitenden Einheit Logistiker ist oder eine Leitungsposition hat; Logistiker und Leitung der auftraggebenden Einheit ändern ihre eigenen Aufträge in Grenzen (siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)). Wer nicht zu Profit gehört, sieht die Aufträge seiner Einheiten, die, bei denen er Bearbeiter ist, und aUEC-Aufträge, an denen er als Geldhalter oder Zahlungsempfänger beteiligt ist. Reine Mitglieder legen keine Aufträge an. Geldvorgänge über die Kartellbank brauchen zusätzlich die Kontorechte und Freigaben der Bank. Details: [Warenaufträge → Wer darf was?](Warenauftraege#wer-darf-was).
 
 ## Wartezustand für neue Accounts
 
@@ -132,13 +132,12 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Operationen ansehen | x | x | x | x |
 | Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | x | x |
 | Auszahlung „bezahlt" wieder zurücknehmen | | | | x |
-| Warenauftrag anlegen | x | x | x | x |
-| Auftrags-Liste/-Detail ansehen (allgemeine Warteschlange)¹ | x | x | x | x |
-| Eigene gestellte Aufträge ansehen — reduziert⁶ | x | x | x | x |
-| Eigene gestellte Aufträge eingeschränkt bearbeiten (nur solange keine Übergabe)⁶ | x | x | x | x |
+| Warenauftrag anlegen¹ | | x | | x |
+| Aufträge ansehen (Liste, Detail, Materialbedarf)² | x | x | x | x |
+| Eigene gestellte Aufträge ändern, abbrechen, wieder öffnen⁶ | | x | | x |
 | Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | x | | x |
-| Material-Eintragung auf SK-Auftrag¹ | | x | | x |
-| Bearbeitende Einheit umschreiben | | x² | | x² |
+| Staffel beteiligen, Material eintragen, Geld zusagen¹ | | x | | x |
+| Verantwortung umschreiben¹ | | x | | x |
 | Raffinerieauftrag ansehen | x | x | x | x |
 | Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | x | x | x | x |
 | Raffinerieaufträge der Org-Einheit / für andere verwalten | | x | | x |
@@ -152,13 +151,13 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Eigene [verbundene Anwendungen](Verbundene-Anwendungen) ansehen, trennen und ihre Änderungen zurücknehmen ⁹ | x | x | x | x |
 | Große Änderung einer eigenen Anwendung bestätigen oder verwerfen (Seite „Große Änderung bestätigen") ⁹ | x | x | x | x |
 
-¹ Nur Mitglieder einer **profit-fähigen** Org-Einheit (sonst nur *anlegen* + die eigenen gestellten Aufträge eingeschränkt, Fußnote ⁶).
-² Nur als **Eskalation** des eigenen Staffel-Auftrags an ein SK.
+¹ Logistiker oder Leitung **der betroffenen Einheit**: beim Anlegen der auftraggebenden oder der bearbeitenden, sonst der bearbeitenden Einheit; beim Beteiligen, Eintragen und Zusagen auch der unterstützenden Staffel für sich selbst. Details: [Warenaufträge → Wer darf was?](Warenauftraege#wer-darf-was).
+² Mitglieder des **Profit-Bereichs** sehen alle Aufträge; andere nur die Aufträge ihrer Einheiten, als Bearbeiter oder als Geldhalter bzw. Zahlungsempfänger eines aUEC-Auftrags.
 ³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
 ⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
 ⁵ **SK-Mitgliederverwaltung** steht dem **Lead dieses SK** zu — *nicht* einer Leitungsposition in einer anderen Einheit. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
 
-⁶ **Auftraggeber-Recht:** Mitglieder der **anfordernden** Einheit (auch nicht-profit-fähig) dürfen die von ihrer Einheit gestellten Aufträge in **reduzierter** Form sehen und — solange der Auftrag **noch nicht geliefert** ist — eingeschränkt bearbeiten (Mengen/Positionen/Mindestqualität/Kommentar; Entfernen löst zugeordnete Lagerbestände). Nicht die Warteschlange, keine fremden Aufträge, kein Status/Priorität/Umschreiben.
+⁶ **Auftraggeber-Recht:** Logistiker und Leitung der **auftraggebenden** Einheit — auch außerhalb von Profit — ändern Zeilen, Mindestqualität, Kommentar sowie Zielbetrag und Zahlungsempfänger eines aUEC-Auftrags, auch nach einer Teillieferung (nie unter das schon Hergestellte oder Gelieferte), und brechen den Auftrag ab oder öffnen ihn wieder. Nicht Status, Priorität oder Verantwortung.
 
 ⁷ Nur ein Eintrag auf den **eigenen** Namen, und nur solange man am Einsatz angemeldet ist.
 
