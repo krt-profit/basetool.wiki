@@ -204,3 +204,15 @@ auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch.
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
 dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**.
+
+Doppelte Schiffstypen führt der Katalog zu einem zusammen: etwa einen UEX-Eintrag „Prowler" mit
+„Esperia Prowler" oder einen zweiten Wiki-Eintrag „Idris-M" mit „Aegis Idris-M". Deine
+Hangar-Schiffe, Einsatz-Einheiten und Vorlagen zeigen danach auf den verbleibenden Schiffstyp, alte
+Verweise funktionieren weiter, und eine geöffnete Hangaransicht aktualisiert sich ohne Neuladen.
+Früher angelegte NPC-Schiffstypen, auf die nichts verweist (etwa „Drake Clipper" einer KI-Crew),
+stehen nicht mehr in den Listen und geben ihren Namen für das echte Schiff frei.
+
+Schreibt UEX einen Hersteller anders als die Spieldateien (etwa „Musashi Industrial and Starflight
+Concern" neben MISC), führt der UEX-Abgleich beide zusammen; die Schiffstypen hängen dann am
+Hersteller aus den Spieldateien. Nennt der Schiffsname eine andere Marke als die Spieldateien, gilt
+der Name: Die Esperia Stinger gehört zu Esperia, die Vanduul Scythe zu Vanduul.

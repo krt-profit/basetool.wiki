@@ -394,9 +394,16 @@ Spieldateien (P4K-Katalog); das SC Wiki füllt nur Lücken. Angezeigt und gesuch
 englische Name aus dem Spiel, auch auf deutschen Seiten.
 
 Die Item-Detailansicht zeigt den **Hersteller** mit seinem Logo (ohne hinterlegtes Logo sein
-Kürzel). Der Abschnitt **„Erhältlich bei"** nennt die Shops, deren Artikelliste in den Spieldateien
-den Gegenstand führt, jeweils mit Ort. Kennt keine Shop-Liste ihn, steht dort „Unbekannt" — das
-heißt nicht, dass er nirgends zu kaufen ist. Preise und Bestand kommen weiter von UEX.
+Kürzel). Schreibt UEX einen Hersteller anders als die Spieldateien (etwa „Vanduul Clans" neben
+„Vanduul"), führt der UEX-Abgleich beide zu einem Hersteller zusammen; die Gegenstände hängen dann
+am Hersteller aus den Spieldateien.
+
+Der Abschnitt **„Erhältlich bei"** nennt die Shops, deren Artikelliste in den Spieldateien den
+Gegenstand führt, jeweils mit Ort. Ist ein Shop seinem UEX-Terminal zugeordnet, steht dort der
+Terminalname, sonst der Shopname aus den Spieldateien. Die Zuordnung gelingt auch bei abweichender
+Schreibweise, bei Spitznamen und bei Shops in einem Stadtviertel. Kennt keine Shop-Liste den
+Gegenstand, steht dort „Unbekannt" — das heißt nicht, dass er nirgends zu kaufen ist. Preise und
+Bestand kommen weiter von UEX.
 
 Die Artikeldetails zeigen außerdem verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
 Kompatibilität mit Quelle und Spielstand. Physische Maße, Frachtbox und Anzeigegröße werden
@@ -408,10 +415,21 @@ Neu einbuchen, als Mindestbestand festlegen, als Bedarf anfordern, spenden oder 
 sich nicht mehr. Ein bestehender Eintrag mit ihm lässt sich auch nicht mehr bearbeiten, nur noch
 entfernen oder zurückziehen. Begleit-Apps können ihn ebenfalls nicht mehr einbuchen.
 
+Gegenstände, die keine Quelle mehr führt — kein Treffer in den Spieldateien, im SC Wiki gelöscht
+und bei UEX nicht mehr gelistet —, bieten die Auswahllisten ebenfalls nicht an. Meist sind das alte
+Schiffseinträge, die das Wiki früher als Gegenstände lieferte. Bestehende Einträge zeigen sie
+weiter; führt eine Quelle den Gegenstand wieder, ist er wieder wählbar. Früher angelegte Welt- und
+NPC-Objekte (Konsolen, Türen, Bildschirme, Haarfarben …), die kein Mitglied verwendet, fehlen in den
+Auswahllisten genauso. Für Rohstoffe gilt Ähnliches: UEX-Rohstoffe ohne Spielquelle, ohne Preis und
+ohne Verwendung bietet die Material-Auswahl nicht an (siehe
+[Handel](Materialien#zusätzliche-katalogangaben)).
+
 Als Lagerort wählst du einen der angebotenen Lagerorte. Einen Ort, den die Administration
 ausgeblendet hat, kannst du nicht neu wählen; ein bestehender Eintrag behält ihn, solange du den
 Ort nicht änderst. Das gilt genauso für Raffinerie-Aufträge und Schiffe im Hangar.
 
+Listet UEX einen Gegenstand doppelt, führt der UEX-Abgleich den zweiten Eintrag selbst mit dem
+Gegenstand aus dem Spiel zusammen, samt Verweisen und Preisen; du siehst ihn nur noch einmal.
 Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
 Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte
 Mindestbestandsregeln derselben Einheit behalten den jeweils höheren Mindest- und Zielwert.

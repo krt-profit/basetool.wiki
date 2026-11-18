@@ -25,7 +25,7 @@ Darunter liegt die Werkzeugleiste:
 
 Die Seite ist eine **Master-Detail-Ansicht**: links die Liste deiner Baupläne, rechts ein Detailbereich. Jede Listenzeile zeigt einen farbigen **Status-Punkt**, den Namen, ein Stift-Symbol, wenn du eine Notiz hinterlegt hast, und rechts, **wie oft** du den Bauplan craften kannst (z. B. **„3×"**). Die Liste ist **nicht** begrenzt — es werden alle deine Baupläne geladen, sodass die Anzahl stimmt und die Suche den vollständigen Bestand durchsucht. Passen Suche und Schalter auf keinen Bauplan, steht „Keine Treffer" in der Liste. Der ausgewählte Bauplan steht in der Adresse, du kannst den Link also teilen oder als Lesezeichen ablegen; ohne Link ist der erste Bauplan ausgewählt. Mit ↑/↓/Pos1/Ende wechselst du die Auswahl. Auf Tablets und Smartphones klappt die Ansicht auf Liste → Detail mit dem Knopf **„Zurück zur Liste"** um.
 
-Ein Bauplan hängt am **hergestellten Gegenstand** (seiner Kennung aus den Spieldateien), nicht an seinem Namen; du führst jedes Produkt also genau einmal. Lag ein Produkt bei dir doppelt vor, bleibt ein Eintrag mit dem frühesten Erhalten-Datum und deiner Notiz.
+Ein Bauplan hängt am **hergestellten Gegenstand** (seiner Kennung aus den Spieldateien), nicht an seinem Namen; du führst jedes Produkt also genau einmal. Lag ein Produkt bei dir doppelt vor, bleibt ein Eintrag mit dem frühesten Erhalten-Datum und deiner Notiz. Benennt das Spiel einen Bauplan um, bleiben deine Einträge unter dem alten Namen ihm zugeordnet, etwa bei den Neutrino-Racing-Helmen und -Anzügen; zum Hinzufügen findest du ihn unter seinem neuen Namen.
 
 ### Baupläne hinzufügen
 

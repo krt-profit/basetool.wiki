@@ -82,7 +82,15 @@ Verwandte Seiten: [Persönliches Inventar](Persoenliches-Inventar) · [Warenauft
 Name und Kategorie eines Rohstoffs kommen aus den Spieldateien (P4K-Katalog); die
 **Material-Kategorien** sind die Ressourcengruppen des Spiels. Karten und Detailseite zeigen auch
 auf deutschen Seiten den englischen Namen aus dem Spiel; das Suchfeld „Material suchen..." sucht
-ebenfalls über den englischen Namen.
+ebenfalls über den englischen Namen. Tragen zwei Kategorien denselben Namen, bekommt eine von
+beiden einen Zusatz in Klammern, etwa „Hergestellte Produkte (Bulk Supplies)" neben „Hergestellte
+Produkte".
+
+UEX-Rohstoffe, die es im Spiel nicht gibt, die keinen Preis haben und die niemand verwendet (etwa
+Boron, Xenon oder Coal), stehen in keiner Material-Liste und in keinem Auswahlfeld. Bringt eine
+Quelle oder ein Preis sie zurück, sind sie wieder da. Doppelte Rohstoff-Einträge, die niemand
+verwendet, gehen in ihrem Gegenstück auf (etwa „Audio-Visual Equipment", „Lastaprene" und „Raw
+Ouratite"); du findest den Rohstoff dann unter einem Eintrag.
 
 Die Material-Detailseite zeigt verfügbare Wiki-Angaben zu Abbau, Instabilität, Widerstand,
 Ladungsgrößen, Beschaffungsarten und Fundorten. Die Angaben tragen ihre Quelle; fehlende Werte
