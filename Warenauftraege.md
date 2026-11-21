@@ -83,7 +83,7 @@ Die Liste zeigt eine verdichtete Tabelle:
 | **ID** | Anzeige-ID + Art-Badge (Material / Item / aUEC) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip) |
 | **Prio / Status** | Priorität und Status untereinander |
 | **Auftraggeber** | Org-Einheit-Kürzel über dem Handle |
-| **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei Material- und Item-Aufträgen. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler); die benötigte Menge ist der Bedarf **aller** bestellten Items und sinkt durch Herstellung und Übergabe nicht. |
+| **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei Material- und Item-Aufträgen. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler); die benötigte Menge ist der Bedarf **aller** bestellten Items und sinkt durch Herstellung und Übergabe nicht. Bei Material-Aufträgen ist es die **geforderte** Menge jeder Zeile, die durch Übergaben ebenfalls nicht sinkt. Der Fortschritt zählt den zugeordneten Lagerbestand und das bereits Übergebene (bei Item-Aufträgen: das in hergestellte Items verbaute Material); ein komplett übergebener oder hergestellter Auftrag steht auf 100 %. |
 | **Pfeil** | Die **ganze Zeile** öffnet den Auftrag, auch die aufgeklappte Materialliste. Beim Überfahren wird der Pfeil orange und die Auftragsnummer unterstrichen. Nur der Umschalter der Materialliste und die Prio-Pfeile sind eigene Knöpfe. |
 
 Alte Aufträge werden nach Alter eingefärbt (gelb/rot ab bestimmten Altersschwellen).
