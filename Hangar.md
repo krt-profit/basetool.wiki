@@ -29,7 +29,7 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
 - **Hersteller** — filtert die Schiffstyp-Auswahl. Zur Wahl stehen nur Hersteller, die mindestens einen auswählbaren Schiffstyp bauen; reine Waffen- oder Komponentenhersteller fehlen hier.
-- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus den Spieldateien (P4K-Katalog) und der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
+- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Zur Wahl stehen nur Schiffe, die in den Spieldateien (P4K-Katalog) stehen; Konzeptschiffe wie Hull E oder Kraken, die nur UEX kennt, fehlen. Fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten. Beim Hinzufügen ist er mit deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) vorbelegt.
@@ -134,7 +134,9 @@ Die Browser-Erweiterung exportiert deinen RSI-Hangar als JSON und als CSV. Impor
 
 Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die im Menü gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
-Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Nicht erkannt**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte Schiffe".
+Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Nicht erkannt oder nicht im Spiel**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte oder nicht spielbare Schiffe".
+
+Schiffe, die nicht in den Spieldateien stehen, etwa gepledgte Konzeptschiffe, legt der Import nicht neu an; sie stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
 
 Passt ein Name auf mehrere Schiffe (zum Beispiel „F7C-M Super Hornet" auf Mk I und Mk II), steht er unter **„Nicht eindeutige Schiffe"** mit der Zahl seiner Einträge und einer Auswahl. Wähle das richtige Schiff und klicke **„Auswahl importieren"**: Der Import läuft mit derselben Datei noch einmal, legt alle Einträge dieses Namens als das gewählte Schiff an und zeigt das neue Ergebnis. Was du auf „Nicht importieren" lässt, bleibt offen; schon importierte Schiffe werden dabei nicht doppelt angelegt.
 
@@ -203,10 +205,14 @@ Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus de
 auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch. Fehlt die
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
-dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**.
+dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**. Steht ein Schiffstyp gar nicht
+in den Spieldateien, etwa ein früher angelegtes Konzeptschiff, bleibt dein Schiff ebenfalls und
+trägt den Hinweis **„Nicht im Spiel"**. Du kannst es weiter bearbeiten, solange du den Schiffstyp
+nicht änderst; im Bearbeiten-Dialog steht der bisherige Typ dann als eigene Auswahl.
 
 Doppelte Schiffstypen führt der Katalog zu einem zusammen: etwa einen UEX-Eintrag „Prowler" mit
-„Esperia Prowler" oder einen zweiten Wiki-Eintrag „Idris-M" mit „Aegis Idris-M". Deine
+„Esperia Prowler", einen zweiten Wiki-Eintrag „Idris-M" mit „Aegis Idris-M" oder einen alten
+Eintrag „Aurora CL" mit „RSI Aurora Mk I CL", dessen deutscher Name „RSI Aurora CL" lautet. Deine
 Hangar-Schiffe, Einsatz-Einheiten und Vorlagen zeigen danach auf den verbleibenden Schiffstyp, alte
 Verweise funktionieren weiter, und eine geöffnete Hangaransicht aktualisiert sich ohne Neuladen.
 Früher angelegte NPC-Schiffstypen, auf die nichts verweist (etwa „Drake Clipper" einer KI-Crew),
