@@ -59,7 +59,7 @@ Die Seite **„Neuer Raffinerieauftrag"** (oben **„← Raffinerie"** zurück z
 
 1. **Raffinerie** — **Raffinerie** (Ort / Station), **Raffiniermethode** (siehe unten) und **Einsatz (Optional)** — ein verknüpfter [Einsatz](Einsätze). Speichern lässt sich nur ein Einsatz, an dem der **Besitzer** des Auftrags teilnimmt (siehe unten).
 2. **Zeit** — **Startdatum** (mit **„Jetzt"**-Knopf) und **Dauer** in Stunden/Minuten; **„Fertig am"** wird daraus berechnet.
-3. **Materialien** — je Zeile **Eingang (Erz)**, **Qualität** und **Units**, daneben **Ausgang** mit **Units** und **SCU**; die SCU werden automatisch berechnet. Weitere Zeilen über **„Material hinzufügen"**. Die Eingangsmenge (Units links) ist **optional**: Lässt du sie leer, speichert das Basetool **0** — das heißt „nicht eingegeben", denn 0 Units lassen sich nicht raffinieren. In der Auftragsliste stehen dann keine Units beim Erz. Eingang (Erz), Qualität und Ausgangsmenge sind Pflicht.
+3. **Materialien** — je Zeile **Eingang (Erz)**, **Qualität** und **Units**, daneben **Ausgang** mit **Units** und **SCU**; die SCU werden automatisch berechnet. Weitere Zeilen über den orange umrandeten Knopf **„Material hinzufügen"** unter der Liste oder über **„+ Material"** im Kopf des Abschnitts; der Cursor springt dann direkt in die neue Zeile. Die Eingangsmenge (Units links) ist **optional**: Lässt du sie leer, speichert das Basetool **0** — das heißt „nicht eingegeben", denn 0 Units lassen sich nicht raffinieren. In der Auftragsliste stehen dann keine Units beim Erz. Eingang (Erz), Qualität und Ausgangsmenge sind Pflicht.
 4. **Finanzen** — Auftragskosten, Sonstige Kosten, Ore Sales (siehe unten).
 5. **Besitzer** — Logistiker können Aufträge hier auch **für andere Mitglieder** anlegen.
 
