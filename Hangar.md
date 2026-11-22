@@ -28,7 +28,7 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
-- **Hersteller** — filtert die Schiffstyp-Auswahl.
+- **Hersteller** — filtert die Schiffstyp-Auswahl. Zur Wahl stehen nur Hersteller, die mindestens einen auswählbaren Schiffstyp bauen; reine Waffen- oder Komponentenhersteller fehlen hier.
 - **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Die Stammdaten kommen aus den Spieldateien (P4K-Katalog) und der UEX-Synchronisation; fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
