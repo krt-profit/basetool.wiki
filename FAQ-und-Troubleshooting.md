@@ -8,7 +8,7 @@ Auf der Einstiegsseite und in der Sidebar gibt es **„Mit Discord anmelden"** (
 
 ### Ich warte seit Ewigkeiten auf meine Freigabe — was ist da los?
 
-Prüfe zuerst, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Deine Registrierung wurde abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an die Administration im DAS-KARTELL-Discord.
+Schau in dein E-Mail-Postfach (auch in den Spam-Ordner): Über die Entscheidung bekommst du eine E-Mail an die Adresse in deinem Konto. Prüfe außerdem, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Deine Registrierung wurde abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an die Administration im DAS-KARTELL-Discord.
 
 Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung gefallen — die Freigabe läuft von Hand und kann ein bis zwei Tage dauern. Du musst dafür nichts tun und dich auch nicht neu anmelden; die Seite lässt dich von selbst hinein, sobald die Freigabe erteilt ist.
 
