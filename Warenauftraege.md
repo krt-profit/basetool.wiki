@@ -80,7 +80,7 @@ Die Liste zeigt eine verdichtete Tabelle:
 
 | Spalte | Inhalt |
 |---|---|
-| **ID** | Anzeige-ID + Art-Badge (Material / Item / aUEC) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip) |
+| **ID** | Anzeige-ID + Art-Badge (Material / Item / aUEC) und darunter die **bearbeitende Einheit** (Kürzel der zuständigen Staffel/SK, voller Name als Tooltip). Hat eine [verbundene Anwendung](Verbundene-Anwendungen) den Auftrag angelegt, steht neben der Anzeige-ID der Hinweis **„über \<Anwendung>"** |
 | **Prio / Status** | Priorität und Status untereinander |
 | **Auftraggeber** | Org-Einheit-Kürzel über dem Handle |
 | **Materialien** | je Material Name, benötigte Menge und ein **Sammelfortschritt** (in %) — bei Material- und Item-Aufträgen. Bei Item-Aufträgen werden dafür die aus den Bauplänen abgeleiteten Materialien aggregiert und gezeigt (nicht die bestellten Items oder ein Liefer-Zähler); die benötigte Menge ist der Bedarf **aller** bestellten Items und sinkt durch Herstellung und Übergabe nicht. Bei Material-Aufträgen ist es die **geforderte** Menge jeder Zeile, die durch Übergaben ebenfalls nicht sinkt. Der Fortschritt zählt den zugeordneten Lagerbestand und das bereits Übergebene (bei Item-Aufträgen: das in hergestellte Items verbaute Material); ein komplett übergebener oder hergestellter Auftrag steht auf 100 %. |
@@ -158,8 +158,8 @@ angerechnet werden, und bei geteilten Einträgen den Anteil („0,100 SCU von 2,
 
 Die Detailseite hat oben einen **Seitenkopf**, darunter eine Übersichtskarte und **Kennzahlen**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
 
-- **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item / aUEC) und dem **Status**. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten) und das **„…"-Menü** mit **„Verantwortung umschreiben"**, wenn du umschreiben darfst.
-- **Übersichtskarte** — eine kompakte **Fakten-Leiste** mit Erstellt am, vergangenen Tagen, Priorität, **Auftraggeber**, **bearbeitender Einheit** (nur via Umschreiben änderbar) und Handle. Der Kommentar steht als abgesetzter Hinweis darunter.
+- **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item / aUEC) und dem **Status**; hat eine [verbundene Anwendung](Verbundene-Anwendungen) den Auftrag angelegt, folgt der Hinweis **„über \<Anwendung>"**, der sich nie ändert. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten) und das **„…"-Menü** mit **„Verantwortung umschreiben"**, wenn du umschreiben darfst.
+- **Übersichtskarte** — eine kompakte **Fakten-Leiste** mit Erstellt am, vergangenen Tagen, Priorität, **Auftraggeber**, **bearbeitender Einheit** (nur via Umschreiben änderbar) und Handle. Der Kommentar steht als abgesetzter Hinweis darunter. Wurde er zuletzt über eine verbundene Anwendung geschrieben, trägt er **„über \<Anwendung>"**, bis jemand den Kommentar im Basetool ändert. Kontakt und Kommentar sind Text des Mitglieds; Links darin sind nicht anklickbar.
 - **Staffelunterstützung** — der einklappbare Bereich unter der Übersichtskarte (siehe [Staffelunterstützung](#staffelunterstützung)); bei aUEC-Aufträgen folgt darunter die Karte [Geldzusagen](#geldzusagen).
 - **Auftragsgeld** (nur aUEC-Auftrag) — statt der Kennzahlen der Geldbereich des Auftrags, siehe [aUEC-Aufträge](#auec-aufträge).
 - **Kennzahlen** (Material- und Item-Auftrag) — vorneweg **„Geliefert / benötigt"** mit Fortschrittsbalken und „… % geliefert": bei Item-Aufträgen gelieferte gegen bestellte Stück, bei Material-Aufträgen die übergebene Menge, die auf die Materialzeilen angerechnet wurde, gegen die geforderte Menge (SCU und Stück jeweils in einer eigenen Zeile). Eine Überlieferung zählt hier nicht mit. Danach bei **Material-Aufträgen** **Materialien erfüllt** und **Offene Menge**, bei **Item-Aufträgen** **Offene Materialmenge**, dazu **Eingetragen (Claims)** und **Übergaben**.
@@ -343,7 +343,7 @@ Ein aUEC-Auftrag beschafft dem Auftraggeber einen **Zielbetrag** in aUEC. Er fun
 
 ### Auftragsgeld
 
-Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
+Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. Im Verlauf steht bei jeder Änderung des Zielbetrags, wer sie erfasst hat; kam sie über eine verbundene Anwendung, lautet der Eintrag **„Erfasst von: \<Name> über \<Anwendung>"**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
 
 Neben allen, die den Auftrag [sehen dürfen](#wer-aufträge-sieht-und-bearbeitet), sieht ihn jede Person, die darin Geldhalter oder Zahlungsempfänger ist.
 
@@ -438,6 +438,8 @@ Das Tool meldet Auftragsänderungen gezielt den Beteiligten, nie der Person, die
 | Geldzusage geändert | die Einheit und die Schreibberechtigten der bearbeitenden Einheit |
 | Gemeldete aUEC für deinen Auftragsbestand; eine aUEC-Bewegung betrifft dich | nur die betroffene Person |
 
+Kommt ein neuer Auftrag, eine Änderung oder eine Stornierung über eine [verbundene Anwendung](Verbundene-Anwendungen), bekommen dieselben Personen dieselbe Benachrichtigung; sie nennt zusätzlich die Anwendung („… über \<Anwendung>"). Eine Stornierung über eine Anwendung trägt auf der Auftragsseite selbst keinen Hinweis.
+
 Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Live-Aktualisierung
@@ -476,7 +478,7 @@ Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigunge
 
 ## Optimistic Locking
 
-Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag parallel, scheitert das Speichern mit dem Hinweis „Konflikt: Jemand war schneller" — dann über „Aktuelle Werte laden" den aktuellen Stand holen und erneut versuchen. Notiz-Änderungen am Bearbeiter haben ihre eigene Version und kollidieren nicht mit Auftrags-Änderungen.
+Jede Auftrags-Änderung trägt eine Version. Bearbeitet jemand denselben Auftrag parallel, scheitert das Speichern mit dem Hinweis „Konflikt: Jemand war schneller" — dann über „Aktuelle Werte laden" den aktuellen Stand holen und erneut versuchen. Der Kommentar hat eine eigene Version neben den übrigen Angaben: Wer nur den Kommentar ändert, lässt die Version der übrigen Angaben wie Handle oder Zeilen unverändert, und eine Änderung, die den Kommentar nicht berührt, lässt die des Kommentars. Das Bearbeitungsfenster prüft beide, damit keine gleichzeitige Änderung unbemerkt überschrieben wird. Notiz-Änderungen am Bearbeiter haben ihre eigene Version und kollidieren nicht mit Auftrags-Änderungen.
 
 ## Verwandte Seiten
 

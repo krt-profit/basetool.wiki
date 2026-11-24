@@ -58,7 +58,7 @@ Diese Auslöser sind aktuell eingebaut:
 | Auslöser | Wer wird benachrichtigt? |
 |:--|:--|
 | **Neuer Auftrag für deine Einheit** | **Logistiker und Leitung** der auftraggebenden und der bearbeitenden Einheit — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenaufträge](Warenauftraege#benachrichtigungen-zum-auftrag). |
-| **Auftrag vom Auftraggeber geändert** / **von der zuständigen Einheit geändert** | **Logistiker und Leitung** beider Seiten — ohne die Person, die geändert hat. |
+| **Auftrag vom Auftraggeber geändert** / **von der zuständigen Einheit geändert** | **Logistiker und Leitung** beider Seiten — ohne die Person, die geändert hat. Je Auftrag liegt davon höchstens eine ungelesene Meldung jeder Art in deinem Posteingang: Eine neue ersetzt die ältere ungelesene, gelesene bleiben stehen. Das gilt auch für Änderungen über eine [verbundene Anwendung](Verbundene-Anwendungen). |
 | **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
 | **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
 | **Spende zugesagt** ([Bedarf & Spenden](Bedarf-und-Spenden)) | Die Leitung und die Logistiker der empfangenden Einheit — ohne den Spender. Verschwindet, sobald die Zusage erhalten, abgelehnt oder zurückgezogen ist |

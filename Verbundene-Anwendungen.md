@@ -123,16 +123,44 @@ Eine Anwendung mit der Berechtigung „Den letzten Patchwechsel mit seinen Optio
 
 Mit der zusätzlichen Berechtigung „Deine neue Home Location nach einem Patchwechsel wählen und den Umzug auslösen" (nur zusammen mit dem Lesen) trägt die Anwendung deine Wahl ein, genau wie die Seite [„Neue Home Location"](Patchwechsel#neue-home-location) im Basetool. Es gelten dieselben Regeln: nur die angebotenen Orte, nur einmal, endgültig. Die Wahl gilt der Abfrage, die die Anwendung gelesen hat; läuft inzwischen eine neue, lehnt das Basetool sie ab. Dein Bestand und deine Schiffe von vor dem Live-Gang ziehen sofort um.
 
+Eine Anwendung mit der Berechtigung „Aufträge der eigenen Einheiten und eigene Bearbeitungen lesen" sieht die [Aufträge](Warenauftraege) aller drei Arten (Material, Item und aUEC), zu denen du selbst einen Bezug hast:
+
+- eine Einheit, der du **direkt** angehörst, ist der Auftraggeber, ist zuständig oder unterstützt den Auftrag gerade;
+- oder du stehst selbst als **Bearbeiter** auf dem Auftrag.
+
+Was du im Web darüber hinaus siehst, sieht die Anwendung nicht: weder alle Aufträge des Profit-Bereichs noch die Aufträge der Einheiten unter einem Bereich, den du leitest, noch Aufträge, bei denen du nur als Geldhalter oder Zahlungsempfänger eingetragen bist, noch Aufträge früherer Einheiten oder beendeter Unterstützung. Sie bekommt die offenen und laufenden Aufträge, abgeschlossene, abgelehnte und stornierte bis sieben Tage danach und aUEC-Aufträge, solange ihre Abrechnung noch offen ist.
+
+Je Auftrag sieht sie:
+
+- Nummer, Art, Status, Priorität, den Auftraggeber, die zuständige und die unterstützenden Einheiten und deinen Bezug zum Auftrag;
+- den Kommentar und bei Material- und Item-Aufträgen den Kontakt; bei aUEC-Aufträgen nie den Kontakt;
+- den Fortschritt: bei Material je Material und Qualität, wie viel gefordert, übergeben und noch offen ist; bei Items je Position, wie viel bestellt, hergestellt und geliefert ist; bei aUEC Zielbetrag, Übergeben, Rest, Überzahlung und ob die Abrechnung noch offen ist;
+- die **Bearbeiter** mit Namen und einer Kennung, die bei dieser Anwendung immer gleich und bei jeder anderen Anwendung anders ist; dein eigener Eintrag ist als deiner gekennzeichnet und trägt auch **deine** Notiz, nie die Notizen anderer;
+- einen Link auf die Auftragsseite im Basetool.
+
+Geldhalter und ihre Beträge, Zahlungsempfänger, Bereitstellungen, Geldbewegungen, Gebühren, Bankdaten, Zusagen der Einheiten, Material-Eintragungen und die Verläufe sieht sie nie. Annehmen, abarbeiten, übergeben, bereitstellen und abrechnen geht nur im Basetool, ebenso das Ändern der Bearbeiter und der Unterstützung. Die Anwendung darf diese Daten höchstens sieben Tage aufbewahren, nicht in einem Ordner, den eine Cloud synchronisiert, und nie in einer Sicherung; weitergeben darf sie sie nicht. Das gilt auch für deine eigenen Aufträge.
+
+Mit der Berechtigung „Als Logistiker aUEC-Aufträge anlegen, stornieren und ändern" legt die Anwendung auf deinen Klick einen [aUEC-Auftrag](Warenauftraege) an. Auftraggeber ist dabei immer eine Einheit, der du **direkt** angehörst und deren **Logistiker** du bist – über das Logistiker-Häkchen, einen Leitungsrang oder eine Leitungsposition im Bereich oder in der Organisationsleitung darüber. Zuständig ist eine Profit-Einheit; beide Einheiten wählst du in der Anwendung aus den Einheiten, die das Basetool ihr dafür anbietet. Einen Auftrag im Namen einer anderen Einheit legst du – auch als Logistiker der zuständigen Profit-Einheit – nur im Basetool an. Der Auftrag läuft genau wie einer, den du im Basetool anlegst: dieselben Prüfungen, und Logistiker und Leitung beider Einheiten werden benachrichtigt.
+
+Mit derselben Berechtigung ändert die Anwendung auf deinen Klick einen aUEC-Auftrag, dessen Auftraggeber eine solche Einheit von dir ist:
+
+- **Stornieren** – einen offenen oder laufenden Auftrag, aber nur, solange für den Auftrag noch kein Geld angenommen wurde. Danach stornierst du ihn nur im Basetool. Die Stornierung läuft wie im Basetool, und die Benachrichtigung an die Einheiten nennt die Anwendung. Wieder öffnen lässt sich ein stornierter Auftrag nur im Basetool; rückgängig machen lässt sich die Stornierung über „Verbundene Anwendungen" nicht.
+- **Kommentar ändern** – solange der Auftrag nicht storniert ist; den Kontakt ändert sie nie. Der Kommentar trägt dann den Hinweis „über \<Anwendung>", bis jemand ihn im Basetool ändert, und die bearbeitende Einheit wird benachrichtigt, mit dem Namen der Anwendung.
+- **Zielbetrag ändern** – bei einem offenen oder laufenden Auftrag, nach oben wie nach unten, aber nur auf einen Betrag über dem, was bereits netto übergeben wurde. Abschließen oder wieder öffnen lässt sich ein Auftrag so nicht, das geht nur im Basetool. Der Verlauf des Zielbetrags und die Benachrichtigung an die bearbeitende Einheit nennen die Anwendung.
+
+Geld bewegt sich nur im Basetool.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
 
-Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Außerdem können sie den Bestand dort pflegen; dafür stehst du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Außerdem können sie den Bestand dort pflegen; dafür stehst du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Bist du **Bearbeiter** eines Auftrags, sehen außerdem alle, die selbst einen Bezug zu diesem Auftrag haben, in ihrer Anwendung deinen Namen und eine pseudonyme Kennung bei den Bearbeitern – deine Notiz nie. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
 
 Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
 
 - Deine geteilten Posten erscheinen dort **ohne Namen, Kennung und Notiz**; sie zählen aber weiter zum Bestand der Einheit und lassen sich weiter buchen.
 - Du stehst **nicht in der Mitgliederliste** der Anwendung, und niemand kann dich dort als Inhaber auswählen.
+- Bei den **Bearbeitern von Aufträgen** fehlst du ganz – auch in deiner eigenen Anwendung, dort also auch mit deiner Notiz; der Auftrag selbst bleibt sichtbar.
 
 Der Schalter ist zu Beginn aus und gehört zu deinem [Datenexport](Meine-Daten-und-Datenschutz). Im Web siehst du und sehen die Logistiker deiner Einheit alles wie bisher.
 
@@ -156,6 +184,7 @@ Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung
 - Bestand, den die Anwendung aus einer Einheit zurückgenommen hat, geht wieder an diese Einheit. Bist du dort kein Mitglied mehr, geht das nicht: Der Posten bleibt, wie er ist, und steht als „nicht mehr vorhanden" im Ergebnis.
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
 - Als Logistiker setzt du damit auch zurück, was die Anwendung für dich im gemeinsamen Lager deiner Einheiten gebucht hat: Eingebuchte Einträge verschwinden, ausgebuchte, verkaufte und umgebuchte kommen an ihren alten Platz zurück, Reservierungen bekommen ihren alten Stand. Eine geänderte Notiz und der Anteil einer Mission an einem Verkaufserlös kommen nicht zurück. Das Mitglied, dem ein Eintrag gehört, bekommt dafür keine Benachrichtigung; die Rücknahme steht im Lager-Protokoll.
+- **Aufträge** nimmt das Zurücknehmen nicht zurück, auch nicht die, die eine Anwendung für dich angelegt, storniert oder geändert hat: Einen stornierten Auftrag öffnest du im Basetool wieder, und Zielbetrag und Kommentar setzt du dort zurück.
 - Das Zurücknehmen steht im Audit-Protokoll.
 
 Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren Änderungen auch bei allen Mitgliedern auf einmal zurückgenommen werden, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".
