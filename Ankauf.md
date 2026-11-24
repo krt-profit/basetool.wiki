@@ -58,6 +58,8 @@ Die Leitung einer Einheit kann den Ankauf ihrer Einheit **pausieren und fortsetz
 
 Unter **Bericht** siehst du für einen Zeitraum bis zu 36 Monaten je Monat, je Material und je Bedarf: Geschäfte, gekaufte Menge, bewilligtes Geld, Rückfluss, netto Ausgegebenes, Verluste und überfällige Abrechnungen, dazu den durchschnittlichen Preis gegenüber der UEX-Referenz. Als **CSV** (eine Zeile je Geschäft) und als **Forumtext** zum Kopieren. Es kommen weder Mitglieds- noch Partnernamen vor.
 
+Die CSV-Datei folgt dem Standard RFC 4180: Die Felder sind durch **Komma** getrennt, die Datei ist UTF-8-kodiert und beginnt mit einer Kopfzeile. Öffne sie in Excel oder LibreOffice über den Import (in Excel *Daten → Aus Text/CSV*), wähle das Komma als Trennzeichen und lies die Spalte „Eintrag" als Text ein. Ein Doppelklick auf die Datei zeigt bei deutscher Spracheinstellung oft alles in einer Spalte.
+
 ## Benachrichtigungen
 
 Der Ankauf sendet acht Hinweise: **Zukauf freigegeben** an die Handelsbeauftragten (der einzige, den du in den Einstellungen stumm schalten kannst) sowie Lieferung erfasst, Lieferung entschieden, Abrechnung überfällig, Pause, Fortsetzung, Bestellung und Widerruf. Siehe [Benachrichtigungen](Benachrichtigungen).

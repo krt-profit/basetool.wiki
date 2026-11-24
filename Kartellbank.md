@@ -125,7 +125,7 @@ Auf derselben Seite liegt der **Kontostand-Aufteilungsrechner** (Karte „Kontos
 - **Kontoauszug** — für jedes sichtbare Konto, über einen frei wählbaren Zeitraum: Anfangsbestand, jede Buchung im Zeitraum mit laufendem Saldo, Endbestand. Jede Buchungszeile vermerkt ihren Halter und die Spalte **„Quell-/Zielkonto"** (Gegenkonto eines Transfers bzw. Ein-/Auszahler); **Begründung und Notiz** stehen in einer eingerückten **Unterzeile** direkt unter der Buchung (Begründung zuerst). Eine kontobezogene Halter*verteilung* gibt es nicht.
 - **3-Monats-Report** (Bankleitung) — ein einziges PDF über **alle** Konten der letzten drei Monate mit Eröffnungs-/Schlussbestand, Ein-/Ausgängen, Netto-Veränderung und den einzelnen Buchungen je Konto. Den Abschluss bildet ein **bankweiter Halterbestand-Abschnitt** (die aktuelle Gesamtverwahrung je Halter).
 
-Beide PDFs folgen dem DAS-KARTELL-Design (Lato, KRT-Orange) und werden mit deutschen Beschriftungen erzeugt. Jeder Export wird auditiert.
+Beide PDFs folgen dem DAS-KARTELL-Design (Lato, KRT-Orange) und werden mit deutschen Beschriftungen erzeugt. Jeder Export wird auditiert. Wie alle PDFs des Tools sind sie archivtaugliche **PDF/A-4**-Dateien: Schriften und Farbprofil sind eingebettet, und dein PDF-Betrachter zeigt den Dokumenttitel an.
 
 > **Höchstens zehn Abrufe pro Minute.** Exporte, Kontoauszüge, Berichte und Übergabeprotokolle sind pro Person auf **zehn Abrufe pro Minute** begrenzt. Darüber erscheint **„Zu viele Anfragen"**; nach kurzer Wartezeit geht es wieder. Deine normalen Buchungen und Anträge sind davon nicht betroffen.
 
