@@ -155,6 +155,10 @@ Die beiden Optionen schließen sich gegenseitig aus — pro Einbuchung erscheint
 
 Den Haken **„persönlich"** gibt es außerdem beim Einlagern aus einem [Raffinerieauftrag](Raffinerie) (dort pro Ergebnis-Zeile) und beim Buchen einer Herstellung auf einem Item-[Warenauftrag](Warenauftraege). Entscheidest du dich erst später, buchst du den Eintrag jederzeit über **Persönlich ↔ Lager** im [Umbuchen-Dialog](#der-umbuchen-dialog) um.
 
+### Beim Einbuchen: ungespeicherte Eingaben wiederherstellen
+
+Was du in **„Lagereintrag einbuchen"** eingibst, merkt sich das Basetool bis zum Buchen in diesem Browser-Tab — für „Mein Lager" und das Einheitslager getrennt. Lädt die Seite neu, etwa nach einem Update oder einer erneuten Anmeldung, fragt sie oben im Formular **„In diesem Tab liegen ungespeicherte Eingaben zu diesem Formular."**: **„Wiederherstellen"** füllt alles wieder aus — Material oder Item, Menge, Ort und die Zuordnungen zu Aufträgen und Einsätzen; **„Verwerfen"** löscht die gemerkten Eingaben. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ### Der Ausbuchen-Dialog
 
 Beim Ausbuchen eines Eintrags öffnet sich ein Dialog mit folgenden Feldern:
