@@ -34,6 +34,8 @@ Eine Vorlage enthält Ziele, Ablaufschritte und die Planung der Einsatz-Einheite
 
 Im Editor stehen auf breiten Bildschirmen die **Ziele** links und **Ablauf** sowie **Einheitenplanung** rechts. Auf schmalen Bildschirmen stehen die Abschnitte untereinander. Mit den Pfeilen neben den Feldern änderst du die Reihenfolge.
 
+**Ungespeicherte Eingaben wiederherstellen.** Was du in einer **neuen Vorlage** eingibst, merkt sich das Basetool bis zum Speichern in diesem Browser-Tab. Lädt die Seite neu, etwa nach einem Update oder einer erneuten Anmeldung, öffnet sich der Editor von selbst und fragt oben **„In diesem Tab liegen ungespeicherte Eingaben zu diesem Formular."**: **„Wiederherstellen"** füllt alles wieder aus — die gewählten Bestandteile mit Zielen, Ablauf, Einheiten und Frequenzen; **„Verwerfen"** löscht die gemerkten Eingaben. Öffnest du stattdessen eine bestehende Vorlage zum Bearbeiten, verschwindet die Frage und kommt beim nächsten **„Neue Vorlage"** wieder. Beim Bearbeiten einer bestehenden Vorlage merkt sich das Basetool nichts. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ## Einsatz anlegen
 
 Auf der Liste oben rechts → **„Neuer Einsatz"** (für jedes Mitglied). Die Seite „Neuer Einsatz" hat oben den Zurück-Link **„← Einsätze"** und gliedert das Formular in nummerierte Abschnitte:
