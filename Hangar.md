@@ -39,6 +39,8 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
 
+**Halb ausgefülltes Schiff wiederherstellen.** Was du beim **Hinzufügen** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch wenn du den Dialog schließt. Lädt die Seite neu, steht oben auf der Seite, dass zum Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet ihn wieder und füllt ihn aus; **„Verwerfen“** löscht die Eingaben. Beim Bearbeiten eines Schiffs merkt sich das Basetool nichts.
+
 ## Einheit ändern
 
 Über das Personen-Symbol **„Einheit ändern"** einer Zeile buchst du ein eigenes Schiff nachträglich auf eine andere Org-Einheit um. Zur Wahl steht **„Keine Einheit"**. Mit der Rolle `KRT Member` kannst du auch jede aktive Org-Einheit wählen, in der du direkt Mitglied bist (Staffel, Spezialkommando, Bereich, Organisationsleitung). Nach dem Speichern zeigt die Zeile sofort die neue Einheit, und das Schiff erscheint im Tab „Org-Einheit" dieser Einheit; mit „Keine Einheit" verschwindet es dort wieder. Das ist z. B. nötig, wenn eine [verbundene Anwendung](Verbundene-Anwendungen) ein Schiff ohne Einheit angelegt hat, weil du mehreren Einheiten angehörst und sie keine gewählt hat.
