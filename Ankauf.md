@@ -38,6 +38,8 @@ Das Handle und die Notizen einer Einzelperson werden auf Anfrage **gelöscht**; 
 
 Ein Entwurf oder beantragtes Geschäft lässt sich bis zur ersten bestätigten Auszahlung **stornieren**; offene Anträge werden dabei in der Bank zurückgezogen.
 
+**Halb ausgefüllte Dialoge wiederherstellen.** Was du in **„Neuer Partner“** oder **„Neues Geschäft“** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch wenn du den Dialog schließt. Lädt die Seite neu, etwa nach einem Update, steht oben auf der Seite, zu welchem Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet den Dialog wieder und füllt ihn aus, **„Verwerfen“** löscht die Eingaben. Öffnest du den Dialog stattdessen selbst neu, beginnt er wie gewohnt leer. Beim Bearbeiten eines bestehenden Partners merkt sich das Basetool nichts. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ## Lieferung und Annahme
 
 1. Nach der Übergabe im Spiel erfasst du als HB die **Lieferung** (Menge, Ort). Mehr als der noch nicht gelieferte Rest geht nicht. Die Leitung und die Logistiker der Einheit werden benachrichtigt.
