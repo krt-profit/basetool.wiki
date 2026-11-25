@@ -80,6 +80,8 @@ Was du in **„Neuer Raffinerieauftrag"** eingibst, merkt sich das Basetool, bis
 
 Fängst du stattdessen gleich an zu tippen, verfällt das Angebot. Die Eingaben verschwinden außerdem, sobald du den Auftrag speicherst, dich abmeldest oder den Tab schließt. Sie bleiben in deinem Browser und werden nicht an das Basetool geschickt; ein anderes Mitglied, das sich im selben Tab anmeldet, bekommt sie nie angeboten.
 
+**Beim Bearbeiten eines bestehenden Auftrags** gilt dasselbe für ungespeicherte Änderungen auf der Detailseite, je Auftrag getrennt. Hat inzwischen jemand anderes den Auftrag gespeichert, steht im Hinweis zusätzlich **„Der Eintrag wurde inzwischen geändert."** Du kannst deine Änderungen trotzdem wiederherstellen: Betreffen sie einen anderen Teil des Auftrags (etwa du die Finanzen, der andere die Materialien), speichert das Basetool sie wie gewohnt. Überschneiden sie sich, lehnt das Speichern sie ab, statt die Änderung des anderen zu überschreiben — dann verwirf deine Änderungen und trag sie auf dem aktuellen Stand neu ein.
+
 ### Raffiniermethode und Methoden-Bewertung
 
 Pro Auftrag wählst du die **Raffiniermethode**. Sobald eine Methode gewählt ist, blendet das Basetool direkt daneben drei Bewertungen ein, damit du die Methoden vergleichen kannst:
