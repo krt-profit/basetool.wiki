@@ -8,6 +8,7 @@ Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 
 - **Spalten:** Bezeichnung, Standort (bei einer Stadt oder Raumstation mit Stadt-/Stations-Marker), Menge, Notiz, rechts die Symbole zum Bearbeiten und Löschen.
 - **Anlegen / Bearbeiten** — über **„Eintrag anlegen"** oben rechts im Seitenkopf bzw. das Stift-Symbol **„Bearbeiten"** einer Zeile öffnet sich ein Fenster mit **Bezeichnung**, **Standort** (Tippsuche „Stadt oder Raumstation suchen..."; Pflichtfeld beim Anlegen), **Menge** und optionaler **Notiz**. Als Standort wählst du einen der **Lagerorte** des Basetools oder einen Ort, an dem du schon Einträge hast.
+- **Halb ausgefüllten Eintrag wiederherstellen** — was du beim **Anlegen** einträgst, samt gewähltem Standort, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch nach dem Schließen des Fensters. Lädt die Seite neu, steht oben auf der Seite, dass zum Fenster noch Eingaben vorliegen: **„Wiederherstellen“** öffnet es wieder und füllt es aus; **„Verwerfen“** löscht die Eingaben. Beim Bearbeiten merkt sich das Basetool nichts.
 - **Löschen** — über das Papierkorb-Symbol der Zeile; eine Sicherheitsabfrage nennt den Eintrag.
 - **Suchen** — das Suchfeld über der Liste („In meinem Inventar suchen …", über Name und Notiz) filtert schon beim Tippen; einen „Filtern"-Knopf gibt es nicht mehr. Ist nichts (mehr) da, zeigt die Seite einen Leerzustand statt einer leeren Tabelle.
 
