@@ -22,6 +22,8 @@ Die Liste aktualisiert sich ohne Neuladen der Seite.
 
 Ohne eigene Wahl der Einheit gehört eine neue Operation der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie beim Anlegen selbst. Hast du eine Einheit gewählt, legst du Operationen nur für sie an und bearbeitest nur ihre Operationen.
 
+**Halb ausgefüllte Operation wiederherstellen.** Was du im Dialog **„Operation anlegen"** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch nach dem Schließen. Lädt die Seite neu, steht oben auf der Seite, dass zum Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet ihn wieder und füllt ihn aus; **„Verwerfen“** löscht die Eingaben.
+
 > **Operation ohne Org-Einheit (Bereichsleitung).** Eine Operation kann **ohne Org-Einheit** bestehen, etwa eine Leitungs-Operation. Sie ist für alle Mitglieder sichtbar. Bearbeiten – und Einsätze ihr zuordnen – darf ein Einsatz-Manager der Leitung (Organisationsleitung oder Bereich). Wer einem Bereich oder der Organisationsleitung angehört, legt eine neue Operation ohne eigene Wahl für diese Einheit an, nicht ohne Einheit.
 
 ## Operation-Detail
