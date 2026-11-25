@@ -130,6 +130,8 @@ Anlegen dürfen Schreibberechtigte einer aktiven Einheit — der auftraggebenden
 
 > Bestand ab Qualität **650** erfüllt **„Gut (650+)"**; Bestand jeder Qualität erfüllt **„Keine"**.
 
+**Ungespeicherte Eingaben wiederherstellen.** Was du in **„Neuer Auftrag"** eingibst, merkt sich das Basetool bis zum Speichern in diesem Browser-Tab — für jede Auftragsart getrennt. Lädt die Seite neu, etwa nach einem Update oder einer erneuten Anmeldung, wechselt sie in die Auftragsart deiner Eingaben und fragt oben im Formular **„In diesem Tab liegen ungespeicherte Eingaben zu diesem Formular."**: **„Wiederherstellen"** füllt alles wieder aus, Material- und Item-Zeilen eingeschlossen — bei Item-Zeilen auch Bauplan und Qualitäten, sobald sie nachgeladen sind; **„Verwerfen"** löscht die gemerkten Eingaben. Beim Bearbeiten eines Item-Auftrags gibt es das nicht. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ### Qualitätsstufen
 
 Welche Qualität ein Material haben muss, gibst du als **Qualitätsstufe** an. Jede Stufe hat eine
