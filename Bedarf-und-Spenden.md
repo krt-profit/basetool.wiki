@@ -58,6 +58,10 @@ Unter **Eingehende Spenden** sieht die Einheit ihre Zusagen. Pro Zusage:
 
 Der Spender wird benachrichtigt, wenn seine Spende **erhalten** oder **abgelehnt** wurde.
 
+## Halb ausgefüllte Dialoge wiederherstellen
+
+Was du in **„Bedarf anlegen“**, **„Spende anmelden“**, in der Spende aus dem [Lager](Lager) oder beim Erfassen einer Spende einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch wenn du den Dialog schließt. Lädt die Seite neu, etwa nach einem Update, steht oben auf der Seite, zu welchem Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet den Dialog wieder und füllt ihn aus, **„Verwerfen“** löscht die Eingaben. Öffnest du den Dialog stattdessen selbst neu, beginnt er wie gewohnt leer, und die gemerkten Eingaben verfallen. Den Lagerposten, aus dem du spenden wolltest, wählst du nach dem Wiederherstellen neu. Beim Bearbeiten eines bestehenden Bedarfs merkt sich das Basetool nichts. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ## Statistik
 
 Unter **Statistik** siehst du je Monat und Einheit, wie viele Spenden eingegangen sind, von wie vielen verschiedenen Spendern und wie viel von welchem Material. Mitglieder sehen ihre **eigenen** Summen unter *Meine Spenden*; die Aufstellung nach Spender sieht nur die Bereichs- und Organisationsleitung.
