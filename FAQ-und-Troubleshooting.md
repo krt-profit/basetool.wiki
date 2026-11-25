@@ -75,6 +75,14 @@ Wer nur einer Einheit angehört, sieht das Feld gar nicht erst — dort ist die 
 
 Jemand hat denselben Eintrag gleichzeitig mit dir geändert und zuerst gespeichert. Jeder Schreibvorgang trägt eine Versionsnummer mit; ist der gespeicherte Stand schon neuer, zeigt die App den Hinweis **„Konflikt: Jemand war schneller"** mit dem Knopf **„Aktuelle Werte laden"**. Der lädt nur den betroffenen Bereich neu — Eingaben in anderen Bereichen der Seite bleiben erhalten (bei einem kompletten Neuladen der Seite gingen sie verloren). Prüfe danach deine Änderung und speichere erneut.
 
+### „Das Basetool ist gerade nicht erreichbar" — was bedeutet der Hinweis unten links?
+
+Bei einem Update startet das Basetool für ein bis zwei Minuten neu. Hast du in dieser Zeit eine Seite offen oder speicherst etwas, erscheint unten links der Hinweis **„Das Basetool ist gerade nicht erreichbar"**. Deine Eingaben bleiben auf der Seite stehen — lade sie bitte **nicht** neu, sonst sind sie weg.
+
+Sobald das Basetool wieder antwortet, wechselt der Hinweis auf **„Das Basetool ist wieder erreichbar. Du kannst jetzt speichern."** Speichere dann einfach noch einmal: Das Basetool schickt nichts von selbst erneut ab. Solange der Hinweis zu sehen ist, erscheint kein „Speichern fehlgeschlagen". Den Hinweis kannst du mit dem ✕ schließen; beim nächsten Fehlschlag kommt er wieder.
+
+Der Hinweis erscheint auch, wenn deine eigene Internetverbindung kurz weg ist. Lädst du während eines Updates eine Seite neu, siehst du stattdessen die Wartungsseite; sie lädt sich alle 10 Sekunden selbst neu.
+
 ### Wie wechsle ich die Sprache?
 
 Menü → Flagge unten in deiner Nutzerzeile — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.
