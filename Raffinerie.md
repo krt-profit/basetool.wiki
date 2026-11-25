@@ -71,6 +71,15 @@ Rechts daneben zeigt eine Karte **„Gewinn / Verlust"** groß mit dem Rechenweg
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt. Spieldaten wie Laufzeit oder Materialzeilen und die Finanzen werden getrennt auf parallele Änderungen geprüft. Wenn jemand denselben Bereich geändert hat, bekommst du den Hinweis „Konflikt: Jemand war schneller“.
 
+### Ungespeicherte Eingaben wiederherstellen
+
+Was du in **„Neuer Raffinerieauftrag"** eingibst, merkt sich das Basetool, bis du speicherst — aber nur in diesem Browser-Tab. Lädt die Seite neu, etwa nach einem Update, nach einer erneuten Anmeldung oder weil dein Handy den Tab im Hintergrund verworfen hat, erscheint oben im Formular der Hinweis **„In diesem Tab liegen ungespeicherte Eingaben zu diesem Formular."** mit zwei Knöpfen:
+
+- **„Wiederherstellen"** füllt das Formular wieder aus, alle Materialzeilen eingeschlossen. Prüf die Werte kurz und speichere dann.
+- **„Verwerfen"** löscht die gemerkten Eingaben; du startest mit einem leeren Formular.
+
+Fängst du stattdessen gleich an zu tippen, verfällt das Angebot. Die Eingaben verschwinden außerdem, sobald du den Auftrag speicherst, dich abmeldest oder den Tab schließt. Sie bleiben in deinem Browser und werden nicht an das Basetool geschickt; ein anderes Mitglied, das sich im selben Tab anmeldet, bekommt sie nie angeboten.
+
 ### Raffiniermethode und Methoden-Bewertung
 
 Pro Auftrag wählst du die **Raffiniermethode**. Sobald eine Methode gewählt ist, blendet das Basetool direkt daneben drei Bewertungen ein, damit du die Methoden vergleichen kannst:
