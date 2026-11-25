@@ -253,6 +253,8 @@ Braucht der Auftrag ein Material in **mehreren** [Qualitätsstufen](#qualitätss
 
 > **Item-Bestand bei der Lieferung.** Bei der Item-Übergabe bucht das Tool automatisch so viele Stück aus dem dem Auftrag zugeordneten [Item-Lagerbestand](Lager#materialien--items-zwei-ansichten) aus, wie geliefert wurden — höchstens den zugeordneten Bestand, älteste Einträge zuerst. Der bei der Herstellung eingelagerte und dem Auftrag zugeordnete Bestand verschwindet damit nach vollständiger Lieferung wieder aus dem Lager. Fehlt zugeordneter Bestand (etwa bei Positionen, die vor Einführung der Item-Bestandsführung hergestellt wurden), wird die Lieferung trotzdem gebucht — die Übergabe wird nie blockiert. Die Abbuchung ist im „Item-Bestand"-Panel des Auftrags und im Lager sofort (auch bei anderen Betrachtern) sichtbar.
 
+**Halb ausgefüllte Übergabe wiederherstellen.** Was du im Dialog **„Übergabe erfassen"** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch nach dem Schließen, bei Material- und bei Item-Aufträgen. Lädt die Seite neu, steht oben auf der Seite, dass zur Übergabe noch Eingaben vorliegen: **„Wiederherstellen“** öffnet den Dialog wieder und füllt ihn aus, bei Material-Aufträgen samt der Lagereinträge und Mengen, sobald der Bestand geladen ist. „Anrechnen auf“ und „Herkunft (Einsätze)“ schlägt der Dialog dabei neu vor; prüfe sie vor dem Speichern. **„Verwerfen“** löscht die Eingaben.
+
 ### Materialsammelübersicht
 
 Im Reiter **Übergaben** eines Material-Auftrags verlinkt (Knopf **„Materialsammelübersicht"**). Hier verwaltest du alle dem Auftrag zugeordneten Lagereinträge gebündelt — **Besitzer** und **Standort** je Eintrag umstellen und Einträge als **geliefert** markieren (alles inline ohne Reload).
