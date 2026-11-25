@@ -126,6 +126,8 @@ Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Na
 
 > Mehrere Einsätze klammert man über eine [Operation](Operationen). Dort läuft die gemeinsame **Auszahlung**. Eine bestätigte Auszahlung schützt die Zuordnung, die tatsächlichen Zeiten, die Teilnehmerdaten für die Berechnung und die Finanzen. Die Abrechnung lässt sich korrigieren, nachdem berechtigte Offiziere alle aktuellen Bezahlt-Markierungen zurückgenommen haben.
 
+**Halb ausgefüllte Dialoge wiederherstellen.** Auch was du in den Dialogen **„Anmelden“** (neuer Teilnehmer), **„Einheit hinzufügen“** und **„Finanzeintrag hinzufügen“** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch nach dem Schließen. Lädt die Seite neu, steht oben auf der Seite, zu welchem Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet ihn wieder und füllt ihn aus, mit Einnahme oder Ausgabe beim Finanzeintrag und dem gewählten Mitglied beim Teilnehmer; **„Verwerfen“** löscht die Eingaben.
+
 ### Live-Aktualisierung
 Änderungen anderer Nutzer an einem Einsatz erscheinen **live, ohne die Seite neu zu laden**. Tritt jemand bei, wird die Crew umgestellt, ein Finanzeintrag erfasst oder eine Kern-/Termin-/Status-/Einsatzleiter-/Funk-/Ablauf-Änderung gemacht, aktualisiert sich die Ansicht auf allen anderen geöffneten Einsatz-Seiten automatisch. Bearbeitest du selbst gerade etwas (Dialog offen oder ungespeicherte Eingaben in einem Formular), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt. Ungespeicherte Eingaben überschreibt sie nie; speicherst du sie, holt der Bereich die Aktualisierung von selbst nach.
 
