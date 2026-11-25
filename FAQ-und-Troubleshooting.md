@@ -82,6 +82,9 @@ Bei einem Update startet das Basetool für ein bis zwei Minuten neu. Hast du in 
 Sobald das Basetool wieder antwortet, wechselt der Hinweis auf **„Das Basetool ist wieder erreichbar. Du kannst jetzt speichern."** Speichere dann einfach noch einmal: Das Basetool schickt nichts von selbst erneut ab. Solange der Hinweis zu sehen ist, erscheint kein „Speichern fehlgeschlagen". Den Hinweis kannst du mit dem ✕ schließen; beim nächsten Fehlschlag kommt er wieder.
 
 Der Hinweis erscheint auch, wenn deine eigene Internetverbindung kurz weg ist. Lädst du während eines Updates eine Seite neu, siehst du stattdessen die Wartungsseite; sie lädt sich alle 10 Sekunden selbst neu.
+
+Nach dem Update holen live aktualisierte Seiten die Änderungen nach, die sie verpasst haben. Ein Bereich mit Eingaben, die du noch nicht gespeichert hast, bleibt dabei stehen — auch wenn du gerade in einem anderen Fenster bist. Stattdessen erscheint **„Aktualisierungen verfügbar"**; sobald du speicherst oder deine Eingaben verwirfst, aktualisiert sich der Bereich von selbst.
+
 ### Wie wechsle ich die Sprache?
 
 Menü → Flagge unten in deiner Nutzerzeile — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.

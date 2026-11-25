@@ -452,7 +452,7 @@ Betrachten mehrere Nutzer dieselbe Auftrags-Fläche, erscheinen Änderungen **li
 - **Materialbedarf:** Legt jemand einen Auftrag an, schließt ihn ab oder ändert den einem Auftrag zugeordneten Lagerbestand, rechnet die Übersicht bei allen Betrachtern neu — ohne Neuladen und ohne die aufgeklappten Zeilen zu schließen.
 - **Detailseite:** Ändert jemand Status, Bearbeiter, Materialien, **Herstellung**, Übergaben oder eine Eintragung eines Auftrags, aktualisiert sich die Ansicht bei anderen Betrachtern desselben Auftrags; Status-, Bearbeitungs- und Löschaktionen ziehen zusätzlich die Warteschlange aller Betrachter nach.
 
-Bearbeitest du selbst gerade etwas (Dialog offen), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt.
+Bearbeitest du selbst gerade etwas (Dialog offen oder ungespeicherte Eingaben in einem Formular), wird die Aktualisierung über einen **„Aktualisierungen verfügbar"**-Hinweis aufgeschoben statt aufgedrängt. Ungespeicherte Eingaben überschreibt sie nie; speicherst du sie, holt der Bereich die Aktualisierung von selbst nach.
 
 ## Wer darf was?
 
