@@ -48,6 +48,8 @@ Ziele und Ablauf sind freiwillig und lassen sich auch später im Bearbeiten-Modu
 
 Ohne eigene Wahl unter **„Zuordnen zu"** (Abschnitt „Sichtbarkeit") gehört der neue Einsatz der unter **„Aktive Org-Einheit"** gewählten Einheit, sonst deiner einzigen Einheit; gehörst du mehreren an und ist keine gewählt, wählst du sie dort selbst.
 
+**Ungespeicherte Eingaben wiederherstellen.** Was du in **„Neuer Einsatz"** eingibst, merkt sich das Basetool bis zum Speichern in diesem Browser-Tab. Lädt die Seite neu, etwa nach einem Update oder einer erneuten Anmeldung, fragt sie oben im Formular **„In diesem Tab liegen ungespeicherte Eingaben zu diesem Formular."**: **„Wiederherstellen"** füllt alles wieder aus — Zeitplan, Ziele, Ablauf, Einheiten, Frequenzen und die übernommene Vorlage; **„Verwerfen"** löscht die gemerkten Eingaben. Wurde die Vorlage inzwischen geändert, meldet das Speichern das wie gewohnt. Beim Bearbeiten eines bestehenden Einsatzes gibt es das nicht. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ### Vorlage übernehmen
 
 Beim Anlegen eines Einsatzes kannst du eine Vorlage der verantwortlichen Org-Einheit auswählen und übernehmen. Das geht mit und ohne Operation. Ziele, Ablauf und Einsatz-Einheiten erscheinen sofort im Formular und sind dort bearbeitbar. Sind dort schon Einträge vorhanden, fragt die App vor dem Ersetzen nach.
