@@ -104,6 +104,8 @@ Menü → deine Nutzerzeile → *Persönlich* → **Profil** (Seitentitel **„B
 
 Was der Export enthält, was bei einer Löschung genau passiert und wie lange welche Daten gespeichert bleiben: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
 
+**Ungespeicherte Änderungen wiederherstellen.** Was du in den Abschnitten (Anzeigename und Beschreibung, RSI-Handle, Auszahlungsart, Blaupausen, Verbundene Anwendungen, Home Location) änderst, merkt sich das Basetool bis zum Speichern in diesem Browser-Tab. Lädt die Seite neu, fragt jeder geänderte Abschnitt oben, ob du die Änderung wiederherstellen willst; danach speicherst du wie gewohnt über **„Änderungen speichern“**. Hat sich der Abschnitt inzwischen geändert, etwa weil du in einem anderen Tab gespeichert hast, steht dort zusätzlich **„Der Eintrag wurde inzwischen geändert."** — Speichern lehnt die wiederhergestellte Änderung dann ab, statt etwas zu überschreiben. Anzeigename, Beschreibung und RSI-Handle zählen dabei als ein Eintrag. Mehr dazu unter [Ungespeicherte Eingaben wiederherstellen](Raffinerie#ungespeicherte-eingaben-wiederherstellen).
+
 ### Meine Home Location
 
 Unter **„6 · Meine Home Location“** legst du fest, wo du in Star Citizen zu Hause bist. Zur Wahl stehen nur die gepflegten Home Locations, nach Namen sortiert. Gespeichert wird wie bei den anderen Einstellungen über die Leiste **„Änderungen speichern“** am unteren Rand.
