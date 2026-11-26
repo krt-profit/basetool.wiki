@@ -30,6 +30,16 @@ Recht auf Auskunft umfasst deine Daten, nicht die von anderen.
 Jeder Abschnitt ist außerdem markiert, ob er nur unter das Auskunftsrecht fällt oder zusätzlich
 **übertragbar** ist (also Daten, die du selbst angegeben hast).
 
+**Was alles drinsteht.** Jeder Bereich, in dem das Tool etwas über dich speichert, hat seinen
+Abschnitt — auch die Pledge-Angaben deiner Schiffe, die Erze und Erträge deiner
+[Raffinerieaufträge](Raffinerie), die Beträge deiner Buchungen bei der [Kartellbank](Kartellbank)
+und das Geld, das du dort verwahrst, deine Crew-Einteilungen, Finanzeinträge und
+Auszahlungsvermerke aus [Einsätzen](Einsätze), Lieferungen, Abrechnungen und Tranchen deiner
+[Ankaufgeschäfte](Ankauf), Reservierungen deiner Lagereinträge und die Namen, die deine
+Bauplan-Importe angelernt haben. Texte, die andere über deine Einträge geschrieben haben — etwa
+der Ablehnungsgrund eines Buchungsantrags —, stehen nicht im Export, weil darin Namen Dritter
+stehen können; den Ablehnungsgrund bekommst du mit der Benachrichtigung.
+
 **Deine Navigationseinstellungen stehen im Export.** Im Abschnitt **„Navigationseinstellungen"** findest du, was du in der [Navigation](Navigation) und auf dem [Dashboard](Startseite-und-Dashboard) selbst eingestellt hast: Favoriten, ausgeblendete Seiten, Reihenfolge, die Belegung der Tab-Leiste, die Darstellung (Desktop-Ansicht, Tastenkürzel, Startseite) und jede Kachel mit Spalte, Position und Optionen. Das sind nur Seitenschlüssel, Auswahlwerte und Einheiten, keine Texte und keine Daten anderer. Sie gehören dir allein; niemand sonst kann sie einsehen oder ändern.
 
 **Höchstens zehn Abrufe pro Minute.** Exporte, Kontoauszüge, Berichte und Übergabeprotokolle sind
