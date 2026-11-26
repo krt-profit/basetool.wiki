@@ -30,6 +30,13 @@ Recht auf Auskunft umfasst deine Daten, nicht die von anderen.
 Jeder Abschnitt ist außerdem markiert, ob er nur unter das Auskunftsrecht fällt oder zusätzlich
 **übertragbar** ist (also Daten, die du selbst angegeben hast).
 
+**Wozu, wie lange, woher.** Das PDF ordnet die Abschnitte nach ihrem Zweck und nennt zu jedem die
+Rechtsgrundlage, die Speicherdauer und woher die Daten stammen — von dir, von anderen Mitgliedern,
+vom Tool selbst, von Discord oder von einer verbundenen Anwendung. Vorne stehen die Empfänger
+deiner Daten, deine Rechte und die zuständige Aufsichtsbehörde. Die JSON-Datei enthält dieselben
+Angaben. Was nicht im Export steht — Betriebsprotokolle, die Daten der Anmeldeverwaltung und die
+E-Mails zu deinem Konto —, stellen wir dir auf Anfrage zusammen.
+
 **Was alles drinsteht.** Jeder Bereich, in dem das Tool etwas über dich speichert, hat seinen
 Abschnitt — auch die Pledge-Angaben deiner Schiffe, die Erze und Erträge deiner
 [Raffinerieaufträge](Raffinerie), die Beträge deiner Buchungen bei der [Kartellbank](Kartellbank)
