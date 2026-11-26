@@ -97,6 +97,10 @@ In „Mein Lager" zeigt die Material-Ansicht nebenbei, was deine Materialien ung
 - **Unten im Baum** fasst die Zeile **„Geschätzter Verkaufswert"** alle angezeigten Materialien zusammen.
   Sie folgt deinen Filtern (dann steht „(gefiltert)" dabei) und rechnet nach jeder Buchung von selbst
   neu. Das „?" daneben erklärt die Rechnung mit deiner Preisart.
+- **Nur einen Teil bewerten:** Markierst du Einträge – einzeln, ein ganzes Material über das Kästchen
+  in seiner Zeile oder alles mit **„Alle markieren"** –, rechnet die Summenzeile nur mit dieser
+  Auswahl und heißt dann **„Geschätzter Verkaufswert (Auswahl)"**. Hebst du die Auswahl auf, steht
+  dort wieder der Wert aller angezeigten Materialien.
 - **Nicht bewertet** werden gestohlene Bestände (normale Terminals kaufen sie nicht), Materialien in
   **Stück** (die Terminalpreise gelten pro SCU) und Materialien, die gerade kein Terminal ankauft. Die
   Summenzeile sagt dir, wenn etwas davon fehlt.
