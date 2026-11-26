@@ -85,6 +85,10 @@ Der Hinweis erscheint auch, wenn deine eigene Internetverbindung kurz weg ist. L
 
 Nach dem Update holen live aktualisierte Seiten die Änderungen nach, die sie verpasst haben. Ein Bereich mit Eingaben, die du noch nicht gespeichert hast, bleibt dabei stehen — auch wenn du gerade in einem anderen Fenster bist. Stattdessen erscheint **„Aktualisierungen verfügbar"**; sobald du speicherst oder deine Eingaben verwirfst, aktualisiert sich der Bereich von selbst.
 
+### „Das Basetool wurde aktualisiert" — muss ich etwas tun?
+
+Hattest du während eines Updates eine Seite offen, läuft auf ihr noch der alte Stand, während der Server schon die neue Version liefert. Das merkt die Seite und zeigt oben **„Das Basetool wurde aktualisiert. Du kannst wie gewohnt speichern; lade die Seite neu, wenn du fertig bist."** Speichere in Ruhe zu Ende und klicke dann **„Neu laden"** — so arbeitest du wieder mit der neuen Version. Von selbst lädt die Seite nicht neu. Schließt du den Hinweis mit dem ✕, erscheint er auf dieser Seite nicht wieder; beim nächsten Seitenwechsel bist du ohnehin auf dem neuen Stand.
+
 ### Wie wechsle ich die Sprache?
 
 Menü → Flagge unten in deiner Nutzerzeile — DE oder EN. Die Auswahl wird in einem Cookie gemerkt.
