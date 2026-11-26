@@ -78,6 +78,24 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
   Eintrag bearbeiten darf: als Mitglied die eigenen Einträge, als Logistiker auch die anderer
   Mitglieder der Einheit. Dasselbe gilt für die Auftrags- und Einsatz-Zuordnung.
 
+### Geschätzter Verkaufswert
+
+In „Mein Lager" zeigt die Material-Ansicht nebenbei, was deine Materialien ungefähr einbringen würden:
+
+- **Pro Material** steht unter der Menge eine kleine, gedämpfte Zeile wie „≈ 324.675 aUEC": die Menge
+  mal dem **besten aktuellen Verkaufspreis** über alle Terminals. Das ist derselbe Preis, den die
+  [Material-Detailseite](#material-detail) als „Bester Verkauf" zeigt und der beim Ausbuchen als Verkauf
+  oben in der Terminal-Liste steht. Fährst du mit der Maus darüber, siehst du den Preis pro SCU und das
+  Terminal. Stapel und Einträge zeigen keinen Wert.
+- **Unten im Baum** fasst die Zeile **„Geschätzter Verkaufswert"** alle angezeigten Materialien zusammen.
+  Sie folgt deinen Filtern (dann steht „(gefiltert)" dabei) und rechnet nach jeder Buchung von selbst
+  neu. Das „?" daneben erklärt die Rechnung.
+- **Nicht bewertet** werden gestohlene Bestände (normale Terminals kaufen sie nicht), Materialien in
+  **Stück** (die Terminalpreise gelten pro SCU) und Materialien, die gerade kein Terminal ankauft. Die
+  Summenzeile sagt dir, wenn etwas davon fehlt.
+- Der Wert ist eine **Schätzung**: Die Preise stammen von UEX, die Qualität ändert den Terminalpreis
+  nicht, und ein Terminal nimmt nicht beliebig viel auf einmal ab.
+
 ## Filter
 
 Gefiltert wird in der Werkzeugleiste über dem Baum, ohne Neuladen und ohne „Filtern"-Knopf:
