@@ -83,13 +83,20 @@ zusammengeführt. Jede Umbuchung, Aufteilung und Übergabe behält die Markierun
 In „Mein Lager" zeigt die Material-Ansicht nebenbei, was deine Materialien ungefähr einbringen würden:
 
 - **Pro Material** steht unter der Menge eine kleine, gedämpfte Zeile wie „≈ 324.675 aUEC": die Menge
-  mal dem **besten aktuellen Verkaufspreis** über alle Terminals. Das ist derselbe Preis, den die
-  [Material-Detailseite](#material-detail) als „Bester Verkauf" zeigt und der beim Ausbuchen als Verkauf
-  oben in der Terminal-Liste steht. Fährst du mit der Maus darüber, siehst du den Preis pro SCU und das
-  Terminal. Stapel und Einträge zeigen keinen Wert.
+  mal dem aktuellen Verkaufspreis an den Terminals. Welcher Preis das ist, wählst du im
+  [Profil](Erste-Schritte#dein-profil) unter **„Verkaufswert im Lager"**:
+  - **Durchschnittspreis** (Standard) — der Durchschnitt über alle Terminals, die das Material
+    ankaufen, wie „Ø Verkauf" auf der [Material-Detailseite](#material-detail),
+  - **Bestpreis** — der höchste Preis, wie „Bester Verkauf" in der Materialübersicht,
+  - **Minimalpreis** — der niedrigste Preis.
+
+  Es zählen dieselben Terminals wie in der Materialübersicht und auf der Material-Detailseite. Fährst
+  du mit der Maus über den Wert, siehst du den Preis pro SCU, das Terminal oder die Zahl der Terminals
+  und den Hinweis, dass du die Preisart im Profil umstellen kannst. Stapel und Einträge zeigen keinen
+  Wert.
 - **Unten im Baum** fasst die Zeile **„Geschätzter Verkaufswert"** alle angezeigten Materialien zusammen.
   Sie folgt deinen Filtern (dann steht „(gefiltert)" dabei) und rechnet nach jeder Buchung von selbst
-  neu. Das „?" daneben erklärt die Rechnung.
+  neu. Das „?" daneben erklärt die Rechnung mit deiner Preisart.
 - **Nicht bewertet** werden gestohlene Bestände (normale Terminals kaufen sie nicht), Materialien in
   **Stück** (die Terminalpreise gelten pro SCU) und Materialien, die gerade kein Terminal ankauft. Die
   Summenzeile sagt dir, wenn etwas davon fehlt.
