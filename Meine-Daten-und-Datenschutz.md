@@ -47,6 +47,12 @@ Bauplan-Importe angelernt haben. Texte, die andere über deine Einträge geschri
 der Ablehnungsgrund eines Buchungsantrags —, stehen nicht im Export, weil darin Namen Dritter
 stehen können; den Ablehnungsgrund bekommst du mit der Benachrichtigung.
 
+**Was du an Einträgen anderer getan hast.** Auch was du in einer Funktion für die Organisation
+erledigt hast, steht im Export: Spenden, die du angenommen hast, Bedarf, den du angelegt hast,
+Übergaben in Aufträgen, vermerkte Auszahlungen, deine Handlungen im [Ankauf](Ankauf) und bei der
+[Kartellbank](Kartellbank) und Entscheidungen, die du getroffen hast. Die betroffene Person steht
+dabei nicht im Export, nur was du getan hast und wann.
+
 **Deine Navigationseinstellungen stehen im Export.** Im Abschnitt **„Navigationseinstellungen"** findest du, was du in der [Navigation](Navigation) und auf dem [Dashboard](Startseite-und-Dashboard) selbst eingestellt hast: Favoriten, ausgeblendete Seiten, Reihenfolge, die Belegung der Tab-Leiste, die Darstellung (Desktop-Ansicht, Tastenkürzel, Startseite) und jede Kachel mit Spalte, Position und Optionen. Das sind nur Seitenschlüssel, Auswahlwerte und Einheiten, keine Texte und keine Daten anderer. Sie gehören dir allein; niemand sonst kann sie einsehen oder ändern.
 
 **Höchstens zehn Abrufe pro Minute.** Exporte, Kontoauszüge, Berichte und Übergabeprotokolle sind
