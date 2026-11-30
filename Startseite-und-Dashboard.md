@@ -31,7 +31,7 @@ Die Optionen im Dialog sind je Kachel fest vorgegeben. **Zeilen** heißt, wie vi
 |---|---|---|
 | **Nächste Tage** | die [Einsätze](Einsätze) der kommenden Tage | Einheit; Zeitraum **3 / 7 / 14 Tage** (Standard 7); Zeilen |
 | **Nächster Einsatz** | die nächsten Einsätze **deiner Einheiten** und die Einsätze, für die **du angemeldet** bist, zusammengeführt, ohne Doppelungen, der früheste zuerst | Zeilen **3 / 5 / 10** |
-| **Hangar-Bereitschaft** | wie viele deiner Schiffe einsatzbereit sind („x von y Schiffen einsatzbereit") | — |
+| **Hangar-Bereitschaft** | wie viele deiner Schiffe einsatzbereit sind („x von y Schiffen einsatzbereit"); deine [Loaner](Hangar#loaner) zählen mit, [Konzeptschiffe](Hangar#konzeptschiffe) und ausgeblendete Loaner nicht | — |
 | **Ich bearbeite** | [Aufträge](Warenauftraege), bei denen **du als Bearbeiter** eingetragen bist, nach Priorität; „Alle anzeigen" öffnet den Aufträge-Abschnitt „Ich bearbeite" | Status **Offen + In Bearbeitung** (Standard) / Offen / In Bearbeitung; Zeilen |
 | **Bestand niedrig** | die unterschrittenen [Mindestbestände](Lager#mindestbestände), der leerste zuerst; „Alle anzeigen" öffnet den Reiter „Mindestbestände" | Einheit; Zeilen |
 | **Bank** | die Kontostände der Org-Einheits-Konten, die du ohnehin sehen darfst — erst das KRT-Konto, dann die Konten deines aktiven Kontexts, danach nach Kontonummer; „Alle anzeigen" öffnet die [Bank meiner Einheit](Kartellbank) | Zeilen (Standard **3**); **keine** Einheit-Option; nicht Teil der Standardansicht |

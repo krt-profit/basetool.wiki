@@ -49,7 +49,7 @@ Tabelle mit erwartetem Profit je Material, basierend auf einem gewählten **Schi
 
 Die Eingaben stehen oben in einer Karte:
 
-1. Unter **„Schiff wählen"** ein Schiff aus der Liste wählen (jeder Eintrag zeigt seine Kapazität in SCU). Die Liste enthält nur Schiffe, die in den Spieldateien stehen; Konzeptschiffe wie Hull E oder Kraken fehlen. Beim ersten Besuch ist die **C2 Hercules Starlifter** vorgewählt, danach dein zuletzt gewähltes Schiff.
+1. Unter **„Schiff wählen"** ein Schiff aus der Liste wählen (jeder Eintrag zeigt seine Kapazität in SCU). Die Liste enthält nur für Spieler flugbereite Schiffe aus den Spieldateien; [Konzeptschiffe](Hangar#konzeptschiffe) fehlen, auch wenn ihr Typ schon in den Spieldateien steht. Beim ersten Besuch ist die **C2 Hercules Starlifter** vorgewählt, danach dein zuletzt gewähltes Schiff.
 2. Optional über **„Systeme einschränken"** die berücksichtigten Sternsysteme eingrenzen (Mehrfachauswahl; Standard ist „Alle").
 
 Wählst du eine **Hull C**, erscheint daneben der Hinweis-Chip **„Hull C · nur Loading Dock"** — für sie gilt eine Sonderregel beim Loading Dock. Berücksichtigt werden außerdem nur **Auto-Load-Terminals**; beide Hinweise stehen in der Karte.
