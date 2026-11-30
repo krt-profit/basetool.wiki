@@ -68,6 +68,8 @@ Deine Loaner stehen als eigene Zeilen dazwischen (siehe [Loaner in „Meine Schi
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
 
+Übernimmt der Schiffskatalog gerade einen Import der Spieldateien, kann eine Änderung an deinen Schiffen oder Loanern für einen Moment abgelehnt werden: **„Der Katalog wird gerade aktualisiert …"**. Gespeichert wird dann nichts; versuche es in ein paar Sekunden noch einmal.
+
 **Typ auf ein Konzeptschiff ändern.** Änderst du beim Bearbeiten den Typ eines Schiffs auf ein Konzeptschiff, steht es danach auf „Gepledged" und ist nicht mehr fitted. Ist es einer Einsatz-Einheit eines geplanten oder laufenden Einsatzes zugeteilt, fällt es dort heraus; die Einheit behält Typ und Namen, und die Einsatzleitung bekommt eine Meldung. Abgeschlossene und abgebrochene Einsätze behalten das Schiff. Änderst du den Typ später wieder auf ein flugbereites Schiff, bleibt es gepledged, die Herkunft kannst du dann aber wieder wählen.
 
 **Halb ausgefülltes Schiff wiederherstellen.** Was du beim **Hinzufügen** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch wenn du den Dialog schließt. Lädt die Seite neu, steht oben auf der Seite, dass zum Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet ihn wieder und füllt ihn aus; **„Verwerfen“** löscht die Eingaben. Beim Bearbeiten eines Schiffs merkt sich das Basetool nichts.

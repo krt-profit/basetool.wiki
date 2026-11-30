@@ -28,7 +28,7 @@ Die Liste aktualisiert sich beim Filtern ohne Neuladen der Seite — und auch **
 
 Unter **Missionen → Missionsvorlagen** können Offiziere und Einsatz-Manager die Vorlagen der Org-Einheiten verwalten, für die sie zuständig sind. Eine Org-Einheit kann mehrere Vorlagen speichern. Jeder Name ist innerhalb der Org-Einheit eindeutig.
 
-Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speichern** wählen. Bei einem bestehenden Einsatz öffnet sich der Editor mit den übernommenen Planungsdaten. Wähle eine Org-Einheit, deren Vorlagen du verwalten darfst, und passe Name und Inhalt vor dem Speichern an.
+Du kannst eine leere Vorlage anlegen oder in einem Einsatz **Als Vorlage speichern** wählen. Bei einem bestehenden Einsatz öffnet sich der Editor mit den übernommenen Planungsdaten. Wähle eine Org-Einheit, deren Vorlagen du verwalten darfst, und passe Name und Inhalt vor dem Speichern an. Eine Einheit, deren Schiffstyp Einsätze nicht nehmen, kommt dabei ohne Typ in den Editor; der Hinweis **„Typ nicht wählbar: …"** nennt den Typ.
 
 Eine Vorlage enthält Ziele, Ablaufschritte und die Planung der Einsatz-Einheiten. Pro Einsatz-Einheit kannst du Anzeigename, Schiffstyp (nur für Spieler flugbereite Schiffe aus den Spieldateien, keine [Konzeptschiffe](Hangar#konzeptschiffe)), Notiz, HVU-Kennzeichen und Funkfrequenz hinterlegen. Konkrete Hangarschiffe und Personen weist du im jeweiligen Einsatz zu.
 
