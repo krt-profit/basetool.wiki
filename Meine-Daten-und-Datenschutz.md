@@ -38,7 +38,9 @@ Angaben. Was nicht im Export steht — Betriebsprotokolle, die Daten der Anmelde
 E-Mails zu deinem Konto —, stellen wir dir auf Anfrage zusammen.
 
 **Was alles drinsteht.** Jeder Bereich, in dem das Tool etwas über dich speichert, hat seinen
-Abschnitt — auch die Pledge-Angaben deiner Schiffe, die Erze und Erträge deiner
+Abschnitt — auch die Pledge-Angaben deiner Schiffe, deine [Loaner](Hangar#loaner) mit Ort,
+Fitted-Status, Einheit und den Typen deiner Schiffe, die sie gewähren (Abschnitt **„Loaner"**), die
+Loaner-Typen, die du ausgeblendet hast (Abschnitt **„Ausgeblendete Loaner"**), die Erze und Erträge deiner
 [Raffinerieaufträge](Raffinerie), die Beträge deiner Buchungen bei der [Kartellbank](Kartellbank)
 und das Geld, das du dort verwahrst, deine Crew-Einteilungen, Finanzeinträge und
 Auszahlungsvermerke aus [Einsätzen](Einsätze), Lieferungen, Abrechnungen und Tranchen deiner
@@ -73,7 +75,7 @@ Auf der Profilseite, Karte **„Konto löschen"** → **„Löschung beantragen"
 
 **Vollständig entfernt** werden:
 
-- dein Lager, dein Hangar,
+- dein Lager, dein Hangar samt deinen Loanern und ihren Ausblendungen,
 - dein persönliches Inventar samt Freitext-Notizen,
 - deine Baupläne,
 - deine Benachrichtigungen,
