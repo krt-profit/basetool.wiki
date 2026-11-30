@@ -73,7 +73,7 @@ Mit derselben Berechtigung ändert sie auch deine [Loaner](Hangar#loaner), so wi
 - Sie setzt **Ort**, **Fitted** und **Einheit** eines Loaners, nur mit dem Stand, den sie **zuletzt gesehen** hat, und die Einheit nur auf eine, in der du direkt Mitglied bist.
 - Sie **blendet einen Loaner aus** oder **ein**. War ein ausgeblendeter Loaner einer Einsatz-Einheit zugeteilt, fällt er dort heraus; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - Einen Loaner anlegen, seinen Typ ändern oder ihn löschen kann sie nicht; deine Loaner vergibt das Basetool selbst.
-- **Blendet sie auf einmal viele Loaner aus**, wartet die Änderung auf deine Bestätigung, wie bei vielen Schiffen.
+- **Blendet sie auf einmal viele Loaner aus**, wartet die Änderung auf deine Bestätigung, wie bei vielen Schiffen. Die Seite [„Große Änderung bestätigen"](#große-änderungen-bestätigen) nennt dann die Loaner-Typen, die ausgeblendet würden, jeweils mit ihrer Anzahl.
 
 Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organisation lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
 

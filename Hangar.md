@@ -218,7 +218,7 @@ Gehört dir ein solches Schiff wirklich, wählst du „Als eigenes Schiff import
 
 Hat ein früherer Import einen Loaner als eigenes Schiff angelegt, steht dieses Schiff noch in deinem Hangar. Das Ergebnis listet solche Schiffe im Abschnitt **„Im Hangar, vermutlich frühere Loaner"**: Schiffe, die ein Import ohne Pledge-Nummer angelegt hat, die kein Eintrag dieser Datei getroffen hat und deren Typ laut Loaner-Matrix ein Loaner deiner Schiffe ist. Jede Kachel zeigt Name, Typ, Ort und Einheit und den Knopf **„Löschen"** mit der üblichen Sicherheitsabfrage. Gelöscht wird nur, was du löschst; deine Loaner bleiben. Hast du früher eine Fleetview-Datei von CCU Game importiert, importiere deine aktuelle Fleetview-Datei noch einmal, damit das Ergebnis solche Schiffe findet.
 
-Bekommst du einen Loaner auf anderem Weg, etwa weil du ein Konzeptschiff anlegst oder der Schiffskatalog einen Typ ändert, und hast du von seinem Typ solche Schiffe, sagt dir die Benachrichtigung **„Vermutlich frühere Loaner in deinem Hangar"** Bescheid. Prüfe sie dann in „Meine Schiffe" und lösche sie, wenn sie dir nicht gehören.
+Bekommst du einen Loaner auf anderem Weg und hast du von seinem Typ solche Schiffe, sagt dir die Benachrichtigung **„Vermutlich frühere Loaner in deinem Hangar"** Bescheid. Das geschieht, wenn du oder die Administration ein Konzeptschiff anlegt oder den Typ eines Schiffs auf eines ändert, wenn eine verbundene Anwendung deine Schiffe ändert, wenn der Schiffskatalog ändert, was als Konzeptschiff gilt oder welche Loaner gewährt werden, und wenn Schiffstypen oder Konten zusammengeführt werden. Prüfe sie dann in „Meine Schiffe" und lösche sie, wenn sie dir nicht gehören.
 
 ### Verbundene Anwendungen
 
