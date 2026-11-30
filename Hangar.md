@@ -7,18 +7,35 @@ Menü → *Einsatz & Flotte* → **Hangar** (Reiter **Hangar** und **Schiffskata
 Der Hangar ist **eine Seite mit zwei Tabs**:
 
 - **„Meine Schiffe"** — deine eigenen Schiffe. Die Zahl am Tab nennt, wie viele deiner Schiffe zur aktuellen Suche passen.
-- **„Org-Einheit ALP"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe.
+- **„Org-Einheit ALP"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe; Konzeptschiffe zählen nicht mit.
 
 Beide Tabs haben eine eigene Adresse (`/hangar` und `/hangar/squadron`), alte Links und Lesezeichen funktionieren weiter. Früher war die Org-Einheitsübersicht eine eigene Seite hinter dem Button „Org-Einheitsübersicht"; diesen Button und „Zurück zum Hangar" gibt es nicht mehr.
+
+## Konzeptschiffe
+
+Ein **Konzeptschiff** ist ein Schiff, das RSI verkauft, das aber noch nicht für Spieler flugbereit ist – es ist noch im Konzept oder in Produktion. Du kannst es in deinem Hangar führen, aber es fliegt nirgends mit:
+
+- Es zählt in **keiner Einsatzbereitschaft**, weder bei dir noch im Tab „Org-Einheit", und hat keinen „Fitted"-Haken.
+- Es lässt sich **keinem Einsatz zuteilen**, und Einsätze, Missionsvorlagen und die [Profitberechnung](Materialien#profitberechnung) bieten seinen Typ nicht an.
+- Es ist **immer gepledged** (siehe [Herkunft](#herkunft)).
+- Es bringt dir die **Loaner** seines Typs (siehe [Loaner](#loaner)).
+
+Welche Schiffstypen Konzeptschiffe sind, legt der Schiffskatalog fest, vor allem nach der [Loaner Ship Matrix](https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix) von RSI: Ein Typ, für den RSI Loaner verleiht und der nicht in den Spieldateien steht, ist ein Konzeptschiff. Auch ein Typ, der schon in den Spieldateien steht, kann als Konzeptschiff gelten. Du erkennst ihn überall am Chip **„Konzeptschiff"**. Ein Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist, trägt stattdessen **„Nicht im Spiel"**.
+
+### Wenn der Schiffskatalog einen Typ ändert
+
+Wird ein Schiffstyp zum Konzeptschiff, stellt das Basetool deine Schiffe dieses Typs auf „Gepledged" und nimmt ihnen den „Fitted"-Haken. Sind sie einer Einsatz-Einheit eines geplanten oder laufenden Einsatzes zugeteilt, fallen sie dort heraus; abgeschlossene und abgebrochene Einsätze behalten sie. Wird ein Typ wieder flugbereit, ändert sich an deinen Schiffen nichts, ihre Herkunft kannst du dann aber wieder selbst wählen.
+
+Darüber bekommst du **eine** Benachrichtigung **„Schiffstypen in deinem Hangar vom Schiffskatalog geändert"**, auch wenn sich mehrere Typen auf einmal ändern. Sie nennt die Typen, die jetzt Konzeptschiffe oder wieder flugbereit sind, und die Loaner, die du dadurch neu bekommst oder verlierst. Deine geöffneten Hangar-Seiten, die Org-Einheit-Übersicht und die betroffenen Einsätze aktualisieren sich ohne Neuladen.
 
 ## Die Liste „Meine Schiffe"
 
 Jede Zeile zeigt:
 
-- **Schiff** — links ein Kästchen zum Markieren, daneben den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"),
+- **Schiff** — links ein Kästchen zum Markieren, daneben den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"); ein Konzeptschiff trägt hinter dem Namen den Chip **„Konzeptschiff"**,
 - **Standort**,
 - **Versicherung** als Chip: **LTI**, **Keine** oder die Laufzeit, z. B. **„6 Mon."**,
-- **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**,
+- **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**; ein Konzeptschiff zeigt „–" („Ein Konzeptschiff hat keinen Einsatzstatus."),
 - **Einheit** — das Kürzel der Org-Einheit, auf die das Schiff gebucht ist, oder „—" ohne Einheit,
 - rechts das Personen-Symbol **„Einheit ändern"** und das Stift-Symbol **„Bearbeiten"**.
 
@@ -29,15 +46,17 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
 - **Hersteller** — filtert die Schiffstyp-Auswahl. Zur Wahl stehen nur Hersteller, die mindestens einen auswählbaren Schiffstyp bauen; reine Waffen- oder Komponentenhersteller fehlen hier.
-- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Zur Wahl stehen nur Schiffe, die in den Spieldateien (P4K-Katalog) stehen; Konzeptschiffe wie Hull E oder Kraken, die nur UEX kennt, fehlen. Fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
+- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten, in zwei Gruppen: **„Flugbereit"** mit den Schiffen aus den Spieldateien (P4K-Katalog) und **„Nicht flugbereit (immer gepledged)"** mit den [Konzeptschiffen](#konzeptschiffe), jedes mit seinem Status dahinter, z. B. „Kraken · Konzeptschiff". Wählst du ein Konzeptschiff, zeigt der Dialog den Hinweis **„Nicht flugbereit: zählt nirgends mit und kann keinem Einsatz zugeteilt werden."** und nennt die Loaner, die es dir bringt („Gewährt Loaner: …"). Fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten. Beim Hinzufügen ist er mit deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) vorbelegt.
-- **Herkunft** — beim Hinzufügen Pflicht: **„Gepledged"** oder **„Ingame gekauft"** (siehe [Herkunft](#herkunft)).
-- **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
+- **Herkunft** — beim Hinzufügen Pflicht: **„Gepledged"** oder **„Ingame gekauft"** (siehe [Herkunft](#herkunft)). Bei einem Konzeptschiff steht sie fest auf „Gepledged" („Ein Konzeptschiff ist immer gepledged.").
+- **Fitted (Einsatzbereit)** — Haken für „einsatzbereit"; bei einem Konzeptschiff fehlt er.
 - **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus dem Menü ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
+
+**Typ auf ein Konzeptschiff ändern.** Änderst du beim Bearbeiten den Typ eines Schiffs auf ein Konzeptschiff, steht es danach auf „Gepledged" und ist nicht mehr fitted. Ist es einer Einsatz-Einheit eines geplanten oder laufenden Einsatzes zugeteilt, fällt es dort heraus; die Einheit behält Typ und Namen, und die Einsatzleitung bekommt eine Meldung. Abgeschlossene und abgebrochene Einsätze behalten das Schiff. Änderst du den Typ später wieder auf ein flugbereites Schiff, bleibt es gepledged, die Herkunft kannst du dann aber wieder wählen.
 
 **Halb ausgefülltes Schiff wiederherstellen.** Was du beim **Hinzufügen** einträgst, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch wenn du den Dialog schließt. Lädt die Seite neu, steht oben auf der Seite, dass zum Dialog noch Eingaben vorliegen: **„Wiederherstellen“** öffnet ihn wieder und füllt ihn aus; **„Verwerfen“** löscht die Eingaben. Beim Bearbeiten eines Schiffs merkt sich das Basetool nichts.
 
@@ -69,11 +88,13 @@ Das zählt bei einem Wipe: Nach einem [Patchwechsel](Patchwechsel) mit Full Wipe
 
 Die Herkunft steht als Chip unter dem Schiffsnamen. Sie ist nur für dich (und die Administration) sichtbar, nicht im Tab „Org-Einheit" und nicht in Einsätzen.
 
+Ein [Konzeptschiff](#konzeptschiffe) ist immer **„Gepledged"**: beim Anlegen, beim Bearbeiten und auch, wenn du den Typ eines Schiffs auf ein Konzeptschiff änderst.
+
 ### Herkunft setzen
 
 - **Neues Schiff:** Beim Hinzufügen wählst du „Gepledged" oder „Ingame gekauft".
 - **Ein Schiff ändern:** im Bearbeiten-Dialog die Herkunft wählen und speichern.
-- **Mehrere Schiffe auf einmal:** die Schiffe in der Liste anhaken und in der Leiste unten **„Als gepledged markieren"** oder **„Als ingame gekauft markieren"** klicken.
+- **Mehrere Schiffe auf einmal:** die Schiffe in der Liste anhaken und in der Leiste unten **„Als gepledged markieren"** oder **„Als ingame gekauft markieren"** klicken. Konzeptschiffe überspringt „Als ingame gekauft markieren"; die Meldung zählt sie als übersprungen.
 
 ### Importierte Schiffe
 
@@ -88,9 +109,9 @@ Schiffe aus einem [Datei-Import](#schiffs-import) (CCU Game Fleetview, HangarXPL
 „Meine Schiffe" lädt deine Schiffe **seitenweise** statt alle auf einmal. Die Werkzeugleiste über der Liste hat:
 
 - **Suchfeld** („Nach Schiffstyp suchen..."): filtert schon beim Tippen serverseitig über die **gesamte Flotte** (nicht nur die gerade angezeigte Seite) nach Hersteller oder Schiffstyp.
-- **Schalter „Alle · Bereit · Nicht bereit"**: zeigt alle Schiffe, nur einsatzbereite oder nur nicht einsatzbereite.
+- **Schalter „Alle · Bereit · Nicht bereit"**: zeigt alle Schiffe, nur einsatzbereite oder nur nicht einsatzbereite. Konzeptschiffe stehen nur unter „Alle".
 - **Schalter „Herkunft unbekannt"**: zeigt nur Schiffe, deren [Herkunft](#herkunft) noch nicht gewählt ist.
-- rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche, nicht auf den Schalter.
+- rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche, nicht auf den Schalter. Konzeptschiffe zählen darin nicht mit.
 
 Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt Suche und Schalter auf. Darunter wählst du die **Seitengröße** 10 / 50 / 100 (Standard 50) und blätterst. Die **Sortierung** ist fest: Hersteller, Typ, Versicherung, Ort und Name.
 
@@ -150,6 +171,8 @@ Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung
 
 Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
 
+[Konzeptschiffe](#konzeptschiffe) stehen nicht in diesen Zeilen und zählen in keiner Anzahl und keinem Balken. Sie stehen unter der Tabelle im Kasten **„Nicht flugbereit"**: Die Zahl an der Überschrift nennt, wie viele Konzeptschiffe es sind, darunter steht „Konzeptschiffe: nicht flugbereit, nicht in den Summen, nicht zuteilbar." Jede Zeile zeigt einen Typ mit Chip, Hersteller, Anzahl und den Loanern, die er gewährt („gewährt …"), und statt des Balkens „zählt nicht zur Einsatzbereitschaft". Den Kasten sieht jeder, der den Tab sieht; **Offiziere** klappen auch hier die Besitzer auf, jeweils mit „kein Einsatzstatus". Gibt es keine Konzeptschiffe, fehlt der Kasten.
+
 Hat ein Besitzer nach einem [Patchwechsel](Patchwechsel#neue-home-location) seine neue Home Location noch nicht gewählt, tragen seine Schiffe von vor dem Live-Gang das Kennzeichen **„Umzug ausstehend"**. Sie sind bis dahin gesperrt (siehe [Umzug ausstehend](Lager#umzug-ausstehend)), und das Zurücksetzen der Einsatzbereitschaft lässt sie aus.
 
 Ohne aktiv gepinnte Org-Einheit spannt die Übersicht **alle für dich sichtbaren** Org-Einheiten:
@@ -196,6 +219,18 @@ Logistiker und Einsatz-Manager sind Mitglieder mit Zusatzrechten in anderen Bere
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 
+## Reiter „Schiffskatalog"
+
+Der Reiter **„Schiffskatalog"** neben „Hangar" öffnet die Seite **„Schiffsdaten"** mit allen Schiffstypen und Herstellern. Neben dem Namen eines Schiffstyps steht sein Chip: **„Konzeptschiff"** für ein [Konzeptschiff](#konzeptschiffe), **„Nicht im Spiel"** für einen Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist; ein für Spieler flugbereiter Typ trägt keinen Chip.
+
+Die Spalte **„Loaner"** zeigt, welche Loaner gerade gewährt werden, auch bei ausgeblendeten Schiffstypen:
+
+- Ein Typ, der Loaner gewährt, zeigt **„Gewährt"** mit einem Chip je Loaner.
+- Ein Typ, der Loaner eines anderen ist, zeigt **„Loaner für"** mit einem Chip je gewährendem Typ.
+- Alle anderen zeigen „–".
+
+Ändert sich, was welcher Typ gewährt, aktualisiert sich die Spalte ohne Neuladen. Konnten die Loaner gerade nicht geladen werden, bleibt die Spalte leer, und die Seite sagt das; „–" heißt also immer, dass der Typ wirklich nichts gewährt.
+
 ## Zusätzliche Schiffsdaten
 
 Bei den Schiffstypen werden verfügbare Wiki-Werte für Inneninventar, Erzkapazität,
@@ -208,7 +243,7 @@ auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch.
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
 dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**. Steht ein Schiffstyp gar nicht
-in den Spieldateien, etwa ein früher angelegtes Konzeptschiff, bleibt dein Schiff ebenfalls und
+in den Spieldateien und ist kein [Konzeptschiff](#konzeptschiffe), bleibt dein Schiff ebenfalls und
 trägt den Hinweis **„Nicht im Spiel"**. Du kannst es weiter bearbeiten, solange du den Schiffstyp
 nicht änderst; im Bearbeiten-Dialog steht der bisherige Typ dann als eigene Auswahl.
 
