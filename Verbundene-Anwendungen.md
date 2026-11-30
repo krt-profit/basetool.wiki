@@ -55,9 +55,9 @@ Eine Anwendung mit der Berechtigung „Lagerbestände ein- und ausbuchen" kann d
 
 Eine Anwendung mit der Berechtigung „Schiffe und Loaner im Hangar lesen" sieht deine **eigenen** Schiffe mit den Angaben aus dem Hangar, auch die Einheit, der ein Schiff zugeordnet ist (Name, Kürzel und Art). Ordnest du ein Schiff einer anderen Einheit zu oder wird seine Einheit umbenannt, bekommt die Anwendung das beim nächsten Abgleich mit. Sie sieht auch die [Herkunft](Hangar#herkunft) jedes Schiffs (gepledged, ingame gekauft oder unbekannt); Pledge-ID, Kaufdatum und Preis sieht sie nie.
 
-Mit derselben Berechtigung sieht sie deine [Loaner](Hangar#loaner), getrennt von deinen Schiffen: je Loaner den Typ, die Typen deiner Schiffe, die ihn gewähren (nie ein einzelnes Schiff oder seinen Namen), Ort, Fitted-Status und Einheit. Auch ausgeblendete Loaner sieht sie, als ausgeblendet markiert. Name, Versicherung, Herkunft und Kaufdaten hat ein Loaner nicht. Kommt ein Loaner hinzu, fällt er weg oder ändert er sich, bekommt die Anwendung das beim nächsten Abgleich mit. Hast du der Anwendung das Lesen deiner Schiffe schon erlaubt, gilt das auch für die Loaner; sie erfährt daraus nichts, was sie nicht schon an deinen Konzeptschiffen sieht.
+Mit derselben Berechtigung sieht sie deine [Loaner](Hangar#loaner), getrennt von deinen Schiffen: je Loaner den Typ, die Typen deiner Schiffe, die ihn gewähren (nie ein einzelnes Schiff oder seinen Namen), Ort, Fitted-Status und Einheit. Auch ausgeblendete Loaner sieht sie, als ausgeblendet markiert. Name, Versicherung, Herkunft und Kaufdaten hat ein Loaner nicht. Kommt ein Loaner hinzu, fällt er weg oder ändert er sich, bekommt die Anwendung das beim nächsten Abgleich mit. Hast du der Anwendung das Lesen deiner Schiffe schon erlaubt, gilt das auch für die Loaner; sie erfährt daraus nichts, was sie nicht schon an deinen Konzeptschiffen sieht. Mit derselben Berechtigung liest sie auch die Loaner-Matrix, die das Basetool anwendet: welche Konzeptschiffe welche Loaner gewähren, für alle Mitglieder gleich und ohne Daten von dir.
 
-Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine **eigenen** Schiffe ab:
+Eine Anwendung mit der Berechtigung „Schiffe und Loaner im Hangar ändern" gleicht deine **eigenen** Schiffe ab:
 
 - Beim ersten Abgleich **ordnet sie ihre Schiffe deinen vorhandenen zu**, bevor sie neue anlegt. Jede Installation macht das für sich, damit sich zwei Geräte nicht in die Quere kommen.
 - Ändern oder löschen darf sie ein Schiff nur mit dem Stand, den sie **zuletzt gesehen** hat. Hast du es inzwischen im Web geändert, muss sie neu abgleichen.
@@ -67,6 +67,13 @@ Eine Anwendung mit der Berechtigung „Schiffe im Hangar ändern" gleicht deine 
 - Sie kann [Konzeptschiffe](Hangar#konzeptschiffe) anlegen oder den Typ eines Schiffs auf ein Konzeptschiff ändern; ein solches Schiff steht immer auf „Gepledged". Einen Typ, den du auch im Hangar nicht wählen könntest, etwa ein im Katalog ausgeblendetes Konzeptschiff, lehnt das Basetool für dieses Schiff ab.
 - Löscht sie ein Schiff, das einer Einsatz-Einheit zugeordnet war, wird es dort ausgetragen; ändert sie den Typ eines Schiffs auf ein Konzeptschiff, fällt es aus den Einheiten geplanter und laufender Einsätze. Die Anwendung sagt dir, wie viele Einheiten betroffen waren.
 - **Löscht sie auf einmal viele Schiffe** – oder ändert bei vielen Namen und Typ zugleich –, wartet die Änderung auf deine Bestätigung.
+
+Mit derselben Berechtigung ändert sie auch deine [Loaner](Hangar#loaner), so wie du es in „Meine Schiffe" kannst:
+
+- Sie setzt **Ort**, **Fitted** und **Einheit** eines Loaners, nur mit dem Stand, den sie **zuletzt gesehen** hat, und die Einheit nur auf eine, in der du direkt Mitglied bist.
+- Sie **blendet einen Loaner aus** oder **ein**. War ein ausgeblendeter Loaner einer Einsatz-Einheit zugeteilt, fällt er dort heraus; die Anwendung sagt dir, wie viele Einheiten betroffen waren.
+- Einen Loaner anlegen, seinen Typ ändern oder ihn löschen kann sie nicht; deine Loaner vergibt das Basetool selbst.
+- **Blendet sie auf einmal viele Loaner aus**, wartet die Änderung auf deine Bestätigung, wie bei vielen Schiffen.
 
 Eine Anwendung mit der Berechtigung „Anonymisierten Materialbedarf der Organisation lesen" sieht, was die **Einheiten, in denen du Mitglied bist**, noch an Material und Items brauchen – damit sie dir etwa zu einem gescannten Gestein zeigen kann, ob es gebraucht wird:
 
@@ -182,12 +189,13 @@ Will eine Anwendung auf einmal viele Einträge entfernen, zeigt sie dir einen Li
 
 Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung in einem gewählten Zeitraum geändert hat – von der letzten Stunde bis zu 90 Tagen:
 
-- Blueprints, Lagerposten und Schiffe bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum.
+- Blueprints, Lagerposten, Schiffe und Loaner bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum; bei einem Loaner sind das Ort, Fitted, Einheit und ob er ausgeblendet ist.
 - **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf, inzwischen verschwundene als „nicht mehr vorhanden".
 - **Materialbörse-Angebote**, die durch eine Ausbuchung gekürzt oder entfernt wurden, kommen nicht zurück.
 - Bestand, den die Anwendung an eine Einheit gegeben hat, kommt in deinen persönlichen Bestand zurück. Liegt er dort nicht mehr – etwa weil er inzwischen ausgebucht wurde –, bleibt der Posten, wie er ist, und steht als „nicht mehr vorhanden" im Ergebnis.
 - Bestand, den die Anwendung aus einer Einheit zurückgenommen hat, geht wieder an diese Einheit. Bist du dort kein Mitglied mehr, geht das nicht: Der Posten bleibt, wie er ist, und steht als „nicht mehr vorhanden" im Ergebnis.
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
+- Einen Loaner, den du inzwischen nicht mehr hältst, setzt das Zurücknehmen nicht zurück; er steht als „nicht mehr vorhanden" im Ergebnis. Ein wieder eingeblendeter Loaner bekommt auch seine Einsatz-Einheiten nicht zurück.
 - Als Logistiker setzt du damit auch zurück, was die Anwendung für dich im gemeinsamen Lager deiner Einheiten gebucht hat: Eingebuchte Einträge verschwinden, ausgebuchte, verkaufte und umgebuchte kommen an ihren alten Platz zurück, Reservierungen bekommen ihren alten Stand. Eine geänderte Notiz und der Anteil einer Mission an einem Verkaufserlös kommen nicht zurück. Das Mitglied, dem ein Eintrag gehört, bekommt dafür keine Benachrichtigung; die Rücknahme steht im Lager-Protokoll.
 - **Aufträge** nimmt das Zurücknehmen nicht zurück, auch nicht die, die eine Anwendung für dich angelegt, storniert oder geändert hat: Einen stornierten Auftrag öffnest du im Basetool wieder, und Zielbetrag und Kommentar setzt du dort zurück.
 - Das Zurücknehmen steht im Audit-Protokoll.
@@ -199,7 +207,7 @@ Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren �
 Nach einem [Patchwechsel](Patchwechsel) ist das Basetool die einzige Stelle, die deinen Bestand an die neue Home Location verschiebt. Eine verbundene Anwendung zieht nichts selbst um und muss auch sonst nichts selbst umbuchen oder stornieren: Was ein Patchwechsel ändert, kommt bei ihr als Änderung der Quelle „Patch" an, zusammen mit der Patch-Bezeichnung (zum Beispiel `4.4`).
 
 - **Home Location:** Entweder wählst du sie im Basetool, oder die Anwendung wählt sie mit deiner Erlaubnis für dich (siehe oben). Danach übernimmt die Anwendung den Umzug aus dem Basetool.
-- **Bis du gewählt hast,** lehnt das Basetool Änderungen der Anwendung an deinen Lagerposten und Schiffen von vor dem Live-Gang ab. Die Anwendung hält ihre Änderungen zurück und bittet dich, zuerst im Basetool deine neue Home Location zu wählen. Lesen und neuen Bestand einbuchen funktioniert weiter.
+- **Bis du gewählt hast,** lehnt das Basetool Änderungen der Anwendung an deinen Lagerposten, Schiffen und Loanern von vor dem Live-Gang ab. Die Anwendung hält ihre Änderungen zurück und bittet dich, zuerst im Basetool deine neue Home Location zu wählen. Lesen und neuen Bestand einbuchen funktioniert weiter.
 - **Veralteter Stand:** Hat ein Patchwechsel einen Posten verschoben oder gelöscht, den die Anwendung noch ändern wollte, verwirft sie diese Änderung und holt sich den neuen Stand – du musst nichts bestätigen. Hat er einen Lagerposten nur zum Teil umgezogen oder ein Schiff verschoben, bekommt eine Anwendung, die noch den alten Stand kennt, einen Versionskonflikt mit dem Namen des Patchwechsels; sie lädt dann den neuen Stand, statt dich zu fragen.
 - **Raffinerie:** Einen Raffinerieauftrag, den ein Patchwechsel beendet hat, bekommt die Anwendung als abgebrochen, mit dem Hinweis auf den Patchwechsel.
 - Wurde ein Item oder Material, das ein Patchwechsel als Ausnahme behandelt hat, später aus dem Katalog entfernt, bekommt die Anwendung die Ausnahme weiter, nur ohne Namen.

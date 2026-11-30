@@ -222,7 +222,7 @@ Bekommst du einen Loaner auf anderem Weg, etwa weil du ein Konzeptschiff anlegst
 
 ### Verbundene Anwendungen
 
-Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe im Hangar ändern", gleicht sie deine Schiffe ab. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie. Die [Herkunft](#herkunft) deiner Schiffe kann sie lesen und setzen; Pledge-ID, Kaufdatum und Preis gibt das Basetool nicht heraus.
+Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung „Schiffe und Loaner im Hangar ändern", gleicht sie deine Schiffe ab und kann Ort, Fitted und Einheit deiner Loaner setzen und sie aus- oder einblenden. Beim ersten Abgleich ordnet sie ihre Schiffe zuerst deinen vorhandenen zu – auch denen aus einem Fleetview-Import – und legt erst danach an, was fehlt. So entstehen keine doppelten Schiffe. Kaufdaten (Preis, Paket, Warbond) übermittelt sie nie. Die [Herkunft](#herkunft) deiner Schiffe kann sie lesen und setzen; Pledge-ID, Kaufdatum und Preis gibt das Basetool nicht heraus.
 
 ## Tab „Org-Einheit"
 
