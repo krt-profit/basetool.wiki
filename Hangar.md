@@ -38,7 +38,7 @@ Ein **Loaner** ist ein Leihschiff, das RSI dir für ein Konzeptschiff stellt, bi
 - Ein Loaner ist immer ein für Spieler flugbereites Schiff aus den Spieldateien.
 - Ein neuer Loaner steht an deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) (ohne Home Location ohne Ort) und ist nicht fitted. Er kommt in die Einheit, in der alle seine gewährenden Schiffe stehen; stehen sie in verschiedenen Einheiten, in deine Einheit, wenn du genau einer angehörst, sonst in keine.
 - Löschst du dein letztes Schiff, das einen Loaner gewährt, oder änderst seinen Typ, verschwindet der Loaner. Kommt er später zurück, ist er ein neuer Eintrag.
-- Ändert der Schiffskatalog, was ein Typ gewährt, bekommst oder verlierst du Loaner und erfährst das mit der Benachrichtigung von [oben](#wenn-der-schiffskatalog-einen-typ-ändert). Was du selbst in deinem Hangar änderst, meldet nichts; die Liste zeigt die neuen Loaner sofort.
+- Ändert der Schiffskatalog, was ein Typ gewährt, bekommst oder verlierst du Loaner und erfährst das mit der Benachrichtigung von [oben](#wenn-der-schiffskatalog-einen-typ-ändert). Was du selbst in deinem Hangar änderst, bringt diese Benachrichtigung nicht; die Liste zeigt die neuen Loaner sofort.
 
 ## Die Liste „Meine Schiffe"
 
@@ -51,7 +51,7 @@ Jede Zeile zeigt:
 - **Einheit** — das Kürzel der Org-Einheit, auf die das Schiff gebucht ist, oder „—" ohne Einheit,
 - rechts das Personen-Symbol **„Einheit ändern"** und das Stift-Symbol **„Bearbeiten"**.
 
-Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
+Deine Loaner stehen als eigene Zeilen dazwischen (siehe [Loaner in „Meine Schiffe"](#loaner-in-meine-schiffe)). Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 
 ## Schiff anlegen / bearbeiten
 
@@ -156,13 +156,13 @@ Deine Loaner stehen in „Meine Schiffe" zwischen deinen Schiffen, jeder als eig
 
 **Zählen und Filtern.** Ein Loaner zählt wie ein Schiff: in der Zahl am Tab, in „n von m einsatzbereit" (bereit, wenn er fitted ist) und in den Schaltern „Bereit" und „Nicht bereit". Der Schalter **„Alle · Schiffe · Loaner"** in der Werkzeugleiste zeigt alles, nur deine Schiffe oder nur deine Loaner, mit der Anzahl an „Schiffe" und „Loaner"; die Zahl am Tab und „n von m einsatzbereit" folgen ihm nicht. Die Suche findet einen Loaner über seinen Typ und Hersteller. Der Schalter „Herkunft unbekannt" und der Hinweis auf Schiffe ohne Herkunft lassen Loaner aus.
 
-**Aktionen für viele Schiffe.** Loaner lassen sich mit markieren. „Als gepledged markieren" und „Als ingame gekauft markieren" überspringen sie und zählen sie als übersprungen. „Home-Location für alle setzen" setzt auch ihren Ort; setzt ein Offizier die „Fitted"-Markierungen zurück, gilt das auch für Loaner. Nach einem [Patchwechsel](Patchwechsel) ziehen sie mit deinen Schiffen an die neue Home Location um, gelöscht werden sie bei einem Wipe nie. „Hangar leeren …" löscht deine Schiffe, und die Loaner verschwinden mit ihnen.
+**Aktionen für viele Schiffe.** Auch Loaner lassen sich markieren. „Als gepledged markieren" und „Als ingame gekauft markieren" überspringen sie und zählen sie als übersprungen. „Home-Location für alle setzen" setzt auch ihren Ort; setzt ein Offizier die „Fitted"-Markierungen zurück, gilt das auch für Loaner. Nach einem [Patchwechsel](Patchwechsel) ziehen sie mit deinen Schiffen an die neue Home Location um, gelöscht werden sie bei einem Wipe nie. „Hangar leeren …" löscht deine Schiffe, und die Loaner verschwinden mit ihnen.
 
 ### Loaner ausblenden
 
 Brauchst du einen Loaner nicht, blendest du ihn aus: über **„Ausblenden"** in seiner Zeile, im Dialog oder für mehrere markierte Loaner über **„Ausblenden"** in der Leiste unter der Liste. Ein ausgeblendeter Loaner
 
-- zählt **nirgends** mehr: nicht in „Meine Schiffe", nicht in „n von m einsatzbereit", nicht in der Kachel „Hangar-Bereitschaft" und nicht im Tab „Org-Einheit";
+- verschwindet aus der Liste und zählt **nirgends** mehr: nicht in der Zahl am Tab, nicht in „n von m einsatzbereit", nicht in der Kachel „Hangar-Bereitschaft" und nicht im Tab „Org-Einheit";
 - wird **keinem Einsatz** mehr angeboten. War er einer Einsatz-Einheit zugeteilt, fällt er dort heraus; die Einheit behält Typ und Namen, und bei einem geplanten oder laufenden Einsatz bekommt die Einsatzleitung eine Meldung. Blendest du ihn wieder ein, wird er nicht von selbst wieder zugeteilt;
 - bleibt dein Loaner: Ort, Fitted und Einheit bleiben, und die Ausblendung gilt für diesen Loaner-Typ, auch wenn der Loaner verschwindet und später zurückkommt oder du den Hangar leerst.
 
@@ -204,7 +204,7 @@ Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörs
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuen Pledge-Daten oder jetzt fest als gepledged), **Nicht erkannt oder nicht im Spiel**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte oder nicht spielbare Schiffe". Hat der Import dir neue Loaner gebracht, etwa mit einem Konzeptschiff, nennt sie die Zeile **„Neue Loaner durch diesen Import: …"**.
 
-Ein Schiff, dessen Typ weder in den Spieldateien steht noch ein Konzeptschiff ist, legt der Import nicht neu an, ebenso ein Konzeptschiff, dessen Typ im Katalog ausgeblendet ist; solche Schiffe stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
+Ein Schiff, dessen Typ du auch im Dialog „Schiff hinzufügen" nicht wählen könntest – etwa weil er nicht in den Spieldateien steht und kein Konzeptschiff ist oder weil er im Katalog ausgeblendet ist –, legt der Import nicht neu an; solche Schiffe stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
 
 Passt ein Name auf mehrere Schiffe (zum Beispiel „F7C-M Super Hornet" auf Mk I und Mk II), steht er unter **„Nicht eindeutige Schiffe"** mit der Zahl seiner Einträge und einer Auswahl. Wähle das richtige Schiff und klicke **„Auswahl importieren"**: Der Import läuft mit derselben Datei noch einmal, legt alle Einträge dieses Namens als das gewählte Schiff an und zeigt das neue Ergebnis. Was du auf „Nicht importieren" lässt, bleibt offen; schon importierte Schiffe werden dabei nicht doppelt angelegt.
 
