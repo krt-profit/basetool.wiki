@@ -170,7 +170,7 @@ Der Schalter **„Ausgeblendete Loaner zeigen"** in der Werkzeugleiste trägt di
 
 ## Schiffs-Import
 
-Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON- oder CSV-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
+Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet einen Dialog. Mit **„Datei wählen"** wählst du eine JSON- oder CSV-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
 
 - **CCU Game Fleetview**
 - **HangarXPLOR** (Shiplist)
@@ -181,26 +181,44 @@ Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die
 Die Exportdatei darf **höchstens 8 MB** groß sein. Größere Dateien lehnt der Hangar sofort mit
 einem Hinweis ab, noch bevor sie hochgeladen werden.
 
-Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Beginnt ein Name im Katalog mit dem Hersteller („Esperia Talon", „RSI Zeus Mk II ES"), passt auch der Name ohne Hersteller („Talon"). Steht ein Schiff zweimal im Katalog, einmal mit und einmal ohne Hersteller, zählt es als ein Schiff; der Import nimmt den Eintrag, den dein Hangar schon nutzt. Mehrdeutige Treffer werden nicht geraten: Du wählst sie im Import-Ergebnis selbst (siehe unten). Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet (nie einem, das du als „Ingame gekauft" markiert hast), und nur was übrig bleibt, wird **neu angelegt**. Importierte Schiffe sind fest als gepledged (siehe [Herkunft](#herkunft)). Ein zweiter Import derselben Datei legt also nichts doppelt an. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
+Der Kasten **„Exporteinstellungen"** im Dialog nennt, worauf du beim Export achten musst:
+
+- **CCU Game:** „Apply: Saved CCU Chains" ausschalten, sonst stehen geplante Upgrades als Schiffe in der Datei.
+- **Fleetyards:** im Hangar-Filter „Loaner: Ausblenden" lassen.
+- CCU Game führt [Loaner](#loaner) wie eigene Schiffe auf. Das Basetool erkennt sie und fragt nach (siehe [Mögliche Loaner](#mögliche-loaner)); deine Loaner vergibt es selbst.
+
+Schiffe werden über ihren Namen zugeordnet (mehrere tolerante Stufen, von exakt bis abgekürzt); für StarJump FleetViewer, Fleetyards und das Hangar-Extension-JSON dient zusätzlich ein Slug als Fallback. Beginnt ein Name im Katalog mit dem Hersteller („Esperia Talon", „RSI Zeus Mk II ES"), passt auch der Name ohne Hersteller („Talon"). Steht ein Schiff zweimal im Katalog, einmal mit und einmal ohne Hersteller, zählt es als ein Schiff; der Import nimmt den Eintrag, den dein Hangar schon nutzt. Mehrdeutige Treffer werden nicht geraten: Du wählst sie im Import-Ergebnis selbst (siehe unten). Bestehende Schiffe gehen nie verloren: jeder Eintrag der Datei wird zuerst einem vorhandenen Schiff desselben Typs zugeordnet (nie einem, das du als „Ingame gekauft" markiert hast), und nur was übrig bleibt, wird **neu angelegt**. Importierte Schiffe sind fest als gepledged (siehe [Herkunft](#herkunft)). Ein zweiter Import derselben Datei legt also nichts doppelt an. Einem Loaner ordnet der Import nie einen Eintrag zu. [Konzeptschiffe](#konzeptschiffe) legt jedes Format an wie andere Schiffe, gepledged und nicht fitted. Die Versicherung kommt aus dem Export (z. B. `LTI` oder „6 Monate"), sonst neutral „Keine".
 
 ### Star Citizen: Hangar Extension
 
 Die Browser-Erweiterung exportiert deinen RSI-Hangar als JSON und als CSV. Importiere am besten **zuerst das JSON, dann das CSV** – beide Dateien ergänzen dieselben Schiffe:
 
 - Übernommen werden **nur Schiffe** (im CSV die Zeilen „Ship" und „Included Ship"). Skins, Ausrüstung, Komponenten, Hangar-Deko, Credits und Gutscheine bleiben außen vor.
-- Aus dem **JSON** kommen Versicherung und der **Entwicklungsstand** des Schiffs. Er steht als Chip unter dem Schiffsnamen: **„Flugfähig"**, **„Konzept"** oder **„In Produktion"**.
+- Aus dem **JSON** kommt die Versicherung. Den Entwicklungsstand, den die Datei nennt, übernimmt das Basetool nicht: Ob ein Schiff für Spieler flugbereit ist, hängt allein an seinem Typ und steht als Chip „Konzeptschiff" oder „Nicht im Spiel" beim Schiff (siehe [Konzeptschiffe](#konzeptschiffe)).
 - Aus dem **CSV** kommen die **Pledge-Daten**: Pledge-ID, Kaufdatum, Preis des Pledges, ob er **schmelzbar** und ob er **verschenkbar** ist. Sie stehen klein unter dem Schiffsnamen, z. B. „Pledge #113735507 · 14.10.2026 · 275,00 USD · schmelzbar · verschenkbar". Enthält ein Pledge mehrere Schiffe, tragen alle denselben Preis – es ist der Preis des ganzen Pakets.
-- Die Pledge-Daten siehst **nur du**. Andere Mitglieder, auch Offiziere und die Einsatzplanung, sehen sie nicht; den Entwicklungsstand sehen alle, die das Schiff sehen.
+- Die Pledge-Daten siehst **nur du**. Andere Mitglieder, auch Offiziere und die Einsatzplanung, sehen sie nicht.
 - Beim CSV ordnet der Import ein Schiff zuerst über die **Pledge-ID** zu, sonst einem Schiff desselben Typs ohne Pledge-ID (bevorzugt mit derselben Versicherung). Name, Ort, Fitted-Status und Einheit deiner Schiffe bleiben dabei unverändert.
 - Hast du einen Pledge geschmolzen oder verschenkt, bleibt sein Schiff im Hangar, bis du es selbst löschst.
 
 Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörst du mehreren an, landen sie in der Einheit, die im Menü gerade aktiv ist; ist dort „Alle Staffeln" gewählt, bekommen sie zunächst keine Einheit. Du ordnest sie danach mit **„Einheit ändern"** zu – auch mehrere auf einmal über die Auswahl.
 
-Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Nicht erkannt oder nicht im Spiel**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte oder nicht spielbare Schiffe".
+Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuen Pledge-Daten oder jetzt fest als gepledged), **Nicht erkannt oder nicht im Spiel**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte oder nicht spielbare Schiffe". Hat der Import dir neue Loaner gebracht, etwa mit einem Konzeptschiff, nennt sie die Zeile **„Neue Loaner durch diesen Import: …"**.
 
-Schiffe, die nicht in den Spieldateien stehen, etwa gepledgte Konzeptschiffe, legt der Import nicht neu an; sie stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
+Ein Schiff, dessen Typ weder in den Spieldateien steht noch ein Konzeptschiff ist, legt der Import nicht neu an, ebenso ein Konzeptschiff, dessen Typ im Katalog ausgeblendet ist; solche Schiffe stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
 
 Passt ein Name auf mehrere Schiffe (zum Beispiel „F7C-M Super Hornet" auf Mk I und Mk II), steht er unter **„Nicht eindeutige Schiffe"** mit der Zahl seiner Einträge und einer Auswahl. Wähle das richtige Schiff und klicke **„Auswahl importieren"**: Der Import läuft mit derselben Datei noch einmal, legt alle Einträge dieses Namens als das gewählte Schiff an und zeigt das neue Ergebnis. Was du auf „Nicht importieren" lässt, bleibt offen; schon importierte Schiffe werden dabei nicht doppelt angelegt.
+
+### Mögliche Loaner
+
+CCU Game schreibt deine Loaner wie eigene Schiffe in die Fleetview-Datei, ohne sie zu kennzeichnen. Nennt die Loaner-Matrix einen Typ als Loaner eines Schiffs aus der Datei, legt der Import **einen** Eintrag dieses Typs deshalb zunächst nicht an, bevorzugt einen ohne eigenen Namen; die übrigen Einträge des Typs importiert er wie gewohnt. Das Ergebnis zeigt dann die Zahl **„Mögliche Loaner (nicht importiert)"** und den Abschnitt **„Mögliche Loaner"**: je Typ mit „Laut Matrix Loaner für …" und der Wahl **„Als Loaner überspringen"** (vorgewählt) oder **„Als eigenes Schiff importieren"**.
+
+Gehört dir ein solches Schiff wirklich, wählst du „Als eigenes Schiff importieren" und klickst **„Auswahl importieren"**; der Import läuft dann mit derselben Datei noch einmal und legt es an. Übersprungen entsteht nichts, denn deine Loaner vergibt das Basetool selbst. Deine Wahl merkt es sich nicht, es fragt bei jedem Import neu. Die übrigen Formate führen keine Loaner, Fleetyards nur, wenn du sie dort einblendest.
+
+### Vermutlich frühere Loaner
+
+Hat ein früherer Import einen Loaner als eigenes Schiff angelegt, steht dieses Schiff noch in deinem Hangar. Das Ergebnis listet solche Schiffe im Abschnitt **„Im Hangar, vermutlich frühere Loaner"**: Schiffe, die ein Import ohne Pledge-Nummer angelegt hat, die kein Eintrag dieser Datei getroffen hat und deren Typ laut Loaner-Matrix ein Loaner deiner Schiffe ist. Jede Kachel zeigt Name, Typ, Ort und Einheit und den Knopf **„Löschen"** mit der üblichen Sicherheitsabfrage. Gelöscht wird nur, was du löschst; deine Loaner bleiben. Hast du früher eine Fleetview-Datei von CCU Game importiert, importiere deine aktuelle Fleetview-Datei noch einmal, damit das Ergebnis solche Schiffe findet.
+
+Bekommst du einen Loaner auf anderem Weg, etwa weil du ein Konzeptschiff anlegst oder der Schiffskatalog einen Typ ändert, und hast du von seinem Typ solche Schiffe, sagt dir die Benachrichtigung **„Vermutlich frühere Loaner in deinem Hangar"** Bescheid. Prüfe sie dann in „Meine Schiffe" und lösche sie, wenn sie dir nicht gehören.
 
 ### Verbundene Anwendungen
 
