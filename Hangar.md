@@ -6,7 +6,7 @@ Menü → *Einsatz & Flotte* → **Hangar** (Reiter **Hangar** und **Schiffskata
 
 Der Hangar ist **eine Seite mit zwei Tabs**:
 
-- **„Meine Schiffe"** — deine eigenen Schiffe. Die Zahl am Tab nennt, wie viele deiner Schiffe zur aktuellen Suche passen.
+- **„Meine Schiffe"** — deine eigenen Schiffe und deine [Loaner](#loaner). Die Zahl am Tab nennt, wie viele davon zur aktuellen Suche passen; ausgeblendete Loaner zählen nicht mit.
 - **„Org-Einheit ALP"** (mit dem Kürzel deiner aktiven Org-Einheit; ohne aktive Org-Einheit nur **„Org-Einheit"**) — die Schiffe aller sichtbaren Org-Einheiten, nach Schiffstyp zusammengefasst. Die Zahl am Tab nennt die Anzahl der **Schiffstypen**, nicht der Schiffe; Konzeptschiffe zählen nicht mit.
 
 Beide Tabs haben eine eigene Adresse (`/hangar` und `/hangar/squadron`), alte Links und Lesezeichen funktionieren weiter. Früher war die Org-Einheitsübersicht eine eigene Seite hinter dem Button „Org-Einheitsübersicht"; diesen Button und „Zurück zum Hangar" gibt es nicht mehr.
@@ -27,6 +27,18 @@ Welche Schiffstypen Konzeptschiffe sind, legt der Schiffskatalog fest, vor allem
 Wird ein Schiffstyp zum Konzeptschiff, stellt das Basetool deine Schiffe dieses Typs auf „Gepledged" und nimmt ihnen den „Fitted"-Haken. Sind sie einer Einsatz-Einheit eines geplanten oder laufenden Einsatzes zugeteilt, fallen sie dort heraus; abgeschlossene und abgebrochene Einsätze behalten sie. Wird ein Typ wieder flugbereit, ändert sich an deinen Schiffen nichts, ihre Herkunft kannst du dann aber wieder selbst wählen.
 
 Darüber bekommst du **eine** Benachrichtigung **„Schiffstypen in deinem Hangar vom Schiffskatalog geändert"**, auch wenn sich mehrere Typen auf einmal ändern. Sie nennt die Typen, die jetzt Konzeptschiffe oder wieder flugbereit sind, und die Loaner, die du dadurch neu bekommst oder verlierst. Deine geöffneten Hangar-Seiten, die Org-Einheit-Übersicht und die betroffenen Einsätze aktualisieren sich ohne Neuladen.
+
+## Loaner
+
+Ein **Loaner** ist ein Leihschiff, das RSI dir für ein Konzeptschiff stellt, bis es für Spieler flugbereit ist. Welcher Typ welche Loaner bringt, steht in der Loaner Ship Matrix von RSI; das Basetool liest sie als **Loaner-Matrix** und vergibt deine Loaner daraus selbst. Du legst sie nicht an und kannst sie nicht löschen:
+
+- Hältst du ein Konzeptschiff, bekommst du jeden Loaner, den die Loaner-Matrix für seinen Typ nennt. Jeden Loaner-Typ hast du **nur einmal**, egal wie viele deiner Schiffe ihn gewähren.
+- Ein eigenes Schiff desselben Typs ersetzt den Loaner nicht; beide stehen in deinem Hangar.
+- Nur deine eigenen Schiffe gewähren Loaner; ein Loaner gewährt keinen weiteren.
+- Ein Loaner ist immer ein für Spieler flugbereites Schiff aus den Spieldateien.
+- Ein neuer Loaner steht an deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) (ohne Home Location ohne Ort) und ist nicht fitted. Er kommt in die Einheit, in der alle seine gewährenden Schiffe stehen; stehen sie in verschiedenen Einheiten, in deine Einheit, wenn du genau einer angehörst, sonst in keine.
+- Löschst du dein letztes Schiff, das einen Loaner gewährt, oder änderst seinen Typ, verschwindet der Loaner. Kommt er später zurück, ist er ein neuer Eintrag.
+- Ändert der Schiffskatalog, was ein Typ gewährt, bekommst oder verlierst du Loaner und erfährst das mit der Benachrichtigung von [oben](#wenn-der-schiffskatalog-einen-typ-ändert). Was du selbst in deinem Hangar änderst, meldet nichts; die Liste zeigt die neuen Loaner sofort.
 
 ## Die Liste „Meine Schiffe"
 
@@ -129,6 +141,33 @@ Mit **„Home-Location für alle setzen"** buchst du den Ort **aller** deiner Sc
 
 **„Hangar leeren …"** entfernt alle deine eigenen Schiffe (nicht die fremder Mitglieder). Erfordert eine Bestätigung im Dialog („Ja, alle löschen") und lässt sich nicht rückgängig machen.
 
+## Loaner in „Meine Schiffe"
+
+Deine Loaner stehen in „Meine Schiffe" zwischen deinen Schiffen, jeder als eigene Zeile direkt hinter deinen eigenen Schiffen desselben Typs:
+
+- Der Typ ist der Titel; statt der Herkunft trägt die Zeile den Chip **„Loaner"**. Darunter steht, wofür du ihn hast, etwa „Loaner für Hull D, Hull E"; ab drei Typen „Loaner für Hull D, Hull E +1", die ganze Liste steht dann im Tooltip.
+- Versicherung „–"; Standort, Status und Einheit wie bei einem Schiff.
+- Rechts **„Einheit ändern"**, **„Bearbeiten"** und **„Ausblenden"**. Löschen gibt es nicht.
+- Ein Schiff, das Loaner gewährt, nennt sie in seiner Zeile, etwa „→ Loaner: Idris-P · MPUV Cargo".
+
+**Loaner bearbeiten.** Der Stift öffnet den Dialog **„Loaner bearbeiten"**. Typ und „Loaner für" stehen fest; ändern kannst du **Ort** und **Fitted**. Einen Namen, eine Versicherung oder eine Herkunft hat ein Loaner nicht. Unten stehen **„Ausblenden"** (bei einem ausgeblendeten Loaner **„Einblenden"**) und **„Speichern"**.
+
+**Einheit.** „Einheit ändern" funktioniert wie bei einem Schiff, einzeln und über die Auswahl; der Dialog nennt dabei, wie viele der markierten Einträge Loaner sind. Ein Loaner behält seine Einheit, auch wenn das gewährende Schiff die Einheit wechselt.
+
+**Zählen und Filtern.** Ein Loaner zählt wie ein Schiff: in der Zahl am Tab, in „n von m einsatzbereit" (bereit, wenn er fitted ist) und in den Schaltern „Bereit" und „Nicht bereit". Der Schalter **„Alle · Schiffe · Loaner"** in der Werkzeugleiste zeigt alles, nur deine Schiffe oder nur deine Loaner, mit der Anzahl an „Schiffe" und „Loaner"; die Zahl am Tab und „n von m einsatzbereit" folgen ihm nicht. Die Suche findet einen Loaner über seinen Typ und Hersteller. Der Schalter „Herkunft unbekannt" und der Hinweis auf Schiffe ohne Herkunft lassen Loaner aus.
+
+**Aktionen für viele Schiffe.** Loaner lassen sich mit markieren. „Als gepledged markieren" und „Als ingame gekauft markieren" überspringen sie und zählen sie als übersprungen. „Home-Location für alle setzen" setzt auch ihren Ort; setzt ein Offizier die „Fitted"-Markierungen zurück, gilt das auch für Loaner. Nach einem [Patchwechsel](Patchwechsel) ziehen sie mit deinen Schiffen an die neue Home Location um, gelöscht werden sie bei einem Wipe nie. „Hangar leeren …" löscht deine Schiffe, und die Loaner verschwinden mit ihnen.
+
+### Loaner ausblenden
+
+Brauchst du einen Loaner nicht, blendest du ihn aus: über **„Ausblenden"** in seiner Zeile, im Dialog oder für mehrere markierte Loaner über **„Ausblenden"** in der Leiste unter der Liste. Ein ausgeblendeter Loaner
+
+- zählt **nirgends** mehr: nicht in „Meine Schiffe", nicht in „n von m einsatzbereit", nicht in der Kachel „Hangar-Bereitschaft" und nicht im Tab „Org-Einheit";
+- wird **keinem Einsatz** mehr angeboten. War er einer Einsatz-Einheit zugeteilt, fällt er dort heraus; die Einheit behält Typ und Namen, und bei einem geplanten oder laufenden Einsatz bekommt die Einsatzleitung eine Meldung. Blendest du ihn wieder ein, wird er nicht von selbst wieder zugeteilt;
+- bleibt dein Loaner: Ort, Fitted und Einheit bleiben, und die Ausblendung gilt für diesen Loaner-Typ, auch wenn der Loaner verschwindet und später zurückkommt oder du den Hangar leerst.
+
+Der Schalter **„Ausgeblendete Loaner zeigen"** in der Werkzeugleiste trägt die Zahl deiner ausgeblendeten Loaner. Eingeschaltet listet er sie abgeblendet mit dem Chip **„Ausgeblendet"** und der Aktion **„Einblenden"**. In der Leiste unter der Liste stehen dazu „Ausblenden" und „Einblenden"; jeder Knopf ist nur aktiv, wenn die Auswahl einen Loaner enthält, für den er etwas tut.
+
 ## Schiffs-Import
 
 Der Knopf **„Schiffsliste importieren"** oben im Seitenkopf öffnet direkt die Dateiauswahl: Du wählst eine JSON- oder CSV-Exportdatei, und der Import startet sofort; das Format wird **automatisch erkannt** (keine Auswahl nötig). Unterstützt werden:
@@ -171,6 +210,8 @@ Hast du eine [verbundene Anwendung](Verbundene-Anwendungen) mit der Berechtigung
 
 Fasst die Schiffe nach **Schiffstyp** zusammen: eine Zeile je Schiffstyp mit Typ und Hersteller, der **Anzahl** und einem Balken **„7 von 9"** (einsatzbereit von gesamt). Eine Legende in der Werkzeugleiste erklärt die Farben („Einsatzbereit · Nicht bereit"). **Offiziere** klappen über den Pfeil vor dem Schiffstyp die Besitzer auf — eingerückte Zeilen mit **Besitzer**, Status-Punkt und **Standort**; Mitglieder sehen nur Anzahl und Balken.
 
+Ein [Loaner](#loaner) zählt als Schiff seines Typs: Ein eigener Arrow und ein Arrow-Loaner ergeben zwei Arrow, und unter dem Hersteller steht „davon 1 Loaner". Er zählt in der Einheit, in der der Loaner selbst steht, nicht in der seines gewährenden Schiffs. In den aufgeklappten Besitzerzeilen trägt er den Chip **„Loaner"**; welches Schiff ihn gewährt, steht dort nie. Ausgeblendete Loaner zählen hier nicht mit.
+
 [Konzeptschiffe](#konzeptschiffe) stehen nicht in diesen Zeilen und zählen in keiner Anzahl und keinem Balken. Sie stehen unter der Tabelle im Kasten **„Nicht flugbereit"**: Die Zahl an der Überschrift nennt, wie viele Konzeptschiffe es sind, darunter steht „Konzeptschiffe: nicht flugbereit, nicht in den Summen, nicht zuteilbar." Jede Zeile zeigt einen Typ mit Chip, Hersteller, Anzahl und den Loanern, die er gewährt („gewährt …"), und statt des Balkens „zählt nicht zur Einsatzbereitschaft". Den Kasten sieht jeder, der den Tab sieht; **Offiziere** klappen auch hier die Besitzer auf, jeweils mit „kein Einsatzstatus". Gibt es keine Konzeptschiffe, fehlt der Kasten.
 
 Hat ein Besitzer nach einem [Patchwechsel](Patchwechsel#neue-home-location) seine neue Home Location noch nicht gewählt, tragen seine Schiffe von vor dem Live-Gang das Kennzeichen **„Umzug ausstehend"**. Sie sind bis dahin gesperrt (siehe [Umzug ausstehend](Lager#umzug-ausstehend)), und das Zurücksetzen der Einsatzbereitschaft lässt sie aus.
@@ -194,7 +235,7 @@ Du siehst **nie** den Hangar einer fremden Org-Einheit. Als Eigentümer siehst u
 
 ## Protokoll
 
-Jede Änderung am Hangar wird protokolliert: Schiff anlegen, bearbeiten, Einheit ändern, löschen, Hangar leeren, Import und Home-Location — egal ob über die Web-Oberfläche, die App oder eine verbundene Anwendung. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben – bei „Einheit ändern" die alte und die neue Einheit als Art und Kennung, nicht ihr Name –, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat.
+Jede Änderung am Hangar wird protokolliert: Schiff anlegen, bearbeiten, Einheit ändern, löschen, Hangar leeren, Import und Home-Location — egal ob über die Web-Oberfläche, die App oder eine verbundene Anwendung. Festgehalten werden der Schiffstyp, Anzahlen und *welche* Felder sich geändert haben – bei „Einheit ändern" die alte und die neue Einheit als Art und Kennung, nicht ihr Name –, **nie** der Schiffsname oder andere Freitexte. Löschst du ein Schiff, das einer Einsatz-Einheit zugeordnet war, vermerkt auch der Einsatz, dass die Einheit ihr Schiff verloren hat. Protokolliert werden auch das Bearbeiten, das Einheit-Ändern und das Aus- und Einblenden von Loanern und jedes Mal, wenn das Basetool deine Loaner anpasst – mit den Loaner-Typen, die hinzukamen oder wegfielen.
 
 ## Konflikte beim Speichern
 
@@ -202,7 +243,11 @@ Bearbeitet jemand dasselbe Schiff parallel, meldet das Speichern einen Konflikt 
 
 ## Benachrichtigungen
 
-Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls – auch wenn dabei die Einheit eines deiner Schiffe geändert wird; bei mehreren Schiffen auf einmal bekommst du eine einzige Sammelmeldung mit der Anzahl. Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Wird eines deiner Schiffe oder einer deiner Loaner einem Einsatz zugeteilt, bekommst du eine Meldung; zieht jemand es wieder ab, verschwindet sie. Werden die „Ausgerüstet“-Markierungen deiner Schiffe zurückgesetzt oder ändert jemand anderes deinen Hangar, erfährst du das ebenfalls – auch wenn dabei die Einheit eines deiner Schiffe geändert oder ein Loaner bearbeitet, aus- oder eingeblendet wird; bei mehreren Schiffen oder Loanern auf einmal bekommst du eine einzige Sammelmeldung mit der Anzahl.
+
+Ändert der Schiffskatalog Typen deiner Schiffe oder deine Loaner, bekommst du je Änderung eine Meldung (siehe [Wenn der Schiffskatalog einen Typ ändert](#wenn-der-schiffskatalog-einen-typ-ändert)). Bekommst du Loaner eines Typs, von dem ein früherer Import Schiffe ohne Pledge-Nummer angelegt hat, weist dich **„Vermutlich frühere Loaner in deinem Hangar"** darauf hin (siehe [Schiffs-Import](#schiffs-import)).
+
+Alle Arten kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
 
 ## Wer darf was?
 
@@ -212,6 +257,7 @@ Wird eines deiner Schiffe einem Einsatz zugeteilt, bekommst du eine Meldung; zie
 | Schiffs-Import / Home-Location setzen / eigene Schiffe löschen | x | x |
 | Einheit eines eigenen Schiffs ändern (auf eine eigene Einheit oder keine) | x | x |
 | Einheit mehrerer eigener Schiffe auf einmal ändern (Auswahlleiste) | x | x |
+| Eigene Loaner bearbeiten (Ort, Fitted, Einheit), aus- und einblenden | x | x |
 | Tab „Org-Einheit" (Anzahl und Balken) ansehen | x | x |
 | Besitzer je Schiffstyp aufklappen | | x |
 
