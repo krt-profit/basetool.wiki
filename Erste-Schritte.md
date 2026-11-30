@@ -48,7 +48,7 @@ Bist du angemeldet, landest du auf der **Startseite**, deinem **Dashboard**. Obe
 
 ## Ohne Anmeldung
 
-Ohne Anmeldung siehst du nur eine schlichte **Einstiegsseite** mit den Knöpfen **„Anmelden"** und **„Mit Discord anmelden"** sowie die **Rechtsseiten** ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen, [Open-Source-Lizenzen](https://profit-base.online/licenses)). Jeder Link in eine Ansicht führt zur Anmeldung und danach zurück auf die Seite, die du aufrufen wolltest.
+Ohne Anmeldung siehst du nur eine schlichte **Einstiegsseite** mit den Knöpfen **„Anmelden"** und **„Mit Discord anmelden"** sowie die **Rechtsseiten** ([Impressum](https://profit-base.online/impressum), Datenschutz, Nutzungsbedingungen, [Open-Source-Lizenzen](https://profit-base.online/licenses)). Jeder Link in eine Ansicht führt zur Anmeldung und danach zurück auf die Seite, die du aufrufen wolltest. Handbuch, Changelog, Forumdiskussion, die Links zum Quellcode und die Versionsnummer erscheinen erst nach der Anmeldung.
 
 Das Basetool ist seit dem 06.09.2026 ein reines Mitglieder-Werkzeug: Einsätze, Operationen, Aufträge und Spieldaten sind nur nach der Anmeldung lesbar, und eine Selbstanmeldung als Gast zu einem Einsatz gibt es nicht.
 

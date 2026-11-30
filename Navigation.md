@@ -23,7 +23,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 - **Mein Lager** und **Einheitslager** sind kein eigener Menüpunkt und kein eigener Reiter: Im Reiter **Lager** schaltest du mit einem Umschalter zwischen beiden um.
 - **Wer sich nicht festlegt, bekommt für alle Rollen dieselbe Reihenfolge.** Deine Rollen und die aktive Org-Einheit entscheiden nur, **ob** ein Eintrag erscheint, nie, **wo**. Hast du keine Einheit gewählt („Alle meine Einheiten"), erscheint ein Eintrag, sobald er in mindestens einer deiner Einheiten verfügbar ist.
 - Die **Startseite** erreichst du über das **Logo**. Die **Benachrichtigungen** liegen in der **Glocke** neben dem Logo. Die **Star-Citizen-Links** stehen unten in der Fußleiste neben Handbuch und Impressum.
-- **Changelog** und **Forumdiskussion** stehen in der Fußleiste neben dem Handbuch. Wenn du am Handy die Tab-Leiste siehst, findest du beide Links unten unter **Menü**.
+- **Changelog** und **Forumdiskussion** stehen in der Fußleiste neben dem Handbuch. Wenn du am Handy die Tab-Leiste siehst, findest du beide Links unten unter **Menü**. Handbuch, Changelog, Forumdiskussion, der GitHub-Link und die Versionsnummer zeigt das Basetool nur, wenn du angemeldet bist.
 - Deine **persönlichen Seiten** (Profil, Mein Inventar, Meine Blueprints, Verbundene Anwendungen) öffnest du über deine Nutzerzeile unten im Menü.
 - **Alte Lesezeichen und Links aus Benachrichtigungen** funktionieren weiter: Sie führen auf die neue Seite bzw. den passenden Reiter.
 - Oben im Menü stehen, falls du mehreren Einheiten angehörst, die **aktive Org-Einheit** und ein **Menüfilter**. Findet er nichts, reicht **„Im Schnellzugriff suchen"** deine Eingabe weiter.
