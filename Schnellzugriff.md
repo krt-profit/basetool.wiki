@@ -30,7 +30,7 @@ Du tippst, und eine gemeinsame Liste **„Treffer"** füllt sich:
 | Schiff | Schiffstyp | den Hangar, auf diesen Typ gefiltert |
 | Auftrag | Nummer (genau oder Anfang) | den Auftrag |
 
-  Ein Auftrag erscheint nur mit Nummer (`#12`), Status und Datum. Ein Einsatz einer anderen Einheit, der **intern** ist, taucht nicht auf.
+  Ein Auftrag erscheint nur mit Nummer (`#12`), Status und Datum. Ein Einsatz einer anderen Einheit, der **intern** ist, taucht nicht auf. Blueprints sucht der Schnellzugriff nur, wenn du die **Blueprint-Übersicht** öffnen darfst.
 - **Aktionen** — folgen in eigener Gruppe: **„Neuen Auftrag anlegen"**, **„Neue Mission anlegen"**, **„Neuen Raffinerieauftrag anlegen"**, **„In mein Lager einbuchen"**, als Logistiker **„Ins Einheitslager einbuchen"**, **„Org-Einheit wechseln"** (mit mehreren Einheiten), **„Handbuch öffnen"**, der Sprachwechsel, **„Tastenkürzel anzeigen"** und **„Abmelden"**. Je nach Seite kommen Aktionen dieser Seite dazu, etwa ein Knopf, den sie ohnehin hat. Dazu gibt es Aktionen zur Navigation: die aktuelle Seite zum Favoriten machen oder entfernen, sie ausblenden und **„Anpassen"** öffnen — jeweils nur dort, wo das Menü den passenden Knopf hat. Aktionen **ändern nie selbst etwas**: Sie öffnen nur die Seite, den Dialog oder das Formular, in dem du bestätigst.
 
 Dinge kommen etwas später als Seiten; die Liste sortiert sich neu, aber der markierte Treffer bleibt markiert, und **Enter** öffnet genau ihn. Kommt nichts, steht dort „Keine Treffer. Signal verloren."
@@ -50,7 +50,7 @@ Mit einem Präfix am Anfang suchst du nur eine Art. Symbol und Wort sind gleichw
 | Blueprints | — | `blueprint:` |
 | Schiffe | — | `schiff:` / `ship:` |
 
-Beispiele: `#12` findet Auftrag 12, `schiff:cutlass` Schiffe vom Typ Cutlass, `mission:wing` Einsätze mit „wing" im Namen. Ein einzelnes **`?`** zeigt alle Präfixe als Liste; ein Klick auf eine Zeile setzt das Präfix ins Feld.
+Beispiele: `#12` findet Auftrag 12, `schiff:cutlass` Schiffe vom Typ Cutlass, `mission:wing` Einsätze mit „wing" im Namen. Ein einzelnes **`?`** zeigt alle Präfixe, die du nutzen kannst, als Liste; ein Klick auf eine Zeile setzt das Präfix ins Feld. `blueprint:` gibt es nur, wenn du die Blueprint-Übersicht öffnen darfst.
 
 ## Tasten im Schnellzugriff
 
