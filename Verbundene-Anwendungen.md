@@ -1,8 +1,8 @@
 # Verbundene Anwendungen
 
-Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit** oder der **SC Extractor**. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen und freigeschaltet sind, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
+Manche Programme außerhalb des Basetools können mit deinem Konto Daten austauschen – etwa **VerseKit**. Die Zulassung des eingestellten [SC Extractors](Desktop-Extractor) ist für vorhandene Installationen weiterhin dokumentiert. Sie lesen dann zum Beispiel deine Blueprints oder Lagerbestände oder tragen sie für dich ein, statt dass du alles von Hand abtippst. Das geht nur mit Anwendungen, die öffentlich zugelassen und freigeschaltet sind, und nur mit den Berechtigungen, denen du selbst zugestimmt hast. Welche Anwendungen zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
 
-Du findest die Seite im Menü über deine Nutzerzeile unten: **Persönlich → Verbundene Anwendungen**. Sie ist nur im Browser verfügbar.
+Du findest die Seite im Menü über deine Nutzerzeile unten: **Persönlich → Verbundene Anwendungen**. Du erreichst sie im Browser und in der installierten [Web-App](Web-App-installieren).
 
 Eine verbundene Anwendung arbeitet nur, solange du das Basetool auch selbst nutzen kannst: Hast du den aktuellen [Nutzungsbedingungen](Erste-Schritte#nutzungsbedingungen-bestätigen) noch nicht zugestimmt, wartet dein Konto noch auf die Freigabe oder hast du keine Rolle, lehnt das Basetool jede Anfrage der Anwendung ab.
 
@@ -152,16 +152,17 @@ Mit derselben Berechtigung ändert die Anwendung auf deinen Klick einen aUEC-Auf
 
 Geld bewegt sich nur im Basetool.
 
-Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
+Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – dafür war der inzwischen eingestellte SC Extractor ab Version 2.10.0 zugelassen (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
 
-Eine verbundene Anwendung sieht grundsätzlich nur deine eigenen Daten; den gemeinsamen Lagerbestand deiner Einheiten sieht sie nur zusammengefasst und ohne Namen. Die Ausnahme sind Logistiker und Leitungen einer Einheit, der du direkt angehörst: In einer dafür zugelassenen Anwendung sehen sie bei den geteilten Posten dieser Einheit, die auf dich gebucht sind, **deinen Namen**, wie das Basetool ihn anzeigt, eine pseudonyme Kennung und **deine Notiz** zum Posten (siehe oben). Außerdem können sie den Bestand dort pflegen; dafür stehst du in der Mitgliederliste, aus der sie einen Inhaber für eine Einbuchung wählen. Bist du **Bearbeiter** eines Auftrags, sehen außerdem alle, die selbst einen Bezug zu diesem Auftrag haben, in ihrer Anwendung deinen Namen und eine pseudonyme Kennung bei den Bearbeitern – deine Notiz nie. Andere Mitglieder bekommen deinen Namen über eine Anwendung nicht.
+Welche Namen eine Anwendung zeigt, hängt von ihren Freigaben und den Rechten des angemeldeten Mitglieds ab. Die Übersicht des gemeinsamen Lagers zeigt Summen ohne Namen. In der Detailansicht können Logistiker und Leitungen am geteilten Posten deinen Namen, eine Kennung und deine Notiz sehen. Wer für deine Einheit einbuchen darf, kann dich als Inhaber auswählen. Bei Aufträgen sehen berechtigte Leser deinen Namen als Bearbeiter. Deine Bearbeiternotiz siehst du nur selbst. Namen können auch bei Empfängern einer Raffinerieausbeute oder bei Gegenparteien und Antragstellern der Kartellbank erscheinen.
 
 Willst du das nicht, setzt du im [Profil](Erste-Schritte#dein-profil) den Schalter **„Meinen Namen nicht an verbundene Anwendungen weitergeben"** und speicherst. Ab der nächsten Anfrage einer Anwendung gilt dann:
 
 - Deine geteilten Posten erscheinen dort **ohne Namen, Kennung und Notiz**; sie zählen aber weiter zum Bestand der Einheit und lassen sich weiter buchen.
-- Du stehst **nicht in der Mitgliederliste** der Anwendung, und niemand kann dich dort als Inhaber auswählen.
+- Du stehst **nicht in der Mitgliederliste** für solche Einbuchungen und nicht unter den auswählbaren Empfängern einer Raffinerieausbeute.
+- In der Kartellbank wird dein Handle als Gegenpartei oder Antragsteller ausgeblendet. Namen, die jemand in ein Freitextfeld geschrieben hat, können dort weiterhin stehen.
 - Bei den **Bearbeitern von Aufträgen** fehlst du ganz – auch in deiner eigenen Anwendung, dort also auch mit deiner Notiz; der Auftrag selbst bleibt sichtbar.
 
 Der Schalter ist zu Beginn aus und gehört zu deinem [Datenexport](Meine-Daten-und-Datenschutz). Im Web siehst du und sehen die Logistiker deiner Einheit alles wie bisher.
@@ -177,16 +178,18 @@ Will eine Anwendung auf einmal viele Einträge entfernen, zeigt sie dir einen Li
 
 ## Änderungen zurücknehmen
 
-Mit **„Änderungen zurücknehmen"** setzt du alles zurück, was eine Anwendung in einem gewählten Zeitraum geändert hat – von der letzten Stunde bis zu 90 Tagen:
+Mit **„Änderungen zurücknehmen"** kannst du dafür vorgesehene Änderungen einer Anwendung aus einem gewählten Zeitraum zurücknehmen – von der letzten Stunde bis zu 90 Tagen:
 
-- Blueprints, Lagerposten und Schiffe bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum.
+- Blueprints, Lagerposten und Schiffe bekommen wieder den Stand von vor der ersten Änderung der Anwendung in diesem Zeitraum. Bei einem vorhandenen Leihschiff kannst du Änderungen wie Standort oder Sichtbarkeit zurücknehmen.
 - **Was danach jemand anderes geändert hat** – du selbst im Web, die App oder eine andere Anwendung –, bleibt, wie es ist. Das Ergebnis listet diese Einträge als „danach geändert" auf, inzwischen verschwundene als „nicht mehr vorhanden".
 - **Materialbörse-Angebote**, die durch eine Ausbuchung gekürzt oder entfernt wurden, kommen nicht zurück.
 - Bestand, den die Anwendung an eine Einheit gegeben hat, kommt in deinen persönlichen Bestand zurück. Liegt er dort nicht mehr – etwa weil er inzwischen ausgebucht wurde –, bleibt der Posten, wie er ist, und steht als „nicht mehr vorhanden" im Ergebnis.
 - Bestand, den die Anwendung aus einer Einheit zurückgenommen hat, geht wieder an diese Einheit. Bist du dort kein Mitglied mehr, geht das nicht: Der Posten bleibt, wie er ist, und steht als „nicht mehr vorhanden" im Ergebnis.
 - Ein gelöschtes Schiff wird neu angelegt; Einsatz-Einheiten, denen es zugeordnet war, bekommen es nicht automatisch zurück.
 - Als Logistiker setzt du damit auch zurück, was die Anwendung für dich im gemeinsamen Lager deiner Einheiten gebucht hat: Eingebuchte Einträge verschwinden, ausgebuchte, verkaufte und umgebuchte kommen an ihren alten Platz zurück, Reservierungen bekommen ihren alten Stand. Eine geänderte Notiz und der Anteil einer Mission an einem Verkaufserlös kommen nicht zurück. Das Mitglied, dem ein Eintrag gehört, bekommt dafür keine Benachrichtigung; die Rücknahme steht im Lager-Protokoll.
-- **Aufträge** nimmt das Zurücknehmen nicht zurück, auch nicht die, die eine Anwendung für dich angelegt, storniert oder geändert hat: Einen stornierten Auftrag öffnest du im Basetool wieder, und Zielbetrag und Kommentar setzt du dort zurück.
+- Bei **Raffinerieaufträgen** prüft die Rücknahme die betroffenen Abschnitte einzeln. Eine Abholung, deren Ausbeute bereits ins Lager gebucht ist, bleibt bestehen.
+- **Bankanträge** behandelst du über ihre eigenen Storno- und Korrekturfunktionen.
+- **Waren- und aUEC-Aufträge sowie die Wahl des Heimatstandorts** sind von der Rücknahme ausgenommen. Einen stornierten aUEC-Auftrag öffnest du im Basetool wieder. Auch Zielbetrag und Kommentar kannst du dort berichtigen.
 - Das Zurücknehmen steht im Audit-Protokoll.
 
 Nach einer fehlerhaften oder bösartigen Version einer Anwendung können deren Änderungen auch bei allen Mitgliedern auf einmal zurückgenommen werden, nach denselben Regeln. Betrifft das deine Daten, bekommst du eine Benachrichtigung, und die zurückgesetzten Einträge stehen unter „Letzte Änderungen" als „(zurückgenommen)".

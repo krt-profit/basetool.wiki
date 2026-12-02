@@ -65,7 +65,7 @@ Die Tabelle aktualisiert sich bei jeder Änderung automatisch. Die Ergebnisse si
 
 ## Blueprint-Verfügbarkeit
 
-Die Übersicht, wer welchen Crafting-Bauplan besitzt, gehört nicht zur Gruppe *Handel*: Sie liegt unter *Flotte & Logistik* und ist Leitungsrollen vorbehalten. Beschreibung auf der eigenen Seite **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)**.
+Leitungsrollen finden die **[Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)** unter *Logistik → Aufträge*.
 
 ## Materialsammelübersicht eines Auftrags
 

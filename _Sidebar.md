@@ -42,7 +42,7 @@
 - [Benachrichtigungen](Benachrichtigungen)
 
 **Mehr**
-- [Desktop-Extractor](Desktop-Extractor)
+- [SC Extractor (Archiv)](Desktop-Extractor)
 - [Web-App installieren](Web-App-installieren)
 - [Basetool als App (PWA)](Android-App)
 - [FAQ & Troubleshooting](FAQ-und-Troubleshooting)

@@ -1,10 +1,10 @@
 # Desktop-Extractor & Importe
 
-> **Der Basetool SC Extractor wird nicht mehr weiterentwickelt.** Version 2.14.0 ist seine letzte; das Repo ist archiviert. Künftig bietet **[VerseKit](https://versekit.xharig.com/)** seine Funktionen an und synchronisiert deine Daten auch mit dem Basetool. Bitte steig auf VerseKit um. Die letzte Extractor-Version funktioniert vorerst weiter; diese Seite beschreibt sie, solange du sie noch nutzt.
+> **Der Basetool SC Extractor wird nicht mehr weiterentwickelt.** Version 2.14.0 ist seine letzte; das Repo ist archiviert. Der Nachfolger **[VerseKit](https://versekit.xharig.com/)** bietet diese Funktionen an und synchronisiert Daten mit dem Basetool. Diese Seite beschreibt vorhandene Extractor-Installationen und den Import bereits erzeugter Dateien.
 
 Daten ins Basetool bekommst du nicht nur über die Web-Oberfläche. Zwei Wege füttern das Basetool aus dem Spiel heraus: der **Refinery-Screenshot-Import** (aus deinen Raffinerie-Screenshots wird ein vorausgefüllter [Raffinerie](Raffinerie)-Auftrag) und der **Blueprint-Import** (deine freigeschalteten Baupläne landen im [Persönlichen Inventar](Persoenliches-Inventar)). Beides erzeugt ein Desktop-Tool auf deinem eigenen Rechner — der **Basetool SC Extractor**.
 
-Eine wichtige Grundregel vorweg: **Importe füllen nur vor, sie speichern nie.** Egal über welchen Weg die Daten ins Basetool kommen — du landest immer auf einem vorausgefüllten Formular und musst die Daten prüfen und selbst speichern. Es gibt keinen Weg, der unter Umgehung der Prüfung etwas anlegt. Die einzige Ausnahme ist der direkte Blueprint-Abgleich, der mit Version 2.10.0 kommt und den du selbst einschaltest (siehe [Der Extractor als verbundene Anwendung](#der-extractor-als-verbundene-anwendung)).
+**Datei-Importe und gesendete Entwürfe prüfst und bestätigst du im Browser.** Schaltest du den [direkten Blueprint-Abgleich](#der-extractor-als-verbundene-anwendung) ein, kann der Extractor fehlende Blueprints mit deiner Zustimmung direkt eintragen. Weitere direkte Schreibrechte zugelassener Programme beschreibt [Verbundene Anwendungen](Verbundene-Anwendungen).
 
 ## Das Desktop-Tool
 
@@ -12,7 +12,7 @@ Der **Basetool SC Extractor** läuft lokal auf deinem Windows-Rechner und erzeug
 
 - Repo & Downloads (archiviert): <https://github.com/krt-profit/basetool-sc-extractor>. Der Eintrag **„VerseKit laden“** im Drei-Punkte-Menü (⋯) der Seite [Meine Blueprints](Persoenliches-Inventar#blueprints) führt zum Nachfolger VerseKit.
 - Die Bildverarbeitung passiert **vollständig auf deinem Rechner**. Screenshots bzw. Bilddaten verlassen deine Maschine nie — nur das fertige JSON wird (wenn du es willst) übertragen.
-- **Eigenes Handbuch:** Installation, beide Workflows, Ollama-Einrichtung, Datenschutz und Fehlerbehebung stehen im [Handbuch des SC Extractors](https://github.com/krt-profit/basetool-sc-extractor/wiki). Warnt Windows Defender beim Download, erklärt dort die Seite [Virenwarnung & Echtheit prüfen](https://github.com/krt-profit/basetool-sc-extractor/wiki/Virenwarnung-und-Echtheit), warum das ein Fehlalarm ist und wie du deine Datei selbst überprüfst.
+- **Handbuch der archivierten Version:** Installation, Workflows, Ollama-Einrichtung, Datenschutz und Fehlerbehebung stehen im [Handbuch des SC Extractors](https://github.com/krt-profit/basetool-sc-extractor/wiki). Die Anleitung zur [Echtheitsprüfung](https://github.com/krt-profit/basetool-sc-extractor/wiki/Virenwarnung-und-Echtheit) beschreibt, wie du die Herkunft einer Datei prüfst.
 
 ## Refinery-Screenshot-Import
 
@@ -94,20 +94,19 @@ Es braucht **keine besondere Rolle** — jedes angemeldete Mitglied darf seine e
 
 - Übertragen wird **nur** das fertige JSON, und auch nur dann, wenn du im Extractor explizit **Senden** klickst. Es gibt keine Hintergrund-Synchronisation, kein automatisches Senden, keine Telemetrie.
 - **Screenshots und Bilddaten verlassen deinen Rechner nie** — nur der bereits ausgewertete Entwurf wird übertragen.
-- Auch bei der Direkt-Übertragung gilt: das Basetool **füllt nur vor**. Erst dein Klick auf Speichern legt den Auftrag bzw. den Bauplan an. Die Übertragung ist nur ein anderer Transportweg für denselben Entwurf — kein neuer Speicherweg.
+- Bei der Direkt-Übertragung **eines Entwurfs** füllt das Basetool das Formular vor. Erst dein Klick auf Speichern legt den Auftrag bzw. den Bauplan an. Die Übertragung ist nur ein anderer Transportweg für denselben Entwurf — kein neuer Speicherweg.
 
 Bist du im Browser noch nicht angemeldet, führt dich das Basetool zuerst durch den normalen Login und bringt dich danach wieder auf das vorausgefüllte Formular. Ist eine Übertragung abgelaufen oder bereits verbraucht, bekommst du einfach das leere Anlege-Formular mit einem kurzen Hinweis — nichts geht kaputt, nichts wird ungefragt gespeichert.
 
 ### Nur der offizielle Extractor darf senden
 
-An das Basetool kommen nur **zugelassene Programme**: der offizielle Basetool-SC-Extractor und Programme anderer Anbieter, die öffentlich zugelassen sind. Beide stehen mit ihren Berechtigungen in der öffentlichen Liste der zugelassenen Anwendungen; nur die Weboberfläche und die Android-App gehören zum Basetool selbst. Andere Programme werden abgewiesen, auch wenn du dich damit gültig anmelden könntest.
+An das Basetool kommen nur **zugelassene Programme**: der offizielle Basetool-SC-Extractor und Programme anderer Anbieter, die öffentlich zugelassen sind. Beide stehen mit ihren Berechtigungen in der öffentlichen Liste der zugelassenen Anwendungen; die Weboberfläche gehört auch als [installierte Web-App](Web-App-installieren) zum Basetool selbst. Andere Programme werden abgewiesen, auch wenn du dich damit gültig anmelden könntest.
 
 Das ist Absicht: Bei der Anmeldung bekommt ein Programm ein Token, das in deinem Namen handeln darf. Deshalb kommt nur Software ans Basetool, deren Umgang mit deinem Zugang vor der Zulassung geprüft wurde und deren Anbieter bekannt ist.
 
 Was das für dich heißt:
 
-- Nutze den Extractor aus der offiziellen Quelle: <https://github.com/krt-profit/basetool-sc-extractor>. Dann merkst du von dieser Regel nichts.
-- Halte ihn aktuell. Meldet er sich als veraltet, aktualisiere ihn, bevor du sendest.
+- Für vorhandene Installationen steht die letzte Version im [offiziellen Archiv](https://github.com/krt-profit/basetool-sc-extractor). Ob eine Version direkt senden darf, entscheidet die aktuelle Freigabe. Bereits erzeugte, unterstützte JSON-Dateien kannst du im Browser importieren.
 - Andere Programme kommen nur über eine **öffentliche Zulassung** ans Basetool: Der Hersteller beantragt sie im Basetool-Repository, und nach der Zulassung verbindest du das Programm über [Verbundene Anwendungen](Verbundene-Anwendungen) mit deinem Konto – nur mit den Berechtigungen, denen du selbst zustimmst. Welche Programme zugelassen sind, steht in der [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md); wie der Antrag abläuft, beschreibt die [Entwickler-Dokumentation](https://krt-profit.github.io/basetool/onboarding) (auf Englisch).
 
 Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://profit-base.online/terms) (Abschnitt 4), seit dem 28.09.2026 mit Verweis auf die öffentliche Liste; was sich dabei geändert hat, steht unter [Nutzungsbedingungen](Nutzungsbedingungen). Sie gilt für alle Schnittstellen des Basetool, nicht nur für die Übertragung aus dem Extractor, und sie gilt auch dann, wenn du ein fremdes Programm mit deinen eigenen Zugangsdaten verwendest.
@@ -116,7 +115,7 @@ Seit dem 03.08.2026 steht diese Regel auch in den [Nutzungsbedingungen](https://
 
 Seit Version 2.10.0 ist der SC Extractor selbst eine [verbundene Anwendung](Verbundene-Anwendungen). Er verbindet sich wie jede andere: Er zeigt dir einen Code, du tippst ihn im Basetool selbst ein und stimmst seinen Berechtigungen zu. Danach steht er mit seinen Installationen unter **Persönlich → Verbundene Anwendungen**, und du kannst ihn dort jederzeit trennen.
 
-Raffinerieaufträge und Blueprint-Importe legt er dir weiterhin nur zur Prüfung vor. Neu ist der **direkte Blueprint-Abgleich**: Schaltest du ihn im Extractor ein und hast der Berechtigung „Blueprints hinzufügen und entfernen" zugestimmt, gleicht er deine Blueprint-Liste ohne den Umweg über die Import-Vorschau ab. Dafür gelten die Regeln unter [Verbundene Anwendungen](Verbundene-Anwendungen#was-eine-anwendung-an-deinen-daten-ändern-darf), und dort kannst du seine Änderungen auch zurücknehmen.
+Raffinerie- und Blueprint-Entwürfe legt er dir zur Prüfung vor. Für Blueprints gibt es zusätzlich den **direkten Abgleich**: Schaltest du ihn im Extractor ein und hast der Berechtigung „Blueprints hinzufügen und entfernen" zugestimmt, gleicht er deine Blueprint-Liste ohne den Umweg über die Import-Vorschau ab. Dafür gelten die Regeln unter [Verbundene Anwendungen](Verbundene-Anwendungen#was-eine-anwendung-an-deinen-daten-ändern-darf), und dort kannst du seine Änderungen auch zurücknehmen.
 
 Der **Datei-Upload im Browser bleibt davon völlig unberührt** — er steht jedem Mitglied jederzeit offen, egal womit du dein JSON erzeugt hast.
 

@@ -432,21 +432,7 @@ Was derselbe Wipe in der Bank auslöst, steht unter [Kartellbank](Kartellbank#na
 
 ## Benachrichtigungen zum Auftrag
 
-Das Tool meldet Auftragsänderungen gezielt den Beteiligten, nie der Person, die selbst gehandelt hat:
-
-| Benachrichtigung | Wer sie bekommt |
-|---|---|
-| Neuer Auftrag für deine Einheit; Auftrag vom Auftraggeber bzw. von der zuständigen Einheit geändert | Schreibberechtigte beider Seiten |
-| Auftragszuständigkeit übertragen | die auftraggebende, die bisherige und die neue bearbeitende Einheit |
-| Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht; Auftrag wieder geöffnet; Zuständigkeit eines Auftrags muss geklärt werden | Schreibberechtigte beider Seiten und die Bearbeiter |
-| Einem Auftrag zugewiesen | der neue Bearbeiter |
-| Staffel-Unterstützung geändert; Materialzusagen und Beiträge geändert (eine Meldung je Änderung am Auftrag); Unterstützung oder Zusagen automatisch beendet | die Staffel und die Schreibberechtigten der bearbeitenden Einheit |
-| Geldzusage geändert | die Einheit und die Schreibberechtigten der bearbeitenden Einheit |
-| Gemeldete aUEC für deinen Auftragsbestand; eine aUEC-Bewegung betrifft dich | nur die betroffene Person |
-
-Kommt ein neuer Auftrag, eine Änderung oder eine Stornierung über eine [verbundene Anwendung](Verbundene-Anwendungen), bekommen dieselben Personen dieselbe Benachrichtigung; sie nennt zusätzlich die Anwendung („… über \<Anwendung>"). Eine Stornierung über eine Anwendung trägt auf der Auftragsseite selbst keinen Hinweis.
-
-Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Unter [Benachrichtigungen zu Aufträgen](Benachrichtigungen#aufträge) findest du für jede Änderung die Empfänger und den Hinweis bei Änderungen über eine verbundene Anwendung.
 
 ## Live-Aktualisierung
 
@@ -460,27 +446,7 @@ Bearbeitest du selbst gerade etwas (Dialog offen oder ungespeicherte Eingaben in
 
 ## Wer darf was?
 
-„Schreibberechtigt" heißt: Logistiker oder Leitung der Einheit, auch über die Bereichs- oder Organisationsleitung (siehe [oben](#wer-aufträge-sieht-und-bearbeitet)).
-
-| Aktion | Wer |
-|---|---|
-| Auftrag anlegen | Schreibberechtigte der auftraggebenden oder der bearbeitenden Seite |
-| Liste, Detail und Materialbedarf ansehen | Profit-Mitglieder: alle Aufträge; andere: die Aufträge ihrer Einheiten, als Bearbeiter oder als Geldhalter bzw. Empfänger |
-| Status, Priorität, Bearbeiten, Herstellung, Übergaben | Schreibberechtigte der bearbeitenden Einheit |
-| Bearbeiter eintragen und entfernen, fremde Notizen ändern | Schreibberechtigte der bearbeitenden Einheit |
-| Sich selbst austragen, eigene Bearbeiter-Notiz pflegen | jeder eingetragene Bearbeiter |
-| Zeilen, Kommentar, aUEC-Ziel und Zahlungsempfänger als Auftraggeber ändern | Schreibberechtigte der auftraggebenden Einheit |
-| Auftrag abbrechen und wieder öffnen | Schreibberechtigte beider Seiten |
-| Verantwortung umschreiben | Schreibberechtigte der bearbeitenden Einheit |
-| Staffel beteiligen, Material eintragen, Geld zusagen | Schreibberechtigte der Staffel (für sich) und der bearbeitenden Einheit |
-| Blaupausen-Abdeckung eines Item-Auftrags ansehen | Mitglieder der bearbeitenden Einheit und die Leitung darüber |
-| Eigenes Geld bereitstellen | alle, die den Auftrag sehen |
-| Geld für andere erfassen, Geldhalter verknüpfen oder zusammenführen, Bankmittel verwenden | Schreibberechtigte der bearbeitenden Einheit |
-| Geld bewegen | Schreibberechtigte beider Seiten; Geldhalter und Empfänger für ihr eigenes Geld |
-| Geldvorgang korrigieren | Schreibberechtigte der bearbeitenden Einheit; Geldhalter für ihre eigenen Vorgänge |
-| Bankanträge aus Aufträgen bestätigen | Bankpersonal (siehe [Kartellbank](Kartellbank#anträge-aus-auec-aufträgen)) |
-
-Die maßgebliche, vollständige Rechte-Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) und in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+Die [Rechte für Aufträge](Rollen-und-Berechtigungen#aufträge) zeigen für jede Aktion, welche Einheit, Rolle oder persönliche Beteiligung zählt.
 
 ## Optimistic Locking
 

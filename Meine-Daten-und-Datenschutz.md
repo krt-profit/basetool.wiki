@@ -11,8 +11,7 @@ deines Kontos beantragst. Alles davon findest du in **Menü → deine Nutzerzeil
 
 ## Meine Daten exportieren
 
-Auf der Profilseite, Karte **„Meine Daten exportieren"**. Zwei Schaltflächen, zwei Formate —
-gleicher Inhalt:
+Auf der Profilseite, Karte **„Meine Daten exportieren"**. Wähle das passende Format für deine Auskunft:
 
 | Format | Wofür |
 |:-------|:------|

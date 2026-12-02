@@ -117,12 +117,12 @@ Der Wert steht in der Karte rechts, aktualisiert sich sofort beim Tippen (ohne S
 
 ## Auftrag aus Screenshot vorausfüllen (Extractor-Import)
 
-Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus einem **Screenshot des In-Game-Raffinerie-Bildschirms** vorausfüllen lassen. Den Screenshot liest der **[Desktop-Extractor](Desktop-Extractor)** lokal auf deinem Rechner aus und erzeugt daraus eine JSON-Datei. Bilder verlassen deinen Rechner nie — nur das ausgelesene JSON geht an das Basetool.
+Statt alle Zeilen von Hand abzutippen kannst du einen Raffinerie-Auftrag aus einem **Screenshot des In-Game-Raffinerie-Bildschirms** vorausfüllen lassen. Das Formular liest einen `RefineryExtract` aus einer JSON-Datei. Das Basetool erhält die ausgelesenen Daten einschließlich der Bildmetadaten. Die Screenshots selbst werden nicht hochgeladen.
 
 So läuft es ab:
 
-1. Du erstellst mit dem [Desktop-Extractor](Desktop-Extractor) die JSON-Datei (Setup-Panel des Raffinerie-Bildschirms, nach „GET QUOTE").
-2. Du bringst das JSON ins Anlege-Formular — entweder per **Datei-Import** auf der Seite „Neuer Raffinerieauftrag" (Knopf **„Aus Extract importieren"** oben rechts, er öffnet die Dateiauswahl) oder per **Ein-Klick-Versand** direkt aus dem Extractor (siehe [Desktop-Extractor](Desktop-Extractor)). Das Symbol neben dem Import-Knopf (**„VerseKit laden“**) führt dich zu [VerseKit](https://versekit.xharig.com/), das die Funktionen des eingestellten Extractors anbietet.
+1. Verwende einen Extrakt vom SETUP-Bildschirm nach **„GET QUOTE“**. Bereits erstellte Dateien des [archivierten SC Extractors](Desktop-Extractor) kannst du weiterhin einlesen.
+2. Öffne auf **„Neuer Raffinerieauftrag“** mit **„Aus Extract importieren“** die Dateiauswahl. Das Symbol **„VerseKit laden“** daneben führt zum [Nachfolger VerseKit](https://versekit.xharig.com/). Ein von einer zugelassenen Anwendung gesendeter Entwurf öffnet dasselbe Formular.
 3. Das Basetool gleicht **Materialien, Ort und Methode** gegen die Stammdaten ab und füllt das Formular vor. Du bekommst einen **ungespeicherten Entwurf** zur Kontrolle — nichts wird automatisch gespeichert.
 4. Du prüfst den Entwurf, korrigierst Hinweise und klickst erst dann auf **„Auftrag anlegen"**.
 
@@ -145,7 +145,7 @@ Solche Hinweise blockieren das Speichern nicht pauschal — leere Pflichtfelder 
 
 > **Vollständig muss es sein:** Ein Extrakt wird abgelehnt, wenn es **keine einzige Material-Zeile** oder **kein Quellbild** enthält — beides kann bei einer echten Aufnahme nicht vorkommen und deutet auf eine unvollständige Erkennung hin. Nimm das Panel in dem Fall neu und vollständig auf (den Spaltenbereich mit QTY nicht abschneiden) und werte erneut aus. Das gilt gleichermaßen für den Datei-Upload und den Ein-Klick-Versand.
 
-Den Extractor selbst, seine Installation und den Ein-Klick-Versand beschreibt die Seite **[Desktop-Extractor](Desktop-Extractor)**.
+Für eine vorhandene Extractor-Installation erklärt die Seite [Desktop-Extractor](Desktop-Extractor) den Ein-Klick-Versand.
 
 ## Aufträge über eine verbundene Anwendung
 

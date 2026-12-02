@@ -257,11 +257,7 @@ Die Option **„Mit vorhandenem Bestand zusammenführen"** gilt wie beim einzeln
 
 ### Benachrichtigung bei Umbuchungen
 
-Bucht jemand Bestand auf ein **anderes Mitglied** um, bekommt dieses Mitglied eine [Benachrichtigung](Benachrichtigungen) — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort, z. B. „12 SCU Quantanium (Q800) in Area18" oder „3× Medpen (Q500) in Lorville". So weißt du, woher neuer Bestand in deinem Lager kommt. Eine **Sammel-Umbuchung** ergibt eine einzige Benachrichtigung mit allen Posten (bis zu 20 werden aufgezählt, dann „…").
-
-Bucht **jemand anderes** deinen Bestand auf ein anderes Mitglied um — etwa ein Logistiker —, bekommst auch **du** eine Benachrichtigung: wer umgebucht hat, an wen, und je Posten Menge, Material, Qualität und der Ort, von dem umgebucht wurde.
-
-Über eine Umbuchung, die du selbst vorgenommen hast, wirst du nicht benachrichtigt. Ebenfalls keine Benachrichtigung gibt es, wenn nur der Ort oder die Einheit wechselt, und beim Umbuchen zwischen persönlich und gemeinsamem Lager. Ein Klick auf die Benachrichtigung öffnet „Mein Lager".
+Wer eine Meldung erhält, welche Posten sie enthält und wohin sie führt, steht unter [Benachrichtigungen im Lager](Benachrichtigungen#lager).
 
 ### Einheit eines persönlichen Eintrags ändern
 
@@ -346,7 +342,7 @@ Im Reiter **„Mindestbestände"** legen die **Logistiker einer Einheit** fest, 
 - **Bearbeitet wird in der Zeile**, ohne die Seite neu zu laden; die Änderung eines Kollegen erscheint bei dir von selbst. Hat jemand dieselbe Zeile gleichzeitig geändert, bekommst du den Konflikt-Hinweis.
 - In der Übersicht trägt ein Material oder Gegenstand das Kennzeichen **„niedrig"**, solange eine seiner Zeilen unterschritten ist.
 - Zwei Kurzwege in einer niedrigen Zeile für Logistiker der Einheit: **„Auftrag anlegen"** öffnet ein Auftragsformular mit Material bzw. Gegenstand, Stufe und Fehlmenge, die Einheit als Auftraggeber; **„Bedarf anlegen"** öffnet das Bedarfsformular von [Bedarf & Spenden](Bedarf-und-Spenden) — nur, solange dieser Bereich an ist und die Einheit Bedarfe stellen darf.
-- **Benachrichtigung:** Fällt eine Zeile unter ihr Minimum, bekommen die **Logistiker und die Leitung genau dieser Einheit** einmal die Meldung „Mindestbestand unterschritten". Sie kommt erst wieder, wenn der Bestand das **Ziel** erreicht hat und danach erneut unter das Minimum fällt. Du kannst die Meldung im Profil unter „Benachrichtigungen" abschalten. Bereichs- und Organisationsleitung bekommen sie nicht automatisch.
+- Für niedrige Bestände gibt es eine [Benachrichtigung](Benachrichtigungen#lager).
 - Wird eine Einheit stillgelegt oder ein Material bzw. Gegenstand aus dem Katalog genommen, verschwinden die Zeilen aus der Anzeige und lösen keine Meldung aus; sie kommen mit der Einheit bzw. dem Eintrag zurück. Wird ein Material gelöscht, werden seine Mindestbestände mit gelöscht. Eine abgeschaltete Qualitätsstufe markiert die Zeile als „Stufe inaktiv". Ist die Stufe eines Mindestbestands inzwischen inaktiv, bleibt sie beim Bearbeiten ausgewählt (als „Stufe inaktiv" markiert), bis du sie änderst.
 - Auf dem [Dashboard](Startseite-und-Dashboard) zeigt die Kachel **„Bestand niedrig"** die unterschrittenen Zeilen, den leersten zuerst.
 
@@ -362,24 +358,15 @@ Der **Besitzer** eines Lagereintrags darf seinen Eintrag **immer** sehen und bea
 
 ## Wer darf was?
 
-| Aktion | Mitglied | Logistiker | Offizier |
-|---|:-:|:-:|:-:|
-| Lager ansehen | x | x | x |
-| Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager) | x | x | x |
-| Einheit eigener persönlicher Einträge ändern | x | x | x |
-| Geteilten Eintrag in das Lager einer anderen Einheit des Inhabers verschieben | | in beiden Einheiten | x |
-| Einträge als „gestohlen" markieren oder die Markierung aufheben | eigene | x | x |
-| Bestände der Org-Einheit verwalten | | x | x |
-
-Logistiker ist man **je Einheit**: Wer in Einheit A Logistiker ist, darf dort Lager verwalten, in Einheit B nur, wenn er es dort auch ist. Wer eine Leitungsposition hat, erfüllt das für die Einheiten seiner Reichweite automatisch; Bereichsleitung und Organisationsleitung gelten für die Einheiten darunter (siehe [Rollen & Berechtigungen](Rollen-und-Berechtigungen#logistiker--einsatz-manager-je-einheit)). Hast du eine Einheit festgelegt, gelten deine Rechte nur dort; ohne Festlegung („Alle meine Einheiten") siehst und darfst du in jeder Einheit, in der du sie hast. Die maßgebliche, vollständige Matrix steht in [Rollen und Berechtigungen](Rollen-und-Berechtigungen) sowie in [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
+In den [Lagerrechten](Rollen-und-Berechtigungen#lager) siehst du, was du für eigene Einträge und für die gemeinsam verwalteten Bestände deiner Einheiten tun kannst.
 
 ## Benachrichtigungen
 
-Bucht jemand anderes — etwa ein Logistiker — Bestand von dir aus, verkauft ihn oder verschiebt ihn in das Lager einer anderen Einheit, bekommst du eine Meldung mit Material, Menge, Qualität und Lagerort. Eigene Aktionen melden nichts. Umbuchungen auf ein anderes Mitglied haben ihre eigene Meldung (siehe [Benachrichtigungen](Benachrichtigungen)); jede Art kannst du unter Profil → Benachrichtigungen abbestellen.
+Die Auslöser und Empfänger für Ausbuchungen, Verkäufe und Lagerwechsel findest du unter [Benachrichtigungen im Lager](Benachrichtigungen#lager). Dort kannst du auch nachlesen, wie du [einzelne Meldungen abbestellst](Benachrichtigungen#benachrichtigungen-abbestellen).
 
 ## Verbundene Anwendungen
 
-Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu lesen oder zu ändern, gleicht sie **alles ab, was du hältst** – deine persönlichen Einträge und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, so wie „Mein Lager" sie zeigt. Bestand anderer Mitglieder fasst sie nicht an.
+Hast du einer [verbundenen Anwendung](Verbundene-Anwendungen) wie VerseKit erlaubt, dein Lager zu lesen oder zu ändern, gleicht sie **alles ab, was du hältst** – deine persönlichen Einträge und die, die du für deine Staffel oder dein Sonderkommando eingelagert hast, so wie „Mein Lager" sie zeigt. Für gemeinsame Bestände anderer Mitglieder braucht die Anwendung die zusätzlichen [Freigaben und Lagerrechte](Verbundene-Anwendungen#was-eine-anwendung-an-deinen-daten-ändern-darf).
 
 - **Mehr Bestand** wird als neuer persönlicher Eintrag **ohne Einheit** eingebucht; die Einheit kannst du danach über „Einheit ändern" zuordnen. Stückware landet auf dem schon vorhandenen Eintrag.
 - **Weniger Bestand** wird wie im Lager ausgebucht, zuerst aus deinen persönlichen Einträgen, dann aus Einträgen ohne Einheit, dann aus den ältesten. Was für einen Auftrag oder eine Mission reserviert ist, bleibt liegen. Ein Angebot in der [Materialbörse](Materialboerse) auf dem Eintrag wird dabei gekürzt oder entfernt.

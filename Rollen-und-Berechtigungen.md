@@ -13,19 +13,18 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 
 ## Die Rollen
 
-| Rolle (deutsch) | Technisch (Keycloak) | Wer | Typische Aufgaben |
+| Rolle (deutsch) | Kennung im Basetool | Wer | Typische Aufgaben |
 |---|---|---|---|
-| **Admin** | `ADMIN` | Administration | Ihre Funktionen sind nicht Teil dieses Wikis; bei Fragen wende dich an die Administration. |
 | **Offizier** (Offiziersreichweite) | keine Keycloak-Rolle | Führungsebene einer Einheit | Verwaltung **in den Einheiten ihrer Reichweite**: Einsätze leiten, Operationen/Auszahlungen; Seite **Leitung**. Ergibt sich aus der Leitungsposition (siehe unten). Schließt Logistiker + Einsatz-Manager in dieser Reichweite ein. |
 | **Logistiker** | `LOGISTICIAN` (Flag) | Logistik-Crew | Lager, Raffinerie, Warenaufträge. **Immer je Einheit** vergeben, nicht global. |
 | **Einsatz-Manager** | `MISSION_MANAGER` (Flag) | Einsatz-Planung | Einsätze und Operationen verwalten, Auszahlungen freigeben. **Immer je Einheit** vergeben. |
-| **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
+| **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager und freigegebene Warenaufträge ansehen. |
 | **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
 | **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
 
 Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
 
-> **Jedes Konto ist mindestens Mitglied.** Eine Gast-Rolle gibt es nicht (mehr, seit dem 06.09.2026). Ein angemeldeter Account, dem keine Rolle zugeordnet werden kann, wird abgewiesen und sieht einen eigenen Hinweis — „Keine Rolle vergeben" — bis die Administration eine Rolle vergibt.
+> Neue Konten erhalten mit der Freigabe die Rolle **KRT-Mitglied**. Zeigt ein aktives Konto „Keine Rolle vergeben“, wende dich an die Administration.
 >
 > Ohne Anmeldung erreichst du nur die Einstiegsseite und die Rechtsseiten (siehe [Erste Schritte](Erste-Schritte#ohne-anmeldung)).
 
@@ -45,15 +44,18 @@ Der **Finanz-/Auszahlungsbereich** eines Einsatzes ist eine eigene Fläche und b
 BANK_MANAGEMENT  > BANK_EMPLOYEE
 ```
 
-Heißt: Die Bankleitung erfüllt jeden Bankmitarbeiter-Check; die Rolle musst du nicht doppelt zuweisen. Die Keycloak-Rolle `OFFICER` gibt es nicht mehr: Wer eine Leitungsposition hat, bringt die Rechte eines Logistikers und Einsatz-Managers **in den Einheiten seiner Reichweite** mit (siehe unten), ohne dass dafür eine Rolle zugewiesen wird.
+Die Bankleitung hat auch die Rechte der Bankmitarbeiter. Eine Leitungsposition verleiht Logistiker- und Einsatz-Manager-Rechte **in den Einheiten ihrer Reichweite**.
 
 ## Logistiker & Einsatz-Manager: je Einheit
 
-Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags pro Mitgliedschaft** (auf der Zeile, die dich mit einer Staffel oder einem SK verknüpft). Sie gelten **immer nur für die Einheit, in der du sie hast** — und zwar für Lesen, Listen und Aktionen gleichermaßen:
+Diese Rechte kommen aus einem Kennzeichen an einer aktiven Mitgliedschaft oder aus einem Leitungsrang. Sie setzen die Rolle **KRT-Mitglied** voraus. Ihre Reichweite richtet sich nach der Einheit:
 
-- Ein Flag in Einheit A gibt dir Rechte für A, **nie** für B, egal ob du A festgelegt hast oder nicht. Hast du Flags in A und C, gelten genau A und C: ohne festgelegte Einheit („Alle meine Einheiten") die Vereinigung von A und C, mit festgelegter Einheit nur die festgelegte, und auch nur, wenn sie eine von beiden ist.
-- Das gilt gleich für Flags, die du selbst trägst, und für solche, die du über eine Leitungsposition mitbringst.
-- **Kaskade:** Ein Recht, das du in einem **Bereich** hast, gilt für den Bereich und die Staffeln und Spezialkommandos darunter; ein Recht in der **Organisationsleitung** gilt für jede Einheit. Das gilt nicht nur beim Öffnen eines Eintrags, sondern auch in den **Listen** (Lager, Raffinerie, Einsätze, Operationen). Festgelegt: Die festgelegte Einheit muss in dieser Reichweite liegen.
+- **Staffel oder SK** – nur diese Einheit.
+- **Bereich** – der Bereich und seine Staffeln und Spezialkommandos.
+- **Organisationsleitung** – alle Einheiten.
+
+Bei „Alle meine Einheiten“ gelten diese Rechte in der Summe ihrer Reichweiten. Wählst du eine einzelne Einheit, gelten die einheitsgebundenen Rechte dort, wenn sie in deiner Reichweite liegt.
+
 - Das betrifft alle Flächen mit Logistiker- oder Einsatz-Manager-Rechten: Lager, Mindestbestände, Aufträge und Eintragungen, Raffinerie, Bedarf & Spenden, Ankauf, Materialbörse, Einsätze und Operationen.
 - **Einsätze ohne eigene Einheit** (Leitungs-Einsätze) verwalten als Einsatz-Manager nur Inhaber eines Einsatz-Manager-Rechts oder einer Leitungsposition in einer Organisationsleitungs- oder Bereichseinheit; Staffel-Einsatz-Manager nicht.
 - Ein Mitglied kann **bis zu zwei Staffeln** angehören (plus beliebig vielen SKs), und **jede** dieser Mitgliedschaften trägt ihre **eigenen** Logistiker-/Einsatz-Manager-Flags. Du kannst also in der einen Staffel Logistiker sein und in der anderen nicht — die Flags gelten je Staffel getrennt.
@@ -61,11 +63,11 @@ Logistiker und Einsatz-Manager sind **keine** Keycloak-Rollen, sondern **Flags p
 
 ## SK-Lead (Sonderfall)
 
-Ein Mitglied mit **Lead**-Flag auf einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass eine Leitungsposition beide Rechte in der eigenen Staffel mitbringt. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — auf der Mitgliederseite seines SK, die er über [Leitung](Leitung) → „Mitglieder verwalten“ erreicht. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
+Ein Mitglied mit dem **Rang SK-Leiter** in einem Spezialkommando ist in *diesem* SK automatisch **sowohl Logistiker als auch Einsatz-Manager** — analog dazu, dass eine Leitungsposition beide Rechte in der eigenen Staffel mitbringt. Der Lead hat außerdem das Recht, die **Mitglieder seines SK zu verwalten** (hinzufügen/entfernen, die Flags Logistiker/Einsatz-Manager setzen) — auf der Mitgliederseite seines SK, die er über [Leitung](Leitung) → „Mitglieder verwalten“ erreicht. Den **SK-Leiter-Rang selbst** vergibt die Bereichsleitung des zugehörigen Bereichs auf der Seite [Leitung](Leitung) — kein Selbst-Ernennen —, und er wirkt **nicht** auf andere SKs. Details: [Organisation](Organisation).
 
 ## Bereichsleitung & Organisationsleitung (kaskadierend)
 
-Über Staffeln und SKs liegen zwei weitere Ebenen: der **Bereich** (z. B. Profit, Sub-Radar) und die **Organisationsleitung (OL)** ganz oben. Ihre Zuständigkeit **kaskadiert** wie `OFFICER > Logistiker/Einsatz-Manager`:
+Über Staffeln und SKs liegen zwei weitere Ebenen: der **Bereich** (z. B. Profit, Sub-Radar) und die **Organisationsleitung (OL)** ganz oben. Ihre Zuständigkeit erstreckt sich auf die untergeordneten Einheiten:
 
 - **Bereichsleitung** (Bereichsleiter / -koordinator / -operator) hat **offiziersgleiche** Zuständigkeit über **alle Staffeln + SKs ihres Bereichs** und über die eigenen Bereichsdaten.
 - **Organisationsleitung (OL)** hat dieselbe Zuständigkeit über **alles**.
@@ -87,7 +89,7 @@ Mitgliedschaftsregeln: bis zu **zwei** Staffeln + beliebig viele SKs; SK-Leiter,
 - Die **Bankleitung** hat keine Offiziersreichweite durch die Bankrolle; ihre Rechte sind rein die der Bank.
 - Eine Reichweite gibt es nur, soweit sie reicht: Wer in Staffel A eine Leitungsposition hat und in Staffel B nur Mitglied ist, sieht und ändert auf Leitungs-Seiten (Leitung, Mitglieder-, Bank- und Auftragsverwaltung) nur Daten von A. Listen werden auf die Einheiten der Reichweite gefiltert, nicht nur Aktionen abgewiesen. Mit festgelegter Einheit zählt nur die festgelegte; sitzt du an einem Bereich oder in der Organisationsleitung, umfasst die Reichweite alle Staffeln und Spezialkommandos darunter.
 
-Bankmitarbeiter sind mindestens **KRT-Mitglied**, aber **nicht** automatisch Offizier — die Bank-Tore hängen ausschließlich an den Bank-Rollen, nie an „Offizier".
+Die Bankrolle verleiht Bankrechte. Eine Leitungsposition in einer Einheit hat ihre eigene Reichweite.
 
 ### Eigentümer-Ausnahme für persönliche Zeilen
 
@@ -113,11 +115,11 @@ Diese Führungsränge sind **keine** eigene Keycloak-Rolle: **Bereichsleitung** 
 
 ## Der Profit-Bereich steuert den Auftrags-Workflow
 
-Am [Warenauftrags](Warenauftraege)-Workflow nimmt der **Profit-Bereich** teil: der Bereich selbst und seine aktiven Staffeln und SKs, über die tatsächliche Mitgliedschaft oder eine Leitungsposition darüber. **Profit-Mitglieder sehen alle Aufträge.** Ändern darf, wer in der bearbeitenden Einheit Logistiker ist oder eine Leitungsposition hat; Logistiker und Leitung der auftraggebenden Einheit ändern ihre eigenen Aufträge in Grenzen (siehe [Eigene Aufträge des Auftraggebers](Warenauftraege#eigene-aufträge-des-auftraggebers)). Wer nicht zu Profit gehört, sieht die Aufträge seiner Einheiten, die, bei denen er Bearbeiter ist, und aUEC-Aufträge, an denen er als Geldhalter oder Zahlungsempfänger beteiligt ist. Reine Mitglieder legen keine Aufträge an. Geldvorgänge über die Kartellbank brauchen zusätzlich die Kontorechte und Freigaben der Bank. Details: [Warenaufträge → Wer darf was?](Warenauftraege#wer-darf-was).
+Zum Profit-Bereich gehören der Bereich selbst sowie seine aktiven Staffeln und SKs. Entscheidend ist deine tatsächliche Mitgliedschaft oder eine Leitungsposition darüber. Was du für einen [Warenauftrag](Warenauftraege) sehen und ändern darfst, steht in den [Auftragsrechten](#aufträge).
 
 ## Wartezustand für neue Accounts
 
-Eine **brandneue** Discord-Anmeldung (und jeder andere neue Account) landet zunächst im **Wartezustand „Freigabe ausstehend"** — **ganz ohne** Rollen und ohne Org-Einheit. Wer auf die Freigabe wartet, sieht genau das und nicht „Keine Rolle vergeben". Erst die Freigabe durch die Administration macht den Account aktiv; danach werden Rollen/Einheiten **manuell** vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Wie du beim ersten Zugang die Rolle KRT-Mitglied erhältst, steht unter [Erste Schritte zur Freigabe](Erste-Schritte#seite-freigabe-ausstehend).
 
 ## Matrix: Wer sieht/macht was?
 
@@ -126,61 +128,88 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Funktion | Mitglied | Logistiker | Einsatz-Mgr | Leitung |
 |---|:-:|:-:|:-:|:-:|
 | Organisationsweite (nicht-interne) Einsätze ansehen / beitreten | x | x | x | x |
-| Finanz-Eintrag eines Einsatzes anlegen | x⁷ | x⁷ | x⁸ | x⁸ |
+| Finanz-Eintrag eines Einsatzes anlegen | x³ | x³ | x⁴ | x⁴ |
 | Eigenen Einsatz anlegen & verwalten | x | x | x | x |
 | Fremde Einsätze der eigenen Org-Einheit verwalten | | | x | x |
 | Operationen ansehen | x | x | x | x |
 | Operation anlegen/bearbeiten, Auszahlung als „bezahlt" markieren | | | x | x |
 | Auszahlung „bezahlt" wieder zurücknehmen | | | | x |
-| Warenauftrag anlegen¹ | | x | | x |
-| Aufträge ansehen (Liste, Detail, Materialbedarf)² | x | x | x | x |
-| Eigene gestellte Aufträge ändern, abbrechen, wieder öffnen⁶ | | x | | x |
-| Warenauftrag bearbeiten (Status, Material/Items, Übergabe)¹ | | x | | x |
-| Staffel beteiligen, Material eintragen, Geld zusagen¹ | | x | | x |
-| Verantwortung umschreiben¹ | | x | | x |
 | Raffinerieauftrag ansehen | x | x | x | x |
 | Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | x | x | x | x |
 | Raffinerieaufträge der Org-Einheit / für andere verwalten | | x | | x |
-| Hangar / Lager ansehen | x | x | x | x |
-| Lager bearbeiten / ein- & ausbuchen | x³ | x | x³ | x |
+| Hangar ansehen | x | x | x | x |
 | Besitzer im Hangar-Tab „Org-Einheit" aufklappen | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | x | x | x | x |
-| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | x⁴ | | x |
-| SK-Mitglieder verwalten | | | | x⁵ |
+| Blueprint-Verfügbarkeit der Org-Einheit ansehen | | | | x¹ |
+| SK-Mitglieder verwalten | | | | x² |
 | Aktive Org-Einheit umschalten (bei mehreren Mitgliedschaften) | x | x | x | x |
-| Eigene [verbundene Anwendungen](Verbundene-Anwendungen) ansehen, trennen und ihre Änderungen zurücknehmen ⁹ | x | x | x | x |
-| Große Änderung einer eigenen Anwendung bestätigen oder verwerfen (Seite „Große Änderung bestätigen") ⁹ | x | x | x | x |
+| Eigene [verbundene Anwendungen](Verbundene-Anwendungen) ansehen, trennen und ihre Änderungen zurücknehmen ⁵ | x | x | x | x |
+| Große Änderung einer eigenen Anwendung bestätigen oder verwerfen (Seite „Große Änderung bestätigen") ⁵ | x | x | x | x |
 
-¹ Logistiker oder Leitung **der betroffenen Einheit**: beim Anlegen der auftraggebenden oder der bearbeitenden, sonst der bearbeitenden Einheit; beim Beteiligen, Eintragen und Zusagen auch der unterstützenden Staffel für sich selbst. Details: [Warenaufträge → Wer darf was?](Warenauftraege#wer-darf-was).
-² Mitglieder des **Profit-Bereichs** sehen alle Aufträge; andere nur die Aufträge ihrer Einheiten, als Bearbeiter oder als Geldhalter bzw. Zahlungsempfänger eines aUEC-Auftrags.
-³ Nur die **eigenen** bzw. der eigenen Org-Einheit zugeordneten Einträge (Owner-Scope). Der **Eigentümer** eines persönlichen Eintrags (Lagereintrag/Schiff/Raffinerieauftrag) darf ihn **immer** sehen/bearbeiten, unabhängig vom Org-Stempel.
-⁴ **SK-Leads** sehen die Übersicht für ihr SK (über das Lead-Flag, nicht über das reine Logistiker-Flag).
-⁵ **SK-Mitgliederverwaltung** steht dem **Lead dieses SK** zu — *nicht* einer Leitungsposition in einer anderen Einheit. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
+¹ Die Übersicht umfasst die beaufsichtigten Einheiten. Ein SK-Leiter sieht sein SK. Die globale Freigabe eines Mitglieds macht seine Baupläne auch dort sichtbar. [Blueprint-Verfügbarkeit](Blueprint-Verfuegbarkeit)
+² **SK-Mitgliederverwaltung** steht dem **Lead dieses SK** zu — *nicht* einer Leitungsposition in einer anderen Einheit. (Offiziere stehen hier nur stellvertretend für „Lead"; der Lead pflegt die Mitglieder auf [Leitung](Leitung) im Tab „Mitglieder“ seines SK.)
 
-⁶ **Auftraggeber-Recht:** Logistiker und Leitung der **auftraggebenden** Einheit — auch außerhalb von Profit — ändern Zeilen, Mindestqualität, Kommentar sowie Zielbetrag und Zahlungsempfänger eines aUEC-Auftrags, auch nach einer Teillieferung (nie unter das schon Hergestellte oder Gelieferte), und brechen den Auftrag ab oder öffnen ihn wieder. Nicht Status, Priorität oder Verantwortung.
+³ Nur ein Eintrag auf den **eigenen** Namen, und nur solange man am Einsatz angemeldet ist.
 
-⁷ Nur ein Eintrag auf den **eigenen** Namen, und nur solange man am Einsatz angemeldet ist.
+⁴ Für **jeden** Beteiligten, aber nur an Einsätzen der eigenen Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur *sehen* zu dürfen, genügt zum Buchen nicht — Buchen ist eine Verwaltungshandlung am Einsatz, kein Leserecht.
 
-⁸ Für **jeden** Beteiligten, aber nur an Einsätzen der eigenen Org-Einheit (bzw. als Besitzer oder Co-Manager des Einsatzes). Einen fremden Einsatz nur *sehen* zu dürfen, genügt zum Buchen nicht — Buchen ist eine Verwaltungshandlung am Einsatz, kein Leserecht.
-
-⁹ Nur im Browser mit deiner eigenen Anmeldung (**Persönlich → Verbundene Anwendungen**) — nicht über die verbundene Anwendung selbst.
+⁵ Nur im Browser mit deiner eigenen Anmeldung (**Persönlich → Verbundene Anwendungen**) — nicht über die verbundene Anwendung selbst.
 
 > **Bereichsleitung/OL** sind in der Matrix nicht als eigene Spalten geführt: sie verhalten sich wie **Offiziere** ihrer untergeordneten Einheiten (Bereich bzw. alles). Beispiel: ein Bereichsleiter verwaltet die Einsätze/das Lager/die Aufträge aller Staffeln seines Bereichs.
 
+### Aufträge
+
+Schreibberechtigt sind Logistiker oder Leitung der jeweiligen Einheit. Bereichs- und Organisationsleitung zählen in den Einheiten ihrer Reichweite. Bei der auftraggebenden Einheit gilt das auch außerhalb von Profit.
+
+| Aktion | Wer |
+|---|---|
+| [Auftrag anlegen](Warenauftraege#auftrag-anlegen) | Schreibberechtigte der auftraggebenden oder der bearbeitenden Seite |
+| [Liste, Detail und Materialbedarf ansehen](Warenauftraege#wer-aufträge-sieht-und-bearbeitet) | Profit-Mitglieder sehen alle Aufträge. Andere sehen Aufträge, an denen ihre Einheiten beteiligt sind oder waren, und solche, an denen sie als Bearbeiter, Geldhalter oder Zahlungsempfänger beteiligt sind. |
+| [Status, Priorität, Bearbeiten, Herstellung, Übergaben](Warenauftraege#auftrag-bearbeiten--detail) | Schreibberechtigte der bearbeitenden Einheit |
+| [Bearbeiter eintragen und entfernen, fremde Notizen ändern](Warenauftraege#bearbeiter-mit-notiz) | Schreibberechtigte der bearbeitenden Einheit |
+| [Sich selbst austragen, eigene Bearbeiter-Notiz pflegen](Warenauftraege#ich-bearbeite-und-bearbeiter-von-außerhalb-der-einheit) | jeder eingetragene Bearbeiter |
+| [Zeilen, Mindestqualität, Kommentar, aUEC-Ziel und Zahlungsempfänger als Auftraggeber ändern](Warenauftraege#eigene-aufträge-des-auftraggebers) | Schreibberechtigte der auftraggebenden Einheit |
+| [Auftrag abbrechen und wieder öffnen](Warenauftraege#eigene-aufträge-des-auftraggebers) | Schreibberechtigte beider Seiten |
+| [Verantwortung umschreiben](Warenauftraege#verantwortung-umschreiben) | Schreibberechtigte der bearbeitenden Einheit |
+| [Staffel beteiligen, Material eintragen, Geld zusagen](Warenauftraege#staffelunterstützung) | Schreibberechtigte der Staffel (für sich) und der bearbeitenden Einheit |
+| [Blaupausen-Abdeckung eines Item-Auftrags ansehen](Warenauftraege#reiter-hersteller-blaupausen-abdeckung-nur-item-auftrag) | Mitglieder der bearbeitenden Einheit und die Leitung darüber |
+| [Eigenes Geld bereitstellen](Warenauftraege#geld-bereitstellen) | alle, die den Auftrag sehen |
+| [Geld für andere erfassen, Geldhalter verknüpfen oder zusammenführen, Bankmittel verwenden](Warenauftraege#geld-bereitstellen) | Schreibberechtigte der bearbeitenden Einheit |
+| [Geld bewegen](Warenauftraege#geld-bewegen) | Schreibberechtigte beider Seiten; Geldhalter und Empfänger für ihr eigenes Geld |
+| [Geldvorgang korrigieren](Warenauftraege#korrekturen-und-bankprobleme) | Schreibberechtigte der bearbeitenden Einheit; Geldhalter für ihre eigenen Vorgänge |
+| [Bankanträge aus Aufträgen bestätigen](Kartellbank#anträge-aus-auec-aufträgen) | Bankpersonal |
+
+Nach einer Teillieferung kann die auftraggebende Einheit Mengen bis auf die bereits hergestellte oder gelieferte Menge senken. Für Geldvorgänge über die Kartellbank gelten zusätzlich deren Kontorechte und Freigaben. [Auftrag bearbeiten](Warenauftraege#eigene-aufträge-des-auftraggebers)
+
+### Lager
+
+| Aktion | Mitglied | Logistiker | Offizier |
+|---|:-:|:-:|:-:|
+| [Lager ansehen](Lager#zwei-reiter-und-eine-umschaltung) | x | x | x |
+| [Eigene / persönliche Einträge ein-, aus- & umbuchen (inkl. Persönlich ↔ Lager)](Lager#einträge-anlegen--ein---ausbuchen) | x | x | x |
+| [Einheit eigener persönlicher Einträge ändern](Lager#einheit-eines-persönlichen-eintrags-ändern) | x | x | x |
+| [Geteilten Eintrag in das Lager einer anderen Einheit des Inhabers verschieben](Lager#eintrag-in-ein-anderes-lager-verschieben) | | in beiden Einheiten | mit Reichweite in beiden Einheiten |
+| [Einträge als „gestohlen" markieren oder die Markierung aufheben](Lager#markierung-gestohlen) | eigene | x | x |
+| [Bestände der Org-Einheit verwalten](Lager#bearbeiten-je-eintrag) | | x | x |
+
+Logistikerrechte gelten je Einheit, Leitungsrechte in den beaufsichtigten Einheiten. Ein fester aktiver Kontext begrenzt die Arbeit auf diese Einheit. Unter „Alle meine Einheiten“ gelten deine Rechte in jeder betroffenen Einheit. Für einen eigenen persönlichen Eintrag gilt die [Eigentümer-Ausnahme](#eigentümer-ausnahme-für-persönliche-zeilen).
+
 ### Bank-Berechtigungen (eigene Logik)
 
-Die [Kartellbank](Kartellbank) hängt **nicht** an Org-Einheiten, sondern an den Bank-Rollen plus **Berechtigungs-Zeilen pro (Mitarbeiter, Konto)**:
+Im Arbeitsbereich des Bankpersonals geben [Kontorechte](Kartellbank#grants-konto-rechte) Bankmitarbeitern je Konto Lesezugriff und die ausdrücklich erlaubten Buchungsarten. Die Bankleitung hat Zugriff auf alle Konten.
 
-| Funktion | Mitglied | Bankmitarbeiter | Bankleitung |
-|---|:-:|:-:|:-:|
-| Bankbereich + Konten **mit Berechtigung** sehen | | x | x |
-| **Alle** Konten / Halter / Berechtigungen sehen | | | x |
-| Einzahlen / Auszahlen / Überweisen | | x (je Konto-Flag) | x |
-| Konten anlegen/schließen, Berechtigungen vergeben, Storno | | | x |
+| Funktion | Mitglied ohne Bankrolle | Bankmitarbeiter | Bankleitung |
+|----------|:------:|:---------------:|:-----------:|
+| [Bankbereich + Dashboard betreten, Konten **mit Grant** sehen](Kartellbank#im-bankbereich-menü) | ❌ | ✅ | ✅ |
+| [**Alle** Konten, Halter, Grants sehen](Kartellbank#im-bankbereich-menü) | ❌ | ❌ | ✅ |
+| [Einzahlen / Auszahlen / Transfer](Kartellbank#buchungen-und-hauptbuch) | ❌ | ✅ je Flag | ✅ |
+| [**Sonderkonto** anlegen (mit Vollzugriff darauf) + Haltermenü/Halter-Umbuchung nutzen](Kartellbank#kontoarten) | ❌ | ✅ | ✅ |
+| [Weitere Kontotypen anlegen, Konten umbenennen, schließen oder wiedereröffnen, Halterverzeichnis und Kontorechte verwalten](Kartellbank#konto-lebenszyklus) | ❌ | ❌ | ✅ |
+| [Storno einer Buchung](Kartellbank#buchungen-und-hauptbuch) | ❌ | ❌ | ✅ |
+| [Kontoauszug-PDF (gesehene Konten)](Kartellbank#pdf-auswertungen) | ❌ | ✅ | ✅ |
+| [3-Monats-Report über alle Konten](Kartellbank#pdf-auswertungen) | ❌ | ❌ | ✅ |
 
-Ohne Bankrolle sieht jedes Mitglied über die **Bank meiner Einheit** (Menü → *Staffel* → *Meine Einheit* → Reiter *Bank*) die Konten, die es sehen darf, schreibgeschützt mit Kontostand und Buchungshistorie (ohne Halter-Spalte), und kann **Anträge** stellen.
-
-**Einzahlungen für alle, Auszahlungen/Transfers sichtbasiert:** In der Bank meiner Einheit kann **jede angemeldete Person für jedes aktive Konto** eine **Einzahlung** beantragen — auch für nicht sichtbare Konten sowie für Sonder- und Kartellbankkonten, und ohne Genehmigungslimit. **Auszahlungen und Transfers** dagegen darf nur stellen, wer das (Quell-)Konto **sehen** darf; das erstreckt sich auf jedes Mitglied, dem ein Konto per Freigabe sichtbar gemacht wurde, und schließt Sonderkonten und das Kartellbank-Konto als **Quelle** aus. Jeder Antrag wird ohnehin erst durch einen **Bankmitarbeiter** gebucht. Die/der **Kontoverantwortliche** wird über Anträge auf dem eigenen Konto benachrichtigt — beim Anlegen wie bei der Entscheidung. Das **KRT-/Kartell-Konto** hat dabei eine Sonderregel: Auszahlungen/Transfers werden je nach Betrag freigegeben — bis zur ersten Schwelle durch einen **Bankmitarbeiter**, darüber durch die **Bankleitung**, über der zweiten Schwelle durch die **Organisationsleitung**; die Schwellen pflegt allein die Bankleitung. Bucht ein Bankmitarbeiter direkt über seiner Stufe, wird die Buchung automatisch als Freigabeantrag angelegt statt abgewiesen. Die **Organisationsleitung** ist als Kontoverantwortliche des KRT-Kontos von dieser Staffel **ausgenommen** und braucht für eigene Anträge keine Freigabe. Allgemein gilt: **wer für ein Konto verantwortlich ist** (Staffelleiter, SK-Leiter, Bereichsleiter, OL beim KRT-Konto), **unterliegt auf diesem Konto keinem Genehmigungslimit** — gebucht wird der Antrag aber weiterhin durch einen Bankmitarbeiter. Wer welches Konto sehen darf und wie die Freigaben funktionieren, steht in der [Kartellbank](Kartellbank).
+Auch Mitglieder ohne Bankrolle können über „Bank meiner Einheit“ [Konten mit Leserecht ansehen](Kartellbank#wer-welches-konto-sieht) und [Anträge stellen](Kartellbank#anträge-stellen). Die Kartellbank erklärt die [Genehmigungslimits](Kartellbank#genehmigungslimits-und-anträge-an-unsere-konten) und die [Freigabestufen für das KRT-Konto](Kartellbank#krt-konto-freigabe-in-drei-stufen).
 
 ### Datenschutz
 
@@ -200,7 +229,7 @@ Mehr: [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz).
 
 ## Default-Rolle
 
-Wer sich neu anmeldet, landet im Wartezustand (siehe oben). Ein Konto ohne passende Rolle wird abgewiesen („Keine Rolle vergeben"), bis dir die Administration eine Rolle vergibt. Sobald du Rolle und Org-Einheit hast, kannst du loslegen. Änderungen an Rollen und Einheiten greifen ohne Ab- und Anmelden — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf. Das gilt in beide Richtungen: **entzogene** Rollen und Rechte verschwinden ebenso von selbst wieder aus der Oberfläche. Wer nicht warten möchte, meldet sich einmal ab und wieder an: eine frische Anmeldung liest die Rechte immer neu, die Änderung greift dann sofort.
+Deine Anwendungsrollen gelten ab der nächsten Anfrage im Basetool. Die Weboberfläche aktualisiert sie beim nächsten Seitenaufruf oder einer Anfrage nach Ablauf des einminütigen Aktualisierungsintervalls. Das gilt auch beim Entzug einer Rolle. Für die Rolle bei der ersten Freigabe siehe [Erste Schritte zur Freigabe](Erste-Schritte#seite-freigabe-ausstehend).
 
 ## Ränge (Ranks)
 

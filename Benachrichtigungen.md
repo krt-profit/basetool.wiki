@@ -55,12 +55,52 @@ Empfänger werden über **Selektoren** bestimmt — z. B. „eine bestimmte Pers
 
 Diese Auslöser sind aktuell eingebaut:
 
+### Aufträge
+
 | Auslöser | Wer wird benachrichtigt? |
 |:--|:--|
-| **Neuer Auftrag für deine Einheit** | **Logistiker und Leitung** der auftraggebenden und der bearbeitenden Einheit — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenaufträge](Warenauftraege#benachrichtigungen-zum-auftrag). |
+| **Neuer Auftrag für deine Einheit** | **Logistiker und Leitung** der auftraggebenden und der bearbeitenden Einheit — ohne die Person, die den Auftrag erstellt hat. Siehe [Warenaufträge](Warenauftraege#auftrag-anlegen). |
 | **Auftrag vom Auftraggeber geändert** / **von der zuständigen Einheit geändert** | **Logistiker und Leitung** beider Seiten — ohne die Person, die geändert hat. Je Auftrag liegt davon höchstens eine ungelesene Meldung jeder Art in deinem Posteingang: Eine neue ersetzt die ältere ungelesene, gelesene bleiben stehen. Das gilt auch für Änderungen über eine [verbundene Anwendung](Verbundene-Anwendungen). |
+| **Auftragszuständigkeit übertragen** | Die auftraggebende, die bisherige und die neue bearbeitende Einheit — mit Auftragsnummer, Kontakt und alter und neuer Einheit, ohne die Person, die umgeschrieben hat. |
+| **Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht** / **wieder geöffnet** / **Zuständigkeit muss geklärt werden** | **Logistiker und Leitung** beider Seiten und die **Bearbeiter** des Auftrags — mit dem neuen Zustand. |
+| **Einem Auftrag zugewiesen** | Das **Mitglied**, das jemand als Bearbeiter eines Auftrags eingetragen hat. Wird die Zuweisung entfernt, verschwindet die Meldung. |
+| **Staffel-Unterstützung geändert** / **Materialzusagen und Beiträge geändert** / **Unterstützung oder Zusagen automatisch beendet** | Die betroffene **Staffel** und **Logistiker und Leitung** der bearbeitenden Einheit; zu Zusagen und Beiträgen eine Meldung je Änderung am Auftrag. Siehe [Staffelunterstützung](Warenauftraege#staffelunterstützung). |
+| **Geldzusage geändert** | Die zusagende **Einheit** und **Logistiker und Leitung** der bearbeitenden Einheit. |
+| **Gemeldete aUEC für deinen Auftragsbestand** / **Eine aUEC-Bewegung betrifft dich** | Nur die **Person**, die in einem [aUEC-Auftrag](Warenauftraege#auec-aufträge) als Geldhalter oder Zahlungsempfänger beteiligt ist. |
+
+Erstellt, ändert oder storniert eine [verbundene Anwendung](Verbundene-Anwendungen) einen Auftrag, bleiben die Empfänger gleich. Die Meldung nennt zusätzlich die Anwendung („über …“). Bei einer Stornierung erscheint auf der Auftragsseite selbst kein Hinweis auf die Anwendung.
+
+### Lager
+
+| Auslöser | Wer wird benachrichtigt? |
+|:--|:--|
+| **Lager-Umbuchung auf dich** | Das **Mitglied**, auf das jemand anderes Bestand umgebucht hat — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort (z. B. „12 SCU Quantanium (Q800) in Area18"). Eine Sammel-Umbuchung ergibt eine Meldung mit bis zu 20 angezeigten Posten, danach „…“. Siehe [Lager](Lager#der-umbuchen-dialog). |
+| **Lager-Umbuchung aus deinem Lager** | Das **Mitglied**, dessen Bestand **jemand anderes** (z. B. ein Logistiker) auf ein anderes Mitglied umgebucht hat — mit dem Namen der umbuchenden Person, dem neuen Besitzer und je Posten Menge, Material, Qualität und dem Ort, von dem umgebucht wurde. Buchst du selbst um, bekommst du keine Benachrichtigung. |
+| **Mindestbestand unterschritten** | Die **Logistiker und die Leitung** der Einheit, deren Mindestbestand im [Lager](Lager#mindestbestände) unterschritten wurde (nur diese Einheit, nicht die Ebenen darüber) — einmal, bis der Bestand sein Ziel wieder erreicht hat. Die Meldung führt zum Reiter „Mindestbestände". |
+| **Bestand von jemand anderem ausgebucht oder verkauft** | Der **Besitzer** des Bestands — mit Material, Menge, Qualität und Lagerort, eine Meldung pro Aktion. |
+| **Bestand von jemand anderem in ein anderes Lager verschoben** | Der **Inhaber** eines gemeinsamen Eintrags, den jemand anderes in das Lager einer anderen Einheit verschoben hat — mit beiden Einheiten, Material, Menge, Qualität und Lagerort. Siehe [Lager](Lager#eintrag-in-ein-anderes-lager-verschieben). |
+
+Beide Meldungen zum Inhaberwechsel öffnen „Mein Lager“. Ändert sich beim Umbuchen nur der Ort, die Einheit oder die Kennzeichnung persönlich/gemeinsam, entsteht keine Meldung zum Inhaberwechsel. Das Verschieben zwischen Einheitslagern hat einen eigenen Auslöser.
+
+### Kartellbank
+
+| Auslöser | Wer wird benachrichtigt? |
+|:--|:--|
 | **Bank-Buchungsantrag** angelegt | Die Bankleitung, die für das betroffene Konto berechtigten Bankmitarbeiter (über den Konto-Bezug, nicht über eine Einheit) **und** die/der **Kontoverantwortliche** des Kontos. Siehe [Kartellbank](Kartellbank). |
 | **Bankantrag bestätigt oder abgelehnt** | Der **Antragsteller** **und** die/der **Kontoverantwortliche** des Kontos. Bei einer Ablehnung wird der Grund in der Benachrichtigung angezeigt. Wer den Antrag selbst gestellt oder entschieden hat, wird nicht über die eigene Aktion benachrichtigt. |
+| **Bank-Buchungsantrag vom Antragsteller geändert** | Dieselben Empfänger wie beim Anlegen — Bankleitung, berechtigte Bankmitarbeiter und Kontoverantwortliche — ohne den Antragsteller. Die alte Benachrichtigung zu diesem Antrag wird dabei durch die neue mit dem geänderten Betrag ersetzt. Siehe [Kartellbank](Kartellbank). |
+| **Neu für ein Bankkonto verantwortlich** | Die Person, die neu **Kontoverantwortliche/r** geworden ist (z. B. durch eine neue Staffelleitung) — mit der Kontonummer und der Zahl der Anträge, die auf ihre Freigabe warten. Die Hinweise zu offenen Anträgen des Kontos wandern dabei zu ihr. Siehe [Kartellbank](Kartellbank). |
+| **Buchungsantrag freigegeben, bereit zur Bestätigung** | Die **Bankleitung**, die auf dem Konto **berechtigten Bankmitarbeiter** und der **Antragsteller** — ohne die Person, die freigegeben hat. Widerruf, Bestätigung, Ablehnung und Abbruch räumen die Meldung weg. |
+| **Bankberechtigung erteilt, geändert oder entzogen** | Der **Bankmitarbeiter**, dessen Berechtigung auf ein Konto sich ändert — mit den neuen Rechten. Eine neue Meldung ersetzt die alte zum selben Konto. |
+| **Auszahlung erhalten** | Das **Mitglied**, an das das Bankpersonal direkt ausgezahlt hat — mit Betrag, Gebühr und Konto. |
+| **aUEC zum Übernehmen** | Das **Mitglied**, auf dessen Halter das Bankpersonal aUEC übertragen hat. |
+| **Konto direkt belastet** | Die **Kontoverantwortlichen**, wenn das Bankpersonal ein Konto direkt belastet (Auszahlung, Überweisung) oder eine Buchung storniert. Einzahlungen melden nichts. |
+| **Halter deaktiviert, hält aber noch Geld** | Die **Bankleitung** — mit Halter und Betrag. Reaktivierung oder ein Guthaben von null räumen die Meldung weg. |
+
+### Weitere Auslöser
+
+| Auslöser | Wer wird benachrichtigt? |
+|:--|:--|
 | **Spende zugesagt** ([Bedarf & Spenden](Bedarf-und-Spenden)) | Die Leitung und die Logistiker der empfangenden Einheit — ohne den Spender. Verschwindet, sobald die Zusage erhalten, abgelehnt oder zurückgezogen ist |
 | **Spende erhalten** | Der **Spender** |
 | **Spende abgelehnt** | Der **Spender**, mit dem Ablehnungsgrund |
@@ -76,10 +116,6 @@ Diese Auslöser sind aktuell eingebaut:
 | **Löschantrag abgelehnt** | Das **Mitglied**, das ihn gestellt hat — mit dem Hinweis, wo es die Begründung findet. |
 | **Neue Anwendung verbunden** | Das **Mitglied**, mit dessen Konto sich eine neue Installation einer Anwendung (z. B. VerseKit) verbunden hat — mit dem Namen der Anwendung, damit dir eine Verbindung auffällt, die du nicht selbst hergestellt hast. Unter [Verbundene Anwendungen](Verbundene-Anwendungen) ist die neue Installation mit „Neu" markiert, bis du dort auf „Gesehen" klickst oder diese Benachrichtigung liest – das Öffnen der Seite allein reicht nicht. |
 | **Änderungen einer Anwendung zurückgenommen** | Jedes **Mitglied**, bei dem die Änderungen einer Anwendung zurückgenommen wurden — einmal je Lauf, mit dem Namen der Anwendung und der Zahl der zurückgesetzten Einträge. Siehe [Verbundene Anwendungen](Verbundene-Anwendungen#änderungen-zurücknehmen). |
-| **Lager-Umbuchung auf dich** | Das **Mitglied**, auf das jemand anderes Bestand umgebucht hat — mit dem Namen der umbuchenden Person und je Posten Menge, Material, Qualität und Ziel-Ort (z. B. „12 SCU Quantanium (Q800) in Area18"). Eine Sammel-Umbuchung ergibt **eine** Benachrichtigung mit allen Posten. Siehe [Lager](Lager#benachrichtigung-bei-umbuchungen). |
-| **Lager-Umbuchung aus deinem Lager** | Das **Mitglied**, dessen Bestand **jemand anderes** (z. B. ein Logistiker) auf ein anderes Mitglied umgebucht hat — mit dem Namen der umbuchenden Person, dem neuen Besitzer und je Posten Menge, Material, Qualität und dem Ort, von dem umgebucht wurde. Buchst du selbst um, bekommst du keine Benachrichtigung. |
-| **Bank-Buchungsantrag vom Antragsteller geändert** | Dieselben Empfänger wie beim Anlegen — Bankleitung, berechtigte Bankmitarbeiter und Kontoverantwortliche — ohne den Antragsteller. Die alte Benachrichtigung zu diesem Antrag wird dabei durch die neue mit dem geänderten Betrag ersetzt. Siehe [Kartellbank](Kartellbank). |
-| **Neu für ein Bankkonto verantwortlich** | Die Person, die neu **Kontoverantwortliche/r** geworden ist (z. B. durch eine neue Staffelleitung) — mit der Kontonummer und der Zahl der Anträge, die auf ihre Freigabe warten. Die Hinweise zu offenen Anträgen des Kontos wandern dabei zu ihr. Siehe [Kartellbank](Kartellbank). |
 | **Einsatz verschoben, abgesagt oder gelöscht** | Alle **Teilnehmer** des Einsatzes — ohne die Person, die es getan hat. Bei einer Verschiebung steht die alte und die neue Zeit dabei; es bleibt nur die jeweils letzte Änderung stehen. Siehe [Einsätze](Einsätze). |
 | **Erinnerung vor dem Einsatz** | Jeder **Teilnehmer**, 24 Stunden und eine Stunde vor dem Treffen — mit Zeit, Treffpunkt und der eigenen Funktion. Wird der Einsatz verschoben, beginnt die Erinnerung von vorn. |
 | **Einsatz gestartet, Check-in offen** | Alle **Teilnehmer, die noch nicht eingecheckt sind**; der eigene Check-in räumt die Meldung nur bei dir weg. Ein später Check-in verringert den Auszahlungsanteil. |
@@ -89,25 +125,10 @@ Diese Auslöser sind aktuell eingebaut:
 | **Verantwortung übertragen** | Das **Mitglied**, das Besitzer, Co-Manager, Partyleiter oder Verantwortlicher einer Einheit eines Einsatzes geworden ist. Siehe [Einsätze](Einsätze). |
 | **Auszahlung ausgezahlt** | Das **Mitglied**, dessen Operation-Auszahlung jemand als ausgezahlt markiert hat — mit Betrag, Spende und Gebühr. Nimmt die Person die Markierung zurück, verschwindet die Meldung. Siehe [Operationen](Operationen). |
 | **Operation abgeschlossen, Auszahlung fällig** | Die **Einsatzmanager und Offiziere** der Einheit, der die Operation gehört (ohne Einheit: alle Offiziere) — mit Gesamt- und offenem Betrag. Die Meldung verschwindet, sobald die letzte Auszahlung ausgezahlt ist. |
-| **Auftragszuständigkeit übertragen** | Die auftraggebende, die bisherige und die neue bearbeitende Einheit — mit Auftragsnummer, Kontakt und alter und neuer Einheit, ohne die Person, die umgeschrieben hat. |
-| **Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht** / **wieder geöffnet** / **Zuständigkeit muss geklärt werden** | **Logistiker und Leitung** beider Seiten und die **Bearbeiter** des Auftrags — mit dem neuen Zustand. |
-| **Einem Auftrag zugewiesen** | Das **Mitglied**, das jemand als Bearbeiter eines Auftrags eingetragen hat. Wird die Zuweisung entfernt, verschwindet die Meldung. |
-| **Staffel-Unterstützung geändert** / **Materialzusagen und Beiträge geändert** / **Unterstützung oder Zusagen automatisch beendet** | Die betroffene **Staffel** und **Logistiker und Leitung** der bearbeitenden Einheit; zu Zusagen und Beiträgen eine Meldung je Änderung am Auftrag. Siehe [Staffelunterstützung](Warenauftraege#staffelunterstützung). |
-| **Geldzusage geändert** | Die zusagende **Einheit** und **Logistiker und Leitung** der bearbeitenden Einheit. |
-| **Gemeldete aUEC für deinen Auftragsbestand** / **Eine aUEC-Bewegung betrifft dich** | Nur die **Person**, die in einem [aUEC-Auftrag](Warenauftraege#auec-aufträge) als Geldhalter oder Zahlungsempfänger beteiligt ist. |
-| **Mindestbestand unterschritten** | Die **Logistiker und die Leitung** der Einheit, deren Mindestbestand im [Lager](Lager#mindestbestände) unterschritten wurde (nur diese Einheit, nicht die Ebenen darüber) — einmal, bis der Bestand sein Ziel wieder erreicht hat. Die Meldung führt zum Reiter „Mindestbestände". |
 | **Raffinerieauftrag abholbereit** | Der **Besitzer** des Auftrags, sobald die Laufzeit abgelaufen ist — mit Raffinerie und Ausbeute. Wird die Laufzeit geändert, der Auftrag eingelagert oder storniert, verschwindet die Meldung. |
 | **Raffinerieauftrag von jemand anderem geändert** | Der **Besitzer**, wenn jemand anderes seinen Auftrag ändert, storniert oder einlagert, und das **Mitglied**, auf dessen Lager die Ausbeute gebucht wurde. |
 | **Angebot nicht mehr verfügbar** | Jedes **Mitglied, das Interesse angemeldet hat** — wenn der Anbieter das Angebot zurückzieht oder der Bestand dahinter aufgebraucht ist. Beim Anbieter verschwinden die Interesse-Meldungen. |
 | **Gesuch zurückgezogen** | Jedes **Mitglied, das „Ich kann liefern“ gemeldet hat**. |
-| **Bestand von jemand anderem ausgebucht oder verkauft** | Der **Besitzer** des Bestands — mit Material, Menge, Qualität und Lagerort, eine Meldung pro Aktion. |
-| **Bestand von jemand anderem in ein anderes Lager verschoben** | Der **Inhaber** eines gemeinsamen Eintrags, den jemand anderes in das Lager einer anderen Einheit verschoben hat — mit beiden Einheiten, Material, Menge, Qualität und Lagerort. Siehe [Lager](Lager#eintrag-in-ein-anderes-lager-verschieben). |
-| **Buchungsantrag freigegeben, bereit zur Bestätigung** | Die **Bankleitung**, die auf dem Konto **berechtigten Bankmitarbeiter** und der **Antragsteller** — ohne die Person, die freigegeben hat. Widerruf, Bestätigung, Ablehnung und Abbruch räumen die Meldung weg. |
-| **Bankberechtigung erteilt, geändert oder entzogen** | Der **Bankmitarbeiter**, dessen Berechtigung auf ein Konto sich ändert — mit den neuen Rechten. Eine neue Meldung ersetzt die alte zum selben Konto. |
-| **Auszahlung erhalten** | Das **Mitglied**, an das das Bankpersonal direkt ausgezahlt hat — mit Betrag, Gebühr und Konto. |
-| **aUEC zum Übernehmen** | Das **Mitglied**, auf dessen Halter das Bankpersonal aUEC übertragen hat. |
-| **Konto direkt belastet** | Die **Kontoverantwortlichen**, wenn das Bankpersonal ein Konto direkt belastet (Auszahlung, Überweisung) oder eine Buchung storniert. Einzahlungen melden nichts. |
-| **Halter deaktiviert, hält aber noch Geld** | Die **Bankleitung** — mit Halter und Betrag. Reaktivierung oder ein Guthaben von null räumen die Meldung weg. |
 | **Mitglied ausgeschieden** | Die **Leitung jeder Einheit**, zu der das Mitglied gehörte — bei einem Leitungsposten auch die Leitung des übergeordneten Bereichs. Mit Ausscheidungsgrund und dem Hinweis, ob ein Posten frei wird. |
 | **Dein Schiff wurde einem Einsatz zugeteilt** | Der **Besitzer** des Schiffs, wenn jemand anderes es einer Einheit zuteilt — mit Einsatz, Einheit und Start. Wird das Schiff wieder abgezogen, verschwindet die Meldung. |
 | **Schiff fällt aus einem geplanten Einsatz** | Die **Einsatzleitung** und der **Verantwortliche der Einheit**, wenn ein zugeteiltes Schiff gelöscht wird und der Einsatz noch nicht beendet ist, auch wenn das Konto des Besitzers gelöscht wird — mit Schiffstyp (nie dem Namen des Schiffs). |

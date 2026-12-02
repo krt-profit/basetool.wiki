@@ -66,12 +66,7 @@ Beispiel: 1.000.000 aUEC auf das Kartellkonto, 40 % Split, vier aktive Staffelko
 
 ## Berechtigungen
 
-Die Bank hängt an zwei eigenen Rollen plus feingranularen Konto-Rechten (Grants) — und ist **völlig unabhängig von der Org-Einheits-Mitgliedschaft**. Eine Staffel- oder SK-Mitgliedschaft qualifiziert oder disqualifiziert niemanden für die Bank; die aktive Org-Einheit und Org-Rollen haben **keinerlei** Einfluss auf Bank-Entscheidungen.
-
-- **Bankmitarbeiter** — darf den Bankbereich betreten und Konten sehen, für die er einen Grant besitzt.
-- **Bankleitung** — sieht und verwaltet **alle** Konten, Halter und Grants.
-
-Rollen-Hierarchie: Bankleitung > Bankmitarbeiter. Die Bankleitung darf alles, was ein Bankmitarbeiter darf.
+Für den Arbeitsbereich des Bankpersonals zählen Bankrolle und Kontorechte. Mitglieder finden ihre sichtbaren Konten und Anträge unter [Bank meiner Einheit](#bank-meiner-einheit--zugang-für-mitglieder-verantwortliche-und-leitungen).
 
 ### Grants (Konto-Rechte)
 
@@ -79,22 +74,9 @@ Feinrechte sind **app-verwaltete Grant-Zeilen**, keine Keycloak-Rollen: eine Zei
 
 ### Wer darf was?
 
-Spalten: **Member** = beliebige Org-Rolle ohne Bankrolle · **Bankmitarbeiter** (mit Grants) · **Bankleitung**.
-
-| Funktion | Member | Bankmitarbeiter | Bankleitung |
-|----------|:------:|:---------------:|:-----------:|
-| Bankbereich + Dashboard betreten, Konten **mit Grant** sehen | ❌ | ✅ | ✅ |
-| **Alle** Konten, Halter, Grants sehen | ❌ | ❌ | ✅ |
-| Einzahlen / Auszahlen / Transfer | ❌ | ✅ je Flag | ✅ |
-| **Sonderkonto** anlegen (mit Vollzugriff darauf) + Haltermenü/Halter-Umbuchung nutzen | ❌ | ✅ | ✅ |
-| Andere Kontotypen anlegen/umbenennen/schließen/wiedereröffnen, Halter-Registry, Grants verwalten | ❌ | ❌ | ✅ |
-| Storno einer Buchung | ❌ | ❌ | ✅ |
-| Kontoauszug-PDF (gesehene Konten) | ❌ | ✅ | ✅ |
-| 3-Monats-Report über alle Konten | ❌ | ❌ | ✅ |
+Die [Bank-Berechtigungen](Rollen-und-Berechtigungen#bank-berechtigungen-eigene-logik) zeigen, wer Konten sehen, buchen oder verwalten darf.
 
 Jede Bankänderung (Buchungen, Stornos, Konto-Lebenszyklus, **Wechsel des/der Kontoverantwortlichen**, Halter- und Grant-Änderungen, PDF-Exporte, Wipe-Reset) schreibt genau eine unveränderliche Audit-Zeile.
-
-Die maßgebliche Rechtematrix steht im Repo unter [ROLES_AND_PERMISSIONS.md](https://github.com/krt-profit/basetool/blob/main/ROLES_AND_PERMISSIONS.md). Bei Abweichungen zählt immer der Code.
 
 ## Im Bankbereich (Menü)
 
@@ -250,7 +232,7 @@ Die Freigaben durch **Bankleitung** bzw. **Organisationsleitung** erfolgen im Re
 
 ## Benachrichtigungen
 
-Die Bank meldet, wenn ein freigegebener Antrag bereit zur Bestätigung ist, wenn sich deine Bankberechtigung auf ein Konto ändert, wenn das Bankpersonal an dich auszahlt oder dir aUEC als Halter überträgt, wenn ein Konto, für das du verantwortlich bist, direkt belastet wird, und der Bankleitung, wenn ein deaktivierter Halter noch Geld hält. Jede Art kannst du unter Profil → Benachrichtigungen abbestellen (siehe [Benachrichtigungen](Benachrichtigungen)).
+Unter [Benachrichtigungen der Kartellbank](Benachrichtigungen#kartellbank) findest du die Auslöser und Empfänger für Anträge, Kontorechte und Buchungen.
 
 ## Live-Aktualisierung
 

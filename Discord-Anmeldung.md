@@ -15,24 +15,18 @@ Beides wird **direkt bei der Anmeldung** geprüft, und zwar **fail-closed**: Lä
 
 Discord-IDs, Tokens und Profildaten landen dabei **nie** im Log.
 
-**Abgelehnt — und jetzt?** Die Ablehnungsseite nennt eine **Referenz-ID**; gib sie an, wenn du dich deswegen an die Administration wendest. Die Prüfung gilt auch, wenn du eine **andere Anwendung** mit dem Basetool verbinden willst (etwa VerseKit oder den [Desktop-Extractor](Desktop-Extractor)): ohne Mitgliedschaft geht das nicht. Hast du die Rolle **„KRT-Mitglied"** gerade erst bekommen, melde dich einfach **noch einmal mit Discord** an — ein neuer Versuch startet im selben Browser frisch, du musst weder warten noch den Browser wechseln.
+**Abgelehnt — und jetzt?** Die Ablehnungsseite nennt eine **Referenz-ID**; gib sie an, wenn du dich deswegen an die Administration wendest. Die Prüfung gilt auch, wenn du eine **andere Anwendung** mit dem Basetool verbinden willst (etwa [VerseKit](Verbundene-Anwendungen)): ohne Mitgliedschaft geht das nicht. Hast du die Rolle **„KRT-Mitglied"** gerade erst bekommen, melde dich einfach **noch einmal mit Discord** an — ein neuer Versuch startet im selben Browser frisch, du musst weder warten noch den Browser wechseln.
 
 ## So meldest du dich mit Discord an
 
 - **Einstiegsseite und Seitenleiste (nicht angemeldet):** der Knopf **„Mit Discord anmelden"** (mit Discord-Logo), direkt neben dem normalen **„Anmelden"**.
-- **Keycloak-Anmeldeseite:** dort gibt es zusätzlich eine **„Discord"**-Schaltfläche. So ist der Discord-Login auch dort erreichbar, wo die normale Anmeldemaske erscheint — etwa beim Anmelden im [Desktop-Extractor](Desktop-Extractor) (Device-Grant).
+- **Keycloak-Anmeldeseite:** dort gibt es zusätzlich eine **„Discord"**-Schaltfläche. So ist der Discord-Login auch dort erreichbar, wo die normale Anmeldemaske erscheint — etwa bei der Freigabe einer [verbundenen Anwendung](Verbundene-Anwendungen) per Gerätecode.
 
 Beim **ersten Mal** zeigt Discord einen Zustimmungs-Bildschirm; danach wird er übersprungen.
 
 ## Neu über Discord = Freigabe nötig (Wartezustand)
 
-Eine **brandneue** Discord-Anmeldung (also ein Account, den es im Basetool noch nicht gibt) landet zunächst in einem **Wartezustand ganz ohne Rechte**. Du siehst eine Seite **„Freigabe ausstehend"** („Dein Account wurde erstellt und wartet auf die Freigabe durch einen Administrator."); die Freigabe erfolgt von Hand und kann 1 bis 2 Tage dauern.
-
-- Die Administration **gibt dich frei** oder **lehnt dich ab**. Über die Entscheidung bekommst du eine **E-Mail** an die Adresse, die aus Discord in dein Konto übernommen wurde — bei einer Ablehnung mit Begründung, sofern eine angegeben wurde.
-- Nach der **Freigabe** ist dein Account aktiv, und die Warteseite bringt dich von selbst hinein — ein erneutes Ab- und Anmelden ist dafür **nicht** nötig. **Rollen und Org-Einheiten werden danach von Hand vergeben** — die Freigabe selbst schaltet noch keine Rolle frei (siehe [Rollen & Berechtigungen](Rollen-und-Berechtigungen)); bis das geschehen ist, zeigt die Seite **„Keine Rolle vergeben"** und das Tool bleibt gesperrt. Auch diese Rollen greifen ohne dein Zutun — je nach Art innerhalb weniger Minuten, spätestens nach rund fünf, nachdem sie vergeben wurden. Ab- und wieder anmelden geht schneller, ist aber nicht nötig.
-- Wirst du **abgelehnt**, sagt dir dieselbe Seite das jetzt auch: Statt der Wartemeldung zeigt sie, dass deine Registrierung abgelehnt wurde und **keine automatische Freischaltung** mehr erfolgt. Eine Ablehnung hebt sich nicht von selbst auf — hältst du sie für einen Irrtum, wende dich an einen Administrator im DAS-KARTELL-Discord — am besten bald: Abgelehnte Registrierungen werden **90 Tage** nach der Ablehnung vollständig gelöscht. Läuft die Ablehnung ein, während die Seite offen ist, wechselt der Text dort von selbst.
-
-> **Auch normale Neu-Accounts durchlaufen die Freigabe.** Als Absicherung gegen eine Fehlkonfiguration durchläuft **jeder** neu angelegte Account diese Freigabe — egal ob er über Discord oder über Benutzername/Passwort entstanden ist. **Bestehende** Accounts bleiben unverändert aktiv.
+Nach der Neuanmeldung siehst du „Freigabe ausstehend“. Was die Statusmeldungen bedeuten und wie es weitergeht, steht unter [Erste Schritte zur Freigabe](Erste-Schritte#seite-freigabe-ausstehend).
 
 ## Schon ein Konto? Doppelte Registrierung wird abgewiesen
 

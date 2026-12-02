@@ -1,12 +1,12 @@
 # Blueprint-Verfügbarkeit
 
-Eine **Führungs-Übersicht**: welche Crafting-Baupläne sind innerhalb deiner beaufsichtigten Org-Einheiten verfügbar, und **wer** hat sie? Gedacht für die Planung („Wer kann das bauen?"), nicht als persönliche Liste — die führst du unter [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints). In der Sidebar liegt der Eintrag **„Blueprint-Verfügbarkeit"** in der Gruppe *Flotte & Logistik* — nur für die Rollen, die die Seite öffnen dürfen (siehe unten).
+Eine **Führungs-Übersicht**: welche Crafting-Baupläne sind innerhalb deiner beaufsichtigten Org-Einheiten verfügbar, und **wer** hat sie? Gedacht für die Planung („Wer kann das bauen?"), nicht als persönliche Liste — die führst du unter [Persönliches Inventar → Blueprints](Persoenliches-Inventar#blueprints). Du findest die Übersicht unter **Logistik → Aufträge → Blueprint-Verfügbarkeit**.
 
 ## So liest du die Übersicht
 
 - **Tabelle** — eine Zeile je Produkt mit den Spalten **Blueprint**, **Anzahl** (bei wie vielen Mitgliedern deiner Org-Einheit(en) der Bauplan vorhanden ist) und **Kann craften**. Wie *oft* jemand ihn besitzt, ist bewusst nebensächlich — es geht um die reine Verfügbarkeit. Varianten einer Familie (Basis-Item plus kosmetische Varianten) stehen auf **einer** Zeile; der Zähler gilt für die ganze Familie. Die Zahl neben dem Seitentitel nennt, wie viele Baupläne die Liste insgesamt umfasst.
 - **Kann craften** — hier stehen die ersten **vier Besitzer** als Chips direkt in der Zeile; sie werden nachgeladen, sobald die Zeile ins Bild scrollt („Besitzer werden geladen..."). Hat ein Bauplan mehr Besitzer, klappt der Chip **„+ n weitere"** die Zeile auf und zeigt die übrigen; **„Weniger anzeigen"** klappt sie wieder zu. Angezeigt wird **nur der Anzeigename** — niemals E-Mail oder Account-Kürzel. Den früheren Knopf „Details" gibt es nicht mehr.
-- **Suche** — das Feld über der Tabelle (Platzhalter „Blueprint oder Person suchen …") findet Baupläne nach Produktnamen **und nach Personen**: Gibst du einen Namen ein, bleiben die Baupläne stehen, die diese Person besitzt. Gesucht wird dabei nur unter den Besitzern, die die Übersicht ohnehin zählt — niemand außerhalb deiner Einheiten. Die Suche läuft **serverseitig** und greift **vor** der Seitenaufteilung, durchsucht also den **gesamten** Bestand, nicht nur die gerade sichtbare Seite. Die Trefferzahl und die Seitenzahl beziehen sich danach auf die gefilterte Liste; gibt es keinen Treffer, steht „Keine Treffer" mit „Keine Treffer für diese Suche." da. Bei aktivierter Suche bleibt der Suchbegriff beim Blättern und beim Wechsel der Seitengröße erhalten. Die Liste ist seitenweise mit wählbarer Seitengröße (10 / 50 / 100); das Ergebnis aktualisiert sich beim Suchen und Blättern an Ort und Stelle, ohne die Seite neu zu laden.
+- **Suche** — das Feld über der Tabelle (Platzhalter „Blueprint oder Person suchen …") findet Baupläne nach Produktnamen **und nach Personen**: Gibst du einen Namen ein, bleiben die Baupläne stehen, die diese Person besitzt. Gesucht wird dabei nur unter den Besitzern, die die Übersicht ohnehin zählt — einschließlich der Personen, die ihre Baupläne für alle Einheiten freigegeben haben. Die Suche läuft **serverseitig** und greift **vor** der Seitenaufteilung, durchsucht also den **gesamten** Bestand, nicht nur die gerade sichtbare Seite. Die Trefferzahl und die Seitenzahl beziehen sich danach auf die gefilterte Liste; gibt es keinen Treffer, steht „Keine Treffer" mit „Keine Treffer für diese Suche." da. Bei aktivierter Suche bleibt der Suchbegriff beim Blättern und beim Wechsel der Seitengröße erhalten. Die Liste ist seitenweise mit wählbarer Seitengröße (10 / 50 / 100); das Ergebnis aktualisiert sich beim Suchen und Blättern an Ort und Stelle, ohne die Seite neu zu laden.
 
 ## Wer sieht die Seite?
 
@@ -14,7 +14,7 @@ Der Reiter **Blueprint-Verfügbarkeit** (Menü → *Logistik* → *Aufträge*) e
 
 | Rolle | Sichtbarkeit |
 |:------|:-------------|
-| **Offizier** (OFFICER) | nur die **eigene Staffel** |
+| **Leitungsrang in einer Staffel** | die **eigene Staffel** |
 | **SK-Lead** | die eigene(n) **SK** (als **SK-Lead** ihres SK, **nicht** über das reine Logistiker-Recht) — nicht automatisch die eigene Staffel |
 | **Bereichsleitung / OL** | offiziersgleich über alle Staffeln/SKs ihres Bereichs bzw. (OL) über alles |
 | Logistiker, Einsatz-Manager, KRT-Mitglied | **kein** Zugriff — die Seite ist ausgeblendet, ein Direktaufruf wird blockiert |

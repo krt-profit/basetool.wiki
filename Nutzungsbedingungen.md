@@ -1,41 +1,27 @@
 # Nutzungsbedingungen
 
-Die [Nutzungsbedingungen](https://profit-base.online/terms) regeln, wofür du das Basetool nutzen darfst und was dabei gilt. Du kannst sie jederzeit lesen, auch ohne Anmeldung. Nutzen kannst du das Basetool – im Browser, mit dem [SC Extractor](Desktop-Extractor) oder über eine [verbundene Anwendung](Verbundene-Anwendungen) – erst, wenn du der **aktuellen Fassung** zugestimmt hast. Wie die Zustimmung abläuft, steht unter [Erste Schritte](Erste-Schritte#nutzungsbedingungen-bestätigen).
+Die Fassung vom **1. Dezember 2026** stellt in den Abschnitten 1.2 und 3.1 die geltende Zugangsregel klar. Das Basetool ist für zugelassene volljährige Mitglieder der Organisation bestimmt. Gastkonten gibt es nicht. Abschnitt 4.2 erklärt, welche Daten eine verbundene Anwendung sehen oder ändern darf und welche Änderungen du zurücknehmen kannst. Sobald diese Fassung im Basetool ausgeliefert ist, fragt es dich erneut nach deiner Zustimmung. Den jeweils verbindlichen [Wortlaut der Nutzungsbedingungen](https://profit-base.online/terms) kannst du auch ohne Anmeldung lesen.
 
-> Maßgeblich ist immer der Text unter <https://profit-base.online/terms>. Diese Seite erklärt ihn nur.
+## Welche Daten eine Anwendung erhält (Abschnitt 4.2.2)
 
-## Was sich am 28.09.2026 geändert hat
+Eine Anwendung wie VerseKit braucht die Freigabe des Betreibers für die jeweilige Funktion und deine Zustimmung beim Verbinden. Bei jeder Anfrage prüft das Basetool außerdem, ob du die betreffende Aktion mit deinem Konto ausführen darfst. Die Weboberfläche im Browser und die [installierte Web-App](Web-App-installieren) gehören zum Basetool selbst. Welche externen Programme für welche Funktionen zugelassen sind, steht in der [öffentlichen Freigabeliste](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md).
 
-Mit dem Start der [Verbundenen Anwendungen](Verbundene-Anwendungen) ändern sich die Nutzungsbedingungen einmal – in der **Einleitung**, in **Abschnitt 4** („Pflichten der Nutzer") und in **Abschnitt 12** („Änderungen der Nutzungsbedingungen"):
+Die Anwendung kann zum Beispiel deine Blueprints abgleichen oder deinen Lagerbestand aktualisieren. Mit passenden Rechten kann sie auch gemeinsame Daten abrufen oder bearbeiten. Beispiele sind das Lager und der Bedarf deiner Einheit, Empfänger einer Raffinerieausbeute, Vorgänge der Kartellbank und Aufträge. Je nach Funktion können dabei auch **Namen, Kennungen und Freitexte anderer Mitglieder** sichtbar sein.
 
-- **Was ein zugelassenes Programm ist, steht jetzt drin.** Schon bisher durftest du auf die Schnittstellen des Basetool nur mit Programmen zugreifen, die der Betreiber freigegeben hat. Neu: Die Weboberfläche und die Android-App gehören zum Basetool selbst und brauchen keine Freigabe. Jedes andere Programm ist freigegeben, wenn es mit seinen Berechtigungen in der öffentlichen [Liste der zugelassenen Anwendungen](https://github.com/krt-profit/basetool/blob/main/docs/legal/approved-clients.md) steht. Der erste Eintrag dort ist der SC Extractor ab Version 2.10.0 – er ist ein eigenes Programm, auch wenn er vom Basetool selbst kommt. Für dich ändert sich dadurch nichts.
-- **Ein Satz fällt weg.** Bisher hieß es, der Betreiber könne fremde Software nicht beurteilen und unterstütze ihren Einsatz nicht. Das passt nicht mehr, seit Programme anderer Anbieter zugelassen werden können.
-- **Neu ist ein Absatz, was eine verbundene Anwendung darf:**
-  - nur das, was für sie zugelassen ist **und** dem du beim Verbinden zugestimmt hast;
-  - nur deine eigenen Daten lesen und ändern – etwa deine Blueprints, dein persönliches Lager und deine Schiffe; Angaben zu deinen Einheiten bekommt sie nur anonymisiert, ohne Namen und Freitexte;
-  - du kannst sie jederzeit unter **Verbundene Anwendungen** trennen, ganz oder für ein einzelnes Gerät; das wirkt ab ihrer nächsten Anfrage;
-  - ihre Änderungen werden 90 Tage lang aufgezeichnet, und du kannst sie in dieser Zeit zurücknehmen – außer Materialbörse-Angeboten, die durch eine Ausbuchung gekürzt oder entfernt wurden, und der Zuordnung gelöschter Schiffe zu Einsatz-Einheiten; große Löschungen wirken erst, wenn du sie im Browser bestätigst;
-  - für das Programm selbst und für das, was es auf deinem Gerät mit den Daten macht, ist sein Anbieter verantwortlich; dort gilt seine Datenschutzerklärung. Die Zulassung ist keine Garantie, dass das Programm fehlerfrei oder sicher ist, und zu Programmen anderer Anbieter bekommst du Hilfe beim Anbieter, nicht beim Basetool.
-- **Einleitung: Die Bedingungen gelten, wenn du zugestimmt hast.** Bisher hieß es, wer das Basetool aufruft, erkenne die Bedingungen damit an. Jetzt steht drin, was ohnehin so funktioniert: Sie gelten für jeden, der ihnen zugestimmt hat, und ohne Zustimmung lässt sich das Basetool nicht nutzen.
-- **Abschnitt 12: Änderungen gelten erst nach deiner Zustimmung.** Bisher hieß es, wer das Basetool nach einer Änderung weiter nutzt, stimme ihr damit zu. Jetzt steht drin, was ohnehin so funktioniert: Geänderte Bedingungen gelten für dich erst, wenn du ihnen zugestimmt hast – bis dahin kannst du das Basetool nicht nutzen.
+Im Profil kannst du **„Meinen Namen nicht an verbundene Anwendungen weitergeben“** einschalten. Das wirkt ab der nächsten Anfrage, etwa bei geteilten Lagerposten, auswählbaren Empfängern einer Raffinerieausbeute, Gegenparteien und Antragstellern der Kartellbank sowie bei Bearbeitern von Aufträgen. Namen, die jemand in einen Kommentar oder ein anderes Freitextfeld geschrieben hat, werden dadurch nicht entfernt. [Was der Schalter in den einzelnen Ansichten bewirkt](Verbundene-Anwendungen#deinen-namen-zurückhalten).
 
-**Unverändert bleibt:** Programme, die nicht zugelassen sind, darfst du gegen das Basetool weder einsetzen noch entwickeln oder weitergeben – auch nicht mit deinen eigenen Zugangsdaten.
+## Welche Änderungen du zurücknehmen kannst (Abschnitt 4.2.4)
 
-Gleichzeitig hat die [Datenschutzerklärung](https://profit-base.online/privacy) einen Abschnitt **„Verbundene Anwendungen"** bekommen: welche Daten eine Anwendung erhält, was das Basetool zu deinen Verbindungen speichert und wie lange, und wie du trennst und zurücknimmst (siehe auch [Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)). Der Datenschutzerklärung stimmst du nicht zu; sie informiert dich.
+Unter **Persönlich → Verbundene Anwendungen** kannst du unterstützte Änderungen eines Programms innerhalb von **90 Tagen** zurücknehmen. Das Änderungsprotokoll umfasst Blueprints, Lagerbestände, Schiffe und Leihschiffe sowie Raffinerieaufträge. Die Rücknahme prüft die betroffenen Einträge und bei Raffinerieaufträgen die einzelnen Abschnitte. Spätere Änderungen werden berücksichtigt. Gekürzte oder entfernte Materialbörse-Angebote und die Zuordnung gelöschter Schiffe zu Einsatz-Einheiten lassen sich dabei nicht wiederherstellen. Umfangreiche Löschungen, für die das Basetool eine Bestätigung verlangt, prüfst du zuerst im Browser.
+
+**Bankanträge, Waren- und aUEC-Aufträge sowie die Wahl deines Heimatstandorts** liegen außerhalb dieser Rücknahme. Einen offenen Bankantrag kannst du stornieren. Einen stornierten aUEC-Auftrag öffnest du im Basetool wieder und kannst dort auch Zielbetrag oder Kommentar berichtigen. Du kannst eine ganze Anwendung oder eine einzelne Installation trennen. Die Trennung wirkt ab der nächsten Anfrage. [Details zur Rücknahme](Verbundene-Anwendungen#änderungen-zurücknehmen) · [Anwendung trennen](Verbundene-Anwendungen#trennen).
 
 ## Einmal neu zustimmen
 
-Weil sich der Text geändert hat, fragt dich das Basetool **einmal** erneut – danach erst wieder, wenn sich der Text das nächste Mal ändert.
+Nach der Auslieferung zeigt dir das Basetool die neue Fassung im Browser oder in der installierten Web-App. Mit **„Ich stimme zu“** bestätigst du sie für dein Konto. Bis dahin pausieren auch deine verbundenen Anwendungen. Eine abgelehnte Übertragung kannst du nach der Zustimmung erneut starten. **„Ablehnen und abmelden“** beendet deine Sitzung. Du kannst später zurückkommen und zustimmen. [So läuft die Zustimmung ab](Erste-Schritte#nutzungsbedingungen-bestätigen).
 
-- **Im Browser** erscheint beim nächsten Öffnen die Zustimmungsseite. Hattest du das Basetool gerade offen, wechselt der Tab von selbst dorthin.
-- **Der SC Extractor und jede verbundene Anwendung pausieren**, bis du zugestimmt hast: Jede Anfrage wird mit „Nutzungsbedingungen nicht bestätigt" abgelehnt. Stimme einmal im Browser zu und sende danach erneut – was noch auf deinem PC liegt, geht nicht verloren.
-- **„Ablehnen und abmelden"** meldet dich ab. Gelöscht wird dabei nichts; du kannst dich später wieder anmelden und zustimmen.
+Das Basetool hält fest, welcher Fassung du wann zugestimmt hast. Eine Änderung der Freigabeliste oder der [Datenschutzerklärung](https://profit-base.online/privacy) allein löst keine neue Zustimmung zu den Nutzungsbedingungen aus. Zusätzliche Berechtigungen einer Anwendung erteilst du beim Verbinden.
 
-## Was keine neue Zustimmung braucht
+## Rückblick auf den 28. September 2026
 
-- **Änderungen an der Liste der zugelassenen Anwendungen** – ein neues Programm, geänderte Berechtigungen oder ein Widerruf. Die Liste gehört nicht zum Text, dem du zustimmst. Ein neu zugelassenes Programm bekommt trotzdem nichts ohne dich: An dein Konto kommt es erst, wenn du es selbst verbindest und seinen Berechtigungen zustimmst.
-- **Änderungen an der Datenschutzerklärung.** Sie informiert dich, du stimmst ihr nicht zu.
-
-## Warum überhaupt zustimmen?
-
-Das Basetool speichert, wer welcher Fassung wann zugestimmt hat. Nur so lässt sich später zeigen, welche Regeln für wen galten.
+Mit dem Start der verbundenen Anwendungen wurden die öffentliche Freigabeliste, die Zustimmung beim Verbinden und das Trennen einzelner Installationen in die Bedingungen aufgenommen. Die Einleitung und Abschnitt 12 stellten klar, dass eine geänderte Fassung erst mit deiner Zustimmung für dich gilt.

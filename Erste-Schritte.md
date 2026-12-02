@@ -5,7 +5,7 @@
 Die App hat kein eigenes Passwort-Login. Klick auf der Einstiegsseite oder in der Sidebar auf **„Anmelden"** — du landest auf der Keycloak-Anmeldeseite im KRT-Look und meldest dich dort mit deinem persönlichen Account an. Danach wirst du zurück auf die App geleitet.
 
 - **Erste Anmeldung?** Falls dein Account noch nicht in Keycloak liegt, wende dich an die Administration.
-- **Freigabe nötig:** Neu angelegte Accounts durchlaufen eine einmalige **Freigabe** durch die Administration und sehen bis dahin die Seite „Freigabe ausstehend". Das betrifft auch [Discord-Anmeldungen](Discord-Anmeldung); bestehende Accounts bleiben aktiv.
+- Für ein neues Konto gilt die [Erstfreigabe](#seite-freigabe-ausstehend).
 - **„Angemeldet bleiben" ist nicht vorausgewählt:** Wer länger angemeldet bleiben möchte, setzt den Haken auf der Anmeldeseite selbst — auf gemeinsam genutzten Rechnern besser nicht. Dein **Passwortmanager** erkennt die Anmeldeseite und kann Benutzername und Passwort ausfüllen und speichern.
 - **Session abgelaufen?** Die App versucht einen stillen Re-Login (`prompt=none`). Wenn das fehlschlägt, siehst du wieder den Login-Screen — einfach erneut anmelden.
 - **Höchstens zehn Sitzungen gleichzeitig:** Pro Account darfst du auf bis zu zehn Geräten bzw. Browsern parallel angemeldet sein (z. B. Desktop, Handy und Tablet). Meldest du dich ein elftes Mal an, wird deine **älteste** Sitzung verdrängt — die neue Anmeldung wird also nie abgewiesen.
@@ -17,15 +17,18 @@ Zusätzlich zum Passwort-Login kannst du dich **mit Discord** anmelden — aber 
 
 ## Seite „Freigabe ausstehend"
 
-Wurde dein Account neu angelegt und ist noch nicht freigeschaltet, landest du nach dem Anmelden auf der Seite **„Freigabe ausstehend"**. Sie erklärt, dass dein Account erstellt wurde und auf die Freigabe durch einen Administrator wartet; die Freigabe erfolgt von Hand und kann **1 bis 2 Tage** dauern. Die **einzige Aktion** dort ist **„Abmelden"**. Bis zur Freigabe hast du keinerlei Rechte und siehst nichts anderes. **Ab- und wieder anmelden musst du dich nicht**: Sobald du freigeschaltet bist, leitet die Seite von selbst ins Tool weiter — spätestens ein paar Sekunden später. Auch wenn du die Seite zwischenzeitlich geschlossen hast, kommst du beim nächsten Aufruf direkt hinein. Über die Entscheidung bekommst du außerdem eine **E-Mail** an die Adresse in deinem Konto — du kannst aber auch einfach später wieder vorbeischauen. Musst du dich dabei neu anmelden und hast dich mit Discord registriert, nimm **„Mit Discord anmelden"** bzw. den Discord-Button auf der Anmeldeseite, **nicht** Benutzername und Passwort: Ein über Discord angelegtes Konto hat kein Passwort.
+Jedes neu angelegte Konto wartet bei der ersten Anmeldung auf die manuelle Freigabe. Das gilt auch bei [Discord-Anmeldung](Discord-Anmeldung). Bestehende, bereits freigegebene Konten bleiben aktiv.
 
-Wurde deine Registrierung dagegen **abgelehnt**, zeigt dieselbe Seite das jetzt auch so an: **„Registrierung abgelehnt"**, mit dem Hinweis, dass keine automatische Freischaltung erfolgt. Sie wartet also nicht länger auf eine Entscheidung, die bereits gefallen ist. Eine Ablehnung wird nicht von selbst rückgängig — hältst du sie für einen Irrtum, wende dich an einen Administrator im DAS-KARTELL-Discord.
+- **„Freigabe ausstehend“** bedeutet, dass die Entscheidung noch offen ist. Das kann ein bis zwei Tage dauern. Bis dahin hast du keine Rolle und keine Org-Einheit. Auf der Warteseite kannst du dich abmelden oder sie schließen. Bleibt sie offen, zeigt sie die Entscheidung nach wenigen Sekunden automatisch an.
+- **Freigegeben:** Du kommst automatisch oder beim nächsten Besuch ins Basetool und erhältst die Rolle **KRT-Mitglied**. Weitere Rollen und Mitgliedschaften in Einheiten kommen gesondert hinzu. Bei einer erneuten Anmeldung mit einem über Discord angelegten Konto verwendest du den Discord-Button. Das Konto hat kein eigenes Passwort.
+- **„Registrierung abgelehnt“:** Es erfolgt keine automatische Freischaltung. Vermutest du einen Irrtum, wende dich an die Administration im DAS-KARTELL-Discord. Abgelehnte Registrierungen werden 90 Tage nach der Ablehnung vollständig gelöscht.
+- **„Keine Rolle vergeben“:** Deinem Konto fehlt eine Anwendungsrolle. Wende dich an die Administration im DAS-KARTELL-Discord.
 
-Ein dritter Fall: Ist dein Zugang zwar freigegeben, dir aber noch **keine Rolle** zugewiesen, zeigt die Seite **„Keine Rolle vergeben"**. Ohne Rolle bleibt das Tool gesperrt, und erneutes Anmelden hilft nicht weiter — die Rolle vergibt die Administration, wende dich also an einen Administrator im DAS-KARTELL-Discord.
+Über die Entscheidung bekommst du eine E-Mail an die Adresse in deinem Konto, bei einer Discord-Registrierung an die von Discord übernommene Adresse. Eine Ablehnung enthält die Begründung, sofern eine angegeben wurde. Prüfe bei Bedarf den Spam-Ordner.
 
 ## Nutzungsbedingungen bestätigen
 
-Beim ersten Öffnen des Basetool wirst du gebeten, die [Nutzungsbedingungen](https://profit-base.online/terms) zu bestätigen. Ohne Zustimmung ist keine Nutzung möglich — das gilt auch für die Übertragung aus dem [Desktop-Extractor](Desktop-Extractor).
+Beim ersten Öffnen des Basetool wirst du gebeten, die [Nutzungsbedingungen](https://profit-base.online/terms) zu bestätigen. Ohne Zustimmung ist keine Nutzung möglich — das gilt auch für [verbundene Anwendungen](Verbundene-Anwendungen) wie VerseKit.
 
 Auf der Seite steht der vollständige Text in einem scrollbaren Feld, darunter zwei Knöpfe:
 
@@ -34,7 +37,7 @@ Auf der Seite steht der vollständige Text in einem scrollbaren Feld, darunter z
 
 Erreichbar bleiben in jedem Fall die Nutzungsbedingungen selbst, die Datenschutzerklärung, das Impressum und die Open-Source-Lizenzen. Niemand soll etwas bestätigen müssen, das er nicht vorher lesen kann. Von diesen Seiten leitet dich das Tool nicht weg; Seitenleiste und Navigation zeigen dort bis zur Zustimmung nur ihre Grundansicht.
 
-**Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet der Extractor „Die Nutzungsbedingungen müssen bestätigt werden", ist genau das der Grund — einmal im Browser anmelden, zustimmen, danach sendet er wieder. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden. Das gilt für jede Aktion: Wolltest du gerade etwas speichern, führt dich das Tool zur Zustimmung, statt eine Fehlermeldung zu zeigen. Was du speichern wolltest, ist dann nicht gespeichert; wiederhole es nach der Zustimmung.
+**Ändern sich die Nutzungsbedingungen, erscheint die Seite erneut**, sobald du das Basetool das nächste Mal öffnest. Das Tool erkennt eine Änderung selbst am Text; es muss also niemand daran denken, das zu melden. Meldet eine verbundene Anwendung, dass du die Nutzungsbedingungen bestätigen musst, melde dich einmal im Browser an und stimme zu. Danach kannst du die Übertragung erneut starten. Hattest du das Basetool zu diesem Zeitpunkt bereits offen, wechselt der Tab von selbst auf die Zustimmungsseite — du musst ihn nicht neu laden. Das gilt für jede Aktion: Wolltest du gerade etwas speichern, führt dich das Tool zur Zustimmung, statt eine Fehlermeldung zu zeigen. Was du speichern wolltest, ist dann nicht gespeichert; wiederhole es nach der Zustimmung.
 
 Was sich zuletzt geändert hat und was das für dich heißt, steht unter [Nutzungsbedingungen](Nutzungsbedingungen).
 

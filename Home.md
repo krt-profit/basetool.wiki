@@ -21,10 +21,10 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 | Begriff | Was es bedeutet |
 |---|---|
 | **Org-Einheit** | Daten gehören einer *Org-Einheit*: einer **Staffel** oder einem **Spezialkommando (SK)**. Über ihnen steht die Hierarchie **Organisationsleitung (OL) → Bereich → Staffeln/SKs**. Du siehst per Default die Daten deiner eigenen Org-Einheit(en). Die **aktive Org-Einheit** steht im **App-Titel** (oben + Browser-Tab); bist du in mehreren Einheiten, schaltest du in der Sidebar über **„Aktive Org-Einheit"** um. Siehe [Organisation](Organisation). |
-| **Rollenhierarchie** | `OFFICER > LOGISTICIAN`, `OFFICER > MISSION_MANAGER`, `BANK_MANAGEMENT > BANK_EMPLOYEE` — höhere Rollen erben automatisch. Volle Matrix: [Rollen & Berechtigungen](Rollen-und-Berechtigungen). |
-| **Kontextuelle Rechte** | Logistiker und Einsatz-Manager sind **Flags pro Mitgliedschaft**, nicht globale Rollen — sie gelten gescopt auf die Org-Einheit, in der das Flag gesetzt ist. Ein **SK-Lead** ist in seinem SK automatisch Logistiker *und* Einsatz-Manager. |
+| **Rollenhierarchie** | Die Bankleitung hat auch die Rechte eines Bankmitarbeiters. Eine Leitungsposition verleiht Logistiker- und Einsatz-Manager-Rechte in den Einheiten ihrer Reichweite. [Rollen & Berechtigungen](Rollen-und-Berechtigungen) |
+| **Rechte pro Einheit** | Ein Logistiker- oder Einsatz-Manager-Recht in einer Staffel oder einem SK gilt dort. Ein Recht im Bereich gilt auch in seinen Staffeln und SKs, ein Recht in der Organisationsleitung in allen Einheiten. |
 | **Leitungs-Kaskade** | **Bereichsleitung** hat offiziersgleiche Zuständigkeit über alle Einheiten **ihres Bereichs**, die **Organisationsleitung** über **alle**. Siehe [Organisation](Organisation). |
-| **Nur für Mitglieder** | Ohne Anmeldung gibt es nur die Einstiegsseite und die Rechtsseiten. Jedes Konto ist mindestens Mitglied; neue Konten brauchen eine Freigabe. Siehe [Erste Schritte](Erste-Schritte). |
+| **Nur für Mitglieder** | Ohne Anmeldung gibt es nur die Einstiegsseite und die Rechtsseiten. Mit der Freigabe erhält ein neues Konto die Rolle KRT-Mitglied. Siehe [Erste Schritte](Erste-Schritte). |
 | **SSO via Keycloak** | Login läuft über Keycloak — kein lokales Passwort. Zusätzlich gibt es den [Discord-Login](Discord-Anmeldung). Eine abgelaufene Sitzung erkennt die App und versucht einen stillen Re-Login. |
 | **Alle Zeiten in UTC** | Gespeichert wird alles in UTC; angezeigt wird in deiner Lokalzeit. |
 | **Gleichzeitiges Bearbeiten** | Änderungen tragen eine Versionsnummer. Wenn jemand anders parallel speichert, bekommst du den Hinweis „Konflikt: Jemand war schneller" — siehe [FAQ](FAQ-und-Troubleshooting#warum-bekomme-ich-einen-409-konflikt-fehler). |
@@ -48,13 +48,13 @@ Willkommen im Handbuch für das **Profit Basetool**, die Staffel-Management-App 
 - **[Hangar](Hangar)** — eine Seite mit den Tabs **„Meine Schiffe"** (eigene Flotte, serverseitig durchsuch- und seitenweise ladbar, Filter nach Einsatzbereitschaft) und **„Org-Einheit"** (die Flotte aller sichtbaren Org-Einheiten); Import aus den gängigen Flotten-Exporten.
 - **[Patchwechsel](Patchwechsel)** — wie das Basetool einem Star-Citizen-Patch folgt: Wipe von Lager und ingame gekauften Schiffen, abgebrochene Raffinerieaufträge, Währungs-Wipe in Bank und aUEC-Aufträgen und die Wahl deiner neuen Home Location.
 - **[Persönliches Inventar](Persoenliches-Inventar)** — private Items *und* freigeschaltete Crafting-Baupläne (mit Import).
-- **[Verbundene Anwendungen](Verbundene-Anwendungen)** — Anwendungen wie VerseKit oder der SC Extractor, die du mit deinem Konto verbunden hast: was sie dürfen, ihre Installationen, und jederzeit trennen.
+- **[Verbundene Anwendungen](Verbundene-Anwendungen)** — Programme wie VerseKit, die du mit deinem Konto verbunden hast: was sie dürfen, ihre Installationen, und jederzeit trennen.
 - **[Kartellbank](Kartellbank)** — internes Bankwesen mit eigenem Bankpersonal: Konten für Staffeln, SKs, Bereiche, das Kartell und die Bank selbst (keine Konten für einzelne Spieler), Buchungen samt Halterverwahrung, Ein-/Auszahlungs- und Transfer-Anträge mit Freigabe-Limits sowie konfigurierbarer Kontosichtbarkeit. Über die **Bank meiner Einheit** sieht jedes Mitglied die für es freigegebenen Konten und stellt Anträge.
 - **[Star-Citizen-Links](Star-Citizen-Links)** — hilfreiche Websites rund um Star Citizen (UEX, Erkul, SCMDB, FleetYards, KRT OpSec und mehr) mit Logo und kurzer Beschreibung, als Link in der Fußleiste.
 - **[Benachrichtigungen](Benachrichtigungen)** — die Glocke oben rechts und die Übersichtsseite „Benachrichtigungen".
-- **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden und Ankauf werden lückenlos und unveränderbar protokolliert.
+- **Protokollierung** — Änderungen in Bank, Lager, Aufträgen, Raffinerie, Mein Inventar, Missionen, Operationen, Rollen & Mitgliedern, Materialbörse, Hangar, Blueprints, Verbundenen Anwendungen, Bedarf & Spenden, Ankauf, Katalog und Patchwechsel werden lückenlos und unveränderbar protokolliert.
 - **[Meine Daten & Datenschutz](Meine-Daten-und-Datenschutz)** — eine vollständige Kopie deiner Daten als PDF oder JSON herunterladen, die Löschung des Kontos beantragen und nachsehen, wie lange welche Daten gespeichert bleiben.
-- **[Desktop-Extractor](Desktop-Extractor)** — Werkzeuge, die Daten (Raffinerie-Screenshots, Baupläne) ins Basetool einspeisen.
+- **[Desktop-Extractor](Desktop-Extractor)** — archiviertes Werkzeug für Raffinerie- und Blueprint-Importe, mit Hinweisen für bestehende Installationen.
 - **[Web-App installieren](Web-App-installieren)** — das Basetool als App auf dem Startbildschirm, auf jedem Gerät: eigenes Symbol, eigenes Fenster, voller Funktionsumfang.
 - **[Basetool als App installieren (PWA)](Android-App)** — die frühere Android-App ist eingestellt und kann sich nicht mehr anmelden; auf dem Handy nimmst du die Web-App.
 

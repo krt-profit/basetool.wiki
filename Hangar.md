@@ -1,6 +1,6 @@
 # Hangar
 
-Menü → *Einsatz & Flotte* → **Hangar** (Reiter **Hangar** und **Schiffskatalog**) — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status) und die Flotte aller für dich sichtbaren Org-Einheiten. Schiffe gehören immer dir persönlich und sind auf eine Org-Einheit (Staffel oder SK) gebucht.
+Menü → *Einsatz & Flotte* → **Hangar** (Reiter **Hangar** und **Schiffskatalog**) — Verwaltung deiner Schiffe (Versicherung, Ort, Fitted-Status) und die Flotte aller für dich sichtbaren Org-Einheiten. Ein eigenes Schiff gehört dir persönlich. Du kannst es einer Einheit zuordnen oder ohne Einheit führen.
 
 ## Zwei Tabs
 
@@ -29,12 +29,12 @@ Auf dem Smartphone wird jede Zeile zu einem kompakten Listeneintrag.
 Über **„Schiff hinzufügen"** öffnet sich ein Modal-Dialog mit diesen Feldern:
 
 - **Hersteller** — filtert die Schiffstyp-Auswahl. Zur Wahl stehen nur Hersteller, die mindestens einen auswählbaren Schiffstyp bauen; reine Waffen- oder Komponentenhersteller fehlen hier.
-- **Schiffstyp** (Pflichtfeld) — aus den Stammdaten. Zur Wahl stehen nur Schiffe, die in den Spieldateien (P4K-Katalog) stehen; Konzeptschiffe wie Hull E oder Kraken, die nur UEX kennt, fehlen. Fehlt ein Schiffstyp, wende dich an die Administration. Neben der Auswahl steht das Logo des Herstellers.
+- **Schiffstyp** (Pflichtfeld) – Wähle aus den Gruppen **Flugbereit** und **Konzeptschiffe**. Neben der Auswahl steht das Herstellerlogo. Ein Konzeptschiff ist immer gepledged, hat keinen Einsatzstatus und lässt sich keinem Einsatz zuteilen. Fehlt ein Typ, wende dich an die Administration.
 - **Name** (optional) — z. B. ein selbst vergebener Schiffsname.
 - **Versicherung** (Pflichtfeld) — Schalter **Keine · Monate · LTI**; bei „Monate" trägst du die Zahl der Monate ein (1 bis 120).
 - **Ort** (optional) — eine Location aus den Stammdaten. Beim Hinzufügen ist er mit deiner Home Location aus dem [Profil](Erste-Schritte#meine-home-location) vorbelegt.
 - **Herkunft** — beim Hinzufügen Pflicht: **„Gepledged"** oder **„Ingame gekauft"** (siehe [Herkunft](#herkunft)).
-- **Fitted (Einsatzbereit)** — Haken für „einsatzbereit".
+- **Fitted (Einsatzbereit)** – bei flugbereiten Schiffen markierst du hier die Einsatzbereitschaft.
 - **Zuordnen zu** (besitzende Org-Einheit) — nur beim **Anlegen** und nur, wenn du in mehreren Org-Einheiten bist; die aktive Org-Einheit aus dem Menü ist dann schon ausgewählt, sonst steht dort „Bitte wählen". Bei genau einer Mitgliedschaft wird automatisch diese gestempelt; ohne jede Mitgliedschaft bleibt das Schiff ohne Org-Einheit.
 
 Den Dialog öffnest du über **„Schiff hinzufügen"** oben rechts im Seitenkopf bzw. über das Stift-Symbol einer Zeile. Anlegen, Bearbeiten und Löschen passieren ohne Seiten-Reload (in-place). Beim Bearbeiten gibt es zusätzlich einen **Löschen**-Button mit Sicherheitsabfrage; die Auswahl „Zuordnen zu" fehlt dort – die Einheit änderst du über die eigene Zeilenaktion.
@@ -67,11 +67,11 @@ Jedes Schiff in „Meine Schiffe" hat eine **Herkunft**:
 
 Das zählt bei einem Wipe: Nach einem [Patchwechsel](Patchwechsel) mit Full Wipe entfernt das Basetool nur Schiffe mit der Herkunft **„Ingame gekauft"**, und auch nur die, die **vor dem Live-Gang des Patches** angelegt wurden. Gepledgte Schiffe und Schiffe mit unbekannter Herkunft bleiben immer stehen. Ist ein gelöschtes Schiff einer Einsatz-Einheit zugeteilt, wird es dort entfernt, und die Einsatzleitung bekommt wie bei jedem gelöschten Schiff eine Nachricht. Prüfe deshalb vor einem großen Patch die Herkunft deiner Schiffe.
 
-Die Herkunft steht als Chip unter dem Schiffsnamen. Sie ist nur für dich (und die Administration) sichtbar, nicht im Tab „Org-Einheit" und nicht in Einsätzen.
+Im persönlichen Hangar steht die Herkunft als Chip unter dem Schiffsnamen. Im Tab „Org-Einheit“ und in Einsätzen wird sie ausgeblendet.
 
 ### Herkunft setzen
 
-- **Neues Schiff:** Beim Hinzufügen wählst du „Gepledged" oder „Ingame gekauft".
+- **Neues Schiff:** Bei einem flugbereiten Typ wählst du „Gepledged“ oder „Ingame gekauft“. Für ein Konzeptschiff steht „Gepledged“ fest.
 - **Ein Schiff ändern:** im Bearbeiten-Dialog die Herkunft wählen und speichern.
 - **Mehrere Schiffe auf einmal:** die Schiffe in der Liste anhaken und in der Leiste unten **„Als gepledged markieren"** oder **„Als ingame gekauft markieren"** klicken.
 
@@ -138,7 +138,7 @@ Die neuen Schiffe kommen in deine Einheit, wenn du nur einer angehörst. Gehörs
 
 Nach dem Import zeigt das Fenster **„Import-Ergebnis"** die Zahlen **Importiert**, **Aktualisiert** (vorhandene Schiffe mit neuem Entwicklungsstand oder neuen Pledge-Daten), **Nicht erkannt oder nicht im Spiel**, **Nicht eindeutig** und **Bereits im Hangar**, dazu die Liste „Nicht erkannte oder nicht spielbare Schiffe".
 
-Schiffe, die nicht in den Spieldateien stehen, etwa gepledgte Konzeptschiffe, legt der Import nicht neu an; sie stehen in dieser Liste. Hast du ein solches Schiff schon im Hangar, aktualisiert der Import es weiter.
+Auch auswählbare Konzeptschiffe lassen sich importieren. Bei einem CCU-Game-Fleetview-Import prüfst du unter **„Mögliche Loaner“**, ob ein Schiff als Loaner übersprungen oder als eigenes Schiff importiert werden soll.
 
 Passt ein Name auf mehrere Schiffe (zum Beispiel „F7C-M Super Hornet" auf Mk I und Mk II), steht er unter **„Nicht eindeutige Schiffe"** mit der Zahl seiner Einträge und einer Auswahl. Wähle das richtige Schiff und klicke **„Auswahl importieren"**: Der Import läuft mit derselben Datei noch einmal, legt alle Einträge dieses Namens als das gewählte Schiff an und zeigt das neue Ergebnis. Was du auf „Nicht importieren" lässt, bleibt offen; schon importierte Schiffe werden dabei nicht doppelt angelegt.
 
@@ -196,6 +196,14 @@ Logistiker und Einsatz-Manager sind Mitglieder mit Zusatzrechten in anderen Bere
 
 Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 
+## Loaner
+
+Ein Loaner ist ein Leihschiff, das dir das Basetool anhand deiner Flotte und der Loaner-Matrix zuordnet. In **Meine Schiffe** erkennst du es am Chip **„Loaner“**. Der Schiffskatalog zeigt, welcher Typ welchen Loaner gewährt.
+
+- Du kannst Standort, Einheit und Einsatzbereitschaft eines Loaners ändern. Name, Versicherung und Herkunft sind vorgegeben.
+- Mit **„Ausblenden“** nimmst du den Loaner aus Zählern und Auswahlfeldern. Über **„Ausgeblendete Loaner zeigen“** kannst du ihn wieder einblenden.
+- Ein sichtbarer Loaner zählt für die Einsatzbereitschaft. Das gewährende Konzeptschiff bleibt selbst außerhalb dieser Zählung.
+
 ## Zusätzliche Schiffsdaten
 
 Bei den Schiffstypen werden verfügbare Wiki-Werte für Inneninventar, Erzkapazität,
@@ -207,10 +215,7 @@ Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus de
 auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch. Fehlt die
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
 Herstellers (ohne hinterlegtes Logo sein Kürzel). Ist ein Schiffstyp nicht mehr im Spiel, bleibt
-dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**. Steht ein Schiffstyp gar nicht
-in den Spieldateien, etwa ein früher angelegtes Konzeptschiff, bleibt dein Schiff ebenfalls und
-trägt den Hinweis **„Nicht im Spiel"**. Du kannst es weiter bearbeiten, solange du den Schiffstyp
-nicht änderst; im Bearbeiten-Dialog steht der bisherige Typ dann als eigene Auswahl.
+dein Schiff erhalten und trägt den Hinweis **„Nicht mehr im Spiel"**. Ein anerkanntes Konzept trägt den Chip **„Konzeptschiff“**. Ein vorhandener Typ, der weder flugbereit noch als Konzept geführt ist, kann als **„Nicht im Spiel“** erscheinen. Sein Eintrag bleibt bearbeitbar, solange du den Schiffstyp beibehältst.
 
 Doppelte Schiffstypen führt der Katalog zu einem zusammen: etwa einen UEX-Eintrag „Prowler" mit
 „Esperia Prowler", einen zweiten Wiki-Eintrag „Idris-M" mit „Aegis Idris-M" oder einen alten

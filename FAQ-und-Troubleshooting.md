@@ -4,17 +4,11 @@
 
 ### Wie melde ich mich mit Discord an — und warum brauche ich eine Freigabe?
 
-Auf der Einstiegsseite und in der Sidebar gibt es **„Mit Discord anmelden"** (auch direkt auf der Keycloak-Anmeldeseite als Discord-Button). Anmelden kannst du dich nur, wenn du im **das-kartell**-Discord-Server bist **und** dort die Rolle **KRT-Mitglied** hast — sonst wird der Login abgewiesen. Eine **brandneue** Anmeldung wartet zunächst auf Freigabe: du hast noch keinerlei Rechte und siehst eine „Freigabe ausstehend"-Seite, bis die Administration deinen Account freigibt. Erst danach werden dir Rollen und Org-Einheiten vergeben. Details: [Discord-Anmeldung](Discord-Anmeldung).
+Wähle „Mit Discord anmelden“. Die [Discord-Anmeldung](Discord-Anmeldung) erklärt die erforderliche Mitgliedschaft und Discord-Rolle. Für ein neues Konto gelten die [Erste Schritte zur Freigabe](Erste-Schritte#seite-freigabe-ausstehend).
 
 ### Ich warte seit Ewigkeiten auf meine Freigabe — was ist da los?
 
-Schau in dein E-Mail-Postfach (auch in den Spam-Ordner): Über die Entscheidung bekommst du eine E-Mail an die Adresse in deinem Konto. Prüfe außerdem, was die Seite tatsächlich sagt. Steht dort **„Registrierung abgelehnt"**, wartest du nicht mehr: Deine Registrierung wurde abgelehnt, und es erfolgt **keine automatische Freischaltung**. Wende dich in dem Fall an die Administration im DAS-KARTELL-Discord.
-
-Steht dort weiterhin **„Freigabe ausstehend"**, ist noch keine Entscheidung gefallen — die Freigabe läuft von Hand und kann ein bis zwei Tage dauern. Du musst dafür nichts tun und dich auch nicht neu anmelden; die Seite lässt dich von selbst hinein, sobald die Freigabe erteilt ist.
-
-Steht dort **„Keine Rolle vergeben"**, bist du zwar freigegeben, hast aber noch keine Rolle — auch hier hilft erneutes Anmelden nicht; warte, bis dir eine Rolle vergeben wird, oder wende dich an die Administration.
-
-Hast du die Seite geschlossen, bekommst du keine Nachricht, wenn die Freigabe erteilt ist. Schau einfach später wieder vorbei — und melde dich dabei so an, wie du dich registriert hast (siehe nächste Frage).
+Prüfe den genauen Text auf der Warteseite und deine E-Mails. Unter [Erste Schritte zur Freigabe](Erste-Schritte#seite-freigabe-ausstehend) findest du die Wartezeit, die Bedeutung der Statusmeldungen und die Kontaktstelle bei einer Ablehnung oder fehlenden Rolle.
 
 ### „Benutzername oder Passwort ist falsch" — dabei habe ich mich doch registriert?
 
