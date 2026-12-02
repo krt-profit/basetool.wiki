@@ -462,8 +462,9 @@ Als Lagerort wählst du einen der angebotenen Lagerorte. Einen Ort, den die Admi
 ausgeblendet hat, kannst du nicht neu wählen; ein bestehender Eintrag behält ihn, solange du den
 Ort nicht änderst. Das gilt genauso für Raffinerie-Aufträge und Schiffe im Hangar.
 
-Listet UEX einen Gegenstand doppelt, führt der UEX-Abgleich den zweiten Eintrag selbst mit dem
-Gegenstand aus dem Spiel zusammen, samt Verweisen und Preisen; du siehst ihn nur noch einmal.
+Listet UEX einen Gegenstand doppelt oder hängt sein UEX-Angebot noch an einem alten eigenen
+Eintrag, führt der UEX-Abgleich diesen Eintrag selbst mit dem Gegenstand aus dem Spiel zusammen,
+samt Verweisen und Preisen; du siehst ihn nur noch einmal.
 Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
 Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte
 Mindestbestandsregeln derselben Einheit behalten den jeweils höheren Mindest- und Zielwert.
