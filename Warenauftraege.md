@@ -46,6 +46,7 @@ Aktive Staffeln des Profit-Bereichs können einen Auftrag unterstützen, den ein
 - Eine Staffel ist je Auftrag höchstens einmal beteiligt. SKs, der Bereich und die bearbeitende Staffel selbst unterstützen nicht.
 - **Hinzufügen und beenden** dürfen Schreibberechtigte einer Staffel für die eigene Staffel und Schreibberechtigte der bearbeitenden Einheit für jede passende Staffel, solange der Auftrag offen oder in Bearbeitung ist.
 - Die erste [Material-Eintragung](#material-eintragungen-material-claims) oder [Geldzusage](#geldzusagen) einer Staffel meldet sie automatisch als Unterstützer an.
+- Wird jemand neu als [Bearbeiter](#bearbeiter-mit-notiz) eingetragen und gehört er **genau einer** Staffel an, die den Auftrag unterstützen darf, wird diese Staffel ebenfalls automatisch Unterstützer — solange der Auftrag offen oder in Bearbeitung ist. Gehört er mehreren solchen Staffeln an, passiert nichts; dann meldet ihr eure Staffel wie gewohnt selbst an. Eine Staffel, die schon unterstützt, wird nicht noch einmal angemeldet.
 - Endet die Unterstützung, enden die offenen Zusagen der Staffel; erfasste Beiträge bleiben erhalten.
 
 ### Eigene Aufträge des Auftraggebers
@@ -186,6 +187,13 @@ Bei einem **Item-Auftrag** zeigt der Reiter **Items** die Tabelle mit den fertig
 ### Bearbeiter (mit Notiz)
 
 Der Reiter **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Schreibberechtigte der bearbeitenden Einheit tragen Bearbeiter ein — sich selbst über **„Mich eintragen"** oder beliebige Nutzer — und entfernen sie. Jeder eingetragene Bearbeiter kann sich selbst wieder austragen.
+
+Bei einem **aUEC-Auftrag** wirst du außerdem **automatisch** Bearbeiter, wenn du Geld beisteuerst:
+
+- wenn du in einer Kartellbank-Einzahlung zum Auftrag als **Einzahler** genannt bist — erst dann, wenn die Bank die Einzahlung **bucht**; eine abgelehnte oder zurückgezogene Einzahlung trägt niemanden ein,
+- wenn du für eine Einheit eine [Geldzusage](#geldzusagen) einträgst oder änderst.
+
+Ein nur namentlich genannter Einzahler oder ein Geldhalter ohne Kartellbank wird nicht eingetragen. Wer schon Bearbeiter ist, bleibt es einfach. Über eine automatische Eintragung durch die Bank bekommst du eine [Benachrichtigung](#benachrichtigungen-zum-auftrag).
 
 Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **500 Zeichen**) — z. B. „mache ich am Wochenende" oder welchen Teil jemand übernimmt. Die Notiz ist für **alle sichtbar, die den Auftrag sehen**.
 
@@ -439,7 +447,7 @@ Das Tool meldet Auftragsänderungen gezielt den Beteiligten, nie der Person, die
 | Neuer Auftrag für deine Einheit; Auftrag vom Auftraggeber bzw. von der zuständigen Einheit geändert | Schreibberechtigte beider Seiten |
 | Auftragszuständigkeit übertragen | die auftraggebende, die bisherige und die neue bearbeitende Einheit |
 | Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht; Auftrag wieder geöffnet; Zuständigkeit eines Auftrags muss geklärt werden | Schreibberechtigte beider Seiten und die Bearbeiter |
-| Einem Auftrag zugewiesen | der neue Bearbeiter |
+| Einem Auftrag zugewiesen, auch automatisch nach einer gebuchten Kartellbank-Einzahlung | der neue Bearbeiter |
 | Staffel-Unterstützung geändert; Materialzusagen und Beiträge geändert (eine Meldung je Änderung am Auftrag); Unterstützung oder Zusagen automatisch beendet | die Staffel und die Schreibberechtigten der bearbeitenden Einheit |
 | Geldzusage geändert | die Einheit und die Schreibberechtigten der bearbeitenden Einheit |
 | Gemeldete aUEC für deinen Auftragsbestand; eine aUEC-Bewegung betrifft dich | nur die betroffene Person |
