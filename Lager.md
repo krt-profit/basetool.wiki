@@ -448,9 +448,10 @@ Neu einbuchen, als Mindestbestand festlegen, als Bedarf anfordern, spenden oder 
 sich nicht mehr. Ein bestehender Eintrag mit ihm lässt sich auch nicht mehr bearbeiten, nur noch
 entfernen oder zurückziehen. Begleit-Apps können ihn ebenfalls nicht mehr einbuchen.
 
-Gegenstände, die keine Quelle mehr führt — kein Treffer in den Spieldateien, im SC Wiki gelöscht
-und bei UEX nicht mehr gelistet —, bieten die Auswahllisten ebenfalls nicht an. Meist sind das alte
-Schiffseinträge, die das Wiki früher als Gegenstände lieferte. Bestehende Einträge zeigen sie
+Gegenstände, die keine Quelle mehr führt — kein Treffer in den Spieldateien, nicht oder nicht mehr
+im SC Wiki und bei UEX nicht mehr gelistet —, bieten die Auswahllisten ebenfalls nicht an. Meist
+sind das alte Schiffseinträge, die das Wiki früher als Gegenstände lieferte, und alte UEX-Einträge,
+deren Angebot UEX gelöscht hat. Bestehende Einträge zeigen sie
 weiter; führt eine Quelle den Gegenstand wieder, ist er wieder wählbar. Früher angelegte Welt- und
 NPC-Objekte (Konsolen, Türen, Bildschirme, Haarfarben …), die kein Mitglied verwendet, fehlen in den
 Auswahllisten genauso. Für Rohstoffe gilt Ähnliches: UEX-Rohstoffe ohne Spielquelle, ohne Preis und
