@@ -41,11 +41,12 @@ Schreibberechtigte der bearbeitenden Einheit geben einen Auftrag über das **„
 
 ### Staffelunterstützung
 
-Aktive Staffeln des Profit-Bereichs können einen Auftrag unterstützen, den eine andere Einheit bearbeitet — bei Material-, Item- und aUEC-Aufträgen. Der einklappbare Bereich **„Staffelunterstützung"** unter der Übersichtskarte zeigt zugeklappt die Kürzel der aktiv unterstützenden Staffeln; aufgeklappt listet er alle Beteiligungen mit **„Unterstützung beenden"** und darunter **„Staffel hinzufügen"**. Er startet zugeklappt, und ob er offen oder zu ist, merkt sich dein Browser. Du siehst ihn, sobald eine Staffel beteiligt ist oder du eine hinzufügen darfst.
+Aktive Staffeln des Profit-Bereichs können einen Auftrag unterstützen, den eine andere Einheit bearbeitet — bei Material-, Item- und aUEC-Aufträgen. Der einklappbare Bereich **„Staffelunterstützung"** steht in einer eigenen Box unter den Reitern, bei aUEC-Aufträgen also direkt unter den Bearbeitern. Er zeigt zugeklappt die Kürzel der aktiv unterstützenden Staffeln; aufgeklappt listet er alle Beteiligungen mit **„Unterstützung beenden"** und darunter **„Staffel hinzufügen"**. Er startet zugeklappt, und ob er offen oder zu ist, merkt sich dein Browser. Du siehst ihn, sobald eine Staffel beteiligt ist oder du eine hinzufügen darfst.
 
 - Eine Staffel ist je Auftrag höchstens einmal beteiligt. SKs, der Bereich und die bearbeitende Staffel selbst unterstützen nicht.
 - **Hinzufügen und beenden** dürfen Schreibberechtigte einer Staffel für die eigene Staffel und Schreibberechtigte der bearbeitenden Einheit für jede passende Staffel, solange der Auftrag offen oder in Bearbeitung ist.
 - Die erste [Material-Eintragung](#material-eintragungen-material-claims) oder [Geldzusage](#geldzusagen) einer Staffel meldet sie automatisch als Unterstützer an.
+- Wird jemand neu als [Bearbeiter](#bearbeiter-mit-notiz) eingetragen und gehört er **genau einer** Staffel an, die den Auftrag unterstützen darf, wird diese Staffel ebenfalls automatisch Unterstützer — solange der Auftrag offen oder in Bearbeitung ist. Gehört er mehreren solchen Staffeln an, passiert nichts; dann meldet ihr eure Staffel wie gewohnt selbst an. Eine Staffel, die schon unterstützt, wird nicht noch einmal angemeldet.
 - Endet die Unterstützung, enden die offenen Zusagen der Staffel; erfasste Beiträge bleiben erhalten.
 
 ### Eigene Aufträge des Auftraggebers
@@ -158,14 +159,14 @@ angerechnet werden, und bei geteilten Einträgen den Anteil („0,100 SCU von 2,
 
 ## Auftrag bearbeiten / Detail
 
-Die Detailseite hat oben einen **Seitenkopf**, darunter eine Übersichtskarte und **Kennzahlen**, und die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**.
+Die Detailseite hat oben einen **Seitenkopf**, darunter eine Übersichtskarte und **Kennzahlen**; die einzelnen Abschnitte liegen jeweils auf einem eigenen **Reiter**, und unter den Reitern folgt die Staffelunterstützung.
 
 - **Seitenkopf** — **„← Aufträge"** führt zurück zur Liste. Daneben steht **„Auftrag #…"** mit der **Art** (Material / Item / aUEC) und dem **Status**; hat eine [verbundene Anwendung](Verbundene-Anwendungen) den Auftrag angelegt, folgt der Hinweis **„über \<Anwendung>"**, der sich nie ändert. Rechts die Aktionen **„Bearbeiten"** bzw. **„Items bearbeiten"** (siehe unten) und das **„…"-Menü** mit **„Verantwortung umschreiben"**, wenn du umschreiben darfst.
 - **Übersichtskarte** — eine kompakte **Fakten-Leiste** mit Erstellt am, vergangenen Tagen, Priorität, **Auftraggeber**, **bearbeitender Einheit** (nur via Umschreiben änderbar) und Handle. Der Kommentar steht als abgesetzter Hinweis darunter. Wurde er zuletzt über eine verbundene Anwendung geschrieben, trägt er **„über \<Anwendung>"**, bis jemand den Kommentar im Basetool ändert. Kontakt und Kommentar sind Text des Mitglieds; Links darin sind nicht anklickbar.
-- **Staffelunterstützung** — der einklappbare Bereich unter der Übersichtskarte (siehe [Staffelunterstützung](#staffelunterstützung)); bei aUEC-Aufträgen folgt darunter die Karte [Geldzusagen](#geldzusagen).
 - **Auftragsgeld** (nur aUEC-Auftrag) — statt der Kennzahlen der Geldbereich des Auftrags, siehe [aUEC-Aufträge](#auec-aufträge).
 - **Kennzahlen** (Material- und Item-Auftrag) — vorneweg **„Geliefert / benötigt"** mit Fortschrittsbalken und „… % geliefert": bei Item-Aufträgen gelieferte gegen bestellte Stück, bei Material-Aufträgen die übergebene Menge, die auf die Materialzeilen angerechnet wurde, gegen die geforderte Menge (SCU und Stück jeweils in einer eigenen Zeile). Eine Überlieferung zählt hier nicht mit. Danach bei **Material-Aufträgen** **Materialien erfüllt** und **Offene Menge**, bei **Item-Aufträgen** **Offene Materialmenge**, dazu **Eingetragen (Claims)** und **Übergaben**.
 - **Reiter** — bei **Material-Aufträgen**: *Bedarf · Übergaben · Bearbeiter · Verknüpft*; bei **Item-Aufträgen**: *Items · Materialien · Hersteller · Übergaben · Bearbeiter · Verknüpft*. Ein Reiter erscheint nur, wenn er etwas zeigt: *Materialien* fehlt, solange kein Materialbedarf abgeleitet ist, *Übergaben*, solange es keine gibt und du keine erfassen darfst, *Verknüpft*, solange nichts falsch zugeordnet ist. Der Reiter **Herstellung** zeigt, wer die Items craften kann (Blaupausen-Abdeckung); **gebucht** wird die Herstellung im Reiter **Items** (siehe unten). Der Reiter-Zähler zeigt die Zeilenzahl des Abschnitts. Der aktive Reiter steht in der Adresse und lässt sich mit den **Pfeiltasten** wechseln.
+- **Staffelunterstützung** — eine eigene Box unter den Reitern mit dem einklappbaren Bereich (siehe [Staffelunterstützung](#staffelunterstützung)); bei aUEC-Aufträgen folgen darin die [Geldzusagen](#geldzusagen). Die Box erscheint nur, wenn sie etwas zeigt.
 
 - **Status** — Schreibberechtigte der bearbeitenden Einheit setzen ihn über ein Auswahlfeld in der Übersichtskarte; dort stehen auch **„Auftrag abbrechen"** bzw. **„Auftrag wieder öffnen"** (siehe [Lifecycle](#lifecycle)).
 - **Bedarf** (Material-Auftrag) — je Materialzeile die **geforderte** Menge, was davon schon **übergeben** wurde, was dem Auftrag **im Lager** zugeordnet ist und ob die Zeile **erfüllt** ist. Erfüllt ist sie, wenn der zugeordnete Bestand den noch offenen Rest deckt. Die geforderte Menge sinkt durch Übergaben nicht.
@@ -186,6 +187,13 @@ Bei einem **Item-Auftrag** zeigt der Reiter **Items** die Tabelle mit den fertig
 ### Bearbeiter (mit Notiz)
 
 Der Reiter **Bearbeiter** listet die Nutzer, die den Auftrag abarbeiten. Schreibberechtigte der bearbeitenden Einheit tragen Bearbeiter ein — sich selbst über **„Mich eintragen"** oder beliebige Nutzer — und entfernen sie. Jeder eingetragene Bearbeiter kann sich selbst wieder austragen.
+
+Bei einem **aUEC-Auftrag** wirst du außerdem **automatisch** Bearbeiter, wenn du Geld beisteuerst:
+
+- wenn du in einer Kartellbank-Einzahlung zum Auftrag als **Einzahler** genannt bist — erst dann, wenn die Bank die Einzahlung **bucht**; eine abgelehnte oder zurückgezogene Einzahlung trägt niemanden ein,
+- wenn du für eine Einheit eine [Geldzusage](#geldzusagen) einträgst oder änderst.
+
+Ein nur namentlich genannter Einzahler oder ein Geldhalter ohne Kartellbank wird nicht eingetragen. Wer schon Bearbeiter ist, bleibt es einfach. Über eine automatische Eintragung durch die Bank bekommst du eine [Benachrichtigung](#benachrichtigungen-zum-auftrag).
 
 Zu jedem Bearbeiter-Eintrag gehört eine optionale **Notiz** (Freitext, max. **500 Zeichen**) — z. B. „mache ich am Wochenende" oder welchen Teil jemand übernimmt. Die Notiz ist für **alle sichtbar, die den Auftrag sehen**.
 
@@ -349,7 +357,7 @@ Ein aUEC-Auftrag beschafft dem Auftraggeber einen **Zielbetrag** in aUEC. Er fun
 
 ### Auftragsgeld
 
-Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. Im Verlauf steht bei jeder Änderung des Zielbetrags, wer sie erfasst hat; kam sie über eine verbundene Anwendung, lautet der Eintrag **„Erfasst von: \<Name> über \<Anwendung>"**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
+Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Die beiden Hauptaktionen **„aUEC bereitstellen"** und **„Geld bewegen"** stehen oben rechts im Kopf des Bereichs, auf dem Handy in voller Breite unter der Überschrift. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. In jeder Karte stehen Name oder Vorgang links, Betrag, Buttons und Zeit rechts in einer Flucht. Geldhalter und Empfänger ohne Basetool-Konto tragen den Hinweis **„Ohne Basetool-Konto"**. Im Verlauf steht bei jeder Änderung des Zielbetrags, wer sie erfasst hat; kam sie über eine verbundene Anwendung, lautet der Eintrag **„Erfasst von: \<Name> über \<Anwendung>"**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
 
 Neben allen, die den Auftrag [sehen dürfen](#wer-aufträge-sieht-und-bearbeitet), sieht ihn jede Person, die darin Geldhalter oder Zahlungsempfänger ist.
 
@@ -362,14 +370,14 @@ Unter **„Zahlungsempfänger"** → **„Empfänger benennen"** legen Schreibbe
 Über **„aUEC bereitstellen"** meldest du Geld für den Auftrag. Unter **„Zahlung erfassen"** ist **„Kartellbank nutzen"** vorausgewählt; **„Ohne Kartellbank erfassen"** wählst du bei jedem neuen Vorgang selbst. Mit der ersten Bereitstellung wechselt ein offener Auftrag auf **In Bearbeitung**.
 
 - **Ohne Kartellbank:** Unter **„Geldhalter"** gibst du an, wer das Geld hält, dazu den **Betrag (aUEC)**. Mitglieder melden ihr eigenes Geld; Schreibberechtigte der bearbeitenden Einheit können auch einen vorhandenen Geldhalter oder einen **weiteren Spieler** eintragen, auch jemanden ohne Basetool-Konto.
-- **Mit Kartellbank:** Zahle das Geld im Spiel an einen Bankhalter und wähle unter **„Bankvorgang"** **„Tatsächliche Einzahlung erfassen"**: **Bankkonto** (vorausgewählt ist das Konto der bearbeitenden Einheit), **Betrag (aUEC)**, **Einzahler** und der Haken **„Der Spieler hat diese Zahlung geleistet"**. Die Vorschau zeigt die Gebühr, die der Einzahler trägt. Unter **„Kartellbank-Vorgänge"** wartet der Vorgang auf die Bank; bestätigt das Bankpersonal, erfasst es dabei den Halter, der das Geld erhalten hat. Danach zeigt **„Auftragsmittel auf Kartellbank-Konten"** den Betrag als Sammelposition des Auftrags. Die Einzahlung einer anderen Person erfassen nur Schreibberechtigte der bearbeitenden Einheit.
+- **Mit Kartellbank:** Zahle das Geld im Spiel an einen Bankhalter und wähle unter **„Bankvorgang"** **„Tatsächliche Einzahlung erfassen"**: **Bankkonto** (vorausgewählt ist das Konto der bearbeitenden Einheit), **Betrag (aUEC)** und **Einzahler**. Ein eigenes Häkchen für die geleistete Zahlung gibt es nicht: Mit dem Eintrag meldest du die Zahlung, und die Bestätigung durch das Bankpersonal sichert sie ab. Die Vorschau zeigt die Gebühr, die der Einzahler trägt. Unter **„Kartellbank-Vorgänge"** wartet der Vorgang auf die Bank; bestätigt das Bankpersonal, erfasst es dabei den Halter, der das Geld erhalten hat. Danach zeigt **„Auftragsmittel auf Kartellbank-Konten"** den Betrag als Sammelposition des Auftrags. Die Einzahlung einer anderen Person erfassen nur Schreibberechtigte der bearbeitenden Einheit.
 - **Vorhandene Bankmittel verwenden:** Schreibberechtigte der bearbeitenden Einheit, die vom Konto abbuchen dürfen, lassen bereits gedeckte Bankmittel für den Auftrag autorisieren. Kontostand und Halterbestand bleiben gleich; die Vorschau zeigt, ob die Bank direkt ausführen kann oder bestätigen muss.
 
 Ist im Menü eine Org-Einheit gewählt, bietet der Auftrag zum Abbuchen nur Konten aus deren Bankreichweite an; Einzahlungskonten und das Kartellbank-Konto des Empfängers bleiben einheitsübergreifend wählbar. Mit **„Alle meine Org-Einheiten"** gilt deine volle Bankreichweite.
 
 ### Geldzusagen
 
-Die Karte **„Geldzusagen"** unter der [Staffelunterstützung](#staffelunterstützung) zeigt, welche Einheit noch wie viel beitragen will. Über **„Geldzusage eintragen"** sagen Schreibberechtigte der bearbeitenden Einheit für die eigene Einheit oder eine passende Profit-Staffel zu, Schreibberechtigte einer Staffel für die eigene Staffel — solange der Auftrag offen oder in Bearbeitung ist. Je Einheit gibt es eine Zusage; **„Zusage ändern"** und **„Zusage beenden"** passen sie an.
+Die Karte **„Geldzusagen"** unter der [Staffelunterstützung](#staffelunterstützung) zeigt, welche Einheit noch wie viel beitragen will. Über **„Geldzusage eintragen"** sagen Schreibberechtigte der bearbeitenden Einheit für die eigene Einheit oder eine passende Profit-Staffel zu, Schreibberechtigte einer Staffel für die eigene Staffel — solange der Auftrag offen oder in Bearbeitung ist. Je Einheit gibt es eine Zusage; **„Bearbeiten"** an der Zusage ändert sie, im selben Fenster beendet **„Zusage beenden"** sie.
 
 Angerechnet wird eine Bereitstellung nur, wenn du sie ausdrücklich **„Auf Geldzusage anrechnen"** lässt; sie senkt die Zusage einmal, höchstens um den offenen Betrag. Eine Bereitstellung über die Kartellbank rechnet nur die bearbeitende Einheit an. Eine beendete Zusage zeigt **„Beendet"**, ihr **„Verlauf der Zusage"** bleibt sichtbar.
 
@@ -412,10 +420,10 @@ Bei einem echten Gebührensatz muss jeder Bestand auch die Gebühr decken; sonst
 
 ### Korrekturen und Bankprobleme
 
-- **„Geldvorgang korrigieren"** an einem Eintrag im Verlauf berichtigt einen falschen Betrag oder eine falsche Zusageanrechnung, auch mehrere zusammenhängende Vorgänge auf einmal (**„Weiteren betroffenen Vorgang aufnehmen"**). Die ursprünglichen Einträge bleiben. Das darf die bearbeitende Einheit, ein Geldhalter für seine eigenen Vorgänge. Buchungen auf Kartellbank-Positionen lassen sich so nicht korrigieren.
-- **„Geldhalter bearbeiten"** → **„Identität korrigieren"**: Schreibberechtigte der bearbeitenden Einheit korrigieren den Namen eines Geldhalters, verknüpfen ihn mit einem Basetool-Konto oder führen doppelte Geldhalter derselben Person zusammen.
+- **„Korrigieren"** an einem Eintrag im Verlauf öffnet **„Geldvorgang korrigieren"** und berichtigt einen falschen Betrag oder eine falsche Zusageanrechnung, auch mehrere zusammenhängende Vorgänge auf einmal (**„Weiteren betroffenen Vorgang aufnehmen"**). Jeder Vorgang in der Auswahl nennt Zeit, Art und Geldhalter, damit du zwei gleich hohe Einzahlungen unterscheidest. Die ursprünglichen Einträge bleiben. Das darf die bearbeitende Einheit, ein Geldhalter für seine eigenen Vorgänge. Buchungen auf Kartellbank-Positionen lassen sich so nicht korrigieren.
+- **„Bearbeiten"** am Geldhalter → **„Identität korrigieren"**: Schreibberechtigte der bearbeitenden Einheit korrigieren den Namen eines Geldhalters, verknüpfen ihn mit einem Basetool-Konto oder führen doppelte Geldhalter derselben Person zusammen.
 - **Ergebnis unbekannt:** Kommt nach dem Absenden kein Ergebnis an, zeigt der Auftrag „Der Geldvorgang wurde gesendet. Das Ergebnis ist noch unbekannt." mit **„Ergebnis prüfen"** — und, falls nichts angekommen ist, **„Denselben Geldvorgang erneut senden"**. Du kannst die Seite neu laden und den Vorgang in derselben Anmeldung bis zu einer Stunde nach dem Absenden wieder aufnehmen. Betrag und Empfänger liegen dafür auf dem Server. Nach dem Abmelden oder nach Ablauf der Stunde prüfst du den Verlauf des Auftrags.
-- **„Bankantrag korrigieren"** steht unter **„Kartellbank-Vorgänge"** an einem abgelehnten oder stornierten Bankvorgang. Du korrigierst Betrag, Grund und bei Einzahlungen und Spielerzahlungen das Bankkonto (etwa ein falsches Einzahlungskonto) und reichst denselben Geldvorgang erneut ein. Der alte Versuch gilt dann als „Abgelöst"; eine gemeldete Spielzahlung bleibt im Auftrag sichtbar. Wo es passt, kannst du dabei auf „Ohne Kartellbank erfassen" wechseln. Korrigieren darf die bearbeitende Einheit und, wer den Vorgang eingereicht hat.
+- **„Korrigieren"** steht unter **„Kartellbank-Vorgänge"** an einem abgelehnten oder stornierten Bankvorgang und öffnet **„Bankantrag korrigieren"**. Du korrigierst Betrag, Grund und bei Einzahlungen und Spielerzahlungen das Bankkonto (etwa ein falsches Einzahlungskonto) und reichst denselben Geldvorgang erneut ein. Der alte Versuch gilt dann als „Abgelöst"; eine gemeldete Spielzahlung bleibt im Auftrag sichtbar. Wo es passt, kannst du dabei auf „Ohne Kartellbank erfassen" wechseln. Korrigieren darf die bearbeitende Einheit und, wer den Vorgang eingereicht hat.
 - Die **Notiz Bankmitarbeiter** bleibt im Bankbereich und erscheint nicht im Auftrag.
 
 ## aUEC-Aufträge nach einem Währungs-Wipe
@@ -439,7 +447,7 @@ Das Tool meldet Auftragsänderungen gezielt den Beteiligten, nie der Person, die
 | Neuer Auftrag für deine Einheit; Auftrag vom Auftraggeber bzw. von der zuständigen Einheit geändert | Schreibberechtigte beider Seiten |
 | Auftragszuständigkeit übertragen | die auftraggebende, die bisherige und die neue bearbeitende Einheit |
 | Auftrag abgeschlossen, abgelehnt, storniert oder gelöscht; Auftrag wieder geöffnet; Zuständigkeit eines Auftrags muss geklärt werden | Schreibberechtigte beider Seiten und die Bearbeiter |
-| Einem Auftrag zugewiesen | der neue Bearbeiter |
+| Einem Auftrag zugewiesen, auch automatisch nach einer gebuchten Kartellbank-Einzahlung | der neue Bearbeiter |
 | Staffel-Unterstützung geändert; Materialzusagen und Beiträge geändert (eine Meldung je Änderung am Auftrag); Unterstützung oder Zusagen automatisch beendet | die Staffel und die Schreibberechtigten der bearbeitenden Einheit |
 | Geldzusage geändert | die Einheit und die Schreibberechtigten der bearbeitenden Einheit |
 | Gemeldete aUEC für deinen Auftragsbestand; eine aUEC-Bewegung betrifft dich | nur die betroffene Person |

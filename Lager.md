@@ -44,12 +44,13 @@ Einbuchen kannst du jedes Item, für das es einen **Bauplan** gibt — also alle
 - **Waffenaufsätze** wie Visiere, Schalldämpfer, Lampen und Laser
 - **Rüstung** — Helme, Torso, Arme, Beine, Rucksäcke und Undersuits — sowie **Jetpacks**
 - **Schiffskomponenten und Schiffswaffen**: Schilde, Kühler, Power Plants, Quantum- und Sprungantriebe, Radar, Kanonen, Raketenkapseln, Raketen- und Bombenschächte, Raketen, Torpedos, Bomben, Mining-Laser, Traktorstrahlen und Salvage-Köpfe
+- **Geschütztürme, die ein Shop verkauft**, etwa die Gimbal-Halterungen VariPuck S2 bis S6 — sobald ein Shop im Spiel den Turm anbietet, kannst du ihn einbuchen
 - **Mining- und Salvage-Module** sowie **Mining-Gadgets**
 - **Lagerbehälter** wie die Stor\*All-Boxen
 - **Comp-Boards und Zugangskarten** wie die Comp-Boards DCHS-01 bis DCHS-07, Server Blades, Passcode Disks, Keycards und Datenlaufwerke
 - **Loot und Sammelobjekte** wie Artefakte, Orden, Barren oder Kreaturenteile
 
-Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile wie **Türme**. Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
+Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile, darunter alle **Geschütztürme**, die kein Shop verkauft (etwa die PPB-116 „Pepperbox"). Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
 
 > **Abgrenzung zum [Persönlichen Inventar](Persoenliches-Inventar):** Lager-Items sind katalog-gebundener Bestand deiner Org-Einheit (mit Zuordnungen und Buchungsflüssen); das Persönliche Inventar bleibt deine private Freitext-Liste. Ein als „persönlich" markierter Lager-Item-Eintrag ist trotzdem ein Lager-Eintrag.
 
@@ -448,9 +449,10 @@ Neu einbuchen, als Mindestbestand festlegen, als Bedarf anfordern, spenden oder 
 sich nicht mehr. Ein bestehender Eintrag mit ihm lässt sich auch nicht mehr bearbeiten, nur noch
 entfernen oder zurückziehen. Begleit-Apps können ihn ebenfalls nicht mehr einbuchen.
 
-Gegenstände, die keine Quelle mehr führt — kein Treffer in den Spieldateien, im SC Wiki gelöscht
-und bei UEX nicht mehr gelistet —, bieten die Auswahllisten ebenfalls nicht an. Meist sind das alte
-Schiffseinträge, die das Wiki früher als Gegenstände lieferte. Bestehende Einträge zeigen sie
+Gegenstände, die keine Quelle mehr führt — kein Treffer in den Spieldateien, nicht oder nicht mehr
+im SC Wiki und bei UEX nicht mehr gelistet —, bieten die Auswahllisten ebenfalls nicht an. Meist
+sind das alte Schiffseinträge, die das Wiki früher als Gegenstände lieferte, und alte UEX-Einträge,
+deren Angebot UEX gelöscht hat. Bestehende Einträge zeigen sie
 weiter; führt eine Quelle den Gegenstand wieder, ist er wieder wählbar. Früher angelegte Welt- und
 NPC-Objekte (Konsolen, Türen, Bildschirme, Haarfarben …), die kein Mitglied verwendet, fehlen in den
 Auswahllisten genauso. Für Rohstoffe gilt Ähnliches: UEX-Rohstoffe ohne Spielquelle, ohne Preis und
