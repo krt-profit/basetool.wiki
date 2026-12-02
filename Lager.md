@@ -467,7 +467,8 @@ Listet UEX einen Gegenstand doppelt oder hängt sein UEX-Angebot noch an einem a
 Eintrag, führt der UEX-Abgleich diesen Eintrag selbst mit dem Gegenstand aus dem Spiel zusammen,
 samt Verweisen und Preisen; du siehst ihn nur noch einmal. Das gilt auch, wenn UEX ihm einen
 anderen Hersteller oder eine andere Art zuschreibt als die Spieldateien; der Gegenstand behält dann
-den Hersteller aus den Spieldateien.
+den Hersteller aus den Spieldateien. Einen alten UEX-Eintrag, dessen Angebot UEX gelöscht hat, führt
+er genauso mit dem gleichnamigen Gegenstand aus dem Spiel zusammen.
 Werden zwei eindeutig gleiche Katalogartikel zusammengeführt, behalten deine Lagereinträge
 Mengen, Besitzer, Standorte und Zuordnungen. Alte Artikelverweise bleiben gültig. Doppelte
 Mindestbestandsregeln derselben Einheit behalten den jeweils höheren Mindest- und Zielwert.
