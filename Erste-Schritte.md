@@ -90,7 +90,7 @@ Deine Auswahl wird gespeichert: Auch nach der nächsten Anmeldung startest du in
 
 Menü → deine Nutzerzeile → *Persönlich* → **Profil** (Seitentitel **„Benutzerprofil"**). Oben stehen deine schreibgeschützten Identitätsdaten — Anzeigename, Rang und deine Staffel(n) (bis zu zwei) sowie **E-Mail**, **Beitrittsdatum** und **Monate bei der Staffel**. Darunter findest du die Einstellungen, je eine eigene Karte mit genau einer Aktion:
 
-- **Benutzerdefinierte Daten** — **Anzeigename** und **Beschreibung** bearbeiten,
+- **Benutzerdefinierte Daten** — **Anzeigename** und **Beschreibung** bearbeiten; speicherst du den Anzeigenamen leer, wird er entfernt und du erscheinst wieder mit deinem Benutzernamen,
 - **Darstellung** — wie die [Navigation](Navigation#darstellung-am-desktop-drei-ansichten) auf großen Bildschirmen erscheint (Schublade, Symbolleiste, angeheftete Seitenleiste), die Tastenkürzel Alt + 1 … 9 / Alt + 0 ein- oder ausschalten und die **Startseite im Mitgliedermodus** wählen,
 - **Navigation zurücksetzen** — **„Alles zurücksetzen…"** stellt nach einer Rückfrage Navigation, Dashboard und Startseite auf den Standard zurück,
 - **Standard-Auszahlungsart** — **Auszahlen** oder **Spenden** wählen; sie ist bei jeder [Einsatz](Einsätze)-Anmeldung vorausgewählt, pro Einsatz aber änderbar,
