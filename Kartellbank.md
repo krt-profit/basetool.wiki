@@ -220,6 +220,7 @@ Braucht ein Antrag eine Freigabe — weil er das Limit übersteigt **oder** weil
 Läuft ein Geldvorgang eines [aUEC-Auftrags](Warenauftraege#auec-aufträge) über die Kartellbank, entsteht ein ganz normaler Antrag mit dem Chip **Auftrag** — als Einzahlung, Auszahlung, Transfer, Halterumbuchung oder **Mittelautorisierung**. Es gelten dieselben Regeln wie für jeden Antrag: Kontorechte und Limits, die Freigabe durch die/den Kontoverantwortliche/n, das Vier-Augen-Prinzip und die Deckung des Kontos. Ein Auftrag selbst gibt kein Bankrecht.
 
 - Beim **Bestätigen einer Einzahlung** wählt der Bankmitarbeiter den **Halter**, der das Geld im Spiel erhalten hat.
+- Eine **Auszahlung vom Auftragskonto** an einen Zahlungsempfänger kommt ohne Halter an. Beim **Bestätigen** wählt der Bankmitarbeiter den **Bankhalter**, der im Spiel zahlt; der Empfänger selbst kommt dafür nicht in Frage. Die Gebühr trägt das KRT-Konto, das Auftragskonto gibt nur den Betrag ab.
 - Eine bestätigte **Mittelautorisierung** („Autorisiert") stellt bereits gedecktes Geld für den Auftrag bereit, ohne zu buchen: Kontostand und Halterbestand bleiben gleich.
 - Bestätigung oder Ablehnung wirken im selben Schritt auf den Auftrag.
 - Deinen eigenen Antrag siehst du unter „Meine Anträge". Betrag und Empfänger änderst du dort nicht, sondern im Auftrag über **„Bankantrag korrigieren"**.
