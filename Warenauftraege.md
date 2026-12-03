@@ -357,7 +357,7 @@ Ein aUEC-Auftrag beschafft dem Auftraggeber einen **Zielbetrag** in aUEC. Er fun
 
 ### Auftragsgeld
 
-Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Die beiden Hauptaktionen **„aUEC bereitstellen"** und **„Geld bewegen"** stehen oben rechts im Kopf des Bereichs, auf dem Handy in voller Breite unter der Überschrift. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. In jeder Karte stehen Name oder Vorgang links, Betrag, Buttons und Zeit rechts in einer Flucht. Geldhalter und Empfänger ohne Basetool-Konto tragen den Hinweis **„Ohne Basetool-Konto"**. Im Verlauf steht bei jeder Änderung des Zielbetrags, wer sie erfasst hat; kam sie über eine verbundene Anwendung, lautet der Eintrag **„Erfasst von: \<Name> über \<Anwendung>"**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
+Der Bereich **„Auftragsgeld"** zeigt **Ziel**, **Netto übergeben**, **Noch zu übergeben**, **Bereitgestellt** und **Auftragsbestand**; **Gebühren** und **Überzahlung** erscheinen, sobald sie nicht 0 sind. Die beiden Hauptaktionen **„aUEC bereitstellen"** und **„Geld bewegen"** stehen oben rechts im Kopf des Bereichs, auf dem Handy in voller Breite unter der Überschrift. Darunter folgen die Karten **Geldhalter**, **Auftragsmittel auf Kartellbank-Konten**, **Zahlungsempfänger**, **Kartellbank-Vorgänge** und **Verlauf**. In jeder Karte stehen Name oder Vorgang links, Betrag, Buttons und Zeit rechts in einer Flucht. Geldhalter und Empfänger ohne Basetool-Konto tragen den Hinweis **„Ohne Basetool-Konto"**; wer ein Basetool-Konto hat, steht ohne Zusatz da. Geldhalter mit 0 aUEC blendet die Karte aus, und sie stehen auch nicht als abgebender Geldhalter zur Wahl. Ein hinterlegtes Kartellbank-Konto steht unter seinem Kontonamen da, wenn du das Konto sehen darfst. Im Verlauf steht bei jeder Änderung des Zielbetrags, wer sie erfasst hat; kam sie über eine verbundene Anwendung, lautet der Eintrag **„Erfasst von: \<Name> über \<Anwendung>"**. Ohne Bank ist das Geld nur gemeldet: Das Basetool prüft weder den Spiel- noch den Bankkontostand. Ändert jemand den Auftrag, während du einen Gelddialog offen hast, aktualisiert sich die Anzeige; deine Eingaben bleiben, und vor dem Speichern prüfst du die neue Vorschau.
 
 Neben allen, die den Auftrag [sehen dürfen](#wer-aufträge-sieht-und-bearbeitet), sieht ihn jede Person, die darin Geldhalter oder Zahlungsempfänger ist.
 
@@ -388,7 +388,8 @@ Angerechnet wird eine Bereitstellung nur, wenn du sie ausdrücklich **„Auf Gel
 | Zweck | Wirkung |
 |---|---|
 | **An Auftraggeber übergeben** | Ein Geldhalter zahlt den Zahlungsempfänger; „Netto übergeben" steigt. |
-| **Auf demselben Konto übergeben** | Übergabe ohne Spielzahlung und ohne Gebühr — etwa von der Sammelposition auf das hinterlegte Kartellbank-Konto des Auftraggebers. |
+| **Auf Empfängerkonto umbuchen** | Mit Kartellbank: Umbuchung von der Sammelposition auf das hinterlegte Kartellbank-Konto des Auftraggebers, ohne Spielzahlung und ohne Gebühr. |
+| **Auf demselben Konto übergeben** | Der Geldhalter ist selbst der Zahlungsempfänger: Übergabe ohne Spielzahlung und ohne Gebühr. |
 | **Intern weitergeben** | Geld wandert zwischen Geldhaltern des Auftrags. |
 | **Rückgabe vom Auftraggeber erfassen** | Der Empfänger gibt Geld zurück; „Netto übergeben" sinkt. Ein abgeschlossener Auftrag geht dadurch wieder in Bearbeitung. |
 | **Auftragsgeld freigeben** | Restgeld verlässt den Auftrag, ohne Gebühr. |
@@ -396,7 +397,7 @@ Angerechnet wird eine Bereitstellung nur, wenn du sie ausdrücklich **„Auf Gel
 | **An Begünstigten auszahlen** | Zahlt einen Dritten; „Netto übergeben" bleibt, die Gebühr fällt an. |
 | **Geld einem anderen Auftrag zuordnen** | Verschiebt das Geld desselben Halters in einen anderen Auftrag, ohne Gebühr; dafür brauchst du Rechte an beiden Aufträgen. |
 
-Die Vorschau zeigt Gebühr, **Absenderbelastung** und den Halterbestand danach; reicht ein Bestand nicht, bietet sie **„Zusätzlich bereitstellen"** an. Auch hier ist **„Kartellbank nutzen"** vorausgewählt, ohne Bank wählst du bei jedem Vorgang erneut **„Ohne Kartellbank erfassen"**. Freigeben, Fehlbetrag und Zuordnen laufen nie über die Bank.
+Die Vorschau zeigt Gebühr, **Absenderbelastung** und den Halterbestand danach; reicht ein Bestand nicht, bietet sie **„Zusätzlich bereitstellen"** an. Damit legt der Abgebende den angezeigten Betrag zusätzlich aus eigenem Geld in den Auftrag, für den fehlenden Bestand oder die Gebühr; das zählt als neue Bereitstellung (das **„?"** daneben erklärt es auch im Dialog). Mit Kartellbank setzt das Basetool den Bankhalter selbst, wenn er durch den Geldhalter feststeht; ist dieser kein registrierter Bankhalter, sagt der Dialog das. Auch hier ist **„Kartellbank nutzen"** vorausgewählt, ohne Bank wählst du bei jedem Vorgang erneut **„Ohne Kartellbank erfassen"**. Freigeben, Fehlbetrag und Zuordnen laufen nie über die Bank.
 
 Geld bewegen dürfen Schreibberechtigte beider Seiten sowie Geldhalter und Zahlungsempfänger für ihr eigenes Geld. Eine Rückgabe auf ein Kartellbank-Konto erfassen Schreibberechtigte des Auftraggebers; Freigabe und Fehlbetrag auf einer Bankposition nur die bearbeitende Einheit.
 
@@ -416,7 +417,7 @@ Bei einem echten Gebührensatz muss jeder Bestand auch die Gebühr decken; sonst
 
 1. Benenne unter „Zahlungsempfänger" ein **Kartellbank-Konto** des Auftraggebers.
 2. Zahle im Spiel an einen Bankhalter und erfasse die Einzahlung über „aUEC bereitstellen" (siehe oben). Nach der Bestätigung liegt das Geld als Sammelposition auf dem Bankkonto.
-3. Über „Geld bewegen" → „Auf demselben Konto übergeben" überweist du von der Sammelposition auf das Empfängerkonto. Sobald die Bank die Umbuchung ausgeführt hat, zählt sie als Übergabe — ohne Spielzahlung und ohne Gebühr.
+3. Über „Geld bewegen" → „Auf Empfängerkonto umbuchen" überweist du von der Sammelposition auf das Empfängerkonto. Sobald die Bank die Umbuchung ausgeführt hat, zählt sie als Übergabe — ohne Spielzahlung und ohne Gebühr.
 
 ### Korrekturen und Bankprobleme
 
