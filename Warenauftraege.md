@@ -387,8 +387,7 @@ Angerechnet wird eine Bereitstellung nur, wenn du sie ausdrücklich **„Auf Gel
 
 | Zweck | Wirkung |
 |---|---|
-| **An Auftraggeber übergeben** | Ein Geldhalter zahlt den Zahlungsempfänger; „Netto übergeben" steigt. |
-| **Auf Empfängerkonto umbuchen** | Mit Kartellbank: Umbuchung von der Sammelposition auf das hinterlegte Kartellbank-Konto des Auftraggebers, ohne Spielzahlung und ohne Gebühr. |
+| **An Auftraggeber übergeben** | Ein Geldhalter zahlt den Zahlungsempfänger; „Netto übergeben" steigt. Mit Kartellbank kommt das Geld unter **„Herkunft des Geldes"** → **„Bankkonto"** vom Auftragskonto: Umbuchung auf das hinterlegte Kartellbank-Konto des Auftraggebers, ohne Geldhalter, ohne Bankhalter, ohne Spielzahlung und ohne Gebühr. |
 | **Auf demselben Konto übergeben** | Der Geldhalter ist selbst der Zahlungsempfänger: Übergabe ohne Spielzahlung und ohne Gebühr. |
 | **Intern weitergeben** | Geld wandert zwischen Geldhaltern des Auftrags. |
 | **Rückgabe vom Auftraggeber erfassen** | Der Empfänger gibt Geld zurück; „Netto übergeben" sinkt. Ein abgeschlossener Auftrag geht dadurch wieder in Bearbeitung. |
@@ -417,7 +416,7 @@ Bei einem echten Gebührensatz muss jeder Bestand auch die Gebühr decken; sonst
 
 1. Benenne unter „Zahlungsempfänger" ein **Kartellbank-Konto** des Auftraggebers.
 2. Zahle im Spiel an einen Bankhalter und erfasse die Einzahlung über „aUEC bereitstellen" (siehe oben). Nach der Bestätigung liegt das Geld als Sammelposition auf dem Bankkonto.
-3. Über „Geld bewegen" → „Auf Empfängerkonto umbuchen" überweist du von der Sammelposition auf das Empfängerkonto. Sobald die Bank die Umbuchung ausgeführt hat, zählt sie als Übergabe — ohne Spielzahlung und ohne Gebühr.
+3. Über „Geld bewegen" → „An Auftraggeber übergeben" mit „Herkunft des Geldes: Bankkonto" überweist du von der Sammelposition auf das Empfängerkonto; das Basetool wählt beides vor, solange auf dem Auftragskonto Geld liegt. Sobald die Bank die Umbuchung ausgeführt hat, zählt sie als Übergabe — ohne Spielzahlung und ohne Gebühr.
 
 ### Korrekturen und Bankprobleme
 
