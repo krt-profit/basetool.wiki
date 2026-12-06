@@ -139,7 +139,11 @@ Die [Kartellbank](Kartellbank) ist ein eigenständiges Ledger für die Konten de
 
 ### Welche Flotten-Exporte kann ich importieren?
 
-CCU Game Fleetview, HangarXPLOR, Fleetyards und StarJump FleetViewer („Hangar Link"). Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+CCU Game Fleetview, HangarXPLOR, Fleetyards, StarJump FleetViewer („Hangar Link") und Star Citizen: Hangar Extension. Das Format wird automatisch erkannt — siehe [Hangar](Hangar#schiffs-import).
+
+### Ich habe mit CCU Game importiert — muss ich etwas tun?
+
+Ja, einmal neu importieren. CCU Game führt deine [Loaner](Hangar#loaner) wie eigene Schiffe, und ein früherer Import hat sie vielleicht als Schiffe angelegt. Exportiere deine Fleetview-Datei mit ausgeschaltetem „Apply: Saved CCU Chains" und importiere sie noch einmal; das Ergebnis nennt dir solche Schiffe zum Löschen. Deine Loaner vergibt das Basetool selbst. Siehe [Hangar](Hangar#vermutlich-frühere-loaner).
 
 ### Mein SCMDB-Bauplan-Import ordnet einen Namen nicht zu — was tun?
 
