@@ -20,7 +20,7 @@ Ein **Konzeptschiff** ist ein Schiff, das RSI verkauft, das aber noch nicht für
 - Es ist **immer gepledged** (siehe [Herkunft](#herkunft)).
 - Es bringt dir die **Loaner** seines Typs (siehe [Loaner](#loaner)).
 
-Welche Schiffstypen Konzeptschiffe sind, legt der Schiffskatalog fest, vor allem nach der [Loaner Ship Matrix](https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix) von RSI: Ein Typ, für den RSI Loaner verleiht und der nicht in den Spieldateien steht, ist ein Konzeptschiff. Auch ein Typ, der schon in den Spieldateien steht, kann als Konzeptschiff gelten. Du erkennst ihn überall am Chip **„Konzeptschiff"**. Ein Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist, trägt stattdessen **„Nicht im Spiel"**.
+Welche Schiffstypen Konzeptschiffe sind, legt der Schiffskatalog fest: nach einer gepflegten Liste der Schiffe, die RSI verkauft, die aber noch nicht flugbereit sind, und nach der [Loaner Ship Matrix](https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix) von RSI: Ein Typ, für den RSI Loaner verleiht und der nicht in den Spieldateien steht, ist ein Konzeptschiff. Auch ein Typ, der schon in den Spieldateien steht, kann als Konzeptschiff gelten. Du erkennst ihn überall an seinem Chip: **„Im Konzept"** oder **„In Produktion"**, wenn bekannt ist, wie weit RSI mit dem Schiff ist, sonst **„Konzeptschiff"**. Ein Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist, trägt stattdessen **„Nicht im Spiel"**.
 
 ### Wenn der Schiffskatalog einen Typ ändert
 
@@ -44,7 +44,7 @@ Ein **Loaner** ist ein Leihschiff, das RSI dir für ein Konzeptschiff stellt, bi
 
 Jede Zeile zeigt:
 
-- **Schiff** — links ein Kästchen zum Markieren, daneben den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"); ein Konzeptschiff trägt hinter dem Namen den Chip **„Konzeptschiff"**,
+- **Schiff** — links ein Kästchen zum Markieren, daneben den Namen deines Schiffs, darunter Hersteller und Typ (ohne Namen steht oben „Hersteller Typ" und darunter „ohne Namen"); ein Konzeptschiff trägt hinter dem Namen seinen Chip (**„Im Konzept"**, **„In Produktion"** oder **„Konzeptschiff"**),
 - **Standort**,
 - **Versicherung** als Chip: **LTI**, **Keine** oder die Laufzeit, z. B. **„6 Mon."**,
 - **Status** als Punkt mit **„Einsatzbereit"** oder **„Nicht bereit"**; ein Konzeptschiff zeigt „–" („Ein Konzeptschiff hat keinen Einsatzstatus."),
@@ -289,7 +289,7 @@ Zeiten werden in UTC gespeichert und in deiner lokalen Zeit angezeigt.
 
 ## Reiter „Schiffskatalog"
 
-Der Reiter **„Schiffskatalog"** neben „Hangar" öffnet die Seite **„Schiffsdaten"** mit allen Schiffstypen und Herstellern. Neben dem Namen eines Schiffstyps steht sein Chip: **„Konzeptschiff"** für ein [Konzeptschiff](#konzeptschiffe), **„Nicht im Spiel"** für einen Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist; ein für Spieler flugbereiter Typ trägt keinen Chip.
+Der Reiter **„Schiffskatalog"** neben „Hangar" öffnet die Seite **„Schiffsdaten"** mit allen Schiffstypen und Herstellern. Neben dem Namen eines Schiffstyps steht sein Chip: **„Im Konzept"**, **„In Produktion"** oder **„Konzeptschiff"** für ein [Konzeptschiff](#konzeptschiffe), **„Nicht im Spiel"** für einen Typ, der nicht in den Spieldateien steht und kein Konzeptschiff ist; ein für Spieler flugbereiter Typ trägt keinen Chip.
 
 Die Spalte **„Loaner"** zeigt, welche Loaner gerade gewährt werden, auch bei ausgeblendeten Schiffstypen:
 
