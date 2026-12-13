@@ -44,13 +44,13 @@ Einbuchen kannst du jedes Item, für das es einen **Bauplan** gibt — also alle
 - **Waffenaufsätze** wie Visiere, Schalldämpfer, Lampen und Laser
 - **Rüstung** — Helme, Torso, Arme, Beine, Rucksäcke und Undersuits — sowie **Jetpacks**
 - **Schiffskomponenten und Schiffswaffen**: Schilde, Kühler, Power Plants, Quantum- und Sprungantriebe, Radar, Kanonen, Raketenkapseln, Raketen- und Bombenschächte, Raketen, Torpedos, Bomben, Mining-Laser, Traktorstrahlen und Salvage-Köpfe
-- **Geschütztürme, die ein Shop verkauft**, etwa die Gimbal-Halterungen VariPuck S2 bis S6 — sobald ein Shop im Spiel den Turm anbietet, kannst du ihn einbuchen
+- **Geschütztürme, die ein Shop verkauft oder ein Schiff abnehmbar trägt**, etwa die Gimbal-Halterungen VariPuck S1 bis S6 — sobald ein Shop im Spiel den Turm anbietet oder ein im Basetool angebotener Schiffstyp ihn ab Werk auf einem editierbaren Port trägt, kannst du ihn einbuchen
 - **Mining- und Salvage-Module** sowie **Mining-Gadgets**
 - **Lagerbehälter** wie die Stor\*All-Boxen
 - **Comp-Boards und Zugangskarten** wie die Comp-Boards DCHS-01 bis DCHS-07, Server Blades, Passcode Disks, Keycards und Datenlaufwerke
 - **Loot und Sammelobjekte** wie Artefakte, Orden, Barren oder Kreaturenteile
 
-Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile, darunter alle **Geschütztürme**, die kein Shop verkauft (etwa die PPB-116 „Pepperbox"). Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
+Nicht dabei sind **Kleinkram** wie Magazine und Munition, Medizin-Pens, Hacking-Werkzeuge, Granaten und Leuchtfackeln, Essen und Trinken, außerdem **Kleidung**, **Lackierungen**, **Deko** und fest verbaute Schiffsteile, darunter alle **Geschütztürme**, die weder ein Shop verkauft noch ein Schiff auf einem editierbaren Port trägt (etwa die PPB-116 „Pepperbox" oder die fest verbauten Kamera-Türme der Idris). Stellt ein Bauplan so ein Item her, lässt es sich trotzdem einbuchen — etwa ein hergestelltes Magazin. Für [Warenaufträge](Warenauftraege) gilt weiterhin: bestellt werden können nur Items mit Bauplan.
 
 > **Abgrenzung zum [Persönlichen Inventar](Persoenliches-Inventar):** Lager-Items sind katalog-gebundener Bestand deiner Org-Einheit (mit Zuordnungen und Buchungsflüssen); das Persönliche Inventar bleibt deine private Freitext-Liste. Ein als „persönlich" markierter Lager-Item-Eintrag ist trotzdem ein Lager-Eintrag.
 
