@@ -28,6 +28,7 @@
 **Handel & Persönlich**
 - [Handel](Materialien)
 - [Persönliches Inventar](Persoenliches-Inventar)
+- [Mein Ruf](Mein-Ruf)
 - [Verbundene Anwendungen](Verbundene-Anwendungen)
 
 **Organisation**

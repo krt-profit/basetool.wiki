@@ -24,7 +24,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 - **Wer sich nicht festlegt, bekommt für alle Rollen dieselbe Reihenfolge.** Deine Rollen und die aktive Org-Einheit entscheiden nur, **ob** ein Eintrag erscheint, nie, **wo**. Hast du keine Einheit gewählt („Alle meine Einheiten"), erscheint ein Eintrag, sobald er in mindestens einer deiner Einheiten verfügbar ist.
 - Die **Startseite** erreichst du über das **Logo**. Die **Benachrichtigungen** liegen in der **Glocke** neben dem Logo. Die **Star-Citizen-Links** stehen unten in der Fußleiste neben Handbuch und Impressum.
 - **Changelog** und **Forumdiskussion** stehen in der Fußleiste neben dem Handbuch. Wenn du am Handy die Tab-Leiste siehst, findest du beide Links unten unter **Menü**. Handbuch, Changelog, Forumdiskussion, der GitHub-Link und die Versionsnummer zeigt das Basetool nur, wenn du angemeldet bist.
-- Deine **persönlichen Seiten** (Profil, Mein Inventar, Meine Blueprints, Verbundene Anwendungen) öffnest du über deine Nutzerzeile unten im Menü.
+- Deine **persönlichen Seiten** (Profil, Mein Inventar, Meine Blueprints, Mein Ruf, Verbundene Anwendungen) öffnest du über deine Nutzerzeile unten im Menü.
 - **Alte Lesezeichen und Links aus Benachrichtigungen** funktionieren weiter: Sie führen auf die neue Seite bzw. den passenden Reiter.
 - Oben im Menü stehen, falls du mehreren Einheiten angehörst, die **aktive Org-Einheit** und ein **Menüfilter**. Findet er nichts, reicht **„Im Schnellzugriff suchen"** deine Eingabe weiter.
 
@@ -42,7 +42,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 Oben im Menü schaltet **„Anpassen"** den Bearbeitungsmodus ein, **„Fertig"** beendet ihn. Im Bearbeitungsmodus trägt jeder Eintrag Knöpfe:
 
 - **Stern** — Favorit setzen oder entfernen.
-- **Auge** — die Seite **ausblenden**. Sie wandert in den eingeklappten Bereich **„Mehr"** am Ende des Menüs und verschwindet samt ihren Reitern aus dem [Schnellzugriff](Schnellzugriff). Aus „Mehr" holst du eine Seite jederzeit zurück, oder mit **„Alle wieder einblenden"** alle auf einmal. Persönliche Seiten (Profil, Mein Inventar, Meine Blueprints, Verbundene Anwendungen) lassen sich nicht ausblenden. Sind alle Einträge einer Gruppe ausgeblendet, verschwindet die Gruppe; im Bearbeitungsmodus ist sie wieder da.
+- **Auge** — die Seite **ausblenden**. Sie wandert in den eingeklappten Bereich **„Mehr"** am Ende des Menüs und verschwindet samt ihren Reitern aus dem [Schnellzugriff](Schnellzugriff). Aus „Mehr" holst du eine Seite jederzeit zurück, oder mit **„Alle wieder einblenden"** alle auf einmal. Persönliche Seiten (Profil, Mein Inventar, Meine Blueprints, Mein Ruf, Verbundene Anwendungen) lassen sich nicht ausblenden. Sind alle Einträge einer Gruppe ausgeblendet, verschwindet die Gruppe; im Bearbeitungsmodus ist sie wieder da.
 - **Pfeile hoch/runter** — den Eintrag in seiner Gruppe verschieben; ebenso die ganze Gruppe unter ihrer Überschrift. Mit der Tastatur geht es mit **Alt + Pfeil hoch/runter**; der Fokus bleibt auf dem verschobenen Eintrag, und eine Ansage nennt die neue Position. Ziehen mit der Maus ist nicht nötig. Ein Eintrag wechselt dabei nie die Gruppe.
 - **Favoriten umsortieren** — in „Anpassen" mit den Hoch/Runter-Knöpfen am Favoriten oder mit **Alt + Pfeil hoch/runter** auf dem fokussierten Favoriten. Die Reihenfolge wird sofort gespeichert und gilt auch für die Icon-Leiste und die Tastenkürzel **Alt + 1 … Alt + 9**, die die Favoriten von oben öffnen.
 - **„Standardreihenfolge"** setzt die Reihenfolge zurück.

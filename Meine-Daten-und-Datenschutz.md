@@ -44,8 +44,8 @@ Loaner-Typen, die du ausgeblendet hast (Abschnitt **„Ausgeblendete Loaner"**),
 [Raffinerieaufträge](Raffinerie), die Beträge deiner Buchungen bei der [Kartellbank](Kartellbank)
 und das Geld, das du dort verwahrst, deine Crew-Einteilungen, Finanzeinträge und
 Auszahlungsvermerke aus [Einsätzen](Einsätze), Lieferungen, Abrechnungen und Tranchen deiner
-[Ankaufgeschäfte](Ankauf), Reservierungen deiner Lagereinträge und die Namen, die deine
-Bauplan-Importe angelernt haben. Texte, die andere über deine Einträge geschrieben haben — etwa
+[Ankaufgeschäfte](Ankauf), Reservierungen deiner Lagereinträge, deine [Rufstufen](Mein-Ruf) (Abschnitt **„Rufstufen“**)
+und die Namen, die deine Bauplan-Importe angelernt haben. Texte, die andere über deine Einträge geschrieben haben — etwa
 der Ablehnungsgrund eines Buchungsantrags —, stehen nicht im Export, weil darin Namen Dritter
 stehen können; den Ablehnungsgrund bekommst du mit der Benachrichtigung.
 
@@ -78,6 +78,7 @@ Auf der Profilseite, Karte **„Konto löschen"** → **„Löschung beantragen"
 - dein Lager, dein Hangar samt deinen Loanern und ihren Ausblendungen,
 - dein persönliches Inventar samt Freitext-Notizen,
 - deine Baupläne,
+- deine Rufstufen,
 - deine Benachrichtigungen,
 - deine Angebote und Interessensbekundungen in der [Materialbörse](Materialboerse),
 - erteilte Kontoberechtigungen.
