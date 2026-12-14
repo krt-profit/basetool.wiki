@@ -15,7 +15,7 @@ Beides wird **direkt bei der Anmeldung** geprüft, und zwar **fail-closed**: Lä
 
 Discord-IDs, Tokens und Profildaten landen dabei **nie** im Log.
 
-**Abgelehnt — und jetzt?** Die Ablehnungsseite nennt eine **Referenz-ID**; gib sie an, wenn du dich deswegen an die Administration wendest. Die Prüfung gilt auch, wenn du eine **andere Anwendung** mit dem Basetool verbinden willst (etwa VerseKit oder den [Desktop-Extractor](Desktop-Extractor)): ohne Mitgliedschaft geht das nicht. Hast du die Rolle **„KRT-Mitglied"** gerade erst bekommen, melde dich einfach **noch einmal mit Discord** an — ein neuer Versuch startet im selben Browser frisch, du musst weder warten noch den Browser wechseln.
+**Abgelehnt — und jetzt?** Die Ablehnungsseite nennt den **Grund**: nicht im Server bzw. ohne die Rolle **„KRT-Mitglied"**, oder schon ein Konto vorhanden (siehe [unten](#schon-ein-konto-doppelte-registrierung-wird-abgewiesen)). Du kannst sie jederzeit neu laden. Hältst du die Ablehnung für einen Irrtum, wende dich an einen Administrator im DAS-KARTELL-Discord. Die Prüfung gilt auch, wenn du eine **andere Anwendung** mit dem Basetool verbinden willst (etwa VerseKit oder den [Desktop-Extractor](Desktop-Extractor)): ohne Mitgliedschaft geht das nicht. Hast du die Rolle **„KRT-Mitglied"** gerade erst bekommen, melde dich einfach **noch einmal mit Discord** an — ein neuer Versuch startet im selben Browser frisch, du musst weder warten noch den Browser wechseln.
 
 ## So meldest du dich mit Discord an
 
