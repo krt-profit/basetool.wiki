@@ -73,8 +73,9 @@ Zum Eingrenzen:
   höheren; solange kein Bereich gewählt ist, ist sie gesperrt.
 - Gewählte Filter stehen als Chips unter der Leiste; ein Klick auf einen Chip nimmt ihn heraus.
 
-Der Tab zeigt nur an. Trägt jemand eine Rufstufe ein, ändert oder entfernt sie, folgt er von
-selbst, ohne Neuladen; eine aufgeklappte Mitgliederliste bleibt dabei offen.
+Der Tab zeigt nur an. Trägt jemand eine Rufstufe ein, ändert oder entfernt sie, oder tritt
+jemand einer Einheit bei oder verlässt sie, folgt er von selbst, ohne Neuladen; eine aufgeklappte
+Mitgliederliste bleibt dabei offen.
 
 ## Wer deinen Ruf sieht
 
