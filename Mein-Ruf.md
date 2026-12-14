@@ -96,3 +96,11 @@ Schalter **„Meinen Ruf dem ganzen Kartell zeigen“** setzen; ab Werk ist er a
 außerhalb deiner Einheiten mit dem Hinweis „kein Einheitsmitglied“. Wer die Seite öffnen darf,
 ändert sich dadurch nicht. Schaltest du ihn wieder aus, verschwindest du aus den fremden
 Einheiten, ohne Neuladen.
+
+## Nach einem Patchwechsel
+
+Setzt ein Star-Citizen-Patch den Ruf im Spiel zurück, meist bei einem Full Wipe, folgt das Basetool
+dem Spiel: Der [Patchwechsel](Patchwechsel) löscht dann alle Rufstufen, die vor seiner
+[Live-Zeit](Patchwechsel#die-live-zeit-entscheidet) gespeichert wurden. Was du danach eingetragen
+oder geändert hast, bleibt. „Mein Ruf“ und der Tab „Org-Einheit“ zeigen das sofort, ohne Neuladen.
+Trag deinen Ruf danach einfach neu ein, sobald du ihn im Spiel wieder aufgebaut hast.

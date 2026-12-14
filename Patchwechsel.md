@@ -16,6 +16,7 @@ Ein Patch bringt meist nur einen Teil davon mit. Die Einzelheiten stehen auf den
 - **Bedarf & Spenden** — eine Spendenzusage auf einem gelöschten Lagerposten wird zurückgezogen. → [Bedarf & Spenden](Bedarf-und-Spenden#nach-einem-patchwechsel)
 - **Kartellbank** — ein Währungs-Wipe bucht die Salden von der Live-Zeit aus und storniert offene Anträge von davor. → [Kartellbank](Kartellbank#nach-einem-währungs-wipe)
 - **aUEC-Aufträge** — ein Währungs-Wipe bucht gemeldete Bestände von der Live-Zeit als Fehlbetrag aus. → [Warenaufträge](Warenauftraege#auec-aufträge-nach-einem-währungs-wipe)
+- **Ruf** — setzt der Patch den Ruf im Spiel zurück, werden die Rufstufen gelöscht, die vor der Live-Zeit gespeichert wurden. → [Mein Ruf](Mein-Ruf#nach-einem-patchwechsel)
 - **Neue Home Location** — du wählst deine neue Home Location, und dein Lager und deine Schiffe ziehen mit. → [unten](#neue-home-location)
 - **Verbundene Anwendungen** — Anwendungen wie VerseKit übernehmen die Änderungen aus dem Basetool. → [Verbundene Anwendungen](Verbundene-Anwendungen#nach-einem-patchwechsel)
 
