@@ -146,7 +146,7 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Lager bearbeiten / ein- & ausbuchen | x³ | x | x³ | x |
 | Besitzer im Hangar-Tab „Org-Einheit" aufklappen | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | x | x | x | x |
-| Eigenen [Ruf](Mein-Ruf) erfassen | x | x | x | x |
+| Eigenen [Ruf](Mein-Ruf) erfassen und dem ganzen Kartell [freigeben](Mein-Ruf#ruf-freigeben) | x | x | x | x |
 | Blueprint-Verfügbarkeit der Org-Einheit ansehen | | x⁴ | | x |
 | SK-Mitglieder verwalten | | | | x⁵ |
 | Aktive Org-Einheit umschalten (bei mehreren Mitgliedschaften) | x | x | x | x |

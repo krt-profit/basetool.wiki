@@ -61,6 +61,10 @@ hat; innerhalb eines Bereichs steht die höchste Stufe oben. Pro Zeile siehst du
 - die **Mitglieder** mit ihrem Spielernamen. Sind es mehr als vier, öffnet **„+ n weitere“** die
   übrigen, und **„Weniger anzeigen“** klappt sie wieder ein.
 
+Mitglieder, die ihren Ruf [dem ganzen Kartell zeigen](#ruf-freigeben), erscheinen auch dann, wenn
+sie nicht zu deiner Einheit gehören. Ihr Name steht dann in einem gestrichelten Rahmen, und
+beim Darüberfahren erscheint der Hinweis „kein Einheitsmitglied“.
+
 Zum Eingrenzen:
 
 - Das **Suchfeld** findet Fraktionen, Bereiche, Rufstufen und Mitglieder.
@@ -77,7 +81,18 @@ selbst, ohne Neuladen; eine aufgeklappte Mitgliederliste bleibt dabei offen.
 Deine Angaben sind an deinem Konto gespeichert. Ändern können sie nur **du** und die
 **Administration**; jede Änderung landet im Protokoll. Die **Mitglieder und Führungskräfte deiner
 Org-Einheiten** sehen im Tab „Org-Einheit“ deinen Spielernamen mit deinen Rufstufen, die
-**Organisationsleitung** die aller Mitglieder.
+**Organisationsleitung** die aller Mitglieder. Gibst du deinen Ruf [frei](#ruf-freigeben), sieht
+ihn jedes Mitglied des Kartells.
 
-Deine Rufstufen stehen in deiner [Datenauskunft](Meine-Daten-und-Datenschutz) (Abschnitt
-**„Rufstufen“**) und werden mit deinem Konto gelöscht.
+Deine Rufstufen und deine Freigabe stehen in deiner [Datenauskunft](Meine-Daten-und-Datenschutz)
+(Abschnitte **„Rufstufen“** und **„Ruf organisationsweit geteilt“**) und werden mit deinem Konto
+gelöscht.
+
+## Ruf freigeben
+
+In deinem [Profil](Erste-Schritte#dein-profil) kannst du im Abschnitt **„Ruf freigeben“** den
+Schalter **„Meinen Ruf dem ganzen Kartell zeigen“** setzen; ab Werk ist er aus. Ist er an, sieht
+**jedes Mitglied des Kartells** deinen Spielernamen mit deinen Rufstufen im Tab „Org-Einheit“ —
+außerhalb deiner Einheiten mit dem Hinweis „kein Einheitsmitglied“. Wer die Seite öffnen darf,
+ändert sich dadurch nicht. Schaltest du ihn wieder aus, verschwindest du aus den fremden
+Einheiten, ohne Neuladen.
