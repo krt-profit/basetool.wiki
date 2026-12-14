@@ -1,8 +1,10 @@
 # Mein Ruf
 
-Menü → deine Nutzerzeile → *Persönlich* → **Mein Ruf** — hier hältst du fest, welchen **Ruf** du
-im Spiel bei den Fraktionen hast. Die Fraktionen, ihre Bereiche und die Rufstufen kommen aus den
-Spieldateien; du wählst nur aus, getippt wird nichts.
+Menü → deine Nutzerzeile → *Persönlich* → **Mein Ruf** — die Seite **Ruf** hat zwei Tabs: In
+**Mein Ruf** hältst du fest, welchen Ruf du im Spiel bei den Fraktionen hast, und
+[**Org-Einheit**](#der-tab-org-einheit) zeigt, welchen Ruf die Mitglieder deiner Org-Einheit
+haben. Die Fraktionen, ihre Bereiche und die Rufstufen kommen aus den Spieldateien; du wählst nur
+aus, getippt wird nichts.
 
 ## Die Liste
 
@@ -43,11 +45,39 @@ Hast du „Mein Ruf“ in mehreren Tabs oder auf mehreren Geräten offen, folgen
 Änderung von selbst, ohne Neuladen. Solange du gerade eine Auswahl offen hast, wartet die Liste
 damit, bis du fertig bist.
 
+## Der Tab „Org-Einheit“
+
+Hier siehst du, **wer in deiner Org-Einheit welchen Ruf hat** — etwa um herauszufinden, wer die
+Aufträge einer Fraktion annehmen kann. Welche Mitglieder dazugehören, bestimmt der
+Org-Einheit-Switcher wie im Hangar: mit einer gewählten Einheit deren Mitglieder, sonst die
+Mitglieder all deiner Einheiten.
+
+Jede Zeile ist **eine Rufstufe in einem Bereich einer Fraktion**, die mindestens ein Mitglied
+hat; innerhalb eines Bereichs steht die höchste Stufe oben. Pro Zeile siehst du:
+
+- **Fraktion** und darunter den **Bereich**,
+- die **Rufstufe**,
+- die **Anzahl** der Mitglieder mit dieser Stufe,
+- die **Mitglieder** mit ihrem Spielernamen. Sind es mehr als vier, öffnet **„+ n weitere“** die
+  übrigen, und **„Weniger anzeigen“** klappt sie wieder ein.
+
+Zum Eingrenzen:
+
+- Das **Suchfeld** findet Fraktionen, Bereiche, Rufstufen und Mitglieder.
+- Unter **„Filter“** wählst du eine **Fraktion**, einen **Bereich** und eine **Mindeststufe**. Die
+  Mindeststufe bietet die Stufen des gewählten Bereichs an und zeigt diese Stufe und alle
+  höheren; solange kein Bereich gewählt ist, ist sie gesperrt.
+- Gewählte Filter stehen als Chips unter der Leiste; ein Klick auf einen Chip nimmt ihn heraus.
+
+Der Tab zeigt nur an. Trägt jemand eine Rufstufe ein, ändert oder entfernt sie, folgt er von
+selbst, ohne Neuladen; eine aufgeklappte Mitgliederliste bleibt dabei offen.
+
 ## Wer deinen Ruf sieht
 
 Deine Angaben sind an deinem Konto gespeichert. Ändern können sie nur **du** und die
-**Administration**; jede Änderung landet im Protokoll. Andere Mitglieder sehen deine Rufstufen
-nicht.
+**Administration**; jede Änderung landet im Protokoll. Die **Mitglieder und Führungskräfte deiner
+Org-Einheiten** sehen im Tab „Org-Einheit“ deinen Spielernamen mit deinen Rufstufen, die
+**Organisationsleitung** die aller Mitglieder.
 
 Deine Rufstufen stehen in deiner [Datenauskunft](Meine-Daten-und-Datenschutz) (Abschnitt
 **„Rufstufen“**) und werden mit deinem Konto gelöscht.
