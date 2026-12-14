@@ -22,6 +22,7 @@ Die beiden Ebenen können sich nur **verschärfen, nie aufweichen**. Eine UI-Sch
 | **KRT-Mitglied** | `KRT_MEMBER` | Aktives Mitglied | Einsätze anlegen/beitreten, Hangar pflegen, Lager ansehen, Warenaufträge erstellen. |
 | **Bankmitarbeiter** | `BANK_EMPLOYEE` | Bank-Crew | Bankkonten mit Berechtigung sehen, ein-/auszahlen/überweisen je Konto-Flag. Siehe [Kartellbank](Kartellbank). |
 | **Bankleitung** | `BANK_MANAGEMENT` | Bank-Führung | Alle Konten, Kontoverwaltung, Berechtigungen, Storno. |
+| **Katalogpflege** | `CATALOGUE_CURATOR` | Katalog-Crew | Pflegt den Spielkatalog im Verwaltungsbereich, ohne Admin zu sein. Ihre Funktionen sind nicht Teil dieses Wikis; bei Fragen wende dich an die Administration. |
 
 Dazu kommen **drei organisatorische Sonderfälle**, die keine eigene Keycloak-Rolle sind, sondern an Mitgliedschaften hängen: der **SK-Lead**, die **Bereichsleitung** und die **Organisationsleitung (OL)** — siehe unten.
 
