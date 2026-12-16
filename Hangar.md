@@ -306,6 +306,13 @@ medizinische Stufe sowie Rumpf- und Schildstärke mit Quelle und Spielstand ange
 Inneninventar und Frachtkapazität sind getrennte Angaben; Kapazitäten stehen in SCU.
 Ein Katalogabgleich aktualisiert diese Angaben auch in einer geöffneten Hangaransicht.
 
+Dazu zeigt der Hangar, wie viel **Wasserstoff** und **Quantum-Treibstoff** ein Schiff fasst. Die
+Werte stammen aus den Spieldateien: Das Basetool zählt die Tanks zusammen, die das Schiff ab Werk
+eingebaut hat, und gibt das Ergebnis in SCU an. Externe Tanks, etwa die Treibstoffbehälter der
+Starfarer, zählen nicht mit, weil sie Treibstoff für andere Schiffe transportieren. Lässt sich ein
+Tank eines Schiffs nicht eindeutig zuordnen, zeigt der Hangar für dieses Schiff keinen Wert statt
+eines zu kleinen.
+
 Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus den Spieldateien,
 auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch. Fehlt die
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des

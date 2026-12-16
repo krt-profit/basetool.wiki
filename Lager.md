@@ -450,6 +450,9 @@ Schreibweise, bei Spitznamen und bei Shops in einem Stadtviertel. Kennt keine Sh
 Gegenstand, steht dort „Unbekannt" — das heißt nicht, dass er nirgends zu kaufen ist. Preise und
 Bestand kommen weiter von UEX.
 
+Bei einem Treibstofftank nennt die Item-Detailansicht sein **Tankvolumen** in SCU, aus den
+Spieldateien.
+
 Die Artikeldetails zeigen außerdem verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
 Kompatibilität mit Quelle und Spielstand. Physische Maße, Frachtbox und Anzeigegröße werden
 getrennt ausgewiesen; eine nicht geladene Beziehung gilt nicht als bestätigte leere Liste.
