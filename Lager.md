@@ -453,6 +453,14 @@ Bestand kommen weiter von UEX.
 Bei einem Treibstofftank nennt die Item-Detailansicht sein **Tankvolumen** in SCU, aus den
 Spieldateien.
 
+Der Abschnitt **„Ports ab Werk"** zeigt die Ports eines Teils aus den Spieldateien, etwa die
+Aufsätze einer Waffe, die Geschütze eines Turms oder die Plätze eines Raketenwerfers: jeweils mit
+Größe, aufnehmbaren Typen, dem Hinweis **„Fest verbaut"** bei nicht austauschbaren Plätzen und dem
+Teil, das ab Werk eingebaut ist. Ein eingebautes Teil aus dem Katalog ist verlinkt; kennt der
+Katalog es nicht, steht dort seine Kennung aus den Spieldateien, ein leerer Platz heißt „Ab Werk
+leer". Viele Ports tragen vorerst ihren technischen Namen, bis die Spieldaten-Auswertung die
+Port-Texte liefert. Gibt es solche Ports, ersetzen sie die Kompatibilitätsangaben aus dem SC Wiki.
+
 Die Artikeldetails zeigen außerdem verfügbare Wiki-Angaben zu Abmessungen, Volumen, Varianten und
 Kompatibilität mit Quelle und Spielstand. Physische Maße, Frachtbox und Anzeigegröße werden
 getrennt ausgewiesen; eine nicht geladene Beziehung gilt nicht als bestätigte leere Liste.
