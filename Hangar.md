@@ -313,6 +313,13 @@ Starfarer, zählen nicht mit, weil sie Treibstoff für andere Schiffe transporti
 Tank eines Schiffs nicht eindeutig zuordnen, zeigt der Hangar für dieses Schiff keinen Wert statt
 eines zu kleinen.
 
+Daneben steht, welche **Frachtcontainer** die Cargo-Grids eines Schiffs aufnehmen, etwa
+„Container: 1–32 SCU“ für Container von 1 bis 32 SCU oder „Container: 32 SCU“, wenn nur eine
+Größe passt. Auch das kommt aus den Spieldateien: Das Basetool vergleicht die Maße jedes Containers
+mit dem Innenraum und den erlaubten Größen der Grids, die das Schiff ab Werk hat; ein Container darf
+dabei in jeder Lage liegen. Grids nur für Mining-Material zählen nicht. Hat ein Schiff keine
+Frachtgrids oder lässt sich eines seiner Grids nicht auswerten, fehlt die Angabe.
+
 Schiffstypen und Hersteller tragen auf jeder Seite ihren englischen Namen aus den Spieldateien,
 auch auf deutschen Seiten. Die Schiffsbeschreibung steht ebenfalls auf Englisch. Fehlt die
 englische Fassung, erscheint keine Beschreibung. In der Liste steht beim Schiff das Logo des
