@@ -195,6 +195,8 @@ Ein Klick auf eine Zeile der Liste öffnet den Auftrag (**„Auftrag #…"** mit
 
 Solange du den Auftrag bearbeiten darfst (Besitzer oder Logistiker), änderst du die Felder direkt auf der Seite. Sobald du etwas änderst, zeigt die Leiste unten **„Ungespeicherte Änderungen"**; **„Speichern"** schreibt die Änderungen, **„Verwerfen"** setzt das Formular zurück. Bei einem parallelen Speichern eines anderen Nutzers bekommst du den Konflikt-Hinweis. Darfst du den Auftrag nicht bearbeiten, sind die Felder schreibgeschützt und du siehst ihn nur.
 
+Wurde das Eingangsmaterial einer Zeile inzwischen ausgeblendet, zeigt der Auftrag es weiter an, darunter mit **„Ausgeblendet“** und dem Hinweis „Nicht mehr wählbar. Bleibt beim Speichern erhalten, solange kein anderes Material gewählt wird.“ Speichern behält es also; wählst du ein anderes Material, lässt sich das ausgeblendete danach nicht wieder auswählen — **„Verwerfen“** stellt es zurück, solange du noch nicht gespeichert hast.
+
 Bei Aufträgen, die noch **Offen** oder **In Bearbeitung** sind, steht im **„⋯"**-Menü der Statuskarte **„Auftrag Abbrechen"** bereit. Nach einer Rückfrage setzt das den Status auf **Abgebrochen** — der Auftrag bleibt erhalten und in der Liste unter **„Alle"** sichtbar. Ein Löschen von Raffinerieaufträgen gibt es in der Oberfläche nicht.
 
 ## Nach einem Patchwechsel
