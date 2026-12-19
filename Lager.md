@@ -410,6 +410,7 @@ Löscht ein Patch im Spiel Gegenstände oder Materialien, verschwinden die entsp
 - **Was gelöscht wird, hängt vom Patch ab.** Ein LTP-Rebuild trifft meist nur Verbrauchsgüter (Essen, Trinken, Medpens, Magazine, Munition), ein Full Wipe alles. Einzelne Items oder Materialien können ausgenommen sein oder zusätzlich gelöscht werden.
 - **Nur Bestand von vor der Live-Zeit.** Gelöscht wird nur, was vor dem Live-Gang des Patches angelegt wurde. Was du danach eingebucht hast, bleibt.
 - **Aufträge:** Vormerkungen für Aufträge auf einem gelöschten Posten entfallen mit ihm. Was dir für einen Auftrag schon gutgeschrieben wurde, bleibt dir angerechnet; der offene Bedarf des Auftrags steigt.
+- **Einsätze:** Einsatz-Zuordnungen auf einem gelöschten Posten entfallen ebenfalls. Offene Einsatzseiten zeigen den zugeordneten Bestand danach von selbst ohne ihn.
 - **Materialbörse:** Steht ein gelöschter Posten in der [Materialbörse](Materialboerse), endet das Angebot. Wer Interesse angemeldet hat, erfährt wie gewohnt, dass es nicht mehr verfügbar ist.
 - **Spenden:** Eine Spendenzusage auf einem gelöschten Posten wird zurückgezogen, als hättest du sie selbst zurückgezogen. In „Meine Spenden“ steht der Patchwechsel als Grund darunter (siehe [Bedarf & Spenden](Bedarf-und-Spenden#nach-einem-patchwechsel)).
 - **Nie betroffen** sind dein [persönliches Inventar](Persoenliches-Inventar) (die frei geschriebenen Einträge), deine Blaupausen und die [Kartellbank](Kartellbank). Für Geld gibt es den eigenen [Währungs-Wipe](Kartellbank#nach-einem-währungs-wipe).
