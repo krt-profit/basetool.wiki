@@ -8,25 +8,30 @@ aus, getippt wird nichts.
 
 ## Die Liste
 
-Jede Zeile ist **ein Bereich einer Fraktion**, etwa „Crusader Security · Security“ oder
-„Rayari · Faction Reputation“. Eine Fraktion mit mehreren Bereichen hat mehrere Zeilen. Pro Zeile
-siehst du:
+Jede **Fraktion** hat eine eigene Kachel, etwa „Crusader Security“ oder „Rayari“. Links stehen ihr
+Name — aus dem Spiel, also auf Englisch — und darunter, wie viele ihrer Bereiche du schon
+eingetragen hast, etwa **„1 / 2 erfasst“**; sind es alle, wird die Anzeige grün. Rechts daneben
+liegen ihre **Bereiche**, etwa „Security“ und „Hauling“, jeder als eigenes Feld mit:
 
-- **Fraktion** und darunter den **Bereich** — mit den Namen aus dem Spiel, also auf Englisch,
-- **Rufstufe** — eine Auswahl mit allen Stufen dieses Bereichs, von der niedrigsten aufwärts, und
-  **„Nicht erfasst“**,
-- **Aktualisiert** — wann du die Stufe zuletzt gespeichert hast.
+- dem **Namen des Bereichs** und daneben dem **Datum**, an dem du die Stufe zuletzt gespeichert
+  hast (fährst du darüber, siehst du auch die Uhrzeit),
+- der **Rufstufe** — eine Auswahl mit allen Stufen dieses Bereichs, von der niedrigsten aufwärts,
+  und **„Nicht erfasst“**,
+- bei einer eingetragenen Stufe einem **Balken**, der zeigt, wie weit oben auf der Leiter sie
+  steht, etwa „Stufe 3 von 7“.
+
+Auf dem Handy stehen die Bereiche einer Fraktion untereinander.
 
 Es erscheinen nur Fraktionen und Bereiche, deren Rufstufen das Spiel vollständig benennt. Fehlt
 dir eine Fraktion, hat sie in den Spieldateien noch keine benannten Stufen.
 
 ## Ruf eintragen
 
-- **Stufe wählen** — sobald du in einer Zeile eine Rufstufe wählst, ist sie **gespeichert**; einen
-  Speichern-Knopf gibt es nicht. Eine kurze Meldung bestätigt es, und „Aktualisiert“ springt auf
-  jetzt.
+- **Stufe wählen** — sobald du in einem Bereich eine Rufstufe wählst, ist sie **gespeichert**;
+  einen Speichern-Knopf gibt es nicht. Eine kurze Meldung bestätigt es, und das Datum springt auf
+  heute.
 - **„Nicht erfasst“** wählen entfernt deine Angabe für diesen Bereich wieder.
-- Jeder Bereich zählt für sich: Änderst du zwei Zeilen kurz nacheinander, kommen sich die beiden
+- Jeder Bereich zählt für sich: Änderst du zwei Bereiche kurz nacheinander, kommen sich die beiden
   nicht in die Quere.
 - Hat jemand die Stufe inzwischen anderswo geändert — etwa du selbst in einem zweiten Tab —,
   erscheint ein Hinweis, und die Liste zeigt den aktuellen Stand. Wähle dann einfach noch einmal.
@@ -35,8 +40,9 @@ dir eine Fraktion, hat sie in den Spieldateien noch keine benannten Stufen.
 
 - Das **Suchfeld** („Fraktion oder Bereich suchen“) filtert schon beim Tippen, über die Namen der
   Fraktionen und der Bereiche.
-- Der Schalter **„Alle · Erfasst · Offen“** zeigt alle Zeilen, nur die mit einer Rufstufe oder nur
-  die ohne. Die Zahlen daneben folgen der Suche.
+- Der Schalter **„Alle · Erfasst · Offen“** zeigt alle Bereiche, nur die mit einer Rufstufe oder
+  nur die ohne; eine Fraktion ohne passenden Bereich verschwindet. Die Zahlen daneben folgen der
+  Suche. Die Anzeige „x / y erfasst“ einer Fraktion zählt immer alle ihre Bereiche.
 - Passt nichts, führt **„Filter zurücksetzen“** zurück zur ganzen Liste.
 
 ## Live-Aktualisierung
@@ -52,14 +58,16 @@ Aufträge einer Fraktion annehmen kann. Welche Mitglieder dazugehören, bestimmt
 Org-Einheit-Switcher wie im Hangar: mit einer gewählten Einheit deren Mitglieder, sonst die
 Mitglieder all deiner Einheiten.
 
-Jede Zeile ist **eine Rufstufe in einem Bereich einer Fraktion**, die mindestens ein Mitglied
-hat; innerhalb eines Bereichs steht die höchste Stufe oben. Pro Zeile siehst du:
+Auch hier hat jede **Fraktion** eine eigene Kachel, darin jeder **Bereich** einen eigenen Block.
+Ein Block listet jede **Rufstufe**, die mindestens ein Mitglied hat, die höchste oben. Pro Stufe
+siehst du:
 
-- **Fraktion** und darunter den **Bereich**,
-- die **Rufstufe**,
-- die **Anzahl** der Mitglieder mit dieser Stufe,
+- die **Rufstufe** und daneben die **Anzahl** der Mitglieder mit dieser Stufe,
+- einen **Balken**, der zeigt, wie weit oben auf der Leiter des Bereichs die Stufe steht,
 - die **Mitglieder** mit ihrem Spielernamen. Sind es mehr als vier, öffnet **„+ n weitere“** die
   übrigen, und **„Weniger anzeigen“** klappt sie wieder ein.
+
+Fraktionen und Bereiche, in denen niemand eine Stufe hat, erscheinen nicht.
 
 Mitglieder, die ihren Ruf [dem ganzen Kartell zeigen](#ruf-freigeben), erscheinen auch dann, wenn
 sie nicht zu deiner Einheit gehören. Ihr Name steht dann in einem gestrichelten Rahmen, und
