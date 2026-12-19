@@ -72,7 +72,7 @@ Spenden und Bedarfe haben **keine Notizfelder**: Gründe und Dringlichkeiten sin
 
 ## Nach einem Patchwechsel
 
-Löscht ein [Patchwechsel](Patchwechsel) den Lagerposten einer offenen Spendenzusage, wird die Zusage automatisch zurückgezogen. Die empfangende Einheit sieht sie danach nicht mehr als offen. Zieht dein Lager dagegen an eine [neue Home Location](Patchwechsel#neue-home-location) um, bleibt die Zusage bestehen.
+Löscht ein [Patchwechsel](Patchwechsel) den Lagerposten, auf dem eine offene Spendenzusage reserviert ist, wird die Zusage automatisch zurückgezogen. Die empfangende Einheit sieht sie danach nicht mehr als offen. Zieht dein Lager dagegen an eine [neue Home Location](Patchwechsel#neue-home-location) um, bleibt die Zusage bestehen.
 
 In „Meine Spenden“ und in „Eingehende Spenden“ steht unter dem Status „Zurückgezogen“ dann der Patchwechsel als Grund, zum Beispiel „Patchwechsel 4.4“. Eine Zusage, die du selbst zurückgezogen hast, zeigt nur den Status.
 
