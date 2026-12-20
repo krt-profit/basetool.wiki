@@ -162,6 +162,8 @@ Mit derselben Berechtigung ändert die Anwendung auf deinen Klick einen aUEC-Auf
 
 Geld bewegt sich nur im Basetool.
 
+Eine Anwendung mit der Berechtigung „Den Spielkatalog des Basetools lesen" bekommt den **Spielkatalog**, so wie das Basetool ihn aus den Spieldaten, UEX und dem Star Citizen Wiki zusammenführt und korrigiert – zuerst die Hersteller, weitere Bereiche wie Items, Schiffe und Baupläne folgen. Der Katalog ist für alle Mitglieder gleich und enthält **keine personenbezogenen Daten**: Wer einen Eintrag korrigiert hat, erfährt die Anwendung nicht. Sie lädt den Katalog als Paket und fragt danach nur noch nach, ob sich etwas geändert hat; das Basetool baut ihn alle 15 Minuten neu.
+
 Mit den Berechtigungen „Blueprint-Importe zur Bestätigung vorbereiten" und „Raffinerieaufträge zur Bestätigung vorbereiten" kann eine Anwendung dir Blueprints und Raffinerieaufträge auch **zur Prüfung vorlegen**, statt sie direkt einzutragen – so arbeitet der SC Extractor mit Version 2.10.0 (siehe [Desktop-Extractor](Desktop-Extractor#der-extractor-als-verbundene-anwendung)). Sie öffnet dann die Import-Vorschau deiner Blueprints bzw. das Formular für einen neuen Raffinerieauftrag, schon ausgefüllt; eingetragen wird erst, wenn du dort bestätigst.
 
 ## Deinen Namen zurückhalten
