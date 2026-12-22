@@ -146,6 +146,7 @@ Links steht das Stammdaten-Formular in drei Abschnitten — **1 · Einsatz** (Na
 
 - **Sichtbar sind** Anzeigename, Rang, Staffeln und die Profilbeschreibung; der Benutzername nur, wenn die Person keinen Anzeigenamen hat. Auch der **Besitzer** und die **Einsatz-Manager** des Einsatzes stehen mit ihrem Namen da, sobald du den Einsatz sehen darfst.
 - **Entfernt:** von Teilnehmern und Schiffsbesitzern alles andere — z. B. E-Mail, Rollen und Berechtigungen, Logistiker-/Einsatz-Manager-Kennzeichen, Beitrittsdatum und ob ein Discord-Konto verknüpft ist.
+- **Von einem Schiff** im Einsatz siehst du nur Typ, Besitzer und den Chip **„Loaner"**. Name, Versicherung, Ort, Fitted-Status und Einheit des Schiffs bleiben im [Hangar](Hangar).
 - **Sichtbar bleiben:** Organisation, Teilnehmerliste, Einheiten und Schiff-Zuweisung, Funkfrequenzen, Ablauf, Ziele, Treffpunkt, dazu Name, Beschreibung, Zeitplan, Status, Kalenderlink, Teilnehmerzähler, Partyleiter — und die Auszahlungsart und Bemerkung der Teilnehmer.
 - **Welche Einsätze du überhaupt siehst,** entscheidet die Einheit: die eigene komplett, fremde nur mit ihren organisationsweiten (nicht internen) Einsätzen.
 
