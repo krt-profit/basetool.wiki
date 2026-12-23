@@ -484,7 +484,9 @@ ohne Verwendung bietet die Material-Auswahl nicht an (siehe
 
 Als Lagerort wählst du einen der angebotenen Lagerorte. Einen Ort, den die Administration
 ausgeblendet hat, kannst du nicht neu wählen; ein bestehender Eintrag behält ihn, solange du den
-Ort nicht änderst. Das gilt genauso für Raffinerie-Aufträge und Schiffe im Hangar.
+Ort nicht änderst. Das gilt genauso für Raffinerie-Aufträge und Schiffe im Hangar. Bringt
+ein Patch eine neue Stadt oder Station ins Spiel, steht sie erst zur Auswahl, wenn die Administration
+ihren Lagerort bestätigt hat.
 
 Listet UEX einen Gegenstand doppelt oder hängt sein UEX-Angebot noch an einem alten eigenen
 Eintrag, führt der UEX-Abgleich diesen Eintrag selbst mit dem Gegenstand aus dem Spiel zusammen,
