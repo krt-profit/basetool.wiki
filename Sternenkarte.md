@@ -51,6 +51,26 @@ Ein Tipp auf einen Ort öffnet seine Details mit bis zu vier Reitern:
 
 Preise tragen ihr Alter. Ein **veralteter** Preis kann noch stimmen, ein **abgelaufener** zählt nie als bester Preis.
 
+## Entfernung und Flugzeit messen
+
+**„Messen"** auf der Karte beginnt eine Messung, **„Von hier messen"** in den Details eines Ortes beginnt sie dort.
+
+1. **Punkte wählen:** Tippe auf Orte auf der Karte, in der Liste oder in den Treffern der Suche. Jeder kommt als nächster Punkt dazu, bis zu **zehn**. Ein Tipp auf einen Planeten oder Mond geht in ihn hinein; ihn selbst nimmst du mit **„… selbst messen"** auf. **„Letzten Punkt entfernen"** nimmt einen Punkt zurück.
+2. **Schiff wählen:** Unter **„Schiff"** nimmst du eins aus deinem Hangar oder einen beliebigen Schiffstyp mit Quantenantrieb. Erst dann gibt es Flugzeiten. Bei einem Schiff aus deinem Hangar zählt sein eigener Antrieb. Unter **„Quantenantrieb"** rechnest du mit einem anderen.
+3. **Ablesen:** Zwischen je zwei Punkten stehen Entfernung und Flugzeit, darunter die Summe. Der Weg steht als gestrichelte Linie auf der Karte.
+
+**„Beenden"** oder `Esc` schließt die Messung. Sie gehört zu diesem Browser-Tab: Ein Neuladen übersteht sie, mit dem Tab ist sie weg. Wer deinen Link öffnet, sieht sie nicht.
+
+Gut zu wissen:
+
+- **Gemessen wird der Flugweg**, um Himmelskörper herum und durch die Sprungtunnel. Ist er länger als der gerade Weg, steht die **„Luftlinie …"** dabei.
+- **Alle Entfernungen sind ungefähr**, darum das „≈". Im Spiel drehen sich die Himmelskörper, die Karte rechnet mit festen Positionen.
+- **„Flugzeit ohne Start und Landung"** heißt: Es zählen die Quantensprünge und die Sprungtunnel, nicht das Abheben, Anfliegen und Laden.
+- **Von einer Station zu dem Planeten, um den sie kreist**, gibt es statt einer Flugzeit die Höhe. Zu einem **Stern** gibt es nur die Entfernung. Fehlt einer Strecke die Zeit, fehlt sie auch in der Summe.
+- **„Gemiedenes beachten"** führt um die Sprungverbindungen und Systeme herum, die du im Routenplaner meidest, und nennt den Umweg. Der Schalter ist anfangs aus; dein Browser merkt ihn sich wie dein Schiff.
+- **„geschätzt …"** nennt, was die Karte nicht genau weiß. **„unbekannt"** heißt, dass die Lage eines Punktes oder ein Weg dorthin fehlt, **„nicht erreichbar"**, dass der Weg versperrt ist: Das Schiff ist zu groß für den Sprungtunnel, oder du meidest ihn.
+- **„nicht mehr auf der Karte"** steht an einem Punkt, den die Karte inzwischen nicht mehr zeigt. Die übrigen Strecken behalten ihre Werte; mit **„Punkt entfernen"** misst du ohne ihn weiter.
+
 ## Bestand auf der Karte
 
 Der Reiter **Bestand** hat zwei Blöcke:

@@ -111,7 +111,7 @@ Einstellen:
 
 Normalerweise führt dich die Anmeldung zum Dashboard. Du kannst stattdessen **jede Seite oder jeden Reiter, der Favorit sein könnte,** als Startseite festlegen:
 
-- Im Seitenkopf neben dem Stern steht **„Als Startseite festlegen"**; auf der gewählten Seite heißt es **„Startseite entfernen"**.
+- Im Seitenkopf neben dem Stern steht der Knopf **„Als Startseite"**. Auf der gewählten Seite ist er eingeschaltet; ein weiterer Klick hebt die Wahl auf.
 - Oder im **Profil** in der Karte **„Darstellung"** über das Auswahlfeld **„Startseite im Mitgliedermodus"**. Die Seiten stehen dort nach Menügruppen sortiert; tragen zwei Seiten einer Gruppe denselben Namen, steht stattdessen der Name des Reiters (z. B. „Meine Aufträge" neben „Aufträge").
 - Die Startseite öffnet **nach einer normalen Anmeldung** und **beim Start der installierten App**. Ein Link, der dich zur Anmeldung geschickt hat, hat Vorrang. Ist die Seite für dich nicht (mehr) verfügbar, landest du auf dem Dashboard.
 - Das **Logo**, die Adresse `/` und **Alt + 0** führen **immer** zum Dashboard, auch wenn du eine andere Startseite gewählt hast.

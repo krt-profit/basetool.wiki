@@ -143,7 +143,7 @@ In der Matrix steht **„Leitung"** für eine Leitungsposition mit Reichweite in
 | Eigene Raffinerieaufträge anlegen/abschließen (inkl. Screenshot-Import) | x | x | x | x |
 | Raffinerieaufträge der Org-Einheit / für andere verwalten | | x | | x |
 | Hangar / Lager ansehen | x | x | x | x |
-| [Sternenkarte](Sternenkarte) öffnen (Bestand nur, soweit du ihn auch auf seiner eigenen Seite siehst; Schiffe anderer nie) | x | x | x | x |
+| [Sternenkarte](Sternenkarte) öffnen und messen (Bestand nur, soweit du ihn auch auf seiner eigenen Seite siehst; Schiffe anderer nie) | x | x | x | x |
 | Lager bearbeiten / ein- & ausbuchen | x³ | x | x³ | x |
 | Besitzer im Hangar-Tab „Org-Einheit" aufklappen | | | | x |
 | Persönl. Inventar & Baupläne (eigene) | x | x | x | x |
