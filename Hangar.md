@@ -124,12 +124,13 @@ Schiffe aus einem [Datei-Import](#schiffs-import) (CCU Game Fleetview, HangarXPL
 
 - **Suchfeld** („Nach Schiffstyp suchen..."): filtert schon beim Tippen serverseitig über die **gesamte Flotte** (nicht nur die gerade angezeigte Seite) nach Hersteller oder Schiffstyp.
 - **Schalter „Alle · Bereit · Nicht bereit"**: zeigt alle Schiffe, nur einsatzbereite oder nur nicht einsatzbereite. Konzeptschiffe stehen nur unter „Alle".
+- **Auswahl „Alle Orte"**: zeigt nur die Schiffe und Loaner an einem Ort. Zur Wahl stehen die Orte, an denen welche stehen. Dein Browser merkt sich den Ort. Kommst du über einen Link von der [Sternenkarte](Sternenkarte), ist er schon gewählt. Die Zahl am Tab zählt weiter die Schiffe aller Orte.
 - **Schalter „Herkunft unbekannt"**: zeigt nur Schiffe, deren [Herkunft](#herkunft) noch nicht gewählt ist.
-- rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche, nicht auf den Schalter. Konzeptschiffe zählen darin nicht mit.
+- rechts die Zählung **„5 von 7 einsatzbereit"** — sie bezieht sich auf die aktuelle Suche und den gewählten Ort, nicht auf den Schalter. Konzeptschiffe zählen darin nicht mit.
 
-Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt Suche und Schalter auf. Darunter wählst du die **Seitengröße** 10 / 50 / 100 (Standard 50) und blätterst. Die **Sortierung** ist fest: Hersteller, Typ, Versicherung, Ort und Name.
+Passt nichts, erscheint „Keine Treffer für diese Suche." statt einer leeren Tabelle; **„Filter zurücksetzen"** hebt Suche, Ort und Schalter auf. Darunter wählst du die **Seitengröße** 10 / 50 / 100 (Standard 50) und blätterst. Die **Sortierung** ist fest: Hersteller, Typ, Versicherung, Ort und Name.
 
-Suche, Schalter und Seite bleiben beim Hinzufügen, Bearbeiten, Löschen und Import erhalten, ohne dass die Seite neu lädt.
+Suche, Ort, Schalter und Seite bleiben beim Hinzufügen, Bearbeiten, Löschen und Import erhalten, ohne dass die Seite neu lädt.
 
 ## Weitere Aktionen (⋯)
 

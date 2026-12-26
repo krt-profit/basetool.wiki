@@ -34,6 +34,7 @@ Die Seite **„Raffinerie"** zeigt oben rechts **„Neuer Auftrag"**. Darunter d
 - **„Läuft · Abholbereit · Abgeschlossen · Alle"** — wählt, welche Aufträge du siehst; jede Option zeigt ihre Anzahl, die Zahl bei „Abholbereit" ist grün.
 - **Suche** — nach Material, Ort oder Besitzer („Material, Ort oder Besitzer …"). Die Suche läuft über **alle** Aufträge, nicht nur über die gerade angezeigte Seite.
 - **Meine Aufträge** — Schalter, um nur die eigenen Aufträge zu sehen.
+- **Ort** — die Auswahl **„Alle Orte"** zeigt nur Aufträge an einem Ort. Anders als bei der Suche zählen auch die Zahlen an „Läuft · Abholbereit · Abgeschlossen · Alle" dann nur diesen Ort. Kommst du über einen Link von der [Sternenkarte](Sternenkarte), ist er schon gewählt.
 
 Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Jede Zeile zeigt:
 
@@ -45,9 +46,9 @@ Die Liste filtert sofort, einen „Filtern"-Knopf gibt es nicht. Jede Zeile zeig
 
 Abholbereite Zeilen haben links eine grüne Kante. Ein Klick auf die Zeile öffnet den Auftrag. Der verknüpfte Einsatz steht nicht mehr in der Liste, sondern im Auftrag selbst.
 
-Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Unter der Tabelle steht „1–50 von 120" mit der Seiten-Navigation, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Auswahl und „Meine Aufträge" bleiben beim Blättern erhalten.
+Die Liste wird **seitenweise** geladen statt alle Aufträge auf einmal: Unter der Tabelle steht „1–50 von 120" mit der Seiten-Navigation, und die Seitengröße (10 / 50 / 100, Standard 50) wählst du selbst. Auswahl, Ort und „Meine Aufträge" bleiben beim Blättern erhalten.
 
-Die Auswahl („Läuft", „Abholbereit", …) und „Meine Aufträge" werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt; das Suchfeld startet bewusst leer. Eine alte gespeicherte Status-Auswahl wird beim ersten Öffnen passend übernommen.
+Die Auswahl („Läuft", „Abholbereit", …), der Ort und „Meine Aufträge" werden **pro Browser gemerkt** und beim nächsten Öffnen der Liste automatisch wiederhergestellt; das Suchfeld startet bewusst leer. Eine alte gespeicherte Status-Auswahl wird beim ersten Öffnen passend übernommen.
 
 ### Live-Aktualisierung
 

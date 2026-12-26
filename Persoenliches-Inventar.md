@@ -11,6 +11,7 @@ Deine private Item-Liste, z. B. Komponenten, Waffen, Rüstungen.
 - **Halb ausgefüllten Eintrag wiederherstellen** — was du beim **Anlegen** einträgst, samt gewähltem Standort, merkt sich das Basetool in diesem Browser-Tab, bis du speicherst — auch nach dem Schließen des Fensters. Lädt die Seite neu, steht oben auf der Seite, dass zum Fenster noch Eingaben vorliegen: **„Wiederherstellen“** öffnet es wieder und füllt es aus; **„Verwerfen“** löscht die Eingaben. Beim Bearbeiten merkt sich das Basetool nichts.
 - **Löschen** — über das Papierkorb-Symbol der Zeile; eine Sicherheitsabfrage nennt den Eintrag.
 - **Suchen** — das Suchfeld über der Liste („In meinem Inventar suchen …", über Name und Notiz) filtert schon beim Tippen; einen „Filtern"-Knopf gibt es nicht mehr. Ist nichts (mehr) da, zeigt die Seite einen Leerzustand statt einer leeren Tabelle.
+- **Nach Ort filtern** — die Auswahl **„Alle Orte"** neben der Suche zeigt nur Einträge an einem Standort, auch zusammen mit der Suche. Dein Browser merkt sich den Ort. Kommst du über einen Link von der [Sternenkarte](Sternenkarte), ist er schon gewählt. Passt nichts, hebt **„Filter zurücksetzen"** Suche und Ort auf.
 
 ## Blueprints
 

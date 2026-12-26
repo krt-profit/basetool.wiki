@@ -28,6 +28,7 @@ Du tippst, und eine gemeinsame Liste **„Treffer"** füllt sich:
 | Material | Name | das Material |
 | Blueprint | Name | den Blueprint |
 | Schiff | Schiffstyp | den Hangar, auf diesen Typ gefiltert |
+| Ort | Name, UEX-Name oder -Code, ein Terminal oder ein Laden dort | die [Sternenkarte](Sternenkarte) bei diesem Ort |
 | Auftrag | Nummer (genau oder Anfang) | den Auftrag |
 
   Ein Auftrag erscheint nur mit Nummer (`#12`), Status und Datum. Ein Einsatz einer anderen Einheit, der **intern** ist, taucht nicht auf. Blueprints sucht der Schnellzugriff nur, wenn du die **Blueprint-Übersicht** öffnen darfst.
@@ -49,6 +50,7 @@ Mit einem Präfix am Anfang suchst du nur eine Art. Symbol und Wort sind gleichw
 | Materialien | — | `material:` |
 | Blueprints | — | `blueprint:` |
 | Schiffe | — | `schiff:` / `ship:` |
+| Orte der Sternenkarte | — | `ort:` / `place:` |
 
 Beispiele: `#12` findet Auftrag 12, `schiff:cutlass` Schiffe vom Typ Cutlass, `mission:wing` Einsätze mit „wing" im Namen. Ein einzelnes **`?`** zeigt alle Präfixe, die du nutzen kannst, als Liste; ein Klick auf eine Zeile setzt das Präfix ins Feld. `blueprint:` gibt es nur, wenn du die Blueprint-Übersicht öffnen darfst.
 

@@ -16,6 +16,7 @@
 
 **Flotte & Logistik**
 - [Hangar](Hangar)
+- [Sternenkarte](Sternenkarte)
 - [Lager](Lager)
 - [Materialbörse](Materialboerse)
 - [Bedarf & Spenden](Bedarf-und-Spenden)

@@ -10,6 +10,7 @@ Das Menü hat rund **zehn Einträge in vier Gruppen**. Jeder Eintrag öffnet **e
 |---|---|---|
 | **Einsatz & Flotte** | Missionen | Missionen · Operationen |
 | | Hangar | Hangar · Schiffskatalog |
+| | Sternenkarte | — |
 | **Logistik** | Lager | Lager · Mindestbestände |
 | | Raffinerie | — |
 | | Aufträge | Aufträge · Materialbedarf · Blueprint-Verfügbarkeit (**Meine Aufträge**, **Zugewiesene Aufträge** und **Neuen Auftrag anlegen** gibt es zusätzlich im [Schnellzugriff](Schnellzugriff)) |
